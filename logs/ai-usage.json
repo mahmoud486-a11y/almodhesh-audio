@@ -85,5 +85,86 @@
   "model": "claude-sonnet-5-5",
   "step": "review",
   "est_cost_usd": 0.07263
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 1,
+  "input_tokens": 10115,
+  "output_tokens": 2763,
+  "model": "claude-haiku-5-5",
+  "step": "facts",
+  "est_cost_usd": 0.00239
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 1,
+  "input_tokens": 1664,
+  "output_tokens": 11209,
+  "model": "claude-haiku-5-5",
+  "step": "intermediate",
+  "est_cost_usd": 0.00577
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 2,
+  "input_tokens": 1703,
+  "output_tokens": 7024,
+  "model": "claude-haiku-5-5",
+  "step": "intermediate",
+  "est_cost_usd": 0.00368
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 1,
+  "input_tokens": 1765,
+  "output_tokens": 9670,
+  "model": "claude-haiku-5-5",
+  "step": "beginner",
+  "est_cost_usd": 0.00501
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 2,
+  "input_tokens": 1804,
+  "output_tokens": 10129,
+  "model": "claude-haiku-5-5",
+  "step": "beginner",
+  "est_cost_usd": 0.00524
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 3,
+  "input_tokens": 1814,
+  "output_tokens": 14168,
+  "model": "claude-haiku-5-5",
+  "step": "beginner",
+  "est_cost_usd": 0.00727
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 1,
+  "input_tokens": 1780,
+  "output_tokens": 13100,
+  "model": "claude-haiku-5-5",
+  "step": "advanced",
+  "est_cost_usd": 0.00673
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 2,
+  "input_tokens": 1819,
+  "output_tokens": 10958,
+  "model": "claude-haiku-5-5",
+  "step": "advanced",
+  "est_cost_usd": 0.00566
+ },
+ {
+  "date": "2026-11-29",
+  "attempt": 1,
+  "input_tokens": 17520,
+  "output_tokens": 5571,
+  "model": "claude-sonnet-5-5",
+  "step": "review",
+  "est_cost_usd": 0.09075
  }
 ]

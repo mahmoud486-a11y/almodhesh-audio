@@ -1,0 +1,1032 @@
+{
+ "key": "2026-12-01",
+ "date": "الثلاثاء، 1 ديسمبر 2026",
+ "archive_date": "1 ديسمبر 2026",
+ "archive_title": "سياسة، اقتصاد وصحة",
+ "default_level": "intermediate",
+ "facts": [
+  {
+   "news_id": 51,
+   "category": "politics",
+   "country": "Israel",
+   "facts": [
+    "Israel's Gadi Eisenkot reached a coalition agreement with the centre-right party B'Yachad, led by former prime minister Naftali Bennett.",
+    "The agreement was announced by Eisenkot's Yashar party on Tuesday, December 1.",
+    "Eisenkot is seeking to form a government after last month's election."
+   ]
+  },
+  {
+   "news_id": 40,
+   "category": "economy",
+   "country": "Egypt",
+   "facts": [
+    "Egypt's Investment and Foreign Trade Minister Mohamed Farid Saleh met Iraq's National Investment Commission Chairman Adel Al Yasiri in Baghdad.",
+    "They discussed expanding investment cooperation between Egypt and Iraq.",
+    "Farid proposed expanding the investment and industrial zones open to Egyptian investors in Iraq."
+   ]
+  },
+  {
+   "news_id": 55,
+   "category": "health",
+   "country": "Palestine",
+   "facts": [
+    "Meningitis has been linked to the deaths of 15 people in the Gaza Strip this year.",
+    "Five of those deaths occurred during a surge in cases in August.",
+    "Babies are the group hit hardest as hospital wards in Gaza are crowded with patients."
+   ]
+  }
+ ],
+ "levels": {
+  "beginner": {
+   "stories": [
+    {
+     "topic": "اتفاق ائتلاف إسرائيلي",
+     "en": "Gadi Eisenkot made a deal with a center-right party in Israel. He wants to form a new government after the election.",
+     "ar": "غادي آيزنكوت عقد اتفاقاً مع حزب يمين الوسط في إسرائيل. يريد تشكيل حكومة جديدة بعد الانتخابات.",
+     "source": "المونيتور · 1 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-reaches-coalition-agreement-centre-right-political-party"
+    },
+    {
+     "topic": "تعاون استثماري بين مصر والعراق",
+     "en": "An Egyptian minister met an Iraqi official in Baghdad. He proposed more industrial zones open to Egyptian firms.",
+     "ar": "التقى وزير مصري بمسؤول عراقي في بغداد. واقترح توسيع المناطق الصناعية المفتوحة أمام الشركات المصرية.",
+     "source": "إيجيبت إندبندنت · 1 ديسمبر 2026",
+     "url": "https://www.egyptindependent.com/egypt-iraq-seek-to-expand-investment-cooperation-business-opportunities/"
+    },
+    {
+     "topic": "التهاب السحايا في غزة",
+     "en": "Meningitis has been linked to 15 deaths in Gaza this year. Babies are hit hardest, and hospitals are crowded with sick patients.",
+     "ar": "ارتبط التهاب السحايا بوفاة 15 شخصاً في غزة هذا العام. الرضع هم الأكثر تضرراً، والمستشفيات مزدحمة بالمرضى.",
+     "source": "المونيتور · 1 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/gazas-crowded-wards-meningitis-surge-hits-babies-hardest"
+    }
+   ],
+   "words": [
+    [
+     "deal",
+     "اتفاق"
+    ],
+    [
+     "made",
+     "عقد"
+    ],
+    [
+     "wants",
+     "يريد"
+    ],
+    [
+     "form",
+     "يشكّل"
+    ],
+    [
+     "new",
+     "جديدة"
+    ],
+    [
+     "government",
+     "حكومة"
+    ],
+    [
+     "election",
+     "انتخابات"
+    ],
+    [
+     "official",
+     "مسؤول"
+    ],
+    [
+     "proposed",
+     "اقترح"
+    ],
+    [
+     "industrial",
+     "صناعية"
+    ],
+    [
+     "zones",
+     "مناطق"
+    ],
+    [
+     "open",
+     "مفتوحة"
+    ],
+    [
+     "firms",
+     "شركات"
+    ],
+    [
+     "Egyptian",
+     "مصري"
+    ],
+    [
+     "Iraqi",
+     "عراقي"
+    ],
+    [
+     "meningitis",
+     "التهاب السحايا"
+    ],
+    [
+     "hospitals",
+     "مستشفيات"
+    ],
+    [
+     "crowded",
+     "مزدحمة"
+    ],
+    [
+     "sick",
+     "مريض"
+    ],
+    [
+     "patients",
+     "مرضى"
+    ]
+   ],
+   "translations": {
+    "gadi": "غادي",
+    "eisenkot": "آيزنكوت",
+    "made": "عقد",
+    "a": "أداة تنكير لا تُترجم",
+    "deal": "اتفاق",
+    "with": "مع",
+    "center-right": "يمين الوسط",
+    "party": "حزب",
+    "in": "في",
+    "israel": "إسرائيل",
+    "he": "هو",
+    "wants": "يريد",
+    "to": "أن (أداة المصدر، لا تُترجم)",
+    "form": "يشكّل",
+    "new": "جديدة",
+    "government": "حكومة",
+    "after": "بعد",
+    "the": "أداة تعريف لا تُترجم",
+    "election": "انتخابات",
+    "an": "أداة تنكير لا تُترجم",
+    "egyptian": "مصري",
+    "minister": "وزير",
+    "met": "التقى",
+    "iraqi": "عراقي",
+    "official": "مسؤول",
+    "baghdad": "بغداد",
+    "proposed": "اقترح",
+    "more": "مزيد من",
+    "industrial": "صناعية",
+    "zones": "مناطق",
+    "open": "مفتوحة",
+    "firms": "شركات",
+    "meningitis": "التهاب السحايا",
+    "has": "فعل مساعد لا يُترجم",
+    "been": "فعل مساعد لا يُترجم",
+    "linked": "مرتبط",
+    "deaths": "وفيات",
+    "gaza": "غزة",
+    "this": "هذا",
+    "year": "العام",
+    "babies": "الرضع",
+    "are": "فعل مساعد لا يُترجم",
+    "hit": "تُصاب",
+    "hardest": "الأكثر تضرراً",
+    "and": "و",
+    "hospitals": "مستشفيات",
+    "crowded": "مزدحمة",
+    "sick": "مريض",
+    "patients": "مرضى"
+   },
+   "exercises": [
+    {
+     "question": "Who made a deal in Israel?",
+     "question_ar": "من عقد اتفاقاً في إسرائيل؟",
+     "options": [
+      "Gadi Eisenkot",
+      "Egypt",
+      "Babies",
+      "Iraq"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Where did the Egyptian minister meet an official?",
+     "question_ar": "أين التقى الوزير المصري بمسؤول؟",
+     "options": [
+      "Israel",
+      "Baghdad",
+      "Gaza",
+      "Egypt"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Who is hit hardest by meningitis?",
+     "question_ar": "من يتأثر أكثر بالتهاب السحايا؟",
+     "options": [
+      "Babies",
+      "Doctors",
+      "Ministers",
+      "Officials"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-12-01/beginner/news-1.mp3",
+     "audio/2026-12-01/beginner/news-2.mp3",
+     "audio/2026-12-01/beginner/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-11-23/words/word-20.mp3",
+     "audio/2026-12-01/beginner/words/word-02.mp3",
+     "audio/2026-12-01/beginner/words/word-03.mp3",
+     "audio/2026-12-01/beginner/words/word-04.mp3",
+     "audio/2026-11-30/beginner/words/word-16.mp3",
+     "audio/2026-11-25/words/word-06.mp3",
+     "audio/2026-12-01/beginner/words/word-07.mp3",
+     "audio/2026-12-01/beginner/words/word-08.mp3",
+     "audio/2026-12-01/beginner/words/word-09.mp3",
+     "audio/2026-12-01/beginner/words/word-10.mp3",
+     "audio/2026-12-01/beginner/words/word-11.mp3",
+     "audio/2026-12-01/beginner/words/word-12.mp3",
+     "audio/2026-12-01/beginner/words/word-13.mp3",
+     "audio/2026-12-01/beginner/words/word-14.mp3",
+     "audio/2026-12-01/beginner/words/word-15.mp3",
+     "audio/2026-12-01/beginner/words/word-16.mp3",
+     "audio/2026-12-01/beginner/words/word-17.mp3",
+     "audio/2026-12-01/beginner/words/word-18.mp3",
+     "audio/2026-12-01/beginner/words/word-19.mp3",
+     "audio/2026-12-01/beginner/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-01/beginner/news-1-ar.mp3",
+     "audio/2026-12-01/beginner/news-2-ar.mp3",
+     "audio/2026-12-01/beginner/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude"
+  },
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "اتفاق ائتلاف إسرائيلي",
+     "en": "Israel's Gadi Eisenkot reached a coalition deal with the center-right party B'Yachad, led by former prime minister Naftali Bennett.",
+     "ar": "توصّل الإسرائيلي غادي أيزنكوت إلى اتفاق ائتلافي مع حزب «بياخاد» من يمين الوسط، بقيادة رئيس الوزراء السابق نفتالي بينيت.",
+     "source": "المونيتور · 1 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-reaches-coalition-agreement-centre-right-political-party"
+    },
+    {
+     "topic": "تعاون استثماري بين مصر والعراق",
+     "en": "Egypt's investment minister Mohamed Farid Saleh met Iraq's investment chief in Baghdad to discuss wider cooperation.",
+     "ar": "التقى وزير الاستثمار المصري محمد فريد صالح رئيس هيئة الاستثمار العراقية في بغداد لبحث توسيع التعاون.",
+     "source": "إيجيبت إندبندنت · 1 ديسمبر 2026",
+     "url": "https://www.egyptindependent.com/egypt-iraq-seek-to-expand-investment-cooperation-business-opportunities/"
+    },
+    {
+     "topic": "التهاب السحايا في غزة",
+     "en": "Meningitis has been linked to the deaths of 15 people in Gaza this year, with babies hit hardest.",
+     "ar": "ارتبط التهاب السحايا بوفاة 15 شخصًا في غزة هذا العام، والرضع هم الأشد تضررًا.",
+     "source": "المونيتور · 1 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/gazas-crowded-wards-meningitis-surge-hits-babies-hardest"
+    }
+   ],
+   "words": [
+    [
+     "coalition",
+     "ائتلاف"
+    ],
+    [
+     "reached",
+     "توصّل"
+    ],
+    [
+     "former",
+     "سابق"
+    ],
+    [
+     "prime",
+     "رئيس"
+    ],
+    [
+     "minister",
+     "وزير"
+    ],
+    [
+     "led",
+     "يقوده"
+    ],
+    [
+     "investment",
+     "استثمار"
+    ],
+    [
+     "cooperation",
+     "تعاون"
+    ],
+    [
+     "discuss",
+     "يبحث"
+    ],
+    [
+     "wider",
+     "أوسع"
+    ],
+    [
+     "linked",
+     "مرتبط"
+    ],
+    [
+     "deaths",
+     "وفيات"
+    ],
+    [
+     "people",
+     "أشخاص"
+    ],
+    [
+     "babies",
+     "رضع"
+    ],
+    [
+     "hardest",
+     "الأشد"
+    ],
+    [
+     "hit",
+     "تضرّر"
+    ],
+    [
+     "party",
+     "حزب"
+    ],
+    [
+     "year",
+     "عام"
+    ],
+    [
+     "chief",
+     "رئيس"
+    ],
+    [
+     "met",
+     "التقى"
+    ]
+   ],
+   "translations": {
+    "israel's": "إسرائيل",
+    "gadi": "غادي",
+    "eisenkot": "أيزنكوت",
+    "reached": "توصّل",
+    "a": "أداة تنكير",
+    "coalition": "ائتلاف",
+    "deal": "اتفاق",
+    "with": "مع",
+    "the": "أداة التعريف",
+    "center-right": "الوسط اليميني",
+    "party": "حزب",
+    "b'yachad": "بياخاد",
+    "led": "يقوده",
+    "by": "من قِبل",
+    "former": "سابق",
+    "prime": "رئيس",
+    "minister": "وزير",
+    "naftali": "نفتالي",
+    "bennett": "بينيت",
+    "egypt's": "مصر",
+    "investment": "استثمار",
+    "mohamed": "محمد",
+    "farid": "فريد",
+    "saleh": "صالح",
+    "met": "التقى",
+    "iraq's": "العراق",
+    "chief": "رئيس",
+    "in": "في",
+    "baghdad": "بغداد",
+    "to": "لـ (للبحث)",
+    "discuss": "يبحث",
+    "wider": "أوسع",
+    "cooperation": "تعاون",
+    "meningitis": "التهاب السحايا",
+    "has": "فعل مساعد",
+    "been": "فعل مساعد لا يُترجم",
+    "linked": "مرتبط",
+    "deaths": "وفيات",
+    "of": "لا تُترجم (إضافة)",
+    "people": "أشخاص",
+    "gaza": "غزة",
+    "this": "هذا",
+    "year": "عام",
+    "babies": "رضع",
+    "hit": "تضرّر",
+    "hardest": "الأشد"
+   },
+   "exercises": [
+    {
+     "question": "What did Eisenkot's party announce?",
+     "question_ar": "ماذا أعلن حزب أيزنكوت؟",
+     "options": [
+      "A new election date",
+      "A coalition agreement with B'Yachad",
+      "A trade deal with Iraq",
+      "A meningitis vaccine"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What did Egypt's minister discuss in Baghdad?",
+     "question_ar": "ماذا ناقش الوزير المصري في بغداد؟",
+     "options": [
+      "Ending a war",
+      "Building new hospitals",
+      "Expanding investment cooperation",
+      "Raising oil prices"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Who was hit hardest by meningitis in Gaza?",
+     "question_ar": "من تضرر أكثر من التهاب السحايا في غزة؟",
+     "options": [
+      "Babies",
+      "Doctors",
+      "Teachers",
+      "Farmers"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-12-01/intermediate/news-1.mp3",
+     "audio/2026-12-01/intermediate/news-2.mp3",
+     "audio/2026-12-01/intermediate/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-12-01/intermediate/words/word-01.mp3",
+     "audio/2026-12-01/intermediate/words/word-02.mp3",
+     "audio/2026-12-01/intermediate/words/word-03.mp3",
+     "audio/2026-12-01/intermediate/words/word-04.mp3",
+     "audio/2026-11-30/intermediate/words/word-13.mp3",
+     "audio/2026-12-01/intermediate/words/word-06.mp3",
+     "audio/2026-12-01/intermediate/words/word-07.mp3",
+     "audio/2026-12-01/intermediate/words/word-08.mp3",
+     "audio/2026-11-26/advanced/words/word-15.mp3",
+     "audio/2026-12-01/intermediate/words/word-10.mp3",
+     "audio/2026-12-01/intermediate/words/word-11.mp3",
+     "audio/2026-12-01/intermediate/words/word-12.mp3",
+     "audio/2026-12-01/intermediate/words/word-13.mp3",
+     "audio/2026-12-01/intermediate/words/word-14.mp3",
+     "audio/2026-12-01/intermediate/words/word-15.mp3",
+     "audio/2026-12-01/intermediate/words/word-16.mp3",
+     "audio/2026-12-01/intermediate/words/word-17.mp3",
+     "audio/2026-12-01/intermediate/words/word-18.mp3",
+     "audio/2026-12-01/intermediate/words/word-19.mp3",
+     "audio/2026-12-01/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-01/intermediate/news-1-ar.mp3",
+     "audio/2026-12-01/intermediate/news-2-ar.mp3",
+     "audio/2026-12-01/intermediate/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude"
+  },
+  "advanced": {
+   "stories": [
+    {
+     "topic": "اتفاق ائتلاف إسرائيلي",
+     "en": "Israel's Gadi Eisenkot has secured an alliance pact with the centre-right B'Yachad faction headed by Naftali Bennett, a previous premier. The accord, disclosed on Tuesday, follows last month's ballot.",
+     "ar": "توصّل الإسرائيلي غادي آيزنكوت إلى اتفاق تحالف مع حزب «بياخاد» من يمين الوسط، بقيادة نفتالي بينيت، رئيس الوزراء السابق. وأُعلن الاتفاق يوم الثلاثاء، ويأتي بعد اقتراع الشهر الماضي.",
+     "source": "المونيتور · 1 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-reaches-coalition-agreement-centre-right-political-party"
+    },
+    {
+     "topic": "تعاون استثماري بين مصر والعراق",
+     "en": "Egypt's Mohamed Farid Saleh held talks in Baghdad with Adel Al Yasiri, chairman of Iraq's National Investment Commission. They explored broader economic ties, as Farid urged more industrial estates for Egyptian backers.",
+     "ar": "أجرى المصري محمد فريد صالح محادثات في بغداد مع عادل الياسري، رئيس الهيئة الوطنية للاستثمار في العراق. وبحثا توسيع العلاقات الاقتصادية، إذ دعا فريد إلى توفير مزيد من المناطق الصناعية أمام المستثمرين المصريين.",
+     "source": "إيجيبت إندبندنت · 1 ديسمبر 2026",
+     "url": "https://www.egyptindependent.com/egypt-iraq-seek-to-expand-investment-cooperation-business-opportunities/"
+    },
+    {
+     "topic": "التهاب السحايا في غزة",
+     "en": "This year, fifteen fatalities in Gaza have been attributed to meningitis, five during an August surge. Infants bear the heaviest toll, as wards across Gaza fill beyond capacity.",
+     "ar": "نُسبت إلى التهاب السحايا هذا العام خمس عشرة وفاة في غزة، خمس منها خلال موجة تفشٍّ في أغسطس. ويتحمّل الرضع العبء الأكبر، إذ تمتلئ الأجنحة في أنحاء غزة فوق طاقتها.",
+     "source": "المونيتور · 1 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/gazas-crowded-wards-meningitis-surge-hits-babies-hardest"
+    }
+   ],
+   "words": [
+    [
+     "alliance",
+     "تحالف"
+    ],
+    [
+     "pact",
+     "اتفاق"
+    ],
+    [
+     "faction",
+     "حزب"
+    ],
+    [
+     "premier",
+     "رئيس الوزراء"
+    ],
+    [
+     "accord",
+     "اتفاق"
+    ],
+    [
+     "disclosed",
+     "أُعلن"
+    ],
+    [
+     "ballot",
+     "اقتراع"
+    ],
+    [
+     "chairman",
+     "رئيس"
+    ],
+    [
+     "explored",
+     "بحثا"
+    ],
+    [
+     "broader",
+     "أوسع"
+    ],
+    [
+     "economic",
+     "اقتصادي"
+    ],
+    [
+     "urged",
+     "دعا"
+    ],
+    [
+     "estates",
+     "مناطق"
+    ],
+    [
+     "backers",
+     "مستثمرين"
+    ],
+    [
+     "fatalities",
+     "وفيات"
+    ],
+    [
+     "attributed",
+     "منسوبة"
+    ],
+    [
+     "surge",
+     "موجة"
+    ],
+    [
+     "infants",
+     "الرضع"
+    ],
+    [
+     "toll",
+     "العبء"
+    ],
+    [
+     "capacity",
+     "طاقة"
+    ]
+   ],
+   "translations": {
+    "israel's": "الإسرائيلي",
+    "gadi": "غادي",
+    "eisenkot": "آيزنكوت",
+    "has": "قد",
+    "secured": "توصّل إلى",
+    "an": "أداة تنكير",
+    "alliance": "تحالف",
+    "pact": "اتفاق",
+    "with": "مع",
+    "the": "ال التعريف",
+    "centre-right": "يمين الوسط",
+    "b'yachad": "بياخاد",
+    "faction": "حزب",
+    "headed": "يتزعمه",
+    "by": "من قِبل",
+    "naftali": "نفتالي",
+    "bennett": "بينيت",
+    "a": "أداة تنكير",
+    "previous": "سابق",
+    "premier": "رئيس الوزراء",
+    "accord": "اتفاق",
+    "disclosed": "أُعلن",
+    "on": "يوم",
+    "tuesday": "الثلاثاء",
+    "follows": "يأتي بعد",
+    "last": "الماضي",
+    "month's": "الشهر",
+    "ballot": "اقتراع",
+    "egypt's": "المصري",
+    "mohamed": "محمد",
+    "farid": "فريد",
+    "saleh": "صالح",
+    "held": "أجرى",
+    "talks": "محادثات",
+    "in": "في",
+    "baghdad": "بغداد",
+    "adel": "عادل",
+    "al": "ال",
+    "yasiri": "الياسري",
+    "chairman": "رئيس",
+    "of": "لا تُترجم (إضافة)",
+    "iraq's": "العراق",
+    "national": "الوطنية",
+    "investment": "الاستثمار",
+    "commission": "الهيئة",
+    "they": "هما",
+    "explored": "بحثا",
+    "broader": "أوسع",
+    "economic": "الاقتصادية",
+    "ties": "العلاقات",
+    "as": "إذ",
+    "urged": "دعا",
+    "more": "مزيد من",
+    "industrial": "الصناعية",
+    "estates": "المناطق",
+    "for": "أمام",
+    "egyptian": "المصريين",
+    "backers": "المستثمرين",
+    "this": "هذا",
+    "year": "العام",
+    "fifteen": "خمس عشرة",
+    "fatalities": "وفاة",
+    "gaza": "غزة",
+    "have": "قد",
+    "been": "فعل مساعد (يدل على المبني للمجهول)",
+    "attributed": "نُسبت",
+    "to": "إلى",
+    "meningitis": "التهاب السحايا",
+    "five": "خمس",
+    "during": "خلال",
+    "august": "أغسطس",
+    "surge": "موجة تفشٍّ",
+    "infants": "الرضع",
+    "bear": "يتحمّل",
+    "heaviest": "الأكبر",
+    "toll": "العبء",
+    "wards": "الأجنحة",
+    "across": "في أنحاء",
+    "fill": "تمتلئ",
+    "beyond": "فوق",
+    "capacity": "طاقتها"
+   },
+   "exercises": [
+    {
+     "question": "Why is Eisenkot pursuing an alliance pact?",
+     "question_ar": "لماذا يسعى آيزنكوت إلى إبرام اتفاق تحالف؟",
+     "options": [
+      "To form a government after a recent election",
+      "To block a rival faction's campaign",
+      "To reclaim a seat in the Knesset",
+      "To renegotiate an accord with Egypt"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What did Farid propose during the talks in Baghdad?",
+     "question_ar": "ما الذي اقترحه فريد خلال المحادثات في بغداد؟",
+     "options": [
+      "Fewer industrial estates for Egyptian backers",
+      "More industrial estates for Egyptian backers",
+      "A new alliance with Israel",
+      "A joint health program in Gaza"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What is the most likely cause of wards in Gaza filling beyond capacity?",
+     "question_ar": "ما السبب الأرجح لامتلاء أجنحة المستشفيات في غزة فوق طاقتها؟",
+     "options": [
+      "A shortage of ballots",
+      "A meningitis surge hitting infants",
+      "A new alliance pact",
+      "Talks over broader economic ties"
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-12-01/advanced/news-1.mp3",
+     "audio/2026-12-01/advanced/news-2.mp3",
+     "audio/2026-12-01/advanced/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-12-01/advanced/words/word-01.mp3",
+     "audio/2026-12-01/advanced/words/word-02.mp3",
+     "audio/2026-12-01/advanced/words/word-03.mp3",
+     "audio/2026-12-01/advanced/words/word-04.mp3",
+     "audio/2026-12-01/advanced/words/word-05.mp3",
+     "audio/2026-12-01/advanced/words/word-06.mp3",
+     "audio/2026-12-01/advanced/words/word-07.mp3",
+     "audio/2026-12-01/advanced/words/word-08.mp3",
+     "audio/2026-12-01/advanced/words/word-09.mp3",
+     "audio/2026-12-01/advanced/words/word-10.mp3",
+     "audio/2026-11-30/intermediate/words/word-06.mp3",
+     "audio/2026-11-29/intermediate/words/word-04.mp3",
+     "audio/2026-12-01/advanced/words/word-13.mp3",
+     "audio/2026-12-01/advanced/words/word-14.mp3",
+     "audio/2026-12-01/advanced/words/word-15.mp3",
+     "audio/2026-12-01/advanced/words/word-16.mp3",
+     "audio/2026-12-01/advanced/words/word-17.mp3",
+     "audio/2026-12-01/advanced/words/word-18.mp3",
+     "audio/2026-12-01/advanced/words/word-19.mp3",
+     "audio/2026-12-01/advanced/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-01/advanced/news-1-ar.mp3",
+     "audio/2026-12-01/advanced/news-2-ar.mp3",
+     "audio/2026-12-01/advanced/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude"
+  }
+ },
+ "generated": {
+  "by": "claude",
+  "at": "2026-12-01T13:03:38Z"
+ },
+ "stories": [
+  {
+   "topic": "اتفاق ائتلاف إسرائيلي",
+   "en": "Israel's Gadi Eisenkot reached a coalition deal with the center-right party B'Yachad, led by former prime minister Naftali Bennett.",
+   "ar": "توصّل الإسرائيلي غادي أيزنكوت إلى اتفاق ائتلافي مع حزب «بياخاد» من يمين الوسط، بقيادة رئيس الوزراء السابق نفتالي بينيت.",
+   "source": "المونيتور · 1 ديسمبر 2026",
+   "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-reaches-coalition-agreement-centre-right-political-party"
+  },
+  {
+   "topic": "تعاون استثماري بين مصر والعراق",
+   "en": "Egypt's investment minister Mohamed Farid Saleh met Iraq's investment chief in Baghdad to discuss wider cooperation.",
+   "ar": "التقى وزير الاستثمار المصري محمد فريد صالح رئيس هيئة الاستثمار العراقية في بغداد لبحث توسيع التعاون.",
+   "source": "إيجيبت إندبندنت · 1 ديسمبر 2026",
+   "url": "https://www.egyptindependent.com/egypt-iraq-seek-to-expand-investment-cooperation-business-opportunities/"
+  },
+  {
+   "topic": "التهاب السحايا في غزة",
+   "en": "Meningitis has been linked to the deaths of 15 people in Gaza this year, with babies hit hardest.",
+   "ar": "ارتبط التهاب السحايا بوفاة 15 شخصًا في غزة هذا العام، والرضع هم الأشد تضررًا.",
+   "source": "المونيتور · 1 ديسمبر 2026",
+   "url": "https://www.al-monitor.com/originals/2026/12/gazas-crowded-wards-meningitis-surge-hits-babies-hardest"
+  }
+ ],
+ "words": [
+  [
+   "coalition",
+   "ائتلاف"
+  ],
+  [
+   "reached",
+   "توصّل"
+  ],
+  [
+   "former",
+   "سابق"
+  ],
+  [
+   "prime",
+   "رئيس"
+  ],
+  [
+   "minister",
+   "وزير"
+  ],
+  [
+   "led",
+   "يقوده"
+  ],
+  [
+   "investment",
+   "استثمار"
+  ],
+  [
+   "cooperation",
+   "تعاون"
+  ],
+  [
+   "discuss",
+   "يبحث"
+  ],
+  [
+   "wider",
+   "أوسع"
+  ],
+  [
+   "linked",
+   "مرتبط"
+  ],
+  [
+   "deaths",
+   "وفيات"
+  ],
+  [
+   "people",
+   "أشخاص"
+  ],
+  [
+   "babies",
+   "رضع"
+  ],
+  [
+   "hardest",
+   "الأشد"
+  ],
+  [
+   "hit",
+   "تضرّر"
+  ],
+  [
+   "party",
+   "حزب"
+  ],
+  [
+   "year",
+   "عام"
+  ],
+  [
+   "chief",
+   "رئيس"
+  ],
+  [
+   "met",
+   "التقى"
+  ]
+ ],
+ "translations": {
+  "israel's": "إسرائيل",
+  "gadi": "غادي",
+  "eisenkot": "أيزنكوت",
+  "reached": "توصّل",
+  "a": "أداة تنكير",
+  "coalition": "ائتلاف",
+  "deal": "اتفاق",
+  "with": "مع",
+  "the": "أداة التعريف",
+  "center-right": "الوسط اليميني",
+  "party": "حزب",
+  "b'yachad": "بياخاد",
+  "led": "يقوده",
+  "by": "من قِبل",
+  "former": "سابق",
+  "prime": "رئيس",
+  "minister": "وزير",
+  "naftali": "نفتالي",
+  "bennett": "بينيت",
+  "egypt's": "مصر",
+  "investment": "استثمار",
+  "mohamed": "محمد",
+  "farid": "فريد",
+  "saleh": "صالح",
+  "met": "التقى",
+  "iraq's": "العراق",
+  "chief": "رئيس",
+  "in": "في",
+  "baghdad": "بغداد",
+  "to": "لـ (للبحث)",
+  "discuss": "يبحث",
+  "wider": "أوسع",
+  "cooperation": "تعاون",
+  "meningitis": "التهاب السحايا",
+  "has": "فعل مساعد",
+  "been": "فعل مساعد لا يُترجم",
+  "linked": "مرتبط",
+  "deaths": "وفيات",
+  "of": "لا تُترجم (إضافة)",
+  "people": "أشخاص",
+  "gaza": "غزة",
+  "this": "هذا",
+  "year": "عام",
+  "babies": "رضع",
+  "hit": "تضرّر",
+  "hardest": "الأشد"
+ },
+ "audio": {
+  "stories": [
+   "audio/2026-12-01/intermediate/news-1.mp3",
+   "audio/2026-12-01/intermediate/news-2.mp3",
+   "audio/2026-12-01/intermediate/news-3.mp3"
+  ],
+  "words": [
+   "audio/2026-12-01/intermediate/words/word-01.mp3",
+   "audio/2026-12-01/intermediate/words/word-02.mp3",
+   "audio/2026-12-01/intermediate/words/word-03.mp3",
+   "audio/2026-12-01/intermediate/words/word-04.mp3",
+   "audio/2026-11-30/intermediate/words/word-13.mp3",
+   "audio/2026-12-01/intermediate/words/word-06.mp3",
+   "audio/2026-12-01/intermediate/words/word-07.mp3",
+   "audio/2026-12-01/intermediate/words/word-08.mp3",
+   "audio/2026-11-26/advanced/words/word-15.mp3",
+   "audio/2026-12-01/intermediate/words/word-10.mp3",
+   "audio/2026-12-01/intermediate/words/word-11.mp3",
+   "audio/2026-12-01/intermediate/words/word-12.mp3",
+   "audio/2026-12-01/intermediate/words/word-13.mp3",
+   "audio/2026-12-01/intermediate/words/word-14.mp3",
+   "audio/2026-12-01/intermediate/words/word-15.mp3",
+   "audio/2026-12-01/intermediate/words/word-16.mp3",
+   "audio/2026-12-01/intermediate/words/word-17.mp3",
+   "audio/2026-12-01/intermediate/words/word-18.mp3",
+   "audio/2026-12-01/intermediate/words/word-19.mp3",
+   "audio/2026-12-01/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-12-01/intermediate/news-1-ar.mp3",
+   "audio/2026-12-01/intermediate/news-2-ar.mp3",
+   "audio/2026-12-01/intermediate/news-3-ar.mp3"
+  ]
+ },
+ "review": {
+  "model": "claude-sonnet-5-5",
+  "corrections": 20,
+  "issues": [
+   {
+    "id": "topic:1",
+    "issue": "The title was vague and not idiomatic. It now states the cooperation between Egypt and Iraq."
+   },
+   {
+    "id": "w:beginner:19",
+    "issue": "The English word is indefinite, so the Arabic should not carry the definite article."
+   },
+   {
+    "id": "g:beginner:patients",
+    "issue": "The English word is indefinite, so the Arabic should not carry the definite article."
+   },
+   {
+    "id": "g:beginner:to",
+    "issue": "Here 'to' is an infinitive marker, not the preposition 'إلى'."
+   },
+   {
+    "id": "g:beginner:more",
+    "issue": "'more' before a noun is 'مزيد من', not 'المزيد'."
+   },
+   {
+    "id": "s:intermediate:0",
+    "issue": "'من إسرائيل' is a literal, awkward rendering of \"Israel's\"; 'الوسطي اليميني' is unnatural; 'حكومي' was added and is not in the source."
+   },
+   {
+    "id": "s:intermediate:1",
+    "issue": "'رئيس هيئة الاستثمار العراقية' is the natural form for 'Iraq's investment chief'. 'wider cooperation' means 'توسيع التعاون', not 'مزيد من التعاون'."
+   },
+   {
+    "id": "q:intermediate:1",
+    "issue": "'وزير مصر' is unnatural; the standard form is 'الوزير المصري'."
+   },
+   {
+    "id": "g:intermediate:been",
+    "issue": "'been' is an auxiliary here, not 'كان'."
+   },
+   {
+    "id": "g:intermediate:to",
+    "issue": "Here 'to' expresses purpose before 'discuss'. 'إلى' is wrong."
+   },
+   {
+    "id": "g:intermediate:of",
+    "issue": "In 'deaths of 15 people', 'of' is rendered by the Arabic construct (idafa), not 'من'."
+   },
+   {
+    "id": "s:advanced:0",
+    "issue": "The name spelling was inconsistent: 'جادي' should be 'غادي' and 'بي يشاد' should be 'بياخاد', matching the other levels. 'ذي التوجه الوسطي اليميني' was awkward."
+   },
+   {
+    "id": "s:advanced:1",
+    "issue": "\"Egypt's\" was omitted; 'المصري' is added."
+   },
+   {
+    "id": "s:advanced:2",
+    "issue": "'خمسة عشر وفاة' has wrong number-gender agreement; it should be 'خمس عشرة وفاة'. Word order was improved. 'أجنحة القطاع' loses 'across Gaza'."
+   },
+   {
+    "id": "g:advanced:gadi",
+    "issue": "Standard Arabic spelling of the name is 'غادي'."
+   },
+   {
+    "id": "g:advanced:b'yachad",
+    "issue": "Spelling made consistent with the other levels."
+   },
+   {
+    "id": "g:advanced:fifteen",
+    "issue": "The counted noun 'وفاة' is feminine, so the number must be 'خمس عشرة'."
+   },
+   {
+    "id": "g:advanced:been",
+    "issue": "'تمّ' is not an accurate gloss for the passive auxiliary 'been'."
+   },
+   {
+    "id": "g:advanced:of",
+    "issue": "In 'chairman of', 'of' is expressed by the Arabic construct (idafa), not 'من'."
+   },
+   {
+    "id": "g:advanced:across",
+    "issue": "'across Gaza' means 'في أنحاء غزة', not 'عبر'."
+   }
+  ],
+  "at": "2026-12-01T13:04:22Z"
+ }
+}

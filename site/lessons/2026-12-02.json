@@ -1,0 +1,825 @@
+{
+ "key": "2026-12-02",
+ "date": "الأربعاء، 2 ديسمبر 2026",
+ "archive_date": "2 ديسمبر 2026",
+ "archive_title": "سياسة، اقتصاد وصحة",
+ "default_level": "intermediate",
+ "facts": [
+  {
+   "news_id": 58,
+   "category": "politics",
+   "country": "Sudan",
+   "facts": [
+    "The United Arab Emirates has pulled out of a four-country group seeking to end Sudan's civil war.",
+    "The group had not stopped the devastation caused by the conflict, which has spread hunger and disease.",
+    "The withdrawal leaves an already stalled diplomatic effort to end the war uncertain."
+   ]
+  },
+  {
+   "news_id": 53,
+   "category": "economy",
+   "country": "Iran",
+   "facts": [
+    "The US Treasury Department said on Wednesday that its campaign to isolate Iran's economy is working.",
+    "The campaign aims to dismantle networks Iran uses to sell oil and evade sanctions.",
+    "The Treasury said it planned more measures."
+   ]
+  },
+  {
+   "news_id": 36,
+   "category": "health",
+   "country": "Palestine",
+   "facts": [
+    "A winter storm has exposed the fragile shelters of displaced Palestinians in Gaza.",
+    "At least 20,000 tents have been flooded, and displaced families face a harsh winter with torn tarpaulins.",
+    "The storm risks a meningitis outbreak in Gaza."
+   ]
+  }
+ ],
+ "levels": {
+  "beginner": {
+   "stories": [
+    {
+     "topic": "انسحاب الإمارات من وساطة السودان",
+     "en": "The United Arab Emirates left a group of four countries. The group tried to end the fighting in Sudan.",
+     "ar": "انسحبت الإمارات العربية المتحدة من مجموعة تضم أربع دول. حاولت المجموعة إنهاء القتال في السودان.",
+     "source": "المونيتور · 2 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/uae-withdraws-four-country-group-seeking-end-sudans-civil-war"
+    },
+    {
+     "topic": "عزل الاقتصاد الإيراني",
+     "en": "On Wednesday, the US Treasury said its plan against Iran is succeeding. The plan aims to block Iran's networks for selling oil.",
+     "ar": "قالت وزارة الخزانة الأمريكية يوم الأربعاء إن خطتها ضد إيران تنجح. تهدف الخطة إلى وقف شبكات إيران لبيع النفط.",
+     "source": "المونيتور · 2 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-treasury-says-its-moves-isolate-irans-economy-are-working"
+    },
+    {
+     "topic": "مخاطر صحية في غزة",
+     "en": "Rain has filled at least 20,000 temporary homes with water in Gaza. There, families have torn covers in a hard winter.",
+     "ar": "غمرت الأمطار بالمياه ما لا يقل عن 20 ألف مسكن مؤقت في غزة. لدى العائلات هناك أغطية بلاستيكية ممزقة في شتاء قاسٍ.",
+     "source": "الجزيرة الإنجليزية · 2 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss"
+    }
+   ],
+   "words": [
+    [
+     "left",
+     "انسحبت"
+    ],
+    [
+     "tried",
+     "حاولت"
+    ],
+    [
+     "end",
+     "إنهاء"
+    ],
+    [
+     "fighting",
+     "القتال"
+    ],
+    [
+     "said",
+     "قالت"
+    ],
+    [
+     "plan",
+     "خطة"
+    ],
+    [
+     "aims",
+     "تهدف"
+    ],
+    [
+     "block",
+     "وقف"
+    ],
+    [
+     "networks",
+     "شبكات"
+    ],
+    [
+     "selling",
+     "بيع"
+    ],
+    [
+     "oil",
+     "النفط"
+    ],
+    [
+     "succeeding",
+     "تنجح"
+    ],
+    [
+     "rain",
+     "الأمطار"
+    ],
+    [
+     "filled",
+     "غمرت"
+    ],
+    [
+     "water",
+     "المياه"
+    ],
+    [
+     "temporary",
+     "مؤقت"
+    ],
+    [
+     "homes",
+     "مساكن"
+    ],
+    [
+     "families",
+     "العائلات"
+    ],
+    [
+     "torn",
+     "ممزقة"
+    ],
+    [
+     "winter",
+     "شتاء"
+    ]
+   ],
+   "translations": {
+    "the": "ال (أداة التعريف)",
+    "united": "المتحدة",
+    "arab": "العربية",
+    "emirates": "الإمارات",
+    "left": "انسحبت",
+    "a": "أداة تنكير (لا ترجمة مباشرة)",
+    "group": "مجموعة",
+    "of": "من",
+    "four": "أربع",
+    "countries": "دول",
+    "tried": "حاولت",
+    "to": "إلى",
+    "end": "إنهاء",
+    "fighting": "القتال",
+    "in": "في",
+    "sudan": "السودان",
+    "on": "يوم",
+    "wednesday": "الأربعاء",
+    "us": "الأمريكية",
+    "treasury": "الخزانة",
+    "said": "قالت",
+    "its": "خطتها",
+    "plan": "خطة",
+    "against": "ضد",
+    "iran": "إيران",
+    "is": "تُرجم ضمناً",
+    "succeeding": "تنجح",
+    "aims": "تهدف",
+    "block": "وقف",
+    "iran's": "إيران (شبكات إيران)",
+    "networks": "شبكات",
+    "for": "لـ",
+    "selling": "بيع",
+    "oil": "النفط",
+    "rain": "الأمطار",
+    "has": "تُرجم ضمناً",
+    "filled": "غمرت",
+    "at": "عن",
+    "least": "أقل",
+    "20,000": "20 ألف",
+    "temporary": "مؤقت",
+    "homes": "مساكن",
+    "with": "بـ",
+    "water": "المياه",
+    "gaza": "غزة",
+    "there": "هناك",
+    "families": "العائلات",
+    "have": "لدى",
+    "torn": "ممزقة",
+    "covers": "أغطية",
+    "hard": "قاسٍ",
+    "winter": "شتاء"
+   },
+   "exercises": [
+    {
+     "question": "Which country left the group?",
+     "question_ar": "أي دولة غادرت المجموعة؟",
+     "options": [
+      "Sudan",
+      "Iran",
+      "United Arab Emirates",
+      "Gaza"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "What did the US Treasury say?",
+     "question_ar": "ماذا قالت وزارة الخزانة الأمريكية؟",
+     "options": [
+      "Its plan is succeeding",
+      "Rain is falling",
+      "The fighting has ended",
+      "Families are leaving"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Where are the families with torn covers?",
+     "question_ar": "أين العائلات ذات الأغطية الممزقة؟",
+     "options": [
+      "In Iran",
+      "In Gaza",
+      "In Sudan",
+      "In Egypt"
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null
+   },
+   "generated_by": "claude"
+  },
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "انسحاب الإمارات من وساطة السودان",
+     "en": "The United Arab Emirates has pulled out of a four-country group seeking to end Sudan's civil war.",
+     "ar": "انسحبت الإمارات العربية المتحدة من مجموعة رباعية الدول تسعى إلى إنهاء الحرب الأهلية في السودان.",
+     "source": "المونيتور · 2 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/uae-withdraws-four-country-group-seeking-end-sudans-civil-war"
+    },
+    {
+     "topic": "عزل الاقتصاد الإيراني",
+     "en": "The US Treasury Department said its campaign to isolate Iran's economy is working, and it has planned more measures.",
+     "ar": "قالت وزارة الخزانة الأمريكية إن حملتها لعزل اقتصاد إيران ناجحة، وقد خططت لإجراءات إضافية.",
+     "source": "المونيتور · 2 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-treasury-says-its-moves-isolate-irans-economy-are-working"
+    },
+    {
+     "topic": "مخاطر صحية في غزة",
+     "en": "A winter storm has exposed the fragile shelters of displaced Palestinians in Gaza, where at least 20,000 tents have been flooded.",
+     "ar": "كشفت عاصفة شتوية الملاجئ الهشة للفلسطينيين النازحين في غزة، حيث غُمرت 20,000 خيمة على الأقل بالمياه.",
+     "source": "الجزيرة الإنجليزية · 2 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss"
+    }
+   ],
+   "words": [
+    [
+     "pulled",
+     "انسحبت"
+    ],
+    [
+     "group",
+     "مجموعة"
+    ],
+    [
+     "seeking",
+     "تسعى"
+    ],
+    [
+     "civil",
+     "أهلية"
+    ],
+    [
+     "war",
+     "حرب"
+    ],
+    [
+     "treasury",
+     "الخزانة"
+    ],
+    [
+     "department",
+     "وزارة"
+    ],
+    [
+     "campaign",
+     "حملة"
+    ],
+    [
+     "isolate",
+     "عزل"
+    ],
+    [
+     "economy",
+     "اقتصاد"
+    ],
+    [
+     "working",
+     "ناجحة"
+    ],
+    [
+     "planned",
+     "خططت"
+    ],
+    [
+     "measures",
+     "إجراءات"
+    ],
+    [
+     "exposed",
+     "كشفت"
+    ],
+    [
+     "fragile",
+     "الهشة"
+    ],
+    [
+     "shelters",
+     "الملاجئ"
+    ],
+    [
+     "displaced",
+     "النازحين"
+    ],
+    [
+     "storm",
+     "عاصفة"
+    ],
+    [
+     "flooded",
+     "غُمرت"
+    ],
+    [
+     "tents",
+     "خيام"
+    ]
+   ],
+   "translations": {
+    "the": "ال",
+    "united": "المتحدة",
+    "arab": "العربية",
+    "emirates": "الإمارات",
+    "has": "قد",
+    "pulled": "انسحبت",
+    "out": "خارج",
+    "of": "من",
+    "a": "(أداة تنكير)",
+    "four-country": "رباعية",
+    "group": "مجموعة",
+    "seeking": "تسعى",
+    "to": "إلى",
+    "end": "إنهاء",
+    "sudan's": "السودان",
+    "civil": "أهلية",
+    "war": "حرب",
+    "us": "الأمريكية",
+    "treasury": "الخزانة",
+    "department": "وزارة",
+    "said": "قالت",
+    "its": "لها",
+    "campaign": "حملة",
+    "isolate": "لعزل",
+    "iran's": "إيران",
+    "economy": "اقتصاد",
+    "is": "(فعل مساعد، لا يُترجم)",
+    "working": "ناجحة",
+    "and": "و",
+    "it": "هي",
+    "planned": "خططت",
+    "more": "إضافية",
+    "measures": "إجراءات",
+    "winter": "شتوية",
+    "storm": "عاصفة",
+    "exposed": "كشفت",
+    "fragile": "الهشة",
+    "shelters": "الملاجئ",
+    "displaced": "النازحين",
+    "palestinians": "الفلسطينيين",
+    "in": "في",
+    "gaza": "غزة",
+    "where": "حيث",
+    "at": "على",
+    "least": "الأقل",
+    "20,000": "٢٠٬٠٠٠",
+    "tents": "خيام",
+    "have": "قد",
+    "been": "(جزء من صيغة المبني للمجهول)",
+    "flooded": "غُمرت"
+   },
+   "exercises": [
+    {
+     "question": "What did the United Arab Emirates do?",
+     "question_ar": "ماذا فعلت الإمارات العربية المتحدة؟",
+     "options": [
+      "Joined a new peace group",
+      "Pulled out of a group seeking to end Sudan's war",
+      "Sent aid to Gaza",
+      "Ended sanctions on Iran"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What did the US Treasury say about its campaign against Iran?",
+     "question_ar": "ماذا قالت وزارة الخزانة الأمريكية عن حملتها ضد إيران؟",
+     "options": [
+      "It had stopped",
+      "It was cancelled",
+      "It is working",
+      "It will end oil sales"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "What did the winter storm flood in Gaza?",
+     "question_ar": "ماذا غمرت العاصفة الشتوية في غزة؟",
+     "options": [
+      "Hospitals",
+      "Roads",
+      "At least 20,000 tents",
+      "Oil fields"
+     ],
+     "answer": 2
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null
+   },
+   "generated_by": "claude"
+  },
+  "advanced": {
+   "stories": [
+    {
+     "topic": "انسحاب الإمارات من وساطة السودان",
+     "en": "The United Arab Emirates has withdrawn from a four-nation quartet attempting to halt Sudan's brutal conflict, casting doubt on an already stalled diplomatic process.",
+     "ar": "انسحبت الإمارات العربية المتحدة من المجموعة الرباعية التي كانت تحاول وقف النزاع في السودان، مما يلقي ظلالاً من الشك على مسار دبلوماسي متعثر أصلاً.",
+     "source": "المونيتور · 2 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/uae-withdraws-four-country-group-seeking-end-sudans-civil-war"
+    },
+    {
+     "topic": "عزل الاقتصاد الإيراني",
+     "en": "The US Treasury asserted on Wednesday that its pressure on Iran's economy is bearing fruit, and it indicated that further punitive steps are in the pipeline.",
+     "ar": "قالت وزارة الخزانة الأمريكية يوم الأربعاء إن ضغوطها على اقتصاد إيران آتية بثمارها، وأشارت إلى أن إجراءات عقابية إضافية في الطريق.",
+     "source": "المونيتور · 2 ديسمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-treasury-says-its-moves-isolate-irans-economy-are-working"
+    },
+    {
+     "topic": "مخاطر صحية في غزة",
+     "en": "A tempest in the Gaza Strip has left at least 20,000 makeshift dwellings submerged, leaving uprooted Palestinians to endure a bitter season beneath ripped tarpaulins and a heightened threat of meningitis.",
+     "ar": "تسببت عاصفة في قطاع غزة في غمر ما لا يقل عن 20 ألف مأوى مؤقت، مما يجبر الفلسطينيين النازحين على تحمّل شتاء قاسٍ تحت أغطية بلاستيكية ممزقة، ويزيد خطر تفشي التهاب السحايا.",
+     "source": "الجزيرة الإنجليزية · 2 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss"
+    }
+   ],
+   "words": [
+    [
+     "withdrawn",
+     "انسحبت"
+    ],
+    [
+     "quartet",
+     "المجموعة الرباعية"
+    ],
+    [
+     "attempting",
+     "تحاول"
+    ],
+    [
+     "halt",
+     "وقف"
+    ],
+    [
+     "brutal",
+     "وحشي"
+    ],
+    [
+     "conflict",
+     "النزاع"
+    ],
+    [
+     "casting",
+     "يلقي"
+    ],
+    [
+     "doubt",
+     "الشك"
+    ],
+    [
+     "stalled",
+     "متعثر"
+    ],
+    [
+     "diplomatic",
+     "دبلوماسي"
+    ],
+    [
+     "asserted",
+     "أكدت"
+    ],
+    [
+     "pressure",
+     "الضغوط"
+    ],
+    [
+     "indicated",
+     "أشارت"
+    ],
+    [
+     "punitive",
+     "عقابية"
+    ],
+    [
+     "pipeline",
+     "الطريق"
+    ],
+    [
+     "tempest",
+     "عاصفة"
+    ],
+    [
+     "submerged",
+     "مغمورة"
+    ],
+    [
+     "makeshift",
+     "مؤقت"
+    ],
+    [
+     "uprooted",
+     "النازحين"
+    ],
+    [
+     "endure",
+     "تحمّل"
+    ]
+   ],
+   "translations": {
+    "the": "ال",
+    "united": "المتحدة",
+    "arab": "العربية",
+    "emirates": "الإمارات",
+    "has": "قد",
+    "withdrawn": "انسحبت",
+    "from": "من",
+    "a": "أداة تنكير",
+    "four-nation": "رباعية",
+    "quartet": "المجموعة الرباعية",
+    "attempting": "تحاول",
+    "to": "إلى",
+    "halt": "وقف",
+    "sudan's": "السودان",
+    "brutal": "وحشي",
+    "conflict": "النزاع",
+    "casting": "يلقي",
+    "doubt": "الشك",
+    "on": "على",
+    "an": "أداة تنكير",
+    "already": "أصلاً",
+    "stalled": "متعثر",
+    "diplomatic": "دبلوماسي",
+    "process": "مسار",
+    "us": "الأمريكية",
+    "treasury": "الخزانة",
+    "asserted": "أكدت",
+    "wednesday": "الأربعاء",
+    "that": "أن",
+    "its": "ـها",
+    "pressure": "الضغوط",
+    "iran's": "إيران",
+    "economy": "اقتصاد",
+    "is": "هي",
+    "bearing": "آتية",
+    "fruit": "ثمار",
+    "and": "و",
+    "it": "هي",
+    "indicated": "أشارت",
+    "further": "إضافية",
+    "punitive": "عقابية",
+    "steps": "إجراءات",
+    "are": "تكون",
+    "in": "في",
+    "pipeline": "الطريق",
+    "tempest": "عاصفة",
+    "gaza": "غزة",
+    "strip": "قطاع",
+    "left": "تسببت",
+    "at": "على",
+    "least": "الأقل",
+    "20,000": "20 ألف",
+    "makeshift": "مؤقت",
+    "dwellings": "مآوٍ",
+    "submerged": "مغمورة",
+    "leaving": "يجبر",
+    "uprooted": "النازحين",
+    "palestinians": "الفلسطينيين",
+    "endure": "تحمّل",
+    "bitter": "قاسٍ",
+    "season": "موسم",
+    "beneath": "تحت",
+    "ripped": "ممزقة",
+    "tarpaulins": "أغطية بلاستيكية",
+    "heightened": "يزيد",
+    "threat": "خطر",
+    "of": "من",
+    "meningitis": "التهاب السحايا"
+   },
+   "exercises": [
+    {
+     "question": "What is the most likely effect of the UAE's withdrawal on Sudan's peace efforts?",
+     "question_ar": "ما الأثر المرجّح لانسحاب الإمارات على جهود السلام في السودان؟",
+     "options": [
+      "It ended the conflict outright",
+      "It left an already stalled peace process in doubt",
+      "It increased aid shipments to Sudan",
+      "It secured a new ceasefire agreement"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What does the word 'asserted' most nearly mean in the US Treasury statement?",
+     "question_ar": "ما معنى كلمة 'asserted' تقريباً في بيان الخزانة الأمريكية؟",
+     "options": [
+      "claimed confidently",
+      "quietly denied",
+      "harshly questioned",
+      "reluctantly admitted"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Why do the damaged shelters increase health risks for displaced people in Gaza?",
+     "question_ar": "لماذا تزيد الملاجئ المتضررة المخاطر الصحية على النازحين في غزة؟",
+     "options": [
+      "They are flooded and torn, exposing families to cold and disease",
+      "They are being rebuilt with stronger materials",
+      "They were moved to safer districts",
+      "They block access to medical clinics"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null
+   },
+   "generated_by": "claude"
+  }
+ },
+ "pending_audio": true,
+ "pending_review": true,
+ "generated": {
+  "by": "claude",
+  "at": "2026-12-02T12:53:27Z"
+ },
+ "stories": [
+  {
+   "topic": "انسحاب الإمارات من وساطة السودان",
+   "en": "The United Arab Emirates has pulled out of a four-country group seeking to end Sudan's civil war.",
+   "ar": "انسحبت الإمارات العربية المتحدة من مجموعة رباعية الدول تسعى إلى إنهاء الحرب الأهلية في السودان.",
+   "source": "المونيتور · 2 ديسمبر 2026",
+   "url": "https://www.al-monitor.com/originals/2026/12/uae-withdraws-four-country-group-seeking-end-sudans-civil-war"
+  },
+  {
+   "topic": "عزل الاقتصاد الإيراني",
+   "en": "The US Treasury Department said its campaign to isolate Iran's economy is working, and it has planned more measures.",
+   "ar": "قالت وزارة الخزانة الأمريكية إن حملتها لعزل اقتصاد إيران ناجحة، وقد خططت لإجراءات إضافية.",
+   "source": "المونيتور · 2 ديسمبر 2026",
+   "url": "https://www.al-monitor.com/originals/2026/12/us-treasury-says-its-moves-isolate-irans-economy-are-working"
+  },
+  {
+   "topic": "مخاطر صحية في غزة",
+   "en": "A winter storm has exposed the fragile shelters of displaced Palestinians in Gaza, where at least 20,000 tents have been flooded.",
+   "ar": "كشفت عاصفة شتوية الملاجئ الهشة للفلسطينيين النازحين في غزة، حيث غُمرت 20,000 خيمة على الأقل بالمياه.",
+   "source": "الجزيرة الإنجليزية · 2 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss"
+  }
+ ],
+ "words": [
+  [
+   "pulled",
+   "انسحبت"
+  ],
+  [
+   "group",
+   "مجموعة"
+  ],
+  [
+   "seeking",
+   "تسعى"
+  ],
+  [
+   "civil",
+   "أهلية"
+  ],
+  [
+   "war",
+   "حرب"
+  ],
+  [
+   "treasury",
+   "الخزانة"
+  ],
+  [
+   "department",
+   "وزارة"
+  ],
+  [
+   "campaign",
+   "حملة"
+  ],
+  [
+   "isolate",
+   "عزل"
+  ],
+  [
+   "economy",
+   "اقتصاد"
+  ],
+  [
+   "working",
+   "ناجحة"
+  ],
+  [
+   "planned",
+   "خططت"
+  ],
+  [
+   "measures",
+   "إجراءات"
+  ],
+  [
+   "exposed",
+   "كشفت"
+  ],
+  [
+   "fragile",
+   "الهشة"
+  ],
+  [
+   "shelters",
+   "الملاجئ"
+  ],
+  [
+   "displaced",
+   "النازحين"
+  ],
+  [
+   "storm",
+   "عاصفة"
+  ],
+  [
+   "flooded",
+   "غُمرت"
+  ],
+  [
+   "tents",
+   "خيام"
+  ]
+ ],
+ "translations": {
+  "the": "ال",
+  "united": "المتحدة",
+  "arab": "العربية",
+  "emirates": "الإمارات",
+  "has": "قد",
+  "pulled": "انسحبت",
+  "out": "خارج",
+  "of": "من",
+  "a": "(أداة تنكير)",
+  "four-country": "رباعية",
+  "group": "مجموعة",
+  "seeking": "تسعى",
+  "to": "إلى",
+  "end": "إنهاء",
+  "sudan's": "السودان",
+  "civil": "أهلية",
+  "war": "حرب",
+  "us": "الأمريكية",
+  "treasury": "الخزانة",
+  "department": "وزارة",
+  "said": "قالت",
+  "its": "لها",
+  "campaign": "حملة",
+  "isolate": "لعزل",
+  "iran's": "إيران",
+  "economy": "اقتصاد",
+  "is": "(فعل مساعد، لا يُترجم)",
+  "working": "ناجحة",
+  "and": "و",
+  "it": "هي",
+  "planned": "خططت",
+  "more": "إضافية",
+  "measures": "إجراءات",
+  "winter": "شتوية",
+  "storm": "عاصفة",
+  "exposed": "كشفت",
+  "fragile": "الهشة",
+  "shelters": "الملاجئ",
+  "displaced": "النازحين",
+  "palestinians": "الفلسطينيين",
+  "in": "في",
+  "gaza": "غزة",
+  "where": "حيث",
+  "at": "على",
+  "least": "الأقل",
+  "20,000": "٢٠٬٠٠٠",
+  "tents": "خيام",
+  "have": "قد",
+  "been": "(جزء من صيغة المبني للمجهول)",
+  "flooded": "غُمرت"
+ },
+ "audio": {
+  "stories": null,
+  "words": null
+ }
+}

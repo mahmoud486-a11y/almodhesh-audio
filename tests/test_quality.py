@@ -18,7 +18,10 @@ import daily_lesson as dl  # noqa: E402
 import level_fixtures as lf  # noqa: E402
 import multilevel as ml  # noqa: E402
 
-REAL = json.loads((ROOT / "site/lessons/2026-11-26.json").read_text(encoding="utf-8"))
+sys.path.insert(0, str(ROOT / "tests"))
+import hermetic  # noqa: E402
+
+REAL = json.loads(hermetic.LESSON_1126_BEFORE_REPAIR.read_text(encoding="utf-8"))  # درس 26 نوفمبر الأصلي (ثابت)
 TEXTS = {l: [s["en"] for s in lf.LEVELS[l]["stories"]] for l in lf.LEVELS}
 FACT_LISTS = [s["facts"] for s in lf.FACTS["stories"]]
 
@@ -195,18 +198,11 @@ class FailureLogTests(unittest.TestCase):
         self.assertEqual(failures[0]["reasons"], ["story 1: identical to the intermediate level"])
 
 
-class AuditOfCommittedLessonsTests(unittest.TestCase):
-    def test_no_committed_multilevel_lesson_is_copied_after_repair_or_is_flagged(self):
-        """تدقيق الدروس المحفوظة: أي درس متعدد المستويات فيه مستويان متطابقان يُبلَّغ عنه (درس 26 نوفمبر قبل الإصلاح)."""
-        flagged = []
-        for path in sorted((ROOT / "site/lessons").glob("20*.json")):
-            lesson = json.loads(path.read_text(encoding="utf-8"))
-            if "levels" not in lesson:
-                continue
-            texts = {k: [s["en"] for s in v["stories"]] for k, v in lesson["levels"].items()}
-            if len({tuple(t) for t in texts.values()}) < len(texts):
-                flagged.append(path.stem)
-        self.assertLessEqual(len(flagged), 1)  # 2026-11-26 فقط، ويُزال بعد تطبيق الإصلاح المعتمد
+class AuditOfFrozenLessonTests(unittest.TestCase):
+    def test_the_original_1126_lesson_is_flagged_as_copied(self):
+        """الأرشيف الإنتاجي المتغير لا يدخل اختبارات النشر (التدقيق عنه: scripts/audit_lessons.py)؛ هنا النسخة الثابتة فقط."""
+        texts = {k: [s["en"] for s in v["stories"]] for k, v in REAL["levels"].items()}
+        self.assertLess(len({tuple(t) for t in texts.values()}), len(texts))
 
 
 if __name__ == "__main__":
@@ -217,7 +213,7 @@ class ReviewSkipsDisplayedGlossary(unittest.TestCase):
     def test_known_glossary_words_are_not_reviewed_but_words_and_sentences_are(self):
         import json
         import daily_lesson as dl
-        lesson = dl.read_json(dl.SITE / "lessons" / "2026-11-26.json", None)
+        lesson = json.loads(hermetic.LESSON_1126_BEFORE_REPAIR.read_text(encoding="utf-8"))
         full = ml.review_items(lesson)
         known = {w: "x" for w in lesson["levels"]["intermediate"]["translations"]}
         trimmed = ml.review_items(lesson, None, known)

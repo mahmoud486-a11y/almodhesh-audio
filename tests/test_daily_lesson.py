@@ -14,6 +14,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / "tests"))
+import hermetic  # noqa: E402,F401
 import build_site_data  # noqa: E402
 import daily_lesson as dl  # noqa: E402
 
@@ -243,6 +245,7 @@ class PipelineTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
         shutil.copytree(ROOT / "site", self.tmp / "site")
+        hermetic.freeze_site(self.tmp / "site")  # بمعزل عن أي درس أحدث في الإنتاج
         site = self.tmp / "site"
         self.site = site
         self.patches = [
@@ -256,7 +259,7 @@ class PipelineTests(unittest.TestCase):
         ]
         for p in self.patches:
             p.start()
-        self.day = "2027-01-05"  # تاريخ مستقبلي بلا درس (درس 25 نوفمبر صار حقيقيًا في الموقع)
+        self.day = "2027-01-05"  # تاريخ مستقبلي بلا درس
         self.lesson_path = site / "lessons" / f"{self.day}.json"
         self.calls = []
 

@@ -23,7 +23,8 @@ class FrontendTests(unittest.TestCase):
         sw = (ROOT / "site/sw.js").read_text(encoding="utf-8")
         self.assertIn('<script src="update.js"></script>', index)
         self.assertIn('"update.js"', sw)
-        self.assertEqual(json.loads((ROOT / "site/latest.json").read_text())["lesson"], "2026-11-26")
+        newest = max(p.stem for p in (ROOT / "site/lessons").glob("20*.json") if not json.loads(p.read_text(encoding="utf-8")).get("pending_audio"))
+        self.assertEqual(json.loads((ROOT / "site/latest.json").read_text())["lesson"], newest)  # آخر درس مكتمل أيًّا كان تاريخه
 
     def test_update_script_never_calls_paid_services(self):
         js = (ROOT / "site/update.js").read_text(encoding="utf-8")

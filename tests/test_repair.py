@@ -5,6 +5,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / "tests"))
+import hermetic  # noqa: E402
 import daily_lesson as dl  # noqa: E402
 import multilevel as ml  # noqa: E402
 import repair_2026_11_26 as rp  # noqa: E402
@@ -12,7 +14,7 @@ import repair_2026_11_26 as rp  # noqa: E402
 
 class RepairTests(unittest.TestCase):
     def setUp(self):
-        self.lesson = dl.read_json(dl.SITE / "lessons" / "2026-11-26.json", None)
+        self.lesson = json.loads(hermetic.LESSON_1126_BEFORE_REPAIR.read_text(encoding="utf-8"))
         self.payload = json.loads(rp.PAYLOAD.read_text(encoding="utf-8"))
 
     def test_plan_valid_and_only_targets_change(self):
@@ -36,11 +38,17 @@ class RepairTests(unittest.TestCase):
         self.assertNotEqual(old_adv["exercises"][2], new_adv["exercises"][2])
 
     def test_dry_run_writes_nothing(self):
-        path = dl.SITE / "lessons" / "2026-11-26.json"
+        import shutil
+        import tempfile
+        from unittest import mock
+        tmp = Path(tempfile.mkdtemp())
+        (tmp / "lessons").mkdir()
+        path = tmp / "lessons" / "2026-11-26.json"
+        shutil.copy(hermetic.LESSON_1126_BEFORE_REPAIR, path)
         before = path.read_bytes()
-        self.assertEqual(rp.main.__module__, "repair_2026_11_26")
-        rp.sys.argv = ["x"]
-        rp.main()
+        with mock.patch.object(dl, "LESSONS_DIR", tmp / "lessons"), mock.patch.object(dl, "SITE", tmp), \
+             mock.patch.object(rp.sys, "argv", ["x"]):
+            self.assertEqual(rp.main(), 0)
         self.assertEqual(before, path.read_bytes())
 
     def test_every_new_word_has_example_and_review_covers_only_changed_items(self):
@@ -71,7 +79,7 @@ class ApplyFinishTests(unittest.TestCase):
         self.mock = mock
         self.tmp = Path(tempfile.mkdtemp())
         (self.tmp / "lessons").mkdir()
-        shutil.copy(dl.SITE / "lessons" / "2026-11-26.json", self.tmp / "lessons" / "2026-11-26.json")
+        shutil.copy(hermetic.LESSON_1126_BEFORE_REPAIR, self.tmp / "lessons" / "2026-11-26.json")
         self.patches = [mock.patch.object(dl, "SITE", self.tmp), mock.patch.object(dl, "LESSONS_DIR", self.tmp / "lessons"),
                         mock.patch.object(dl, "AI_USAGE_PATH", self.tmp / "ai-usage.json")]
         for p in self.patches:

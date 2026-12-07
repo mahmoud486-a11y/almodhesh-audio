@@ -1,0 +1,974 @@
+{
+ "key": "2026-11-29",
+ "date": "الأحد، 29 نوفمبر 2026",
+ "archive_date": "29 نوفمبر 2026",
+ "archive_title": "سياسة، اقتصاد وصحة",
+ "default_level": "intermediate",
+ "facts": [
+  {
+   "news_id": 53,
+   "category": "politics",
+   "country": "Palestine",
+   "facts": [
+    "Foreign ministers of eight countries called on the Palestinian Authority to hold legislative and presidential elections in the first quarter of 2027.",
+    "The joint statement was published by the French foreign ministry on Saturday and was signed by Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the UK.",
+    "The signatories expressed regret over a decision by Palestinian President Mahmoud Abbas."
+   ]
+  },
+  {
+   "news_id": 4,
+   "category": "economy",
+   "country": "United Arab Emirates",
+   "facts": [
+    "Abu Dhabi, United Arab Emirates, approved a housing package worth Dh6.13 billion.",
+    "The housing package is for 3,867 Emiratis."
+   ]
+  },
+  {
+   "news_id": 57,
+   "category": "health",
+   "country": "Yemen",
+   "facts": [
+    "Millions of Yemenis in areas under Houthi control are suffering from hunger in Yemen.",
+    "An NGO head told AFP that the hunger is a result of restrictions on humanitarian aid."
+   ]
+  }
+ ],
+ "levels": {
+  "beginner": {
+   "stories": [
+    {
+     "topic": "دعوة إلى انتخابات فلسطينية",
+     "en": "Foreign ministers of eight countries urged the Palestinian Authority to hold elections in the first quarter of 2027.",
+     "ar": "دعا وزراء خارجية ثماني دول السلطة الفلسطينية إلى إجراء انتخابات في الربع الأول من عام 2027.",
+     "source": "المونيتور · 28 نوفمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/11/eight-countries-urge-palestinian-authority-hold-elections-early-2027"
+    },
+    {
+     "topic": "إسكان للمواطنين الإماراتيين",
+     "en": "Abu Dhabi in the United Arab Emirates has approved a housing package worth Dh6.13 billion for 3,867 Emiratis.",
+     "ar": "وافقت أبوظبي في الإمارات العربية المتحدة على حزمة إسكان بقيمة 6.13 مليار درهم لـ3,867 مواطنًا إماراتيًا.",
+     "source": "ذا ناشيونال · 29 نوفمبر 2026",
+     "url": "https://www.thenationalnews.com/news/uae/2026/11/29/abu-dhabi-approves-dh613-billion-housing-package-for-3867-emiratis/"
+    },
+    {
+     "topic": "الجوع في اليمن",
+     "en": "In Yemen, millions in Houthi-controlled areas face hunger that an NGO head links to aid restrictions.",
+     "ar": "في اليمن، يعاني الملايين في المناطق الخاضعة للحوثيين من الجوع، ويرجع رئيس منظمة غير حكومية ذلك إلى القيود المفروضة على المساعدات.",
+     "source": "المونيتور · 28 نوفمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/11/millions-starving-yemens-north-ngo-head-tells-afp"
+    }
+   ],
+   "words": [
+    [
+     "foreign",
+     "خارجية"
+    ],
+    [
+     "ministers",
+     "وزراء"
+    ],
+    [
+     "countries",
+     "دول"
+    ],
+    [
+     "urged",
+     "دعا"
+    ],
+    [
+     "elections",
+     "انتخابات"
+    ],
+    [
+     "quarter",
+     "الربع"
+    ],
+    [
+     "approved",
+     "وافقت"
+    ],
+    [
+     "housing",
+     "إسكان"
+    ],
+    [
+     "package",
+     "حزمة"
+    ],
+    [
+     "worth",
+     "بقيمة"
+    ],
+    [
+     "billion",
+     "مليار"
+    ],
+    [
+     "millions",
+     "الملايين"
+    ],
+    [
+     "hunger",
+     "الجوع"
+    ],
+    [
+     "restrictions",
+     "القيود"
+    ],
+    [
+     "aid",
+     "المساعدات"
+    ],
+    [
+     "head",
+     "رئيس"
+    ],
+    [
+     "areas",
+     "المناطق"
+    ],
+    [
+     "links",
+     "يرجع"
+    ],
+    [
+     "face",
+     "يعاني"
+    ],
+    [
+     "hold",
+     "إجراء"
+    ]
+   ],
+   "translations": {
+    "foreign": "خارجية",
+    "ministers": "وزراء",
+    "of": "من",
+    "eight": "ثماني",
+    "countries": "دول",
+    "urged": "دعا",
+    "the": "ال",
+    "palestinian": "الفلسطينية",
+    "authority": "السلطة",
+    "to": "إلى",
+    "hold": "إجراء",
+    "elections": "انتخابات",
+    "in": "في",
+    "first": "الأول",
+    "quarter": "الربع",
+    "abu": "أبو",
+    "dhabi": "ظبي",
+    "united": "المتحدة",
+    "arab": "العربية",
+    "emirates": "الإمارات",
+    "has": "قد",
+    "approved": "وافقت",
+    "a": "واحدة",
+    "housing": "إسكان",
+    "package": "حزمة",
+    "worth": "بقيمة",
+    "dh6.13": "6.13 درهم",
+    "billion": "مليار",
+    "for": "لـ",
+    "emiratis": "إماراتيين",
+    "yemen": "اليمن",
+    "millions": "الملايين",
+    "houthi-controlled": "الخاضعة للحوثيين",
+    "areas": "المناطق",
+    "face": "يعاني",
+    "hunger": "الجوع",
+    "that": "الذي",
+    "an": "أحد",
+    "ngo": "منظمة غير حكومية",
+    "head": "رئيس",
+    "links": "يرجع",
+    "aid": "المساعدات",
+    "restrictions": "القيود"
+   },
+   "exercises": [
+    {
+     "question": "What did the foreign ministers of eight countries call for?",
+     "question_ar": "ما الذي طالب به وزراء خارجية ثماني دول؟",
+     "options": [
+      "Elections in the first quarter of 2027",
+      "A new Palestinian president",
+      "Sanctions on Abu Dhabi",
+      "Aid for Yemen"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "How much is the Abu Dhabi housing package worth?",
+     "question_ar": "ما قيمة حزمة الإسكان في أبوظبي؟",
+     "options": [
+      "Dh6.13 billion",
+      "Dh3.87 billion",
+      "Dh613 million",
+      "Dh3,867 million"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What are millions of people in Houthi-controlled areas of Yemen facing?",
+     "question_ar": "ما الذي يواجهه الملايين في المناطق الخاضعة للحوثيين في اليمن؟",
+     "options": [
+      "Hunger",
+      "Election delays",
+      "Housing shortages",
+      "Fuel prices"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-11-29/intermediate/news-1.mp3",
+     "audio/2026-11-29/intermediate/news-2.mp3",
+     "audio/2026-11-29/intermediate/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-11-29/intermediate/words/word-01.mp3",
+     "audio/2026-11-29/intermediate/words/word-02.mp3",
+     "audio/2026-11-29/intermediate/words/word-03.mp3",
+     "audio/2026-11-29/intermediate/words/word-04.mp3",
+     "audio/2026-11-29/intermediate/words/word-05.mp3",
+     "audio/2026-11-29/intermediate/words/word-06.mp3",
+     "audio/2026-11-24/words/word-01.mp3",
+     "audio/2026-11-29/intermediate/words/word-08.mp3",
+     "audio/2026-11-29/intermediate/words/word-09.mp3",
+     "audio/2026-11-29/intermediate/words/word-10.mp3",
+     "audio/2026-11-29/intermediate/words/word-11.mp3",
+     "audio/2026-11-29/intermediate/words/word-12.mp3",
+     "audio/2026-11-29/intermediate/words/word-13.mp3",
+     "audio/2026-11-29/intermediate/words/word-14.mp3",
+     "audio/2026-11-29/intermediate/words/word-15.mp3",
+     "audio/2026-11-29/intermediate/words/word-16.mp3",
+     "audio/2026-11-29/intermediate/words/word-17.mp3",
+     "audio/2026-11-29/intermediate/words/word-18.mp3",
+     "audio/2026-11-29/intermediate/words/word-19.mp3",
+     "audio/2026-11-29/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-11-29/intermediate/news-1-ar.mp3",
+     "audio/2026-11-29/intermediate/news-2-ar.mp3",
+     "audio/2026-11-29/intermediate/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude",
+   "same_as": "intermediate"
+  },
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "دعوة إلى انتخابات فلسطينية",
+     "en": "Foreign ministers of eight countries urged the Palestinian Authority to hold elections in the first quarter of 2027.",
+     "ar": "دعا وزراء خارجية ثماني دول السلطة الفلسطينية إلى إجراء انتخابات في الربع الأول من عام 2027.",
+     "source": "المونيتور · 28 نوفمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/11/eight-countries-urge-palestinian-authority-hold-elections-early-2027"
+    },
+    {
+     "topic": "إسكان للمواطنين الإماراتيين",
+     "en": "Abu Dhabi in the United Arab Emirates has approved a housing package worth Dh6.13 billion for 3,867 Emiratis.",
+     "ar": "وافقت أبوظبي في الإمارات العربية المتحدة على حزمة إسكان بقيمة 6.13 مليار درهم لـ3,867 مواطنًا إماراتيًا.",
+     "source": "ذا ناشيونال · 29 نوفمبر 2026",
+     "url": "https://www.thenationalnews.com/news/uae/2026/11/29/abu-dhabi-approves-dh613-billion-housing-package-for-3867-emiratis/"
+    },
+    {
+     "topic": "الجوع في اليمن",
+     "en": "In Yemen, millions in Houthi-controlled areas face hunger that an NGO head links to aid restrictions.",
+     "ar": "في اليمن، يعاني الملايين في المناطق الخاضعة للحوثيين من الجوع، ويرجع رئيس منظمة غير حكومية ذلك إلى القيود المفروضة على المساعدات.",
+     "source": "المونيتور · 28 نوفمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/11/millions-starving-yemens-north-ngo-head-tells-afp"
+    }
+   ],
+   "words": [
+    [
+     "foreign",
+     "خارجية"
+    ],
+    [
+     "ministers",
+     "وزراء"
+    ],
+    [
+     "countries",
+     "دول"
+    ],
+    [
+     "urged",
+     "دعا"
+    ],
+    [
+     "elections",
+     "انتخابات"
+    ],
+    [
+     "quarter",
+     "الربع"
+    ],
+    [
+     "approved",
+     "وافقت"
+    ],
+    [
+     "housing",
+     "إسكان"
+    ],
+    [
+     "package",
+     "حزمة"
+    ],
+    [
+     "worth",
+     "بقيمة"
+    ],
+    [
+     "billion",
+     "مليار"
+    ],
+    [
+     "millions",
+     "الملايين"
+    ],
+    [
+     "hunger",
+     "الجوع"
+    ],
+    [
+     "restrictions",
+     "القيود"
+    ],
+    [
+     "aid",
+     "المساعدات"
+    ],
+    [
+     "head",
+     "رئيس"
+    ],
+    [
+     "areas",
+     "المناطق"
+    ],
+    [
+     "links",
+     "يرجع"
+    ],
+    [
+     "face",
+     "يعاني"
+    ],
+    [
+     "hold",
+     "إجراء"
+    ]
+   ],
+   "translations": {
+    "foreign": "خارجية",
+    "ministers": "وزراء",
+    "of": "من",
+    "eight": "ثماني",
+    "countries": "دول",
+    "urged": "دعا",
+    "the": "ال",
+    "palestinian": "الفلسطينية",
+    "authority": "السلطة",
+    "to": "إلى",
+    "hold": "إجراء",
+    "elections": "انتخابات",
+    "in": "في",
+    "first": "الأول",
+    "quarter": "الربع",
+    "abu": "أبو",
+    "dhabi": "ظبي",
+    "united": "المتحدة",
+    "arab": "العربية",
+    "emirates": "الإمارات",
+    "has": "قد",
+    "approved": "وافقت",
+    "a": "واحدة",
+    "housing": "إسكان",
+    "package": "حزمة",
+    "worth": "بقيمة",
+    "dh6.13": "6.13 درهم",
+    "billion": "مليار",
+    "for": "لـ",
+    "emiratis": "إماراتيين",
+    "yemen": "اليمن",
+    "millions": "الملايين",
+    "houthi-controlled": "الخاضعة للحوثيين",
+    "areas": "المناطق",
+    "face": "يعاني",
+    "hunger": "الجوع",
+    "that": "الذي",
+    "an": "أحد",
+    "ngo": "منظمة غير حكومية",
+    "head": "رئيس",
+    "links": "يرجع",
+    "aid": "المساعدات",
+    "restrictions": "القيود"
+   },
+   "exercises": [
+    {
+     "question": "What did the foreign ministers of eight countries call for?",
+     "question_ar": "ما الذي طالب به وزراء خارجية ثماني دول؟",
+     "options": [
+      "Elections in the first quarter of 2027",
+      "A new Palestinian president",
+      "Sanctions on Abu Dhabi",
+      "Aid for Yemen"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "How much is the Abu Dhabi housing package worth?",
+     "question_ar": "ما قيمة حزمة الإسكان في أبوظبي؟",
+     "options": [
+      "Dh6.13 billion",
+      "Dh3.87 billion",
+      "Dh613 million",
+      "Dh3,867 million"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What are millions of people in Houthi-controlled areas of Yemen facing?",
+     "question_ar": "ما الذي يواجهه الملايين في المناطق الخاضعة للحوثيين في اليمن؟",
+     "options": [
+      "Hunger",
+      "Election delays",
+      "Housing shortages",
+      "Fuel prices"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-11-29/intermediate/news-1.mp3",
+     "audio/2026-11-29/intermediate/news-2.mp3",
+     "audio/2026-11-29/intermediate/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-11-29/intermediate/words/word-01.mp3",
+     "audio/2026-11-29/intermediate/words/word-02.mp3",
+     "audio/2026-11-29/intermediate/words/word-03.mp3",
+     "audio/2026-11-29/intermediate/words/word-04.mp3",
+     "audio/2026-11-29/intermediate/words/word-05.mp3",
+     "audio/2026-11-29/intermediate/words/word-06.mp3",
+     "audio/2026-11-24/words/word-01.mp3",
+     "audio/2026-11-29/intermediate/words/word-08.mp3",
+     "audio/2026-11-29/intermediate/words/word-09.mp3",
+     "audio/2026-11-29/intermediate/words/word-10.mp3",
+     "audio/2026-11-29/intermediate/words/word-11.mp3",
+     "audio/2026-11-29/intermediate/words/word-12.mp3",
+     "audio/2026-11-29/intermediate/words/word-13.mp3",
+     "audio/2026-11-29/intermediate/words/word-14.mp3",
+     "audio/2026-11-29/intermediate/words/word-15.mp3",
+     "audio/2026-11-29/intermediate/words/word-16.mp3",
+     "audio/2026-11-29/intermediate/words/word-17.mp3",
+     "audio/2026-11-29/intermediate/words/word-18.mp3",
+     "audio/2026-11-29/intermediate/words/word-19.mp3",
+     "audio/2026-11-29/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-11-29/intermediate/news-1-ar.mp3",
+     "audio/2026-11-29/intermediate/news-2-ar.mp3",
+     "audio/2026-11-29/intermediate/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude"
+  },
+  "advanced": {
+   "stories": [
+    {
+     "topic": "دعوة إلى انتخابات فلسطينية",
+     "en": "Diplomats from eight nations, including Canada and Norway, have called on the Palestinian Authority to schedule legislative and presidential polls in the first three months of 2027, voicing regret over Mahmoud Abbas's decision.",
+     "ar": "دعا دبلوماسيون من ثماني دول، من بينها كندا والنرويج، السلطة الفلسطينية إلى تحديد موعد لإجراء انتخابات تشريعية ورئاسية في الأشهر الثلاثة الأولى من عام 2027، معربين عن أسفهم لقرار محمود عباس.",
+     "source": "المونيتور · 28 نوفمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/11/eight-countries-urge-palestinian-authority-hold-elections-early-2027"
+    },
+    {
+     "topic": "إسكان للمواطنين الإماراتيين",
+     "en": "In the United Arab Emirates, the Abu Dhabi government has sanctioned a residential allocation valued at Dh6.13 billion, which is earmarked for 3,867 Emirati citizens.",
+     "ar": "في الإمارات العربية المتحدة، أقرت حكومة أبوظبي مخصصات سكنية بقيمة 6.13 مليار درهم، موجهة إلى 3,867 مواطنًا إماراتيًا.",
+     "source": "ذا ناشيونال · 29 نوفمبر 2026",
+     "url": "https://www.thenationalnews.com/news/uae/2026/11/29/abu-dhabi-approves-dh613-billion-housing-package-for-3867-emiratis/"
+    },
+    {
+     "topic": "الجوع في اليمن",
+     "en": "In Yemen, millions of people in Houthi-controlled regions are enduring acute starvation, which an NGO leader, speaking to AFP, attributes to constraints on humanitarian assistance.",
+     "ar": "في اليمن، يعاني ملايين الأشخاص في المناطق الخاضعة لسيطرة الحوثيين من مجاعة حادة يعزوها رئيس منظمة غير حكومية، في حديثه إلى وكالة فرانس برس، إلى القيود المفروضة على المساعدات الإنسانية.",
+     "source": "المونيتور · 28 نوفمبر 2026",
+     "url": "https://www.al-monitor.com/originals/2026/11/millions-starving-yemens-north-ngo-head-tells-afp"
+    }
+   ],
+   "words": [
+    [
+     "diplomats",
+     "دبلوماسيون"
+    ],
+    [
+     "nations",
+     "دول"
+    ],
+    [
+     "legislative",
+     "تشريعية"
+    ],
+    [
+     "presidential",
+     "رئاسية"
+    ],
+    [
+     "polls",
+     "انتخابات"
+    ],
+    [
+     "schedule",
+     "تحديد موعد"
+    ],
+    [
+     "regret",
+     "أسف"
+    ],
+    [
+     "decision",
+     "قرار"
+    ],
+    [
+     "sanctioned",
+     "أقرت"
+    ],
+    [
+     "residential",
+     "سكنية"
+    ],
+    [
+     "allocation",
+     "مخصصات"
+    ],
+    [
+     "earmarked",
+     "موجهة"
+    ],
+    [
+     "citizens",
+     "مواطنون"
+    ],
+    [
+     "acute",
+     "حادة"
+    ],
+    [
+     "starvation",
+     "مجاعة"
+    ],
+    [
+     "enduring",
+     "يعاني"
+    ],
+    [
+     "constraints",
+     "القيود"
+    ],
+    [
+     "humanitarian",
+     "الإنسانية"
+    ],
+    [
+     "assistance",
+     "المساعدات"
+    ],
+    [
+     "attributes",
+     "يعزو"
+    ]
+   ],
+   "translations": {
+    "diplomats": "دبلوماسيون",
+    "from": "من",
+    "eight": "ثماني",
+    "nations": "دول",
+    "including": "من بينها",
+    "canada": "كندا",
+    "and": "و",
+    "norway": "النرويج",
+    "have": "قد",
+    "called": "دعا",
+    "on": "إلى",
+    "the": "ال",
+    "palestinian": "الفلسطينية",
+    "authority": "السلطة",
+    "to": "إلى",
+    "schedule": "تحديد موعد",
+    "legislative": "تشريعية",
+    "presidential": "رئاسية",
+    "polls": "انتخابات",
+    "in": "في",
+    "first": "الأولى",
+    "three": "الثلاثة",
+    "months": "أشهر",
+    "of": "من",
+    "voicing": "معربين",
+    "regret": "أسف",
+    "over": "عن",
+    "mahmoud": "محمود",
+    "abbas's": "عباس",
+    "decision": "قرار",
+    "united": "المتحدة",
+    "arab": "العربية",
+    "emirates": "الإمارات",
+    "abu": "أبو",
+    "dhabi": "ظبي",
+    "government": "حكومة",
+    "has": "قد",
+    "a": "واحدة",
+    "residential": "سكنية",
+    "allocation": "مخصصات",
+    "valued": "بقيمة",
+    "at": "بـ",
+    "billion": "مليار",
+    "which": "التي",
+    "is": "هي",
+    "earmarked": "موجهة",
+    "for": "إلى",
+    "emirati": "إماراتيًا",
+    "citizens": "مواطنون",
+    "yemen": "اليمن",
+    "millions": "ملايين",
+    "people": "الأشخاص",
+    "houthi-controlled": "الخاضعة لسيطرة الحوثيين",
+    "regions": "المناطق",
+    "are": "يعانون",
+    "enduring": "يعانون",
+    "acute": "حادة",
+    "starvation": "مجاعة",
+    "an": "أحد",
+    "ngo": "منظمة غير حكومية",
+    "leader": "رئيس",
+    "speaking": "في حديثه",
+    "afp": "فرانس برس",
+    "attributes": "يعزو",
+    "constraints": "القيود",
+    "humanitarian": "الإنسانية",
+    "assistance": "المساعدات",
+    "sanctioned": "أقرت"
+   },
+   "exercises": [
+    {
+     "question": "What does the phrase 'voicing regret over' most likely indicate about the signatories' attitude toward Mahmoud Abbas's decision?",
+     "question_ar": "ما الذي يشير إليه التعبير «معربين عن أسفهم» على الأرجح بشأن موقف الموقّعين من قرار محمود عباس؟",
+     "options": [
+      "They strongly endorsed the decision",
+      "They were disappointed by the decision",
+      "They were unaware of the decision",
+      "They ignored the decision"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Who is the intended beneficiary of the Dh6.13 billion residential allocation in Abu Dhabi?",
+     "question_ar": "من هو المستفيد المقصود من المخصصات السكنية البالغة 6.13 مليار درهم في أبوظبي؟",
+     "options": [
+      "Foreign investors",
+      "3,867 Emirati citizens",
+      "Palestinian officials",
+      "Houthi-controlled regions"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "According to the NGO leader, what is the main cause of the starvation in Houthi-controlled regions?",
+     "question_ar": "وفقًا لرئيس المنظمة غير الحكومية، ما السبب الرئيسي للمجاعة في المناطق الخاضعة لسيطرة الحوثيين؟",
+     "options": [
+      "Drought and crop failure",
+      "Constraints on humanitarian assistance",
+      "Disputes over elections",
+      "Rising housing costs"
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-11-29/advanced/news-1.mp3",
+     "audio/2026-11-29/advanced/news-2.mp3",
+     "audio/2026-11-29/advanced/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-11-29/advanced/words/word-01.mp3",
+     "audio/2026-11-29/advanced/words/word-02.mp3",
+     "audio/2026-11-29/advanced/words/word-03.mp3",
+     "audio/2026-11-29/advanced/words/word-04.mp3",
+     "audio/2026-11-29/advanced/words/word-05.mp3",
+     "audio/2026-11-29/advanced/words/word-06.mp3",
+     "audio/2026-11-29/advanced/words/word-07.mp3",
+     "audio/2026-11-29/advanced/words/word-08.mp3",
+     "audio/2026-11-29/advanced/words/word-09.mp3",
+     "audio/2026-11-29/advanced/words/word-10.mp3",
+     "audio/2026-11-29/advanced/words/word-11.mp3",
+     "audio/2026-11-29/advanced/words/word-12.mp3",
+     "audio/2026-11-29/advanced/words/word-13.mp3",
+     "audio/2026-11-29/advanced/words/word-14.mp3",
+     "audio/2026-11-29/advanced/words/word-15.mp3",
+     "audio/2026-11-29/advanced/words/word-16.mp3",
+     "audio/2026-11-29/advanced/words/word-17.mp3",
+     "audio/2026-11-29/advanced/words/word-18.mp3",
+     "audio/2026-11-29/advanced/words/word-19.mp3",
+     "audio/2026-11-29/advanced/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-11-29/advanced/news-1-ar.mp3",
+     "audio/2026-11-29/advanced/news-2-ar.mp3",
+     "audio/2026-11-29/advanced/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude"
+  }
+ },
+ "generated": {
+  "by": "claude",
+  "at": "2026-11-29T11:45:03Z"
+ },
+ "stories": [
+  {
+   "topic": "دعوة إلى انتخابات فلسطينية",
+   "en": "Foreign ministers of eight countries urged the Palestinian Authority to hold elections in the first quarter of 2027.",
+   "ar": "دعا وزراء خارجية ثماني دول السلطة الفلسطينية إلى إجراء انتخابات في الربع الأول من عام 2027.",
+   "source": "المونيتور · 28 نوفمبر 2026",
+   "url": "https://www.al-monitor.com/originals/2026/11/eight-countries-urge-palestinian-authority-hold-elections-early-2027"
+  },
+  {
+   "topic": "إسكان للمواطنين الإماراتيين",
+   "en": "Abu Dhabi in the United Arab Emirates has approved a housing package worth Dh6.13 billion for 3,867 Emiratis.",
+   "ar": "وافقت أبوظبي في الإمارات العربية المتحدة على حزمة إسكان بقيمة 6.13 مليار درهم لـ3,867 مواطنًا إماراتيًا.",
+   "source": "ذا ناشيونال · 29 نوفمبر 2026",
+   "url": "https://www.thenationalnews.com/news/uae/2026/11/29/abu-dhabi-approves-dh613-billion-housing-package-for-3867-emiratis/"
+  },
+  {
+   "topic": "الجوع في اليمن",
+   "en": "In Yemen, millions in Houthi-controlled areas face hunger that an NGO head links to aid restrictions.",
+   "ar": "في اليمن، يعاني الملايين في المناطق الخاضعة للحوثيين من الجوع، ويرجع رئيس منظمة غير حكومية ذلك إلى القيود المفروضة على المساعدات.",
+   "source": "المونيتور · 28 نوفمبر 2026",
+   "url": "https://www.al-monitor.com/originals/2026/11/millions-starving-yemens-north-ngo-head-tells-afp"
+  }
+ ],
+ "words": [
+  [
+   "foreign",
+   "خارجية"
+  ],
+  [
+   "ministers",
+   "وزراء"
+  ],
+  [
+   "countries",
+   "دول"
+  ],
+  [
+   "urged",
+   "دعا"
+  ],
+  [
+   "elections",
+   "انتخابات"
+  ],
+  [
+   "quarter",
+   "الربع"
+  ],
+  [
+   "approved",
+   "وافقت"
+  ],
+  [
+   "housing",
+   "إسكان"
+  ],
+  [
+   "package",
+   "حزمة"
+  ],
+  [
+   "worth",
+   "بقيمة"
+  ],
+  [
+   "billion",
+   "مليار"
+  ],
+  [
+   "millions",
+   "الملايين"
+  ],
+  [
+   "hunger",
+   "الجوع"
+  ],
+  [
+   "restrictions",
+   "القيود"
+  ],
+  [
+   "aid",
+   "المساعدات"
+  ],
+  [
+   "head",
+   "رئيس"
+  ],
+  [
+   "areas",
+   "المناطق"
+  ],
+  [
+   "links",
+   "يرجع"
+  ],
+  [
+   "face",
+   "يعاني"
+  ],
+  [
+   "hold",
+   "إجراء"
+  ]
+ ],
+ "translations": {
+  "foreign": "خارجية",
+  "ministers": "وزراء",
+  "of": "من",
+  "eight": "ثماني",
+  "countries": "دول",
+  "urged": "دعا",
+  "the": "ال",
+  "palestinian": "الفلسطينية",
+  "authority": "السلطة",
+  "to": "إلى",
+  "hold": "إجراء",
+  "elections": "انتخابات",
+  "in": "في",
+  "first": "الأول",
+  "quarter": "الربع",
+  "abu": "أبو",
+  "dhabi": "ظبي",
+  "united": "المتحدة",
+  "arab": "العربية",
+  "emirates": "الإمارات",
+  "has": "قد",
+  "approved": "وافقت",
+  "a": "واحدة",
+  "housing": "إسكان",
+  "package": "حزمة",
+  "worth": "بقيمة",
+  "dh6.13": "6.13 درهم",
+  "billion": "مليار",
+  "for": "لـ",
+  "emiratis": "إماراتيين",
+  "yemen": "اليمن",
+  "millions": "الملايين",
+  "houthi-controlled": "الخاضعة للحوثيين",
+  "areas": "المناطق",
+  "face": "يعاني",
+  "hunger": "الجوع",
+  "that": "الذي",
+  "an": "أحد",
+  "ngo": "منظمة غير حكومية",
+  "head": "رئيس",
+  "links": "يرجع",
+  "aid": "المساعدات",
+  "restrictions": "القيود"
+ },
+ "audio": {
+  "stories": [
+   "audio/2026-11-29/intermediate/news-1.mp3",
+   "audio/2026-11-29/intermediate/news-2.mp3",
+   "audio/2026-11-29/intermediate/news-3.mp3"
+  ],
+  "words": [
+   "audio/2026-11-29/intermediate/words/word-01.mp3",
+   "audio/2026-11-29/intermediate/words/word-02.mp3",
+   "audio/2026-11-29/intermediate/words/word-03.mp3",
+   "audio/2026-11-29/intermediate/words/word-04.mp3",
+   "audio/2026-11-29/intermediate/words/word-05.mp3",
+   "audio/2026-11-29/intermediate/words/word-06.mp3",
+   "audio/2026-11-24/words/word-01.mp3",
+   "audio/2026-11-29/intermediate/words/word-08.mp3",
+   "audio/2026-11-29/intermediate/words/word-09.mp3",
+   "audio/2026-11-29/intermediate/words/word-10.mp3",
+   "audio/2026-11-29/intermediate/words/word-11.mp3",
+   "audio/2026-11-29/intermediate/words/word-12.mp3",
+   "audio/2026-11-29/intermediate/words/word-13.mp3",
+   "audio/2026-11-29/intermediate/words/word-14.mp3",
+   "audio/2026-11-29/intermediate/words/word-15.mp3",
+   "audio/2026-11-29/intermediate/words/word-16.mp3",
+   "audio/2026-11-29/intermediate/words/word-17.mp3",
+   "audio/2026-11-29/intermediate/words/word-18.mp3",
+   "audio/2026-11-29/intermediate/words/word-19.mp3",
+   "audio/2026-11-29/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-11-29/intermediate/news-1-ar.mp3",
+   "audio/2026-11-29/intermediate/news-2-ar.mp3",
+   "audio/2026-11-29/intermediate/news-3-ar.mp3"
+  ]
+ },
+ "review": {
+  "model": "claude-sonnet-5-5",
+  "corrections": 12,
+  "issues": [
+   {
+    "id": "topic:0",
+    "issue": "\"دعم\" (support) misstates the meaning; the ministers urged the Palestinian Authority to hold elections."
+   },
+   {
+    "id": "s:advanced:0",
+    "issue": "\"Diplomats\" was mistranslated as foreign ministers, and \"الرئيس\" was added to Abbas's name, which the source does not have."
+   },
+   {
+    "id": "s:advanced:1",
+    "issue": "The number must be kept exactly as in the English, 3,867, with the comma."
+   },
+   {
+    "id": "s:advanced:2",
+    "issue": "\"يعزو إليها القيود\" reverses the attribution; it should be \"يعزوها ... إلى القيود\"."
+   },
+   {
+    "id": "w:advanced:0",
+    "issue": "\"Diplomats\" does not mean \"وزراء خارجية\" (foreign ministers)."
+   },
+   {
+    "id": "g:advanced:diplomats",
+    "issue": "\"Diplomats\" does not mean \"وزراء خارجية\" (foreign ministers)."
+   },
+   {
+    "id": "w:advanced:12",
+    "issue": "The word form should be the standard plural \"مواطنون\", not the accusative tamyiz form from the sentence."
+   },
+   {
+    "id": "q:advanced:0",
+    "issue": "The English phrase in stray English quotes should be rendered in Arabic with Arabic quotation marks."
+   },
+   {
+    "id": "g:advanced:an",
+    "issue": "\"رئيس\" is wrong for the article \"an\"; it duplicates the word for \"leader\"."
+   },
+   {
+    "id": "g:advanced:a",
+    "issue": "A stray tatweel \"ـ\" is not a valid gloss for the article; it should match the intermediate lesson's rendering of \"a\"."
+   },
+   {
+    "id": "g:advanced:at",
+    "issue": "The bare letter \"ب\" is not written as a proper attached prefix."
+   },
+   {
+    "id": "g:advanced:on",
+    "issue": "\"دعا\" takes \"إلى\", as used in the Arabic sentence; \"على\" is incorrect."
+   }
+  ],
+  "at": "2026-11-29T11:45:43Z"
+ }
+}

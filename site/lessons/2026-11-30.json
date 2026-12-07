@@ -1,0 +1,1051 @@
+{
+ "key": "2026-11-30",
+ "date": "الاثنين، 30 نوفمبر 2026",
+ "archive_date": "30 نوفمبر 2026",
+ "archive_title": "السياسة والاقتصاد والصحة",
+ "default_level": "intermediate",
+ "facts": [
+  {
+   "news_id": 8,
+   "category": "politics",
+   "country": "Yemen",
+   "facts": [
+    "Yemen's Houthis say they sent a peace proposal to Oman for mediation with Saudi Arabia.",
+    "The proposal includes a complete ceasefire.",
+    "It would keep airports and ports open and free from blockade."
+   ]
+  },
+  {
+   "news_id": 5,
+   "category": "economy",
+   "country": "Iran",
+   "facts": [
+    "Iran's currency, the rial, is plunging, which deepens the country's economic crisis.",
+    "The report links the crisis to the US blockade and sanctions."
+   ]
+  },
+  {
+   "news_id": 25,
+   "category": "health",
+   "country": "Egypt",
+   "facts": [
+    "Egypt's Health and Population Minister Khaled Abdel Ghaffar received the inaugural Fly of Valour award from Sightsavers on November 29, 2026.",
+    "The award recognizes Egypt's efforts to eliminate trachoma as a public health problem.",
+    "Egypt has also succeeded in eliminating malaria, according to the report."
+   ]
+  }
+ ],
+ "levels": {
+  "beginner": {
+   "stories": [
+    {
+     "topic": "مقترح حوثي للسلام عبر عُمان",
+     "en": "Yemen's Houthis sent a plan to Oman. It asks for a full stop to fighting.",
+     "ar": "أرسل الحوثيون في اليمن خطة إلى عُمان. تطلب الخطة وقفاً كاملاً للقتال.",
+     "source": "الجزيرة الإنجليزية · 30 نوفمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+    },
+    {
+     "topic": "انهيار الريال الإيراني",
+     "en": "Iran's money, the rial, is falling fast. The news says American blocks and limits are part of the cause.",
+     "ar": "تنخفض عملة إيران، الريال، بسرعة. تقول الأخبار إن الحصار والقيود الأمريكية جزء من السبب.",
+     "source": "ذا ناشيونال · 30 نوفمبر 2026",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/11/30/plunging-rial-deepens-irans-economic-crisis-as-us-blockade-and-sanctions-bite/"
+    },
+    {
+     "topic": "جائزة لوزير الصحة المصري",
+     "en": "On November 29, 2026, Egypt got a new prize from Sightsavers. It honors work on an eye disease.",
+     "ar": "في 29 نوفمبر 2026، حصلت مصر على جائزة جديدة من سايتسيفرز. تكرّم الجائزة جهود مصر في مكافحة مرض يصيب العين.",
+     "source": "إيجيبت إندبندنت · 30 نوفمبر 2026",
+     "url": "https://www.egyptindependent.com/egypt-receives-international-award-for-eliminating-trachoma/"
+    }
+   ],
+   "words": [
+    [
+     "sent",
+     "أرسل"
+    ],
+    [
+     "plan",
+     "خطة"
+    ],
+    [
+     "asks",
+     "تطلب"
+    ],
+    [
+     "full",
+     "كامل"
+    ],
+    [
+     "stop",
+     "وقف"
+    ],
+    [
+     "fighting",
+     "القتال"
+    ],
+    [
+     "falling",
+     "تنخفض"
+    ],
+    [
+     "fast",
+     "بسرعة"
+    ],
+    [
+     "money",
+     "العملة"
+    ],
+    [
+     "cause",
+     "السبب"
+    ],
+    [
+     "prize",
+     "جائزة"
+    ],
+    [
+     "honors",
+     "تكرّم"
+    ],
+    [
+     "work",
+     "جهود"
+    ],
+    [
+     "eye",
+     "عين"
+    ],
+    [
+     "disease",
+     "مرض"
+    ],
+    [
+     "new",
+     "جديدة"
+    ],
+    [
+     "news",
+     "الأخبار"
+    ],
+    [
+     "says",
+     "تقول"
+    ],
+    [
+     "limits",
+     "قيود"
+    ],
+    [
+     "blocks",
+     "حصار"
+    ]
+   ],
+   "translations": {
+    "yemen's": "اليمن",
+    "houthis": "الحوثيون",
+    "sent": "أرسل",
+    "a": "أداة نكرة",
+    "plan": "خطة",
+    "to": "إلى",
+    "oman": "عُمان",
+    "it": "هي",
+    "asks": "تطلب",
+    "for": "لا تُترجم",
+    "full": "كامل",
+    "stop": "وقف",
+    "fighting": "القتال",
+    "iran's": "إيران",
+    "money": "العملة",
+    "the": "أداة التعريف",
+    "rial": "الريال",
+    "is": "(فعل مساعد)",
+    "falling": "تنخفض",
+    "fast": "بسرعة",
+    "news": "الأخبار",
+    "says": "تقول",
+    "american": "الأمريكية",
+    "blocks": "حصار",
+    "and": "و",
+    "limits": "قيود",
+    "are": "(فعل مساعد)",
+    "part": "جزء",
+    "of": "من",
+    "cause": "السبب",
+    "on": "في",
+    "november": "نوفمبر",
+    "29": "٢٩",
+    "2026": "٢٠٢٦",
+    "egypt": "مصر",
+    "got": "حصلت",
+    "new": "جديدة",
+    "prize": "جائزة",
+    "from": "من",
+    "sightsavers": "سايتسيفرز",
+    "honors": "تكرّم",
+    "work": "جهود",
+    "an": "أداة نكرة",
+    "eye": "عين",
+    "disease": "مرض"
+   },
+   "exercises": [
+    {
+     "question": "Who sent a plan to Oman?",
+     "question_ar": "من أرسل خطة إلى عُمان؟",
+     "options": [
+      "Egypt",
+      "The Houthis",
+      "Iran",
+      "Sightsavers"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What is falling fast?",
+     "question_ar": "ما الذي ينخفض بسرعة؟",
+     "options": [
+      "The rial",
+      "The plan",
+      "The prize",
+      "The eye"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What did Egypt get?",
+     "question_ar": "على ماذا حصلت مصر؟",
+     "options": [
+      "A prize",
+      "A plan",
+      "A war",
+      "A bank"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-11-30/beginner/news-1.mp3",
+     "audio/2026-11-30/beginner/news-2.mp3",
+     "audio/2026-11-30/beginner/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-11-30/beginner/words/word-01.mp3",
+     "audio/2026-11-30/beginner/words/word-02.mp3",
+     "audio/2026-11-30/beginner/words/word-03.mp3",
+     "audio/2026-11-30/beginner/words/word-04.mp3",
+     "audio/2026-11-30/beginner/words/word-05.mp3",
+     "audio/2026-11-25/words/word-11.mp3",
+     "audio/2026-11-30/beginner/words/word-07.mp3",
+     "audio/2026-11-30/beginner/words/word-08.mp3",
+     "audio/2026-11-30/beginner/words/word-09.mp3",
+     "audio/2026-11-30/beginner/words/word-10.mp3",
+     "audio/2026-11-30/beginner/words/word-11.mp3",
+     "audio/2026-11-30/beginner/words/word-12.mp3",
+     "audio/2026-11-30/beginner/words/word-13.mp3",
+     "audio/2026-11-30/beginner/words/word-14.mp3",
+     "audio/2026-11-30/beginner/words/word-15.mp3",
+     "audio/2026-11-30/beginner/words/word-16.mp3",
+     "audio/2026-11-30/beginner/words/word-17.mp3",
+     "audio/2026-11-30/beginner/words/word-18.mp3",
+     "audio/2026-11-30/beginner/words/word-19.mp3",
+     "audio/2026-11-30/beginner/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-11-30/beginner/news-1-ar.mp3",
+     "audio/2026-11-30/beginner/news-2-ar.mp3",
+     "audio/2026-11-30/beginner/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude"
+  },
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "مقترح حوثي للسلام عبر عُمان",
+     "en": "Yemen's Houthis say they have sent a peace proposal to Oman for mediation with Saudi Arabia.",
+     "ar": "يقول الحوثيون في اليمن إنهم أرسلوا مقترح سلام إلى عُمان للوساطة مع المملكة العربية السعودية.",
+     "source": "الجزيرة الإنجليزية · 30 نوفمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+    },
+    {
+     "topic": "انهيار الريال الإيراني",
+     "en": "Iran's currency, the rial, is plunging, deepening an economic crisis that a report links to US sanctions and blockade.",
+     "ar": "تنهار العملة الإيرانية، الريال، بحدة، مما يعمّق أزمة اقتصادية يربطها تقرير بالعقوبات والحصار الأمريكيين.",
+     "source": "ذا ناشيونال · 30 نوفمبر 2026",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/11/30/plunging-rial-deepens-irans-economic-crisis-as-us-blockade-and-sanctions-bite/"
+    },
+    {
+     "topic": "جائزة لوزير الصحة المصري",
+     "en": "Egypt's health minister received the inaugural Fly of Valour award from Sightsavers for efforts to eliminate trachoma.",
+     "ar": "تسلّم وزير الصحة المصري جائزة «فلاي أوف فاليور» الأولى من منظمة «سايتسيفرز» تقديرًا للجهود المبذولة للقضاء على الرمد الحبيبي.",
+     "source": "إيجيبت إندبندنت · 30 نوفمبر 2026",
+     "url": "https://www.egyptindependent.com/egypt-receives-international-award-for-eliminating-trachoma/"
+    }
+   ],
+   "words": [
+    [
+     "proposal",
+     "مقترح"
+    ],
+    [
+     "mediation",
+     "وساطة"
+    ],
+    [
+     "peace",
+     "سلام"
+    ],
+    [
+     "currency",
+     "عملة"
+    ],
+    [
+     "plunging",
+     "تنهار بحدة"
+    ],
+    [
+     "economic",
+     "اقتصادية"
+    ],
+    [
+     "crisis",
+     "أزمة"
+    ],
+    [
+     "sanctions",
+     "عقوبات"
+    ],
+    [
+     "blockade",
+     "حصار"
+    ],
+    [
+     "report",
+     "تقرير"
+    ],
+    [
+     "links",
+     "يربط"
+    ],
+    [
+     "health",
+     "الصحة"
+    ],
+    [
+     "minister",
+     "وزير"
+    ],
+    [
+     "received",
+     "تسلّم"
+    ],
+    [
+     "award",
+     "جائزة"
+    ],
+    [
+     "efforts",
+     "جهود"
+    ],
+    [
+     "eliminate",
+     "القضاء على"
+    ],
+    [
+     "trachoma",
+     "الرمد الحبيبي"
+    ],
+    [
+     "inaugural",
+     "الأولى"
+    ],
+    [
+     "deepening",
+     "يعمّق"
+    ]
+   ],
+   "translations": {
+    "yemen's": "اليمن",
+    "houthis": "الحوثيون",
+    "say": "يقولون",
+    "they": "هم",
+    "have": "قد",
+    "sent": "أرسلوا",
+    "a": "أداة تنكير (لا ترجمة)",
+    "peace": "سلام",
+    "proposal": "مقترح",
+    "to": "إلى",
+    "oman": "عُمان",
+    "for": "من أجل",
+    "mediation": "وساطة",
+    "with": "مع",
+    "saudi": "السعودية",
+    "arabia": "العربية",
+    "iran's": "إيران",
+    "currency": "عملة",
+    "the": "أداة تعريف (لا ترجمة)",
+    "rial": "الريال",
+    "is": "(فعل مساعد)",
+    "plunging": "تنهار بحدة",
+    "deepening": "يعمّق",
+    "an": "أداة تنكير (لا ترجمة)",
+    "economic": "اقتصادية",
+    "crisis": "أزمة",
+    "that": "التي",
+    "report": "تقرير",
+    "links": "يربط",
+    "us": "الأمريكي",
+    "sanctions": "عقوبات",
+    "and": "و",
+    "blockade": "حصار",
+    "egypt's": "مصر",
+    "health": "الصحة",
+    "minister": "وزير",
+    "received": "تسلّم",
+    "inaugural": "الأولى",
+    "fly": "فلاي",
+    "of": "أوف",
+    "valour": "فاليور",
+    "award": "جائزة",
+    "from": "من",
+    "sightsavers": "سايتسيفرز",
+    "efforts": "جهود",
+    "eliminate": "القضاء على",
+    "trachoma": "الرمد الحبيبي"
+   },
+   "exercises": [
+    {
+     "question": "What did the Houthis send to Oman?",
+     "question_ar": "ماذا أرسل الحوثيون إلى عُمان؟",
+     "options": [
+      "A peace proposal",
+      "A trade deal",
+      "A military base",
+      "A new currency"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What does the report link Iran's economic crisis to?",
+     "question_ar": "بماذا يربط التقرير الأزمة الاقتصادية في إيران؟",
+     "options": [
+      "US blockade and sanctions",
+      "Rising oil prices",
+      "Flood damage",
+      "Falling tourism"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Which award did Egypt's health minister receive?",
+     "question_ar": "ما الجائزة التي تسلّمها وزير الصحة المصري؟",
+     "options": [
+      "The Fly of Valour award",
+      "A malaria prize",
+      "A mediation medal",
+      "An Iranian currency award"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-11-30/intermediate/news-1.mp3",
+     "audio/2026-11-30/intermediate/news-2.mp3",
+     "audio/2026-11-30/intermediate/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-11-30/intermediate/words/word-01.mp3",
+     "audio/2026-11-30/intermediate/words/word-02.mp3",
+     "audio/2026-11-30/intermediate/words/word-03.mp3",
+     "audio/2026-11-30/intermediate/words/word-04.mp3",
+     "audio/2026-11-30/intermediate/words/word-05.mp3",
+     "audio/2026-11-30/intermediate/words/word-06.mp3",
+     "audio/2026-11-30/intermediate/words/word-07.mp3",
+     "audio/2026-11-30/intermediate/words/word-08.mp3",
+     "audio/2026-11-30/intermediate/words/word-09.mp3",
+     "audio/2026-11-30/intermediate/words/word-10.mp3",
+     "audio/2026-11-29/intermediate/words/word-18.mp3",
+     "audio/2026-11-30/intermediate/words/word-12.mp3",
+     "audio/2026-11-30/intermediate/words/word-13.mp3",
+     "audio/2026-11-30/intermediate/words/word-14.mp3",
+     "audio/2026-11-30/intermediate/words/word-15.mp3",
+     "audio/2026-11-30/intermediate/words/word-16.mp3",
+     "audio/2026-11-30/intermediate/words/word-17.mp3",
+     "audio/2026-11-30/intermediate/words/word-18.mp3",
+     "audio/2026-11-30/intermediate/words/word-19.mp3",
+     "audio/2026-11-30/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-11-30/intermediate/news-1-ar.mp3",
+     "audio/2026-11-30/intermediate/news-2-ar.mp3",
+     "audio/2026-11-30/intermediate/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude"
+  },
+  "advanced": {
+   "stories": [
+    {
+     "topic": "مقترح حوثي للسلام عبر عُمان",
+     "en": "Yemen's Houthis claim they have submitted a comprehensive truce framework to Oman, which would serve as intermediary with Saudi Arabia and would keep airports and seaports open and unencumbered by restrictions.",
+     "ar": "يزعم الحوثيون في اليمن أنهم قدّموا إطارًا شاملًا للهدنة إلى عُمان، التي ستعمل بوصفها وسيطًا مع المملكة العربية السعودية، وستُبقي المطارات والموانئ البحرية مفتوحة وغير مقيّدة بأي قيود.",
+     "source": "الجزيرة الإنجليزية · 30 نوفمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+    },
+    {
+     "topic": "انهيار الريال الإيراني",
+     "en": "Iran's rial is tumbling sharply, intensifying the country's financial turmoil, which the report attributes to a US blockade and restrictive measures imposed by Washington.",
+     "ar": "يتهاوى الريال الإيراني بحدة، مُفاقِمًا الاضطراب المالي الذي تعيشه البلاد، وهو ما يعزوه التقرير إلى حصار أمريكي وإجراءات تقييدية تفرضها واشنطن.",
+     "source": "ذا ناشيونال · 30 نوفمبر 2026",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/11/30/plunging-rial-deepens-irans-economic-crisis-as-us-blockade-and-sanctions-bite/"
+    },
+    {
+     "topic": "جائزة لوزير الصحة المصري",
+     "en": "Egypt's Health and Population Minister Khaled Abdel Ghaffar was recognized by Sightsavers on November 29, 2026, with the first Fly of Valour distinction for the country's push to eradicate trachoma as a public health problem.",
+     "ar": "كُرِّم وزير الصحة والسكان المصري خالد عبد الغفار من منظمة «سايتسيفرز» في 29 نوفمبر 2026 بأول جائزة «فلاي أوف فاليور»، تقديرًا لمساعي البلاد للقضاء على الرمد الحبيبي بوصفه مشكلة صحية عامة.",
+     "source": "إيجيبت إندبندنت · 30 نوفمبر 2026",
+     "url": "https://www.egyptindependent.com/egypt-receives-international-award-for-eliminating-trachoma/"
+    }
+   ],
+   "words": [
+    [
+     "claim",
+     "يزعم"
+    ],
+    [
+     "submitted",
+     "قدّموا"
+    ],
+    [
+     "comprehensive",
+     "شامل"
+    ],
+    [
+     "truce",
+     "هدنة"
+    ],
+    [
+     "framework",
+     "إطار"
+    ],
+    [
+     "intermediary",
+     "وسيط"
+    ],
+    [
+     "unencumbered",
+     "غير مقيّدة"
+    ],
+    [
+     "restrictions",
+     "قيود"
+    ],
+    [
+     "seaports",
+     "موانئ بحرية"
+    ],
+    [
+     "airports",
+     "مطارات"
+    ],
+    [
+     "tumbling",
+     "يتهاوى"
+    ],
+    [
+     "intensifying",
+     "مُفاقِمًا"
+    ],
+    [
+     "turmoil",
+     "اضطراب"
+    ],
+    [
+     "attributes",
+     "يعزو"
+    ],
+    [
+     "restrictive",
+     "تقييدية"
+    ],
+    [
+     "imposed",
+     "تفرضها"
+    ],
+    [
+     "financial",
+     "مالي"
+    ],
+    [
+     "recognized",
+     "كُرِّم"
+    ],
+    [
+     "distinction",
+     "جائزة"
+    ],
+    [
+     "eradicate",
+     "القضاء على"
+    ]
+   ],
+   "translations": {
+    "yemen's": "اليمن",
+    "houthis": "الحوثيون",
+    "claim": "يزعم",
+    "they": "هم",
+    "have": "قد",
+    "submitted": "قدّموا",
+    "a": "لا تُترجم",
+    "comprehensive": "شاملًا",
+    "truce": "للهدنة",
+    "framework": "إطارًا",
+    "to": "إلى",
+    "oman": "عُمان",
+    "which": "التي",
+    "would": "سوف",
+    "serve": "تعمل",
+    "as": "بوصفها",
+    "intermediary": "وسيطًا",
+    "with": "مع",
+    "saudi": "السعودية",
+    "arabia": "العربية",
+    "and": "و",
+    "keep": "تُبقي",
+    "airports": "المطارات",
+    "seaports": "الموانئ البحرية",
+    "open": "مفتوحة",
+    "unencumbered": "غير مقيّدة",
+    "by": "بـ",
+    "restrictions": "قيود",
+    "iran's": "الإيراني",
+    "rial": "الريال",
+    "is": "(فعل مساعد)",
+    "tumbling": "يتهاوى",
+    "sharply": "بحدة",
+    "intensifying": "مُفاقِمًا",
+    "the": "لا تُترجم",
+    "country's": "البلاد",
+    "financial": "المالي",
+    "turmoil": "الاضطراب",
+    "report": "التقرير",
+    "attributes": "يعزوه",
+    "us": "أمريكي",
+    "blockade": "حصار",
+    "restrictive": "تقييدية",
+    "measures": "إجراءات",
+    "imposed": "تفرضها",
+    "washington": "واشنطن",
+    "egypt's": "المصري",
+    "health": "الصحة",
+    "population": "السكان",
+    "minister": "وزير",
+    "khaled": "خالد",
+    "abdel": "عبد",
+    "ghaffar": "الغفار",
+    "was": "كُرِّم",
+    "recognized": "كُرِّم",
+    "sightsavers": "سايتسيفرز",
+    "on": "في",
+    "november": "نوفمبر",
+    "29": "٢٩",
+    "2026": "٢٠٢٦",
+    "first": "الأولى",
+    "fly": "فلاي",
+    "of": "أوف",
+    "valour": "فاليور",
+    "distinction": "جائزة",
+    "for": "تقديرًا",
+    "push": "مساعي",
+    "eradicate": "القضاء على",
+    "trachoma": "الرمد الحبيبي",
+    "public": "العامة",
+    "problem": "مشكلة"
+   },
+   "exercises": [
+    {
+     "question": "According to the Houthis, what role would Oman play in the proposal?",
+     "question_ar": "بحسب الحوثيين، ما الدور الذي ستؤديه عُمان في المقترح؟",
+     "options": [
+      "Mediator between the Houthis and Saudi Arabia",
+      "Direct military ally of the Houthis",
+      "Supplier of fuel to Yemeni ports",
+      "Guarantor of the rial's value"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "According to the report, what is linked to the plunge of Iran's currency?",
+     "question_ar": "وفقًا للتقرير، ما الذي يرتبط بانهيار العملة الإيرانية؟",
+     "options": [
+      "Egyptian trade agreements",
+      "Yemen's airport closures",
+      "US blockade and sanctions",
+      "Saudi oil price cuts"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "In the Egypt story, what does the word 'eradicate' most nearly mean?",
+     "question_ar": "في الخبر المتعلق بمصر، ما أقرب معنى لكلمة «eradicate»؟",
+     "options": [
+      "Reduce slightly",
+      "Wipe out completely",
+      "Publicly report",
+      "Import widely"
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-11-30/advanced/news-1.mp3",
+     "audio/2026-11-30/advanced/news-2.mp3",
+     "audio/2026-11-30/advanced/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-11-30/advanced/words/word-01.mp3",
+     "audio/2026-11-30/advanced/words/word-02.mp3",
+     "audio/2026-11-30/advanced/words/word-03.mp3",
+     "audio/2026-11-30/advanced/words/word-04.mp3",
+     "audio/2026-11-30/advanced/words/word-05.mp3",
+     "audio/2026-11-30/advanced/words/word-06.mp3",
+     "audio/2026-11-30/advanced/words/word-07.mp3",
+     "audio/2026-11-29/intermediate/words/word-14.mp3",
+     "audio/2026-11-30/advanced/words/word-09.mp3",
+     "audio/2026-11-30/advanced/words/word-10.mp3",
+     "audio/2026-11-30/advanced/words/word-11.mp3",
+     "audio/2026-11-30/advanced/words/word-12.mp3",
+     "audio/2026-11-30/advanced/words/word-13.mp3",
+     "audio/2026-11-29/advanced/words/word-20.mp3",
+     "audio/2026-11-30/advanced/words/word-15.mp3",
+     "audio/2026-11-30/advanced/words/word-16.mp3",
+     "audio/2026-11-24/words/word-18.mp3",
+     "audio/2026-11-30/advanced/words/word-18.mp3",
+     "audio/2026-11-30/advanced/words/word-19.mp3",
+     "audio/2026-11-30/advanced/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-11-30/advanced/news-1-ar.mp3",
+     "audio/2026-11-30/advanced/news-2-ar.mp3",
+     "audio/2026-11-30/advanced/news-3-ar.mp3"
+    ]
+   },
+   "generated_by": "claude"
+  }
+ },
+ "generated": {
+  "by": "claude",
+  "at": "2026-11-30T11:50:15Z"
+ },
+ "stories": [
+  {
+   "topic": "مقترح حوثي للسلام عبر عُمان",
+   "en": "Yemen's Houthis say they have sent a peace proposal to Oman for mediation with Saudi Arabia.",
+   "ar": "يقول الحوثيون في اليمن إنهم أرسلوا مقترح سلام إلى عُمان للوساطة مع المملكة العربية السعودية.",
+   "source": "الجزيرة الإنجليزية · 30 نوفمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+  },
+  {
+   "topic": "انهيار الريال الإيراني",
+   "en": "Iran's currency, the rial, is plunging, deepening an economic crisis that a report links to US sanctions and blockade.",
+   "ar": "تنهار العملة الإيرانية، الريال، بحدة، مما يعمّق أزمة اقتصادية يربطها تقرير بالعقوبات والحصار الأمريكيين.",
+   "source": "ذا ناشيونال · 30 نوفمبر 2026",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/11/30/plunging-rial-deepens-irans-economic-crisis-as-us-blockade-and-sanctions-bite/"
+  },
+  {
+   "topic": "جائزة لوزير الصحة المصري",
+   "en": "Egypt's health minister received the inaugural Fly of Valour award from Sightsavers for efforts to eliminate trachoma.",
+   "ar": "تسلّم وزير الصحة المصري جائزة «فلاي أوف فاليور» الأولى من منظمة «سايتسيفرز» تقديرًا للجهود المبذولة للقضاء على الرمد الحبيبي.",
+   "source": "إيجيبت إندبندنت · 30 نوفمبر 2026",
+   "url": "https://www.egyptindependent.com/egypt-receives-international-award-for-eliminating-trachoma/"
+  }
+ ],
+ "words": [
+  [
+   "proposal",
+   "مقترح"
+  ],
+  [
+   "mediation",
+   "وساطة"
+  ],
+  [
+   "peace",
+   "سلام"
+  ],
+  [
+   "currency",
+   "عملة"
+  ],
+  [
+   "plunging",
+   "تنهار بحدة"
+  ],
+  [
+   "economic",
+   "اقتصادية"
+  ],
+  [
+   "crisis",
+   "أزمة"
+  ],
+  [
+   "sanctions",
+   "عقوبات"
+  ],
+  [
+   "blockade",
+   "حصار"
+  ],
+  [
+   "report",
+   "تقرير"
+  ],
+  [
+   "links",
+   "يربط"
+  ],
+  [
+   "health",
+   "الصحة"
+  ],
+  [
+   "minister",
+   "وزير"
+  ],
+  [
+   "received",
+   "تسلّم"
+  ],
+  [
+   "award",
+   "جائزة"
+  ],
+  [
+   "efforts",
+   "جهود"
+  ],
+  [
+   "eliminate",
+   "القضاء على"
+  ],
+  [
+   "trachoma",
+   "الرمد الحبيبي"
+  ],
+  [
+   "inaugural",
+   "الأولى"
+  ],
+  [
+   "deepening",
+   "يعمّق"
+  ]
+ ],
+ "translations": {
+  "yemen's": "اليمن",
+  "houthis": "الحوثيون",
+  "say": "يقولون",
+  "they": "هم",
+  "have": "قد",
+  "sent": "أرسلوا",
+  "a": "أداة تنكير (لا ترجمة)",
+  "peace": "سلام",
+  "proposal": "مقترح",
+  "to": "إلى",
+  "oman": "عُمان",
+  "for": "من أجل",
+  "mediation": "وساطة",
+  "with": "مع",
+  "saudi": "السعودية",
+  "arabia": "العربية",
+  "iran's": "إيران",
+  "currency": "عملة",
+  "the": "أداة تعريف (لا ترجمة)",
+  "rial": "الريال",
+  "is": "(فعل مساعد)",
+  "plunging": "تنهار بحدة",
+  "deepening": "يعمّق",
+  "an": "أداة تنكير (لا ترجمة)",
+  "economic": "اقتصادية",
+  "crisis": "أزمة",
+  "that": "التي",
+  "report": "تقرير",
+  "links": "يربط",
+  "us": "الأمريكي",
+  "sanctions": "عقوبات",
+  "and": "و",
+  "blockade": "حصار",
+  "egypt's": "مصر",
+  "health": "الصحة",
+  "minister": "وزير",
+  "received": "تسلّم",
+  "inaugural": "الأولى",
+  "fly": "فلاي",
+  "of": "أوف",
+  "valour": "فاليور",
+  "award": "جائزة",
+  "from": "من",
+  "sightsavers": "سايتسيفرز",
+  "efforts": "جهود",
+  "eliminate": "القضاء على",
+  "trachoma": "الرمد الحبيبي"
+ },
+ "audio": {
+  "stories": [
+   "audio/2026-11-30/intermediate/news-1.mp3",
+   "audio/2026-11-30/intermediate/news-2.mp3",
+   "audio/2026-11-30/intermediate/news-3.mp3"
+  ],
+  "words": [
+   "audio/2026-11-30/intermediate/words/word-01.mp3",
+   "audio/2026-11-30/intermediate/words/word-02.mp3",
+   "audio/2026-11-30/intermediate/words/word-03.mp3",
+   "audio/2026-11-30/intermediate/words/word-04.mp3",
+   "audio/2026-11-30/intermediate/words/word-05.mp3",
+   "audio/2026-11-30/intermediate/words/word-06.mp3",
+   "audio/2026-11-30/intermediate/words/word-07.mp3",
+   "audio/2026-11-30/intermediate/words/word-08.mp3",
+   "audio/2026-11-30/intermediate/words/word-09.mp3",
+   "audio/2026-11-30/intermediate/words/word-10.mp3",
+   "audio/2026-11-29/intermediate/words/word-18.mp3",
+   "audio/2026-11-30/intermediate/words/word-12.mp3",
+   "audio/2026-11-30/intermediate/words/word-13.mp3",
+   "audio/2026-11-30/intermediate/words/word-14.mp3",
+   "audio/2026-11-30/intermediate/words/word-15.mp3",
+   "audio/2026-11-30/intermediate/words/word-16.mp3",
+   "audio/2026-11-30/intermediate/words/word-17.mp3",
+   "audio/2026-11-30/intermediate/words/word-18.mp3",
+   "audio/2026-11-30/intermediate/words/word-19.mp3",
+   "audio/2026-11-30/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-11-30/intermediate/news-1-ar.mp3",
+   "audio/2026-11-30/intermediate/news-2-ar.mp3",
+   "audio/2026-11-30/intermediate/news-3-ar.mp3"
+  ]
+ },
+ "review": {
+  "model": "claude-sonnet-5-5",
+  "corrections": 28,
+  "issues": [
+   {
+    "id": "archive",
+    "issue": "Missing definite articles and conjunction; list should read as a natural Arabic list."
+   },
+   {
+    "id": "topic:0",
+    "issue": "'Yemeni' is imprecise; the proposal comes from the Houthis and goes through Oman."
+   },
+   {
+    "id": "topic:2",
+    "issue": "The title omitted the main fact, the award."
+   },
+   {
+    "id": "q:beginner:2",
+    "issue": "Verb 'حصل' requires the preposition 'على'."
+   },
+   {
+    "id": "g:beginner:for",
+    "issue": "'asks for' is rendered 'تطلب' with no separate word for 'for'; 'من أجل' is wrong here."
+   },
+   {
+    "id": "s:intermediate:1",
+    "issue": "'Plunging' is better rendered 'تنهار', which also matches the word glosses."
+   },
+   {
+    "id": "s:intermediate:2",
+    "issue": "'Inaugural' should be 'الأولى'; the spelling of the organisation is made consistent; 'efforts' should not be restricted to Egypt."
+   },
+   {
+    "id": "w:intermediate:18",
+    "issue": "'Inaugural' here means 'first', not 'opening'."
+   },
+   {
+    "id": "g:intermediate:inaugural",
+    "issue": "'Inaugural' here means 'first', not 'opening'."
+   },
+   {
+    "id": "g:intermediate:sightsavers",
+    "issue": "Inconsistent spelling of the organisation's name across the lesson."
+   },
+   {
+    "id": "g:intermediate:of",
+    "issue": "The word is part of the transliterated award name and should be 'أوف'."
+   },
+   {
+    "id": "g:intermediate:is",
+    "issue": "'هي/يكون' is not a precise gloss for the auxiliary verb."
+   },
+   {
+    "id": "g:intermediate:that",
+    "issue": "Relative pronoun must be feminine to agree with 'أزمة'."
+   },
+   {
+    "id": "g:intermediate:saudi",
+    "issue": "Missing definite article."
+   },
+   {
+    "id": "s:advanced:0",
+    "issue": "Awkward 'ليكون' and 'وسوف يُبقي' left the antecedent unclear; the relative clause should refer to Oman; use the full name of Saudi Arabia."
+   },
+   {
+    "id": "g:advanced:which",
+    "issue": "Relative pronoun refers to Oman (feminine)."
+   },
+   {
+    "id": "g:advanced:serve",
+    "issue": "Verb must agree with feminine 'عُمان'."
+   },
+   {
+    "id": "g:advanced:as",
+    "issue": "Pronoun must agree with feminine 'عُمان'."
+   },
+   {
+    "id": "g:advanced:keep",
+    "issue": "Verb must agree with feminine 'عُمان'."
+   },
+   {
+    "id": "g:advanced:is",
+    "issue": "'هو' is not a correct gloss for the auxiliary verb."
+   },
+   {
+    "id": "s:advanced:2",
+    "issue": "'بأول تكريم' was awkward; the award name 'Valour' is standardised as 'فاليور'; the agent of the recognition is made explicit."
+   },
+   {
+    "id": "w:advanced:18",
+    "issue": "'Distinction' here refers to the award, not a general 'تكريم'."
+   },
+   {
+    "id": "g:advanced:distinction",
+    "issue": "'Distinction' here refers to the award, not a general 'تكريم'."
+   },
+   {
+    "id": "w:advanced:19",
+    "issue": "'To eradicate' is an infinitive; 'يقضي على' is a finite verb."
+   },
+   {
+    "id": "g:advanced:eradicate",
+    "issue": "Incomplete phrase; the verb takes 'على'."
+   },
+   {
+    "id": "g:advanced:first",
+    "issue": "Must be feminine to agree with 'جائزة'."
+   },
+   {
+    "id": "g:advanced:valour",
+    "issue": "Inconsistent spelling with the other lessons; standardised as 'فاليور'."
+   },
+   {
+    "id": "q:advanced:2",
+    "issue": "'نص مصر' is unnatural; straight quotes replaced with Arabic guillemets."
+   }
+  ],
+  "at": "2026-11-30T11:52:05Z"
+ }
+}

@@ -1,0 +1,141 @@
+[
+ {
+  "date": "2026-12-07",
+  "step": "intermediate",
+  "model": "claude-haiku-5-5",
+  "attempt": 1,
+  "kind": "validation",
+  "reasons": [
+   "CEFR intermediate: avg_syllables is 1.86, expected 1.35–1.85",
+   "story 3: the name 'who' is not in the facts; do not add information",
+   "exercise 1: the wrong option \"Egypt's Cabinet\" is also supported by the text (ambiguous)",
+   "exercise 3: the wrong option 'Agricultural exports' is also supported by the text (ambiguous)",
+   "exercise 3: the wrong option 'An emergency government' is also supported by the text (ambiguous)",
+   "CEFR intermediate: too many advanced words; choose common news and work vocabulary"
+  ],
+  "at": "2026-12-07T11:45:48Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "beginner",
+  "model": "claude-haiku-5-5",
+  "attempt": 1,
+  "kind": "error",
+  "reasons": [
+   "API/response error: انقطع رد النموذج (max_tokens)"
+  ],
+  "at": "2026-12-07T11:47:36Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "beginner",
+  "model": "claude-haiku-5-5",
+  "attempt": 2,
+  "kind": "validation",
+  "reasons": [
+   "word 'will' is a function word; choose a useful noun, verb, adjective or adverb",
+   "exercise 1: the wrong option 'Benjamin Netanyahu' is also supported by the text (ambiguous)"
+  ],
+  "at": "2026-12-07T11:48:49Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "beginner",
+  "model": "claude-haiku-5-5",
+  "attempt": 3,
+  "kind": "validation",
+  "reasons": [
+   "CEFR beginner: hard_ratio is 0.12, expected 0–0.1",
+   "CEFR beginner: subordinate is 2.00, expected 0–1",
+   "CEFR beginner: complexity_per_100 is 6.78, expected 0–4",
+   "story 2: the name 'sales' is not in the facts; do not add information",
+   "exercise 1: the wrong option 'The World Health Organization' is also supported by the text (ambiguous)",
+   "exercise 2: the wrong option 'The World Health Organization' is also supported by the text (ambiguous)",
+   "exercise 3: the wrong option 'The prime minister' is also supported by the text (ambiguous)"
+  ],
+  "at": "2026-12-07T11:49:48Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "beginner-fallback",
+  "model": "claude-sonnet-5-5",
+  "attempt": 1,
+  "kind": "validation",
+  "reasons": [
+   "word 'very' is a function word; choose a useful noun, verb, adjective or adverb",
+   "exercise 3: the wrong option 'A new army' is also supported by the text (ambiguous)"
+  ],
+  "at": "2026-12-07T11:50:14Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "advanced",
+  "model": "claude-haiku-5-5",
+  "attempt": 1,
+  "kind": "error",
+  "reasons": [
+   "API/response error: انقطع رد النموذج (max_tokens)"
+  ],
+  "at": "2026-12-07T11:51:28Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "advanced",
+  "model": "claude-haiku-5-5",
+  "attempt": 2,
+  "kind": "validation",
+  "reasons": [
+   "exercise 2: the question uses words that are not in the lesson text (figures, show); ask only about what the stories say",
+   "exercise 3: the question uses words that are not in the lesson text (making, situation, worsen); ask only about what the stories say",
+   "sentences + words total 899 characters; must be at most 780. Shorten sentences"
+  ],
+  "at": "2026-12-07T11:52:31Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "advanced",
+  "model": "claude-haiku-5-5",
+  "attempt": 3,
+  "kind": "error",
+  "reasons": [
+   "API/response error: انقطع رد النموذج (max_tokens)"
+  ],
+  "at": "2026-12-07T11:53:38Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "advanced-fallback",
+  "model": "claude-sonnet-5-5",
+  "attempt": 1,
+  "kind": "validation",
+  "reasons": [
+   "exercise 1: the correct answer 'He saw no alternative' is not supported by the lesson text",
+   "exercise 3: the wrong option 'Quarantine systems' is also supported by the text (ambiguous)"
+  ],
+  "at": "2026-12-07T11:54:17Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "advanced-fallback",
+  "model": "claude-sonnet-5-5",
+  "attempt": 2,
+  "kind": "validation",
+  "reasons": [
+   "complexity_per_100 of advanced (13.93) must be at least 0.5 higher than intermediate (14.86)",
+   "exercise 1: the correct answer 'He considered it unavoidable' is not supported by the lesson text",
+   "exercise 3: the wrong option 'Resumed coalition talks' is also supported by the text (ambiguous)"
+  ],
+  "at": "2026-12-07T11:54:48Z"
+ },
+ {
+  "date": "2026-12-07",
+  "step": "advanced",
+  "model": "claude-sonnet-5-5",
+  "attempt": 0,
+  "kind": "blocked",
+  "reasons": [
+   "no valid text for this level"
+  ],
+  "at": "2026-12-07T11:54:48Z"
+ }
+]

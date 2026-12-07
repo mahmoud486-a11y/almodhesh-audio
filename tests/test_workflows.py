@@ -13,6 +13,26 @@ def load(name):
     return d
 
 
+class CiParity(unittest.TestCase):
+    def test_every_third_party_import_is_in_requirements(self):
+        """تشغيلة 3 ديسمبر كشفت أن CI يثبّت requirements.txt فقط؛ أي مكتبة خارجية تستوردها الاختبارات أو السكربتات يجب أن تكون فيه."""
+        import ast
+        import sys
+        reqs = {l.split("==")[0].strip().lower() for l in (WF.parent.parent / "requirements.txt").read_text().splitlines() if l.strip()}
+        root = WF.parent.parent
+        local = {p.stem for d in ("scripts", "tests", "tools") for p in (root / d).glob("*.py")}
+        names = {"yaml": "pyyaml"}
+        missing = set()
+        for f in [*root.glob("scripts/**/*.py"), *root.glob("tests/*.py"), *root.glob("tools/*.py")]:
+            for n in ast.walk(ast.parse(f.read_text(encoding="utf-8"))):
+                mods = [a.name.split(".")[0] for a in n.names] if isinstance(n, ast.Import) else \
+                    ([n.module.split(".")[0]] if isinstance(n, ast.ImportFrom) and n.level == 0 and n.module else [])
+                for m in mods:
+                    if m not in sys.stdlib_module_names and m not in local and names.get(m, m).lower() not in reqs:
+                        missing.add(m)
+        self.assertEqual(missing, set())
+
+
 class DeployGuards(unittest.TestCase):
     def test_only_deploy_pages_reacts_to_push_and_it_deploys_only_from_default_branch(self):
         pushers = [p.name for p in WF.glob("*.yml") if "push" in (load(p.name)["on"] or {})]

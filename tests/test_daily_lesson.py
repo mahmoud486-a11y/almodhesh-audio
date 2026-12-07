@@ -316,6 +316,19 @@ class PipelineTests(unittest.TestCase):
         with mock.patch.object(dl, "fetch_news", return_value=news_items()), self.claude(**claude_kw), bal, syn:
             return self.run_cli("run", env=env)
 
+    def test_older_lesson_stuck_in_review_never_blocks_later_lessons_or_tests(self):
+        """درس سابق بقي «بانتظار التدقيق» (حالة 2 ديسمبر في الإنتاج) لا يمنع درس اليوم ولا يُنشر ولا يُعدَّل."""
+        stuck = json.loads(hermetic.LESSON_1126_BEFORE_REPAIR.read_text(encoding="utf-8"))
+        stuck.update({"key": "2027-01-04", "pending_review": True, "pending_audio": True})
+        stuck_path = self.site / "lessons" / "2027-01-04.json"
+        stuck_path.write_text(json.dumps(stuck, ensure_ascii=False), encoding="utf-8")
+        before = stuck_path.read_bytes()
+        code, out = self.full_run()
+        self.assertEqual(code, 0, out)
+        self.assertEqual(stuck_path.read_bytes(), before)  # لا لمس ولا تكلفة له
+        self.assertNotIn('"2027-01-04"', self.data("intermediate"))  # لا يُنشر
+        self.assertIn('"2027-01-05"', self.data("intermediate"))  # ودرس اليوم نُشر
+
     def data(self, level):
         return (self.site / f"lessons-data-{level}.js").read_text(encoding="utf-8")
 

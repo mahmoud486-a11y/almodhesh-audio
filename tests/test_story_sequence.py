@@ -1,4 +1,4 @@
-"""تسلسل الاستماع الآلي: لكل خبر إنجليزي بطيء 0.75، عربي 1، الإنجليزي نفسه 1، العربي نفسه 1، ثم الخبر التالي. لا توليد صوت جديد."""
+"""تسلسل الاستماع الآلي: لكل خبر 6 خطوات (إنجليزي 0.70، عربي 1، إنجليزي 0.70، عربي 1، إنجليزي 1، عربي 1) ثم الخبر التالي: 30 خطوة. لا توليد صوت جديد."""
 import json
 import shutil
 import subprocess
@@ -25,19 +25,20 @@ const ctx = {document: doc, Audio, navigator: {mediaSession: {setActionHandler()
   lessonArabicAudio: {k: [1,2,3,4,5].map(i => 'ar' + i)}, stopPlayback() {}, activeHumanAudio: null, setTimeout, clearTimeout};
 ctx.window = ctx; vm.createContext(ctx); vm.runInContext(code, ctx);
 btn.onclick();
-for (let i = 0; i < 40 && handlers.ended; i++) { handlers.ended(); }
+for (let i = 0; i < 60 && handlers.ended; i++) { handlers.ended(); }
 console.log(JSON.stringify(log));
 """
 
 
 @unittest.skipUnless(shutil.which("node"), "node غير متوفر")
 class SequenceTests(unittest.TestCase):
-    def test_four_steps_per_story_then_next(self):
+    def test_six_steps_per_story_then_next(self):
         log = json.loads(subprocess.run(["node", "-e", JS, str(SITE / "bilingual.js")], capture_output=True, text=True, check=True).stdout)
         expected = []
         for i in range(1, 6):
-            expected += [(f"en{i}", 0.75), (f"ar{i}", 1), (f"en{i}", 1), (f"ar{i}", 1)]
+            expected += [(f"en{i}", 0.7), (f"ar{i}", 1), (f"en{i}", 0.7), (f"ar{i}", 1), (f"en{i}", 1), (f"ar{i}", 1)]
         self.assertEqual([(x["url"], x["rate"]) for x in log], expected)
+        self.assertEqual(len(log), 30)
         self.assertTrue(all(x["pitch"] for x in log))  # نبرة الصوت محفوظة
 
     def test_no_audio_generation_and_old_text_gone(self):

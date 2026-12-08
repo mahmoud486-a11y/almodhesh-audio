@@ -24,7 +24,7 @@ import news_lesson as nl  # noqa: E402
 
 RSS_URL = "https://www.aljazeera.com/xml/rss/all.xml"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-2.5-flash,gemini-2.5-flash-lite").split(",") if m.strip()]
+MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.5-flash,gemini-3.1-flash-lite,gemini-3.5-flash-lite").split(",") if m.strip()]
 SKIP_CATEGORIES = {"opinions", "sport", "features"}  # أخبار فقط (لا مقالات رأي ولا رياضة)
 CAPITALS = re.compile(r"\b[A-Z][A-Za-z'’-]{2,}\b")
 NUMBERS = re.compile(r"\d[\d,.]*")
@@ -57,7 +57,8 @@ CANDIDATES (title — one-sentence description; this is ALL the information you 
 
 Choose FIVE different major international stories most likely to stay in this evening's TV news (avoid minor events, duplicates, crime curiosities).
 Write ONE natural English sentence per story ({MIN_EN}-{MAX_EN} characters, 15-26 words) using ONLY facts stated in that candidate's title/description.
-NEVER add any name, number, place, date or claim that is not in that candidate's text. Keep authentic news vocabulary.
+NEVER add any name, number, place, date or claim that is not in that candidate's text. State the news fact itself (who did what), never vague summaries like 'experts suggest'. Keep authentic news vocabulary.
+The Arabic must be grammatically correct Modern Standard Arabic, natural news style, faithful to the English.
 Return JSON only:
 {{"stories":[{{"news_id":int,"topic_ar":"short Arabic title","en":"...","ar":"accurate Modern Standard Arabic translation"}}x5],
  "words":[{{"en":"word exactly as it appears in the sentences, lowercase","ar":"Arabic meaning"}}x20 distinct useful nouns/verbs/adjectives, no function words],
@@ -65,11 +66,11 @@ Return JSON only:
  "exercises":[{{"question":"English question","question_ar":"Arabic question","options":["4 distinct options"],"answer":0-3}}x3 testing the main idea or a detail of the sentences]}}"""
 
 
-def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen) -> dict:
+def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None) -> dict:
     body = json.dumps({"contents": [{"parts": [{"text": text}]}],
-                       "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}}).encode()
+                       "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3, "maxOutputTokens": 16000}}).encode()
     last = ""
-    for model in MODELS:
+    for model in (models or MODELS):
         req = urllib.request.Request(GEMINI_URL.format(model=model), data=body, method="POST",
                                      headers={"x-goog-api-key": api_key, "Content-Type": "application/json"})
         try:
@@ -107,7 +108,7 @@ def validate(data: dict, cands: list[dict]) -> list[str]:
             n = num.rstrip(".,").replace(",", "")
             if n and n not in flat:
                 errs.append(f"story {n}: number '{num}' not in source")
-        for cap in CAPITALS.findall(en):
+        for cap in (re.sub(r"['’]s$", "", c) for c in CAPITALS.findall(en)):
             if cap.lower() not in low and cap.lower().rstrip("s") not in feed_text and cap.lower() not in ALLOWED_TITLES and not en.startswith(cap):
                 errs.append(f"story {n}: name '{cap}' not in the feed text")
     toks = {t for s in stories for t in dl.tokens(s.get("en", ""))}
@@ -159,7 +160,7 @@ def to_lesson(data: dict, cands: list[dict], day: datetime) -> dict:
     return lesson
 
 
-def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = None, attempts: int = 2) -> Path:
+def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = None, attempts: int = 4) -> Path:
     nl.check_not_expired()
     if not api_key:
         raise nl.Stop("مفتاح GEMINI_API_KEY غير مضاف إلى أسرار المستودع (مفتاح مجاني من Google AI Studio بلا فوترة).")
@@ -173,11 +174,17 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
         raise nl.Stop(f"عدد أخبار RSS الصالحة قليل ({len(cands)}).")
     if not path.exists():
         errs: list[str] = []
-        for attempt in range(attempts):
+        # الأفضل أولًا مع إعادة بملاحظات الرفض، ثم النماذج المجانية البديلة (كلها مجانية؛ لا شيء مدفوع)
+        sequence = [MODELS[0], MODELS[0], *MODELS[1:]][:max(attempts, 1)]
+        for model in sequence:
             text = prompt(cands, day.strftime("%A %d %B %Y"))
             if errs:
                 text += "\n\nYour previous answer was rejected for: " + "; ".join(errs[:12]) + ". Fix these exactly."
-            data = gemini(text, api_key)
+            try:
+                data = gemini(text, api_key, models=[model])
+            except nl.Stop as e:  # نموذج غير متاح أو حصة منتهية: جرّب التالي
+                errs = [str(e)]
+                continue
             errs = validate(data, cands)
             if not errs:
                 dl.write_json(path, to_lesson(data, cands, day))

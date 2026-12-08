@@ -1,11 +1,11 @@
 // «استمع بالتسلسل – إنجليزي وعربي»: لكل خبر على التوالي ثم الانتقال تلقائيًا إلى التالي:
-//   1) الإنجليزية ببطء (0.75×)  2) العربية بسرعة عادية  3) الإنجليزية نفسها بسرعة عادية  4) العربية نفسها بسرعة عادية.
+//   1) الإنجليزية ببطء (0.70×)  2) العربية عادية  3) الإنجليزية ببطء (0.70×)  4) العربية عادية  5) الإنجليزية عادية  6) العربية عادية.
 // - تسجيلات ElevenLabs الموجودة فقط (لا توليد جديد ولا صوت متصفح)؛ السرعة تتغير بالتشغيل مع الحفاظ على نبرة الصوت (preservesPitch).
 // - عنصر صوت واحد طوال التسلسل + أزرار التحكم في شاشة القفل (Media Session) ليستمر الاستماع في الخلفية حيث يسمح الجهاز.
 // يعتمد على متغيرات app.js العامة: activeKey, activeStories, lessonAudio, stopPlayback, activeHumanAudio, playlistRun.
 (function () {
-  const SLOW = 0.75;
-  const STEPS = [["en", SLOW], ["ar", 1], ["en", 1], ["ar", 1]];
+  const SLOW = 0.7;
+  const STEPS = [["en", SLOW], ["ar", 1], ["en", SLOW], ["ar", 1], ["en", 1], ["ar", 1]];
   const all20 = document.getElementById("playAll20");
   if (!all20) return;
   const button = document.createElement("button");

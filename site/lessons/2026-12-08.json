@@ -1,0 +1,526 @@
+{
+ "key": "2026-12-08",
+ "date": "الثلاثاء، ٨ ديسمبر ٢٠٢٦",
+ "archive_date": "٨ ديسمبر ٢٠٢٦",
+ "archive_title": "ألمانيا، أمريكا، الأمم المتحدة، إسرائيل، جنوب آسيا",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "أخبار ألمانيا: اليمين المتطرف في ساكسونيا-أنهالت",
+     "en": "Ulrich Siegmund of the far-right AfD was elected premier of Germany's Saxony-Anhalt after falling one vote short in the first round.",
+     "ar": "انتُخب أولريش سيغموند من حزب «البديل من أجل ألمانيا» اليميني المتطرف رئيسًا لحكومة ولاية ساكسونيا-أنهالت الألمانية، بعد أن فاته صوت واحد فقط في الجولة الأولى.",
+     "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+     "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+    },
+    {
+     "topic": "ترامب وتهديد الإغلاق الحكومي",
+     "en": "President Donald Trump says a US government shutdown would force troop withdrawals from Asia, Europe and Africa, but analysts question whether he can.",
+     "ar": "يقول الرئيس الأمريكي دونالد ترامب إن إغلاقًا حكوميًا سيُجبر واشنطن على سحب قوات من آسيا وأوروبا وأفريقيا، لكن محللين يشكّكون في قدرته على ذلك.",
+     "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
+    },
+    {
+     "topic": "اختيار أمين عام جديد للأمم المتحدة",
+     "en": "The UN Security Council plans a record eleventh round of voting to pick a new UN chief as Antonio Guterres leaves office at the end of the year.",
+     "ar": "يخطط مجلس الأمن الدولي لجولة تصويت حادية عشرة قياسية لاختيار أمين عام جديد للأمم المتحدة، مع مغادرة أنطونيو غوتيريش منصبه في نهاية العام.",
+     "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+     "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief"
+    },
+    {
+     "topic": "محادثات الحكومة الإسرائيلية الجديدة",
+     "en": "Israel's ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot about joining his new government.",
+     "ar": "يجري حزب «يهدوت هتوراة» الموحّد، الذي يمثّل اليهود المتشددين دينيًا، محادثات مع غادي أيزنكوت للانضمام إلى حكومته الجديدة.",
+     "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government"
+    },
+    {
+     "topic": "معاهدة مياه نهر الغانج",
+     "en": "The 30-year water treaty between Bangladesh and India over the Ganges expires this week, and the two neighbours have not discussed its future.",
+     "ar": "تنتهي هذا الأسبوع معاهدة المياه التي مدتها ثلاثون عامًا بين بنغلاديش والهند بشأن نهر الغانج، ولم يناقش الجاران مستقبلها بعد.",
+     "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+     "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry"
+    }
+   ],
+   "words": [
+    [
+     "elected",
+     "انتُخب"
+    ],
+    [
+     "premier",
+     "رئيس حكومة"
+    ],
+    [
+     "far-right",
+     "اليمين المتطرف"
+    ],
+    [
+     "vote",
+     "تصويت"
+    ],
+    [
+     "shutdown",
+     "إغلاق حكومي"
+    ],
+    [
+     "troop",
+     "قوات"
+    ],
+    [
+     "withdrawals",
+     "انسحابات"
+    ],
+    [
+     "analysts",
+     "محللون"
+    ],
+    [
+     "record",
+     "قياسي"
+    ],
+    [
+     "office",
+     "منصب"
+    ],
+    [
+     "ultra-orthodox",
+     "المتشددون دينيًا"
+    ],
+    [
+     "talks",
+     "محادثات"
+    ],
+    [
+     "joining",
+     "الانضمام إلى"
+    ],
+    [
+     "treaty",
+     "معاهدة"
+    ],
+    [
+     "expires",
+     "تنتهي صلاحيتها"
+    ],
+    [
+     "neighbours",
+     "الجيران"
+    ],
+    [
+     "question",
+     "يشكّك في"
+    ],
+    [
+     "leaves",
+     "يغادر"
+    ],
+    [
+     "plans",
+     "يخطط"
+    ],
+    [
+     "round",
+     "جولة"
+    ]
+   ],
+   "translations": {
+    "ulrich": "أولريش",
+    "siegmund": "سيغموند",
+    "of": "من",
+    "the": "أداة التعريف",
+    "far-right": "اليمين المتطرف",
+    "afd": "البديل من أجل ألمانيا",
+    "was": "كان / تم",
+    "elected": "انتُخب",
+    "premier": "رئيس حكومة",
+    "germany's": "ألمانيا",
+    "saxony-anhalt": "ساكسونيا-أنهالت",
+    "after": "بعد",
+    "falling": "سقوطه / إخفاقه",
+    "one": "واحد",
+    "vote": "صوت / تصويت",
+    "short": "ناقص / دون المطلوب",
+    "in": "في",
+    "first": "الأول",
+    "round": "جولة",
+    "president": "رئيس",
+    "donald": "دونالد",
+    "trump": "ترامب",
+    "says": "يقول",
+    "a": "أداة تنكير",
+    "us": "الأمريكية",
+    "government": "حكومة",
+    "shutdown": "إغلاق حكومي",
+    "would": "سوف / قد",
+    "force": "يُجبر",
+    "troop": "قوات",
+    "withdrawals": "انسحابات",
+    "from": "من",
+    "asia": "آسيا",
+    "europe": "أوروبا",
+    "and": "و",
+    "africa": "أفريقيا",
+    "but": "لكن",
+    "analysts": "محللون",
+    "question": "يشكّكون في",
+    "whether": "ما إذا",
+    "he": "هو",
+    "can": "يستطيع",
+    "un": "الأمم المتحدة",
+    "security": "الأمن",
+    "council": "مجلس",
+    "plans": "يخطط",
+    "record": "قياسي",
+    "eleventh": "الحادية عشرة",
+    "voting": "تصويت",
+    "to": "إلى / لـ",
+    "pick": "يختار",
+    "new": "جديد",
+    "chief": "رئيس / أمين عام",
+    "as": "مع / بينما",
+    "antonio": "أنطونيو",
+    "guterres": "غوتيريش",
+    "leaves": "يغادر",
+    "office": "المنصب",
+    "at": "في",
+    "end": "نهاية",
+    "year": "العام",
+    "israel's": "إسرائيل",
+    "ultra-orthodox": "المتشددون دينيًا (الحريديم)",
+    "united": "الموحّد",
+    "torah": "التوراة",
+    "judaism": "اليهودية",
+    "party": "حزب",
+    "is": "يكون",
+    "talks": "محادثات",
+    "with": "مع",
+    "gadi": "غادي",
+    "eisenkot": "أيزنكوت",
+    "about": "بشأن",
+    "joining": "الانضمام إلى",
+    "his": "حكومته / له",
+    "water": "مياه",
+    "treaty": "معاهدة",
+    "between": "بين",
+    "bangladesh": "بنغلاديش",
+    "india": "الهند",
+    "over": "بشأن",
+    "ganges": "نهر الغانج",
+    "expires": "تنتهي صلاحيتها",
+    "this": "هذا",
+    "week": "الأسبوع",
+    "two": "اثنان",
+    "neighbours": "الجاران",
+    "have": "لديهما",
+    "not": "لم / ليس",
+    "discussed": "ناقشا",
+    "its": "مستقبلها / الخاص بها",
+    "future": "المستقبل"
+   },
+   "exercises": [
+    {
+     "question": "What did Trump say a US shutdown would force?",
+     "question_ar": "ماذا قال ترامب إن الإغلاق الحكومي الأمريكي سيُجبر عليه؟",
+     "options": [
+      "Troop withdrawals from Asia, Europe and Africa",
+      "A new election",
+      "A tax cut",
+      "A trade deal with Canada"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What is the UN Security Council trying to choose?",
+     "question_ar": "ماذا يحاول مجلس الأمن الدولي اختياره؟",
+     "options": [
+      "A new member state",
+      "A new UN chief",
+      "A new headquarters",
+      "A new budget"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What is expiring this week between Bangladesh and India?",
+     "question_ar": "ما الذي تنتهي صلاحيته هذا الأسبوع بين بنغلاديش والهند؟",
+     "options": [
+      "A trade agreement",
+      "A border ceasefire",
+      "A water treaty over the Ganges",
+      "A visa agreement"
+     ],
+     "answer": 2
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "claude-in-session"
+  }
+ },
+ "generated": {
+  "by": "claude-in-session",
+  "source": "Al Jazeera English RSS titles and descriptions (headlines only; no article text)",
+  "at": "2026-12-08T12:30:00Z"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "أخبار ألمانيا: اليمين المتطرف في ساكسونيا-أنهالت",
+   "en": "Ulrich Siegmund of the far-right AfD was elected premier of Germany's Saxony-Anhalt after falling one vote short in the first round.",
+   "ar": "انتُخب أولريش سيغموند من حزب «البديل من أجل ألمانيا» اليميني المتطرف رئيسًا لحكومة ولاية ساكسونيا-أنهالت الألمانية، بعد أن فاته صوت واحد فقط في الجولة الأولى.",
+   "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+   "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+  },
+  {
+   "topic": "ترامب وتهديد الإغلاق الحكومي",
+   "en": "President Donald Trump says a US government shutdown would force troop withdrawals from Asia, Europe and Africa, but analysts question whether he can.",
+   "ar": "يقول الرئيس الأمريكي دونالد ترامب إن إغلاقًا حكوميًا سيُجبر واشنطن على سحب قوات من آسيا وأوروبا وأفريقيا، لكن محللين يشكّكون في قدرته على ذلك.",
+   "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+   "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
+  },
+  {
+   "topic": "اختيار أمين عام جديد للأمم المتحدة",
+   "en": "The UN Security Council plans a record eleventh round of voting to pick a new UN chief as Antonio Guterres leaves office at the end of the year.",
+   "ar": "يخطط مجلس الأمن الدولي لجولة تصويت حادية عشرة قياسية لاختيار أمين عام جديد للأمم المتحدة، مع مغادرة أنطونيو غوتيريش منصبه في نهاية العام.",
+   "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+   "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief"
+  },
+  {
+   "topic": "محادثات الحكومة الإسرائيلية الجديدة",
+   "en": "Israel's ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot about joining his new government.",
+   "ar": "يجري حزب «يهدوت هتوراة» الموحّد، الذي يمثّل اليهود المتشددين دينيًا، محادثات مع غادي أيزنكوت للانضمام إلى حكومته الجديدة.",
+   "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government"
+  },
+  {
+   "topic": "معاهدة مياه نهر الغانج",
+   "en": "The 30-year water treaty between Bangladesh and India over the Ganges expires this week, and the two neighbours have not discussed its future.",
+   "ar": "تنتهي هذا الأسبوع معاهدة المياه التي مدتها ثلاثون عامًا بين بنغلاديش والهند بشأن نهر الغانج، ولم يناقش الجاران مستقبلها بعد.",
+   "source": "الجزيرة الإنجليزية · ٨ ديسمبر ٢٠٢٦",
+   "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry"
+  }
+ ],
+ "words": [
+  [
+   "elected",
+   "انتُخب"
+  ],
+  [
+   "premier",
+   "رئيس حكومة"
+  ],
+  [
+   "far-right",
+   "اليمين المتطرف"
+  ],
+  [
+   "vote",
+   "تصويت"
+  ],
+  [
+   "shutdown",
+   "إغلاق حكومي"
+  ],
+  [
+   "troop",
+   "قوات"
+  ],
+  [
+   "withdrawals",
+   "انسحابات"
+  ],
+  [
+   "analysts",
+   "محللون"
+  ],
+  [
+   "record",
+   "قياسي"
+  ],
+  [
+   "office",
+   "منصب"
+  ],
+  [
+   "ultra-orthodox",
+   "المتشددون دينيًا"
+  ],
+  [
+   "talks",
+   "محادثات"
+  ],
+  [
+   "joining",
+   "الانضمام إلى"
+  ],
+  [
+   "treaty",
+   "معاهدة"
+  ],
+  [
+   "expires",
+   "تنتهي صلاحيتها"
+  ],
+  [
+   "neighbours",
+   "الجيران"
+  ],
+  [
+   "question",
+   "يشكّك في"
+  ],
+  [
+   "leaves",
+   "يغادر"
+  ],
+  [
+   "plans",
+   "يخطط"
+  ],
+  [
+   "round",
+   "جولة"
+  ]
+ ],
+ "translations": {
+  "ulrich": "أولريش",
+  "siegmund": "سيغموند",
+  "of": "من",
+  "the": "أداة التعريف",
+  "far-right": "اليمين المتطرف",
+  "afd": "البديل من أجل ألمانيا",
+  "was": "كان / تم",
+  "elected": "انتُخب",
+  "premier": "رئيس حكومة",
+  "germany's": "ألمانيا",
+  "saxony-anhalt": "ساكسونيا-أنهالت",
+  "after": "بعد",
+  "falling": "سقوطه / إخفاقه",
+  "one": "واحد",
+  "vote": "صوت / تصويت",
+  "short": "ناقص / دون المطلوب",
+  "in": "في",
+  "first": "الأول",
+  "round": "جولة",
+  "president": "رئيس",
+  "donald": "دونالد",
+  "trump": "ترامب",
+  "says": "يقول",
+  "a": "أداة تنكير",
+  "us": "الأمريكية",
+  "government": "حكومة",
+  "shutdown": "إغلاق حكومي",
+  "would": "سوف / قد",
+  "force": "يُجبر",
+  "troop": "قوات",
+  "withdrawals": "انسحابات",
+  "from": "من",
+  "asia": "آسيا",
+  "europe": "أوروبا",
+  "and": "و",
+  "africa": "أفريقيا",
+  "but": "لكن",
+  "analysts": "محللون",
+  "question": "يشكّكون في",
+  "whether": "ما إذا",
+  "he": "هو",
+  "can": "يستطيع",
+  "un": "الأمم المتحدة",
+  "security": "الأمن",
+  "council": "مجلس",
+  "plans": "يخطط",
+  "record": "قياسي",
+  "eleventh": "الحادية عشرة",
+  "voting": "تصويت",
+  "to": "إلى / لـ",
+  "pick": "يختار",
+  "new": "جديد",
+  "chief": "رئيس / أمين عام",
+  "as": "مع / بينما",
+  "antonio": "أنطونيو",
+  "guterres": "غوتيريش",
+  "leaves": "يغادر",
+  "office": "المنصب",
+  "at": "في",
+  "end": "نهاية",
+  "year": "العام",
+  "israel's": "إسرائيل",
+  "ultra-orthodox": "المتشددون دينيًا (الحريديم)",
+  "united": "الموحّد",
+  "torah": "التوراة",
+  "judaism": "اليهودية",
+  "party": "حزب",
+  "is": "يكون",
+  "talks": "محادثات",
+  "with": "مع",
+  "gadi": "غادي",
+  "eisenkot": "أيزنكوت",
+  "about": "بشأن",
+  "joining": "الانضمام إلى",
+  "his": "حكومته / له",
+  "water": "مياه",
+  "treaty": "معاهدة",
+  "between": "بين",
+  "bangladesh": "بنغلاديش",
+  "india": "الهند",
+  "over": "بشأن",
+  "ganges": "نهر الغانج",
+  "expires": "تنتهي صلاحيتها",
+  "this": "هذا",
+  "week": "الأسبوع",
+  "two": "اثنان",
+  "neighbours": "الجاران",
+  "have": "لديهما",
+  "not": "لم / ليس",
+  "discussed": "ناقشا",
+  "its": "مستقبلها / الخاص بها",
+  "future": "المستقبل"
+ },
+ "exercises": [
+  {
+   "question": "What did Trump say a US shutdown would force?",
+   "question_ar": "ماذا قال ترامب إن الإغلاق الحكومي الأمريكي سيُجبر عليه؟",
+   "options": [
+    "Troop withdrawals from Asia, Europe and Africa",
+    "A new election",
+    "A tax cut",
+    "A trade deal with Canada"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What is the UN Security Council trying to choose?",
+   "question_ar": "ماذا يحاول مجلس الأمن الدولي اختياره؟",
+   "options": [
+    "A new member state",
+    "A new UN chief",
+    "A new headquarters",
+    "A new budget"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What is expiring this week between Bangladesh and India?",
+   "question_ar": "ما الذي تنتهي صلاحيته هذا الأسبوع بين بنغلاديش والهند؟",
+   "options": [
+    "A trade agreement",
+    "A border ceasefire",
+    "A water treaty over the Ganges",
+    "A visa agreement"
+   ],
+   "answer": 2
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

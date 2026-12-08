@@ -1,0 +1,75 @@
+# صوت درس الأخبار الشخصي (ElevenLabs فقط، من الرصيد المدفوع مسبقًا). يدوي. لا Claude ولا Gemini ولا أي خدمة مدفوعة أخرى.
+# الحمايات في scripts/news_lesson.py: انتهاء الأشهر الستة، تأكيد تعطيل الدفع الزائد، سقف 3300 حرف يوميًا.
+name: News lesson audio (Almodhesh)
+
+on:
+  workflow_dispatch:
+    inputs:
+      lesson:
+        description: "مفتاح الدرس (YYYY-MM-DD)"
+        required: true
+        default: "2026-12-08"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: elevenlabs
+  cancel-in-progress: false
+
+env:
+  TIMEZONE: America/Toronto
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: |
+          pip install -q -r requirements.txt
+          python -m unittest discover -s tests
+      - name: Generate audio (guarded)
+        id: gen
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_LESSON_VOICE_ID: ${{ vars.ELEVENLABS_LESSON_VOICE_ID }}
+          ELEVENLABS_LESSON_MODEL_ID: ${{ vars.ELEVENLABS_LESSON_MODEL_ID }}
+          LESSON: ${{ inputs.lesson }}
+        run: |
+          python scripts/news_lesson.py "site/lessons/${LESSON}.json"
+      - name: Build site data
+        if: ${{ always() }}
+        run: python scripts/build_site_data.py --apply
+      - name: Commit
+        id: commit
+        if: ${{ always() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/ audio/usage.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "News lesson audio ${{ inputs.lesson }} [skip ci]"
+          for i in 1 2 3; do
+            if git pull --rebase -q && git push -q; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep $((i * 5))
+          done
+          exit 1
+
+  deploy:
+    needs: audio
+    if: ${{ !cancelled() && needs.audio.outputs.changed == 'true' }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-pages.yml

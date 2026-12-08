@@ -6,6 +6,10 @@
     intermediate: { ar: "متوسط", en: "Intermediate", cefr: "B1–B2" },
     advanced: { ar: "متقدم", en: "Advanced", cefr: "C1–C2" }
   };
+  // الدروس الشخصية (من 8 ديسمبر 2026) بمستوى واحد فقط: المتوسط B1–B2. الأرشيف قبل ذلك يحتفظ بمستوياته الثلاثة.
+  const PERSONAL_FROM = "2026-12-08";
+  const isPersonal = key => /^\d{4}-\d{2}-\d{2}$/.test(key || "") && key >= PERSONAL_FROM;
+  window.almodheshIsPersonalLesson = isPersonal;
   const get = (s, k) => { try { return s.getItem(k); } catch { return null; } };
   const set = (s, k, v) => { try { s.setItem(k, v); } catch {} };
   let level = get(localStorage, "almodhesh-level");
@@ -23,7 +27,8 @@
     function adaptLabel() {
       if (!stat) return;
       const multiLevel = !!(lessons[activeKey] && lessons[activeKey].exercises);
-      stat.textContent = multiLevel ? statOriginal.replace(/[ABC][12]–[ABC][12]/, LEVELS[level].cefr) : statOriginal;
+      const shown = isPersonal(activeKey) ? "intermediate" : level; // الدرس الشخصي دائمًا B1–B2 مهما كان المستوى المحفوظ
+      stat.textContent = multiLevel ? statOriginal.replace(/[ABC][12]–[ABC][12]/, LEVELS[shown].cefr) : statOriginal;
     }
 
     const bar = document.createElement("div");
@@ -52,6 +57,7 @@
     ].filter(([el]) => el).map(([el, kind]) => ({ el, kind, html: el.innerHTML }));
     function adapt() {
       adaptLabel();
+      bar.style.display = isPersonal(activeKey) ? "none" : ""; // لا تبويبات مستويات للدروس الشخصية
       const n = activeStories.length;
       targets.forEach(t => {
         if (n === 6 || !NUM[n]) { t.el.innerHTML = t.html; return; }

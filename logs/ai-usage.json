@@ -492,5 +492,71 @@
   "est_cost_usd": 0.05495,
   "at": "2026-12-07T11:54:48Z",
   "run_id": "47813068128-1"
+ },
+ {
+  "date": "2026-12-08",
+  "attempt": 1,
+  "input_tokens": 9956,
+  "output_tokens": 2105,
+  "model": "claude-haiku-5-5",
+  "step": "facts",
+  "est_cost_usd": 0.00205,
+  "at": "2026-12-08T11:47:20Z",
+  "run_id": "48053048429-1"
+ },
+ {
+  "date": "2026-12-08",
+  "attempt": 1,
+  "input_tokens": 1894,
+  "output_tokens": 8351,
+  "model": "claude-haiku-5-5",
+  "step": "intermediate",
+  "est_cost_usd": 0.00436,
+  "at": "2026-12-08T11:47:54Z",
+  "run_id": "48053048429-1"
+ },
+ {
+  "date": "2026-12-08",
+  "attempt": 2,
+  "input_tokens": 2070,
+  "output_tokens": 11593,
+  "model": "claude-haiku-5-5",
+  "step": "intermediate",
+  "est_cost_usd": 0.006,
+  "at": "2026-12-08T11:48:39Z",
+  "run_id": "48053048429-1"
+ },
+ {
+  "date": "2026-12-08",
+  "attempt": 3,
+  "input_tokens": 1944,
+  "output_tokens": 5929,
+  "model": "claude-haiku-5-5",
+  "step": "intermediate",
+  "est_cost_usd": 0.00316,
+  "at": "2026-12-08T11:49:02Z",
+  "run_id": "48053048429-1"
+ },
+ {
+  "date": "2026-12-08",
+  "attempt": 1,
+  "input_tokens": 1971,
+  "output_tokens": 2134,
+  "model": "claude-sonnet-5-5",
+  "step": "intermediate-fallback",
+  "est_cost_usd": 0.02528,
+  "at": "2026-12-08T11:49:13Z",
+  "run_id": "48053048429-1"
+ },
+ {
+  "date": "2026-12-08",
+  "attempt": 2,
+  "input_tokens": 2073,
+  "output_tokens": 3197,
+  "model": "claude-sonnet-5-5",
+  "step": "intermediate-fallback",
+  "est_cost_usd": 0.03612,
+  "at": "2026-12-08T11:49:31Z",
+  "run_id": "48053048429-1"
  }
 ]

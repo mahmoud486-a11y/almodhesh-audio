@@ -1,7 +1,8 @@
 {
  "run_id": "48053048429-1",
  "date": "2026-12-08",
- "status": "started",
+ "status": "closed",
  "reserved": 0.35,
- "started_at": "2026-12-08T11:47:07Z"
+ "started_at": "2026-12-08T11:47:07Z",
+ "closed_at": "2026-12-08T11:49:31Z"
 }

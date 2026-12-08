@@ -137,5 +137,80 @@
    "no valid text for this level"
   ],
   "at": "2026-12-07T11:54:48Z"
+ },
+ {
+  "date": "2026-12-08",
+  "step": "intermediate",
+  "model": "claude-haiku-5-5",
+  "attempt": 1,
+  "kind": "validation",
+  "reasons": [
+   "exercise 1: the wrong option 'Benjamin Netanyahu' is also supported by the text (ambiguous)",
+   "exercise 1: the wrong option 'The World Health Organization' is also supported by the text (ambiguous)",
+   "exercise 3: the wrong option 'Cases were only reported in Egypt' is also supported by the text (ambiguous)",
+   "exercise 3: the wrong option 'No cases have been reported' is also supported by the text (ambiguous)"
+  ],
+  "at": "2026-12-08T11:47:54Z"
+ },
+ {
+  "date": "2026-12-08",
+  "step": "intermediate",
+  "model": "claude-haiku-5-5",
+  "attempt": 2,
+  "kind": "validation",
+  "reasons": [
+   "CEFR intermediate: complexity_per_100 is 22.73, expected 0–20"
+  ],
+  "at": "2026-12-08T11:48:39Z"
+ },
+ {
+  "date": "2026-12-08",
+  "step": "intermediate",
+  "model": "claude-haiku-5-5",
+  "attempt": 3,
+  "kind": "validation",
+  "reasons": [
+   "CEFR intermediate: complexity_per_100 is 23.08, expected 0–20"
+  ],
+  "at": "2026-12-08T11:49:02Z"
+ },
+ {
+  "date": "2026-12-08",
+  "step": "intermediate-fallback",
+  "model": "claude-sonnet-5-5",
+  "attempt": 1,
+  "kind": "validation",
+  "reasons": [
+   "word 'must' is a function word; choose a useful noun, verb, adjective or adverb",
+   "word 'again' is a function word; choose a useful noun, verb, adjective or adverb",
+   "exercise 1: the wrong option 'Report meningitis cases' is also supported by the text (ambiguous)",
+   "exercise 3: the wrong option 'It is a new government' is also supported by the text (ambiguous)"
+  ],
+  "at": "2026-12-08T11:49:13Z"
+ },
+ {
+  "date": "2026-12-08",
+  "step": "intermediate-fallback",
+  "model": "claude-sonnet-5-5",
+  "attempt": 2,
+  "kind": "validation",
+  "reasons": [
+   "exercise 1: the wrong option 'The World Health Organization' is also supported by the text (ambiguous)",
+   "exercise 1: the wrong option 'A gold market' is also supported by the text (ambiguous)",
+   "exercise 3: the wrong option 'Gold prices' is also supported by the text (ambiguous)",
+   "exercise 3: the wrong option 'A market high' is also supported by the text (ambiguous)"
+  ],
+  "at": "2026-12-08T11:49:31Z"
+ },
+ {
+  "date": "2026-12-08",
+  "step": "intermediate",
+  "model": "claude-sonnet-5-5",
+  "attempt": 0,
+  "kind": "blocked",
+  "reasons": [
+   "no valid text for this level"
+  ],
+  "at": "2026-12-08T11:49:31Z"
  }
 ]

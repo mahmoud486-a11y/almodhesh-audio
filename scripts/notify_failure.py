@@ -13,7 +13,12 @@ ROOT = Path(__file__).resolve().parent.parent
 FAILURES = ROOT / "logs" / "validation-failures.json"
 
 
+STOP_NOTE = ROOT / "logs" / "news-last-stop.txt"
+
+
 def reasons_text(path: Path = FAILURES, last: int = 12) -> str:
+    if STOP_NOTE.exists():  # درس الأخبار الشخصي: سبب الإيقاف الدقيق
+        return "- " + STOP_NOTE.read_text(encoding="utf-8").strip()
     rows = json.loads(path.read_text(encoding="utf-8"))[-last:] if path.exists() else []
     lines = [f"- {r['date']} | {r['step']} | {r['model']} | محاولة {r['attempt']} | {r['kind']}: " + "; ".join(r["reasons"])[:300]
              for r in rows]

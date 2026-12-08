@@ -21,8 +21,9 @@ class GuardTests(unittest.TestCase):
     def test_six_months_from_activation(self):
         self.assertEqual(nl.expiry(), date(2027, 6, 8))
         nl.check_not_expired(date(2027, 6, 7))
-        with self.assertRaises(nl.Stop):
+        with self.assertRaises(nl.Expired):
             nl.check_not_expired(date(2027, 6, 8))
+        self.assertTrue(issubclass(nl.Expired, nl.Stop))
 
     def test_month_end_clamps(self):
         self.assertEqual(nl.add_months(date(2026, 8, 31), 6), date(2027, 2, 28))
@@ -45,6 +46,11 @@ class TodayLessonTests(unittest.TestCase):
         (self.tmp / "audio").mkdir()
         self.lesson_path = self.tmp / "2026-12-08.json"
         shutil.copy(ROOT / "site" / "lessons" / "2026-12-08.json", self.lesson_path)
+        d = json.loads(self.lesson_path.read_text(encoding="utf-8"))  # الدرس الحي صار مكتمل الصوت؛ نعيده إلى حالته قبل التوليد
+        d["pending_audio"] = True
+        for view in (d, d["levels"]["intermediate"]):
+            view["audio"] = {"stories": None, "words": None, "stories_ar": None}
+        self.lesson_path.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
         self.patches = [mock.patch.object(dl, "SITE", self.tmp), mock.patch.object(dl, "AUDIO_MANIFEST", self.tmp / "audio" / "manifest.json"),
                         mock.patch.object(dl, "USAGE_PATH", self.tmp / "usage.json")]
         for p in self.patches:

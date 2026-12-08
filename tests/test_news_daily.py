@@ -67,7 +67,7 @@ class DailyTests(unittest.TestCase):
 
     def test_missing_key_stops_without_calls(self):
         with self.assertRaises(nlz.Stop):
-            nd.run("", rss=lambda: self.fail("no fetch"), gemini=lambda *a: self.fail("no call"))
+            nd.run("", rss=lambda: self.fail("no fetch"), gemini=lambda *a, **k: self.fail("no call"))
 
     def test_expired_stops(self):
         with mock.patch.object(nlz, "check_not_expired", side_effect=nlz.Stop("x")):
@@ -76,7 +76,7 @@ class DailyTests(unittest.TestCase):
 
     def test_valid_answer_writes_pending_lesson_with_links(self):
         cands = nd.candidates(fake_rss())
-        path = nd.run("k", rss=fake_rss, gemini=lambda t, k: good_answer(cands), now=datetime(2026, 12, 9, 6))
+        path = nd.run("k", rss=fake_rss, gemini=lambda t, k, **kw: good_answer(cands), now=datetime(2026, 12, 9, 6))
         d = json.loads(path.read_text(encoding="utf-8"))
         self.assertEqual(d["key"], "2026-12-09")
         self.assertTrue(d["pending_audio"])
@@ -91,12 +91,12 @@ class DailyTests(unittest.TestCase):
         errs = nd.validate(bad, cands)
         self.assertTrue(any("Poland" in e for e in errs) and any("50000" in e for e in errs), errs)
         calls = []
-        def gem(t, k):
+        def gem(t, k, **kw):
             calls.append(t)
             return bad
         with self.assertRaises(nlz.Stop):
             nd.run("k", rss=fake_rss, gemini=gem, now=datetime(2026, 12, 9, 6))
-        self.assertEqual(len(calls), 2)  # محاولة ثم إعادة واحدة فقط
+        self.assertEqual(len(calls), 4)  # النموذج الأول مرتين ثم بديلان مجانيان، ثم توقف
         self.assertEqual(list(self.tmp.glob("*.json")), [])
 
     def test_duplicate_story_sources_rejected(self):
@@ -104,6 +104,23 @@ class DailyTests(unittest.TestCase):
         bad = copy.deepcopy(good_answer(cands))
         bad["stories"][1]["news_id"] = bad["stories"][0]["news_id"]
         self.assertTrue(any("different" in e for e in nd.validate(bad, cands)))
+
+    def test_possessive_names_are_not_false_positives(self):
+        cands = nd.candidates(fake_rss())
+        ok = copy.deepcopy(good_answer(cands))
+        ok["stories"][3]["en"] = "Israel's ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot's team about joining his new government."
+        self.assertFalse([e for e in nd.validate(ok, cands) if "Eisenkot" in e or "Israel" in e])
+
+    def test_falls_back_to_next_free_model_on_unavailable(self):
+        cands = nd.candidates(fake_rss())
+        used = []
+        def gem(t, k, models=None):
+            used.append(models[0])
+            if models[0] == nd.MODELS[0]:
+                raise nlz.Stop("404")
+            return good_answer(cands)
+        nd.run("k", rss=fake_rss, gemini=gem, now=datetime(2026, 12, 9, 6))
+        self.assertEqual(used, [nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
 
     def test_gemini_free_only_falls_back_between_free_models(self):
         import urllib.error

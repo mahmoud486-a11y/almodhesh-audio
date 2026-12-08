@@ -55,7 +55,7 @@ def prompt(cands: list[dict], today: str) -> str:
 CANDIDATES (title — one-sentence description; this is ALL the information you have):
 {rows}
 
-Choose FIVE different major international stories most likely to stay in this evening's TV news (avoid minor events, duplicates, crime curiosities).
+Choose FIVE different major international stories most likely to stay in this evening's TV news (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
 Write ONE natural English sentence per story ({MIN_EN}-{MAX_EN} characters, 15-26 words) using ONLY facts stated in that candidate's title/description.
 NEVER add any name, number, place, date or claim that is not in that candidate's text. State the news fact itself (who did what), never vague summaries like 'experts suggest'. Keep authentic news vocabulary.
 The Arabic must be grammatically correct Modern Standard Arabic, natural news style, faithful to the English.

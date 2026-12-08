@@ -27,7 +27,19 @@ DAILY_CAP = dl.DAILY_MAX_CHARS
 
 
 class Stop(Exception):
-    """سبب إيقاف مقصود (حماية مالية أو انتهاء المدة)؛ لا يُعاد المحاولة."""
+    """سبب إيقاف مقصود (حماية مالية أو غيرها)؛ لا يُعاد المحاولة ويصلك بلاغ."""
+
+
+class Expired(Stop):
+    """انتهت الأشهر الستة: إيقاف طبيعي مقصود لا بلاغ فشل فيه."""
+
+
+STOP_NOTE = ROOT / "logs" / "news-last-stop.txt"
+
+
+def record_stop(message: str) -> None:
+    STOP_NOTE.parent.mkdir(parents=True, exist_ok=True)
+    STOP_NOTE.write_text(message + "\n", encoding="utf-8")
 
 
 def add_months(d: date, months: int) -> date:
@@ -46,7 +58,7 @@ def check_not_expired(today: date | None = None, path: Path = ACTIVATION) -> Non
     today = today or datetime.now(dl.ZoneInfo(dl.TIMEZONE)).date()
     end = expiry(path)
     if today >= end:
-        raise Stop(f"انتهت مدة الأشهر الستة ({end.isoformat()}): توقف توليد الدروس نهائيًا.")
+        raise Expired(f"انتهت مدة الأشهر الستة ({end.isoformat()}): توقف توليد الدروس نهائيًا.")
 
 
 def check_subscription(info: dict, needed: int) -> int:
@@ -142,8 +154,13 @@ def main(argv: list[str]) -> int:
     path = Path(argv[1]) if len(argv) > 1 else dl.latest_lesson_path()
     try:
         ok = generate_audio(path, os.environ.get("ELEVENLABS_API_KEY", "").strip())
+    except Expired as e:
+        print(f"::notice title=انتهت المدة::{e}")
+        dl.summary(f"⏹ {e}")
+        return 0
     except Stop as e:
         print(f"::error title=إيقاف آمن::{e}")
+        record_stop(str(e))
         dl.summary(f"⛔ {e}")
         return 2
     dl.summary("✅ الدرس مكتمل الصوت" if ok else "⚠️ الدرس ناقص الصوت ولن يُنشر")

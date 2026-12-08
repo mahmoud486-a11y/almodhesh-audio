@@ -1,0 +1,26 @@
+# اختبار اتصال مؤقت وللقراءة فقط: يجلب تغذية RSS الرسمية مرة واحدة ويطبع النتيجة. لا أسرار ولا كتابة ولا نشر.
+name: RSS connectivity test (temporary)
+on:
+  push:
+    branches: [test/rss-connectivity]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Fetch RSS once and robots.txt once
+        run: |
+          UA="almodhesh-personal-learning/1.0 (single read test)"
+          code=$(curl -sS -m 30 -A "$UA" -o rss.xml -w '%{http_code}' https://www.aljazeera.com/xml/rss/all.xml || echo 000)
+          items=$(grep -c '<item>' rss.xml 2>/dev/null || echo 0)
+          bytes=$(wc -c < rss.xml 2>/dev/null || echo 0)
+          newest=$(grep -m1 -o '<pubDate>[^<]*' rss.xml | sed 's/<pubDate>//')
+          oldest=$(grep -o '<pubDate>[^<]*' rss.xml | tail -1 | sed 's/<pubDate>//')
+          video=$(grep -c '/video/' rss.xml 2>/dev/null || echo 0)
+          echo "::notice title=rss::http=$code items=$items bytes=$bytes video_links=$video newest=$newest oldest=$oldest"
+          rc=$(curl -sS -m 30 -A "$UA" -o robots.txt -w '%{http_code}' https://www.aljazeera.com/robots.txt || echo 000)
+          blocked=$(grep -ciE 'disallow:.*(xml|rss)' robots.txt 2>/dev/null || echo 0)
+          echo "::notice title=robots::http=$rc rss_or_xml_disallow_lines=$blocked"
+          [ "$code" = "200" ] || exit 1

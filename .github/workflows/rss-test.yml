@@ -1,4 +1,4 @@
-# اختبار اتصال مؤقت وللقراءة فقط: يجلب تغذية RSS الرسمية مرة واحدة ويطبع النتيجة. لا أسرار ولا كتابة ولا نشر.
+# فحص مؤقت وللقراءة فقط: لا كتابة ولا نشر ولا استهلاك رصيد. يطبع حقائق (لا أسرارًا) كتعليقات.
 name: RSS connectivity test (temporary)
 on:
   push:
@@ -9,18 +9,50 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 3
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
-      - name: Fetch RSS once and robots.txt once
+      - name: Read-only probes
         run: |
-          UA="almodhesh-personal-learning/1.0 (single read test)"
-          code=$(curl -sS -m 30 -A "$UA" -o rss.xml -w '%{http_code}' https://www.aljazeera.com/xml/rss/all.xml || echo 000)
-          items=$(grep -c '<item>' rss.xml 2>/dev/null || echo 0)
-          bytes=$(wc -c < rss.xml 2>/dev/null || echo 0)
-          newest=$(grep -m1 -o '<pubDate>[^<]*' rss.xml | sed 's/<pubDate>//')
-          oldest=$(grep -o '<pubDate>[^<]*' rss.xml | tail -1 | sed 's/<pubDate>//')
-          video=$(grep -c '/video/' rss.xml 2>/dev/null || echo 0)
-          echo "::notice title=rss::http=$code items=$items bytes=$bytes video_links=$video newest=$newest oldest=$oldest"
-          rc=$(curl -sS -m 30 -A "$UA" -o robots.txt -w '%{http_code}' https://www.aljazeera.com/robots.txt || echo 000)
-          blocked=$(grep -ciE 'disallow:.*(xml|rss)' robots.txt 2>/dev/null || echo 0)
-          echo "::notice title=robots::http=$rc rss_or_xml_disallow_lines=$blocked"
-          [ "$code" = "200" ] || exit 1
+          python3 - <<'PY'
+          import json, os, urllib.request, xml.etree.ElementTree as ET
+          def note(title, msg):
+              msg = msg.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+              print(f"::notice title={title}::{msg}")
+          note("secrets", "gemini_present=%s anthropic_present=%s elevenlabs_present=%s" % (
+              bool(os.environ.get("GEMINI_API_KEY")), bool(os.environ.get("ANTHROPIC_API_KEY")), bool(os.environ.get("ELEVENLABS_API_KEY"))))
+          # 1) ElevenLabs: قراءة الاشتراك فقط
+          try:
+              req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", ""), "User-Agent": "almodhesh-readonly/1.0"})
+              d = json.load(urllib.request.urlopen(req, timeout=30))
+              keys = ["tier", "status", "billing_period", "character_refresh_period", "character_count", "character_limit",
+                      "max_credit_limit_extension", "max_character_limit_extension", "can_extend_character_limit",
+                      "allowed_to_extend_character_limit", "next_character_count_reset_unix", "currency"]
+              note("elevenlabs", json.dumps({k: d.get(k, "<absent>") for k in keys}))
+          except Exception as e:
+              note("elevenlabs", "error: %s" % type(e).__name__ + " " + str(e)[:150])
+          # 2) Gemini: قائمة النماذج فقط (استدعاء مجاني لا يحاسَب)
+          try:
+              if os.environ.get("GEMINI_API_KEY"):
+                  req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+                  d = json.load(urllib.request.urlopen(req, timeout=30))
+                  names = [m["name"].split("/")[-1] for m in d.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
+                  note("gemini-models", ", ".join(sorted(names))[:1500])
+              else:
+                  note("gemini-models", "no key")
+          except Exception as e:
+              note("gemini-models", "error: %s" % type(e).__name__ + " " + str(e)[:150])
+          # 3) RSS الحي: العناوين والأوصاف
+          try:
+              req = urllib.request.Request("https://www.aljazeera.com/xml/rss/all.xml", headers={"User-Agent": "almodhesh-personal-learning/1.0 (single read test)"})
+              root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+              rows = []
+              for it in root.iter("item"):
+                  g = lambda t: (it.findtext(t) or "").strip()
+                  rows.append("%s | %s | %s | %s | %s" % (g("pubDate"), g("link").replace("https://www.aljazeera.com", ""), g("title"), g("description"), g("category")))
+              note("rss-items", "\n".join(rows)[:60000])
+          except Exception as e:
+              note("rss-items", "error: %s" % type(e).__name__ + " " + str(e)[:150])
+          PY

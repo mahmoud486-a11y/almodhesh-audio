@@ -11,7 +11,7 @@ function render(){const s=activeStories[current];$("#storyNo").textContent=curre
 function renderSentenceSummary(){const list=$("#sentenceList");list.replaceChildren();activeStories.forEach((story,i)=>{const row=document.createElement("article");row.className="sentence-row";row.innerHTML=`<button type="button" aria-label="استمع إلى الجملة ${i+1}">🔊</button><div class="sentence-copy"><h3>${i+1}. ${story.topic}</h3><p>${story.en}</p></div>`;row.querySelector("button").onclick=()=>playStory(i,1,1);list.append(row)})}
 $("#date").textContent=lessons[lessonDate].date;
 $("#heard").textContent=heard;$("#learned").textContent=learned;
-function setPauseLabel(paused=false){$("#pauseResume").textContent=paused?"▶ أكمل الجملة":"⏸ توقيف مؤقت"}
+function setPauseLabel(paused=false){const b=$("#pauseResume");if(b)b.textContent=paused?"▶ أكمل الجملة":"⏸ توقيف مؤقت"}
 function stopPlayback(){playlistRun++;repeatRemaining=0;speechSynthesis.cancel();if(activeHumanAudio){activeHumanAudio.onended=null;activeHumanAudio.pause();activeHumanAudio.currentTime=0;activeHumanAudio=null}const all=$("#playAll20");if(all){all.classList.remove("playing");all.textContent="🔊 استمع إلى الأخبار الستة ×20"}setPauseLabel(false)}
 function storyAudioUrl(index){return lessonAudio[activeKey]?.[index]||null}
 function wordAudioUrl(index){return lessonWordAudio[activeKey]?.[index]||null}
@@ -23,7 +23,7 @@ stories.forEach((_,i)=>{let b=document.createElement("button");b.textContent=i+1
 $("#next").onclick=()=>{stopPlayback();current=(current+1)%activeStories.length;render()};
 function speak(rate=1,repeats=1){playStory(current,rate,repeats)}
 function togglePause(){if(activeHumanAudio){if(activeHumanAudio.paused&&activeHumanAudio.currentTime>0&&activeHumanAudio.currentTime<activeHumanAudio.duration){activeHumanAudio.play().then(()=>setPauseLabel(false)).catch(()=>{})}else if(!activeHumanAudio.paused){activeHumanAudio.pause();setPauseLabel(true)}return}if(speechSynthesis.speaking){if(speechSynthesis.paused){speechSynthesis.resume();setPauseLabel(false)}else{speechSynthesis.pause();setPauseLabel(true)}}}
-$("#play").onclick=()=>speak(1);$("#slow").onclick=()=>speak(.72);$("#verySlow").onclick=()=>speak(.55);$("#ultraSlow").onclick=()=>speak(.42);$("#repeat").onclick=()=>speak(1,3);$("#pauseResume").onclick=togglePause;
+// أزرار الخبر الثلاثة (استمع / بطيء ×4 / عادي ×10) في story-controls.js
 $("#playAll20").onclick=playAllTwenty;
 $("#done").onclick=()=>{heard=Math.min(activeStories.length,heard+1);localStorage.setItem(`heard-${activeKey}`,heard);$("#heard").textContent=heard};
 $("#addWordToCards").onclick=()=>{const translation=$("#wordTranslation").value.trim();if(!selectedCardWord||!translation)return;const exists=activeWords.some(([en])=>en.toLowerCase()===selectedCardWord.toLowerCase());if(exists){$("#addWordStatus").textContent="هذه الكلمة موجودة في الكروت بالفعل.";return}const custom=savedCustomWords(activeKey);custom.push([selectedCardWord,translation]);localStorage.setItem(`custom-words-${activeKey}`,JSON.stringify(custom));activeWords.push([selectedCardWord,translation]);wordIndex=activeWords.length-1;renderWords();$("#addWordStatus").textContent="تمت إضافة الكلمة إلى الكروت ✓"};

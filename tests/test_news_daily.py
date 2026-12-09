@@ -165,12 +165,54 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(len(seen), len(nd.MODELS))
         used = []
         def gem(t, k, models=None):
-            used.append(models[0])
+            if "REVIEW TASK" not in t:
+                used.append(models[0])
             if models[0] == nd.MODELS[0]:
                 raise nlz.Stop("404")
             return good_answer(self.cands)
         self.run_daily(gem)
         self.assertEqual(used, [nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
+
+    def test_review_corrects_arabic_and_is_recorded(self):
+        def gem(t, k, **kw):
+            if "REVIEW TASK" in t:
+                return {"stories": [{"n": 1, "unsupported": False, "headline_ar": "عنوان عربي مصحَّح", "summary_ar": "ملخص عربي مصحَّح.", "issue": "word choice"}],
+                        "words_ar": {}}
+            return good_answer(self.cands)
+        d = json.loads(self.run_daily(gem).read_text(encoding="utf-8"))
+        st = d["levels"]["intermediate"]["stories"][0]
+        self.assertEqual((st["headline_ar"], st["summary_ar"]), ("عنوان عربي مصحَّح", "ملخص عربي مصحَّح."))
+        self.assertTrue(st["ar"].startswith("عنوان عربي مصحَّح"))
+        self.assertEqual(d["review"]["status"], "done")
+        self.assertEqual(d["review"]["corrections"], 2)
+
+    def test_review_flagging_unsupported_english_rejects_lesson(self):
+        calls = {"gen": 0}
+        def gem(t, k, **kw):
+            if "REVIEW TASK" in t:
+                return {"stories": [{"n": 2, "unsupported": True, "headline_ar": "ع", "summary_ar": "م", "issue": "invented"}]}
+            calls["gen"] += 1
+            return good_answer(self.cands)
+        with self.assertRaises(nlz.Stop):
+            self.run_daily(gem)
+        self.assertGreaterEqual(calls["gen"], 2)  # أعاد المحاولة بدل النشر
+        self.assertEqual(list(self.tmp.glob("*.json")), [])
+
+    def test_review_outage_does_not_block_lesson(self):
+        def gem(t, k, **kw):
+            if "REVIEW TASK" in t:
+                raise nlz.Stop("down")
+            return good_answer(self.cands)
+        d = json.loads(self.run_daily(gem).read_text(encoding="utf-8"))
+        self.assertEqual(d["review"], {"status": "skipped"})
+
+    def test_review_non_arabic_corrections_are_ignored(self):
+        def gem(t, k, **kw):
+            if "REVIEW TASK" in t:
+                return {"stories": [{"n": 1, "unsupported": False, "headline_ar": "english only", "summary_ar": ""}]}
+            return good_answer(self.cands)
+        st = json.loads(self.run_daily(gem).read_text(encoding="utf-8"))["levels"]["intermediate"]["stories"][0]
+        self.assertEqual(st["headline_ar"], "عنوان عربي")
 
     def test_timeout_falls_through_to_next_free_model(self):
         calls = []

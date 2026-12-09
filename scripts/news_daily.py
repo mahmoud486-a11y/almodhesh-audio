@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+import copy
 import json
 import os
 import re
@@ -14,7 +15,7 @@ import sys
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from html import unescape
 from pathlib import Path
 
@@ -80,6 +81,48 @@ def spoken(headline: str, summary: str) -> str:
 def spoken_ar(headline_ar: str, summary_ar: str) -> str:
     h = headline_ar.strip()
     return (h if h[-1:] in ".!?؟" else h + ".") + " " + summary_ar.strip()
+
+
+def review_prompt(data: dict, cands: list[dict]) -> str:
+    by_id = {c["id"]: c for c in cands}
+    rows = []
+    for n, st in enumerate(data["stories"], 1):
+        src = " | ".join(f'{by_id[i]["title"]} — {by_id[i]["desc"]}' for i in st["news_ids"])
+        rows.append(f'{n}. SOURCE: {src}\n   EN headline: {st["headline"]}\n   EN summary: {st["summary"]}\n'
+                    f'   AR headline: {st["headline_ar"]}\n   AR summary: {st["summary_ar"]}')
+    words = "; ".join(f'{w["en"]}={w["ar"]}' for w in data["words"])
+    return f"""REVIEW TASK. You are a strict bilingual (English/Arabic) news editor. For each numbered story check:
+(a) every claim in the English headline and summary is supported by the SOURCE text (nothing invented, no wrong meaning);
+(b) the Arabic is faithful to the English (no omission, addition or distortion) and is natural, grammatical Modern Standard Arabic news style.
+Also check the Arabic meaning of each vocabulary word: {words}
+Fix the Arabic only when needed (keep it faithful). Do NOT change the English.
+{chr(10).join(rows)}
+Return JSON only: {{"stories":[{{"n":int,"unsupported":true|false,"headline_ar":"final Arabic headline","summary_ar":"final Arabic summary","issue":"short note or empty"}}x6],"words_ar":{{"english word":"corrected Arabic meaning (only the ones you changed)"}}}}"""
+
+
+def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
+    """يطبّق تصحيحات العربية (إن احتوت عربية) ويعيد (أخطاء دلالية في الإنجليزية، ملخص المراجعة)."""
+    errs, issues, fixed = [], [], 0
+    by_n = {r.get("n"): r for r in (rev.get("stories") or []) if isinstance(r, dict)}
+    for n, st in enumerate(data["stories"], 1):
+        r = by_n.get(n)
+        if not r:
+            continue
+        if r.get("unsupported") is True:
+            errs.append(f"story {n}: reviewer says the English contains claims not supported by the source ({str(r.get('issue', ''))[:120]})")
+        for key in ("headline_ar", "summary_ar"):
+            new = str(r.get(key, "")).strip()
+            if new and dl.ARABIC.search(new) and new != st[key]:
+                st[key] = new
+                fixed += 1
+        if r.get("issue"):
+            issues.append(f"{n}: {str(r['issue'])[:160]}")
+    for w in data["words"]:
+        new = str((rev.get("words_ar") or {}).get(w["en"], "")).strip()
+        if new and dl.ARABIC.search(new) and new != w["ar"]:
+            w["ar"] = new
+            fixed += 1
+    return errs, {"corrections": fixed, "issues": issues[:12]}
 
 
 def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None) -> dict:
@@ -201,7 +244,8 @@ def to_lesson(data: dict, cands: list[dict], day: datetime) -> dict:
     lesson = {"key": day.strftime("%Y-%m-%d"), "date": dl.arabic_long_date(day), "archive_date": dl.arabic_short_date(day),
               "archive_title": "أخبار الجزيرة الإنجليزية", "default_level": nl.LEVEL, "levels": {nl.LEVEL: view},
               "generated": {"by": "gemini-free", "source": "Al Jazeera English RSS titles and descriptions",
-                            "at": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")}, "pending_audio": True}
+                            "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")},
+              "review": data.get("_review", {"status": "skipped"}), "pending_audio": True}
     for k in ("stories", "words", "translations", "exercises", "audio"):
         lesson[k] = view[k]
     return lesson
@@ -253,6 +297,26 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
             errs = validate(data, cands, budget, original)
             history.append(f"{model}: " + "; ".join(errs)[:260])
             if not errs:
+                # مراجعة جودة الترجمة العربية والدقة الدلالية بـGemini المجاني (طلب واحد؛ إن تعذّرت يُنشر الدرس ويُسجَّل أنها لم تتم)
+                snapshot = copy.deepcopy(data)
+                review = {"status": "skipped"}
+                for rmodel in MODELS:
+                    try:
+                        rev = gemini(review_prompt(data, cands), api_key, models=[rmodel])
+                    except nl.Stop as e:
+                        history.append(f"review {rmodel}: {e}"[:160])
+                        continue
+                    sem, review = apply_review(data, rev)
+                    review.update({"status": "done", "model": rmodel})
+                    if sem:
+                        errs = sem
+                        history.append(f"review {rmodel}: " + "; ".join(sem)[:260])
+                    elif validate(data, cands, budget, original):  # التصحيح كسر قيدًا (مثل الميزانية): نتجاهله
+                        data, review = snapshot, {"status": "done", "model": rmodel, "corrections": 0, "issues": ["corrections discarded"]}
+                    break
+                if errs:
+                    continue
+                data["_review"] = review
                 dl.write_json(path, to_lesson(data, cands, day))
                 break
         else:

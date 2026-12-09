@@ -1,5 +1,9 @@
 {
  "activated": "2026-12-08",
  "months": 6,
- "note": "بعد ستة أشهر من تاريخ التفعيل يتوقف توليد الدروس تلقائيًا (scripts/news_lesson.py)."
+ "note": "بعد ستة أشهر من تاريخ التفعيل يتوقف التوليد تلقائيًا. original_headlines=false: عنوان قصير من صياغتنا لأن شروط الجزيرة لا تسمح بعرض موادها علنًا؛ اجعلها true فقط بعد نقل الموقع إلى استضافة خاصة.",
+ "daily_ceiling": 4500,
+ "recurring_monthly_chars": 121000,
+ "reserve_fraction": 0.15,
+ "original_headlines": false
 }

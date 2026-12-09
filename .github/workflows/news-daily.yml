@@ -4,11 +4,11 @@ name: News daily lesson (Almodhesh)
 
 on:
   workflow_dispatch:
-  # الهدف: درس جاهز قبل 6:00 صباحًا بتوقيت أوتاوا. نبدأ 4:30 لأن GitHub قد يؤخّر الجدولة أكثر من 45 دقيقة.
-  # UTC فقط، لذا موعدان وخطوة تحقق تسمح بواحد: 08:30 UTC = 4:30 صيفًا (EDT) | 09:30 UTC = 4:30 شتاءً (EST)
+  # الهدف: درس جاهز قبل 6:00 صباحًا بتوقيت أوتاوا. نبدأ 3:00 لأن GitHub قد يؤخّر الجدولة (لوحظ تأخير حتى ساعة ونصف).
+  # UTC فقط، لذا موعدان وخطوة تحقق تسمح بواحد: 07:00 UTC = 3:00 صيفًا (EDT) | 08:00 UTC = 3:00 شتاءً (EST)
   schedule:
-    - cron: "30 8 * * *"
-    - cron: "30 9 * * *"
+    - cron: "0 7 * * *"
+    - cron: "0 8 * * *"
 
 permissions:
   contents: write
@@ -36,11 +36,11 @@ jobs:
         run: |
           if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           offset=$(TZ="$TIMEZONE" date +%z)
-          if { [ "$offset" = "-0400" ] && [ "$CRON" = "30 8 * * *" ]; } || \
-             { [ "$offset" = "-0500" ] && [ "$CRON" = "30 9 * * *" ]; }; then
+          if { [ "$offset" = "-0400" ] && [ "$CRON" = "0 7 * * *" ]; } || \
+             { [ "$offset" = "-0500" ] && [ "$CRON" = "0 8 * * *" ]; }; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
-            echo "run=false" >> "$GITHUB_OUTPUT"; echo "تخطي: الموعد لا يطابق 4:30 بتوقيت أوتاوا (UTC$offset)."
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "تخطي: الموعد لا يطابق 3:00 بتوقيت أوتاوا (UTC$offset)."
           fi
       - uses: actions/checkout@v4
         if: steps.gate.outputs.run == 'true'

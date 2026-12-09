@@ -1,4 +1,4 @@
-"""الدرس اليومي الشخصي: خمسة أخبار من الجزيرة الإنجليزية (RSS الرسمي فقط) → Gemini (الطبقة المجانية) → تحقق → صوت ElevenLabs.
+"""الدرس اليومي الشخصي: ستة أخبار من الجزيرة الإنجليزية (RSS الرسمي فقط) → Gemini (الطبقة المجانية) → تحقق → صوت ElevenLabs.
 
 - المصدر الوحيد: https://www.aljazeera.com/xml/rss/all.xml (عناوين وأوصاف فقط؛ لا كشط ولا نص مقالات).
 - لا يُكتب أي خبر لا يسنده عنوان/وصف العنصر المختار (تحقق آلي من الأسماء والأرقام)، وإلا يُرفض الدرس ولا يُنشر.
@@ -28,7 +28,9 @@ MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.5-flash,gemini-3.
 SKIP_CATEGORIES = {"opinions", "sport", "features"}  # أخبار فقط (لا مقالات رأي ولا رياضة)
 CAPITALS = re.compile(r"\b[A-Z][A-Za-z'’-]{2,}\b")
 NUMBERS = re.compile(r"\d[\d,.]*")
-MIN_EN, MAX_EN = 60, 200
+STORIES = 6
+MIN_EN, MAX_EN = 60, 520
+MIN_BUDGET = 2400  # أقل حصة يومية تكفي ست أخبار بجملة ملخص واحدة
 ALLOWED_TITLES = {"president", "prime", "minister", "secretary", "secretary-general", "general", "donald"}  # ألقاب شائعة لا تُعدّ ادعاءً جديدًا
 
 
@@ -49,21 +51,35 @@ def candidates(items: list[dict]) -> list[dict]:
     return [{**i, "id": n} for n, i in enumerate(out, 1)]
 
 
-def prompt(cands: list[dict], today: str) -> str:
+def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool) -> str:
     rows = "\n".join(f'{c["id"]}. [{"video" if c["video"] else "article"}] {c["title"]} — {c["desc"]}' for c in cands)
+    headline_rule = ("\"headline\" must be the candidate title copied EXACTLY, character for character." if original_headlines else
+                     "\"headline\": write your OWN short neutral English headline (4-12 words) in your own words; do NOT copy the candidate title.")
     return f"""You prepare a private English-learning lesson (CEFR B1–B2) from Al Jazeera English headlines of {today}.
 CANDIDATES (title — one-sentence description; this is ALL the information you have):
 {rows}
 
-Choose FIVE different major international stories most likely to stay in this evening's TV news (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
-Write ONE natural English sentence per story ({MIN_EN}-{MAX_EN} characters, 15-26 words) using ONLY facts stated in that candidate's title/description.
-NEVER add any name, number, place, date or claim that is not in that candidate's text. State the news fact itself (who did what), never vague summaries like 'experts suggest'. Keep authentic news vocabulary.
-The Arabic must be grammatically correct Modern Standard Arabic, natural news style, faithful to the English.
+Choose SIX different major international stories most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
+For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one).
+{headline_rule}
+"summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. NEVER add any name, number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
+Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the English.
+BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the six stories, plus the 20 words, must be at most {budget}. Shorter is fine.
 Return JSON only:
-{{"stories":[{{"news_id":int,"topic_ar":"short Arabic title","en":"...","ar":"accurate Modern Standard Arabic translation"}}x5],
- "words":[{{"en":"word exactly as it appears in the sentences, lowercase","ar":"Arabic meaning"}}x20 distinct useful nouns/verbs/adjectives, no function words],
- "glossary":{{"every distinct lowercase word of the 5 sentences (strip punctuation, keep apostrophes and hyphens)":"short Arabic meaning"}},
- "exercises":[{{"question":"English question","question_ar":"Arabic question","options":["4 distinct options"],"answer":0-3}}x3 testing the main idea or a detail of the sentences]}}"""
+{{"stories":[{{"news_ids":[int],"headline":"...","headline_ar":"Arabic translation of the headline","summary":"...","summary_ar":"Arabic translation of the summary","topic_ar":"very short Arabic label"}}x6],
+ "words":[{{"en":"word exactly as it appears in the headlines/summaries, lowercase","ar":"Arabic meaning"}}x20 distinct useful nouns/verbs/adjectives, no function words],
+ "glossary":{{"every distinct lowercase word of the six headline+summary texts (strip punctuation, keep apostrophes and hyphens)":"short Arabic meaning"}},
+ "exercises":[{{"question":"English question","question_ar":"Arabic question","options":["4 distinct options"],"answer":0-3}}x3 testing the main idea or a detail]}}"""
+
+
+def spoken(headline: str, summary: str) -> str:
+    h = headline.strip()
+    return (h if h[-1:] in ".!?" else h + ".") + " " + summary.strip()
+
+
+def spoken_ar(headline_ar: str, summary_ar: str) -> str:
+    h = headline_ar.strip()
+    return (h if h[-1:] in ".!?؟" else h + ".") + " " + summary_ar.strip()
 
 
 def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None) -> dict:
@@ -83,42 +99,62 @@ def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: 
     raise nl.Stop(f"تعذّر الحصول على رد من Gemini المجاني ({last}). لا بديل مدفوعًا؛ لن يُنشر درس اليوم.")
 
 
-def validate(data: dict, cands: list[dict]) -> list[str]:
+def sentences(text: str) -> int:
+    return len([x for x in re.split(r"(?<=[.!?])\s+", text.strip()) if x])
+
+
+def validate(data: dict, cands: list[dict], budget: int | None = None, original_headlines: bool = False) -> list[str]:
     errs = []
     by_id = {c["id"]: c for c in cands}
     feed_text = " ".join(f'{c["title"]} {c["desc"]}' for c in cands).lower()  # أسماء عامة (مثل لقب الرئيس) ترد في الخلاصة نفسها
     stories = data.get("stories") or []
-    if len(stories) != 5:
-        return [f"need 5 stories, got {len(stories)}"]
-    if len({s.get("news_id") for s in stories}) != 5:
-        errs.append("stories must come from 5 different candidates")
+    if len(stories) != STORIES:
+        return [f"need {STORIES} stories, got {len(stories)}"]
+    primaries = [(s.get("news_ids") or [None])[0] for s in stories]
+    all_ids = [i for s in stories for i in (s.get("news_ids") or [])]
+    if len(set(primaries)) != STORIES or len(all_ids) != len(set(all_ids)):
+        errs.append("stories must come from different candidates (no id repeated)")
+    texts = []
     for n, s in enumerate(stories, 1):
-        en, c = s.get("en", "").strip(), by_id.get(s.get("news_id"))
-        if not c:
-            errs.append(f"story {n}: unknown news_id")
+        ids = s.get("news_ids") or []
+        srcs = [by_id.get(i) for i in ids]
+        if not ids or len(ids) > 3 or not all(srcs):
+            errs.append(f"story {n}: invalid news_ids")
             continue
+        head, summ = s.get("headline", "").strip(), s.get("summary", "").strip()
+        if original_headlines:
+            if head != srcs[0]["title"]:
+                errs.append(f"story {n}: headline must be the exact RSS title")
+        else:
+            norm = lambda t: re.sub(r"\W+", " ", t).strip().lower()  # noqa: E731
+            if not 2 <= len(head.split()) <= 14 or norm(head) in {norm(c["title"]) for c in srcs}:
+                errs.append(f"story {n}: write your own short headline (not the RSS title)")
+        if not summ or not 1 <= sentences(summ) <= 2:
+            errs.append(f"story {n}: summary must be 1-2 sentences")
+        en = spoken(head or "x", summ or "x")
         if not MIN_EN <= len(en) <= MAX_EN or dl.ARABIC.search(en):
             errs.append(f"story {n}: English length/script invalid")
-        if not dl.ARABIC.search(s.get("ar", "")) or not s.get("topic_ar", "").strip():
+        if not dl.ARABIC.search(s.get("headline_ar", "")) or not dl.ARABIC.search(s.get("summary_ar", "")) or not s.get("topic_ar", "").strip():
             errs.append(f"story {n}: Arabic missing")
-        source = f'{c["title"]} {c["desc"]}'
-        low = source.lower()
-        flat = source.replace(",", "")
-        for num in NUMBERS.findall(en):
-            n = num.rstrip(".,").replace(",", "")
-            if n and n not in flat:
+        source = " ".join(f'{c["title"]} {c["desc"]}' for c in srcs)
+        low, flat = source.lower(), source.replace(",", "")
+        body = summ if original_headlines else f"{head}. {summ}"  # العنوان الأصلي مصدر بنفسه
+        for num in NUMBERS.findall(body):
+            k = num.rstrip(".,").replace(",", "")
+            if k and k not in flat:
                 errs.append(f"story {n}: number '{num}' not in source")
-        for cap in (re.sub(r"['’]s$", "", c) for c in CAPITALS.findall(en)):
-            if cap.lower() not in low and cap.lower().rstrip("s") not in feed_text and cap.lower() not in ALLOWED_TITLES and not en.startswith(cap):
+        for cap in (re.sub(r"['’]s$", "", c) for c in CAPITALS.findall(body)):
+            if cap.lower() not in low and cap.lower().rstrip("s") not in feed_text and cap.lower() not in ALLOWED_TITLES and not body.startswith(cap):
                 errs.append(f"story {n}: name '{cap}' not in the feed text")
-    toks = {t for s in stories for t in dl.tokens(s.get("en", ""))}
+        texts.append((en, spoken_ar(s.get("headline_ar", ""), s.get("summary_ar", ""))))
+    toks = {t for en, _ in texts for t in dl.tokens(en)}
     words = data.get("words") or []
     lowered = [w.get("en", "").strip().lower() for w in words]
     if len(words) != 20 or len(set(lowered)) != 20:
         errs.append("need exactly 20 distinct words")
     for w in words:
         if w.get("en", "").strip().lower() not in toks:
-            errs.append(f"word '{w.get('en')}' not in sentences")
+            errs.append(f"word '{w.get('en')}' not in the texts")
         if not dl.ARABIC.search(w.get("ar", "")):
             errs.append(f"word '{w.get('en')}' has no Arabic")
     gl = {k.lower() for k, v in (data.get("glossary") or {}).items() if dl.ARABIC.search(str(v))}
@@ -134,6 +170,10 @@ def validate(data: dict, cands: list[dict]) -> list[str]:
             errs.append(f"exercise {n}: invalid options/answer")
         if dl.ARABIC.search(e.get("question", "")) or not dl.ARABIC.search(e.get("question_ar", "")):
             errs.append(f"exercise {n}: question language")
+    if budget is not None:
+        chars = sum(len(en) + len(ar) for en, ar in texts) + sum(len(w.get("en", "")) for w in words)
+        if chars > budget:
+            errs.append(f"total audio characters {chars} exceed the budget {budget}; shorten the summaries")
     return errs
 
 
@@ -142,10 +182,15 @@ def to_lesson(data: dict, cands: list[dict], day: datetime) -> dict:
     src = f"الجزيرة الإنجليزية · {dl.arabic_short_date(day)}"
     stories = []
     for s in data["stories"]:
-        c = by_id[s["news_id"]]
-        st = {"topic": s["topic_ar"].strip(), "en": s["en"].strip(), "ar": s["ar"].strip(), "source": src, "url": c["url"]}
-        if c["video"]:
-            st["video_url"] = c["url"]
+        srcs = [by_id[i] for i in s["news_ids"]]
+        main = srcs[0]
+        st = {"topic": s["topic_ar"].strip(), "en": spoken(s["headline"], s["summary"]), "ar": spoken_ar(s["headline_ar"], s["summary_ar"]),
+              "headline": s["headline"].strip(), "headline_ar": s["headline_ar"].strip(),
+              "summary": s["summary"].strip(), "summary_ar": s["summary_ar"].strip(), "source": src,
+              "url": next((c["url"] for c in srcs if not c["video"]), main["url"])}
+        video = next((c["url"] for c in srcs if c["video"]), None)
+        if video:
+            st["video_url"] = video
         stories.append(st)
     view = {"stories": stories, "words": [[w["en"].strip().lower(), w["ar"].strip()] for w in data["words"]],
             "translations": {k.lower(): str(v) for k, v in data["glossary"].items()},
@@ -160,7 +205,13 @@ def to_lesson(data: dict, cands: list[dict], day: datetime) -> dict:
     return lesson
 
 
-def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = None, attempts: int = 4) -> Path:
+def fetch_subscription(api_key: str) -> dict:
+    import generate_audio as tts
+    return json.loads(tts.api_request("GET", "/user/subscription", api_key, timeout=30))
+
+
+def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = None, attempts: int = 4,
+        subscription=None, eleven_key: str | None = None) -> Path:
     nl.check_not_expired()
     if not api_key:
         raise nl.Stop("مفتاح GEMINI_API_KEY غير مضاف إلى أسرار المستودع (مفتاح مجاني من Google AI Studio بلا فوترة).")
@@ -169,15 +220,25 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
     if path.exists() and not dl.read_json(path, {}).get("pending_audio"):
         print(f"درس {path.stem} موجود ومكتمل.")
         return path
-    cands = candidates(rss())
-    if len(cands) < 8:
-        raise nl.Stop(f"عدد أخبار RSS الصالحة قليل ({len(cands)}).")
     if not path.exists():
+        cfg = nl.settings()
+        ek = eleven_key if eleven_key is not None else os.environ.get("ELEVENLABS_API_KEY", "").strip()
+        info = subscription() if subscription else (fetch_subscription(ek) if ek else None)
+        if not info:
+            raise nl.Stop("تعذّر قراءة اشتراك ElevenLabs لحساب الميزانية؛ لا يُكتب درس.")
+        nl.check_subscription(info, 0)  # يتأكد أن الدفع الزائد معطّل قبل أي عمل
+        budget = min(nl.allowance(info), nl.DAILY_CAP)
+        if budget < MIN_BUDGET:
+            raise nl.Stop(f"الحصة اليومية الديناميكية ({budget}) أقل من الحد الأدنى للدرس ({MIN_BUDGET}).")
+        cands = candidates(rss())
+        if len(cands) < 12:
+            raise nl.Stop(f"عدد أخبار RSS الصالحة قليل ({len(cands)}).")
+        original = bool(cfg["original_headlines"])
         errs: list[str] = []
         # الأفضل أولًا مع إعادة بملاحظات الرفض، ثم النماذج المجانية البديلة (كلها مجانية؛ لا شيء مدفوع)
         sequence = [MODELS[0], MODELS[0], *MODELS[1:]][:max(attempts, 1)]
         for model in sequence:
-            text = prompt(cands, day.strftime("%A %d %B %Y"))
+            text = prompt(cands, day.strftime("%A %d %B %Y"), budget, original)
             if errs:
                 text += "\n\nYour previous answer was rejected for: " + "; ".join(errs[:12]) + ". Fix these exactly."
             try:
@@ -185,7 +246,7 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
             except nl.Stop as e:  # نموذج غير متاح أو حصة منتهية: جرّب التالي
                 errs = [str(e)]
                 continue
-            errs = validate(data, cands)
+            errs = validate(data, cands, budget, original)
             if not errs:
                 dl.write_json(path, to_lesson(data, cands, day))
                 break

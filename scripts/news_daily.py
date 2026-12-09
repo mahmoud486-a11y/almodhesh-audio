@@ -235,6 +235,7 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
             raise nl.Stop(f"عدد أخبار RSS الصالحة قليل ({len(cands)}).")
         original = bool(cfg["original_headlines"])
         errs: list[str] = []
+        history: list[str] = []
         # الأفضل أولًا مع إعادة بملاحظات الرفض، ثم النماذج المجانية البديلة (كلها مجانية؛ لا شيء مدفوع)
         sequence = [MODELS[0], MODELS[0], *MODELS[1:]][:max(attempts, 1)]
         for model in sequence:
@@ -245,13 +246,15 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
                 data = gemini(text, api_key, models=[model])
             except nl.Stop as e:  # نموذج غير متاح أو حصة منتهية: جرّب التالي
                 errs = [str(e)]
+                history.append(f"{model}: {e}"[:200])
                 continue
             errs = validate(data, cands, budget, original)
+            history.append(f"{model}: " + "; ".join(errs)[:260])
             if not errs:
                 dl.write_json(path, to_lesson(data, cands, day))
                 break
         else:
-            raise nl.Stop("لم يجتز درس Gemini التحقق (لا يُنشر شيء لا يسنده المصدر): " + "; ".join(errs[:6]))
+            raise nl.Stop("لم يجتز درس Gemini التحقق (لا يُنشر شيء لا يسنده المصدر). المحاولات: " + " || ".join(history))
     return path
 
 

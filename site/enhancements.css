@@ -4,3 +4,10 @@
 .controls{flex-wrap:nowrap;gap:6px}
 .controls button{flex:1 1 0;min-width:0;padding:12px 6px;font-size:14px;white-space:nowrap;text-align:center}
 @media (max-width:420px){.controls{gap:4px}.controls button{padding:11px 2px;font-size:12.5px}}
+
+/* العنوان منفصل فوق الملخص بالإنجليزية والعربية (الخطوط والألوان كما هي) */
+.story-headline,.story-summary{display:block}
+.story-headline{margin-bottom:12px}
+.story-summary{font-size:.72em;font-weight:500;line-height:1.5}
+.story-headline-ar,.story-summary-ar{display:block}
+.story-headline-ar{font-weight:700;margin-bottom:8px}

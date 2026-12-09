@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+import copy
 import json
 import os
 import re
@@ -14,7 +15,7 @@ import sys
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from html import unescape
 from pathlib import Path
 
@@ -54,7 +55,7 @@ def candidates(items: list[dict]) -> list[dict]:
 def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool) -> str:
     rows = "\n".join(f'{c["id"]}. [{"video" if c["video"] else "article"}] {c["title"]} — {c["desc"]}' for c in cands)
     headline_rule = ("\"headline\" must be the candidate title copied EXACTLY, character for character." if original_headlines else
-                     "\"headline\": write your OWN short neutral English headline (4-12 words) in your own words; do NOT copy the candidate title.")
+                     "\"headline\": write your OWN short neutral English headline (4-12 words) in your own words, in sentence case (only the first word and proper names capitalized); do NOT copy the candidate title.")
     return f"""You prepare a private English-learning lesson (CEFR B1–B2) from Al Jazeera English headlines of {today}.
 CANDIDATES (title — one-sentence description; this is ALL the information you have):
 {rows}
@@ -62,7 +63,7 @@ CANDIDATES (title — one-sentence description; this is ALL the information you 
 Choose SIX different major international stories most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one).
 {headline_rule}
-"summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. NEVER add any name, number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
+"summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
 Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the English.
 BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the six stories, plus the 20 words, must be at most {budget}. Shorter is fine.
 Return JSON only:
@@ -80,6 +81,48 @@ def spoken(headline: str, summary: str) -> str:
 def spoken_ar(headline_ar: str, summary_ar: str) -> str:
     h = headline_ar.strip()
     return (h if h[-1:] in ".!?؟" else h + ".") + " " + summary_ar.strip()
+
+
+def review_prompt(data: dict, cands: list[dict]) -> str:
+    by_id = {c["id"]: c for c in cands}
+    rows = []
+    for n, st in enumerate(data["stories"], 1):
+        src = " | ".join(f'{by_id[i]["title"]} — {by_id[i]["desc"]}' for i in st["news_ids"])
+        rows.append(f'{n}. SOURCE: {src}\n   EN headline: {st["headline"]}\n   EN summary: {st["summary"]}\n'
+                    f'   AR headline: {st["headline_ar"]}\n   AR summary: {st["summary_ar"]}')
+    words = "; ".join(f'{w["en"]}={w["ar"]}' for w in data["words"])
+    return f"""REVIEW TASK. You are a strict bilingual (English/Arabic) news editor. For each numbered story check:
+(a) every claim in the English headline and summary is supported by the SOURCE text (nothing invented, no wrong meaning);
+(b) the Arabic is faithful to the English (no omission, addition or distortion) and is natural, grammatical Modern Standard Arabic news style.
+Also check the Arabic meaning of each vocabulary word: {words}
+Fix the Arabic only when needed (keep it faithful). Do NOT change the English.
+{chr(10).join(rows)}
+Return JSON only: {{"stories":[{{"n":int,"unsupported":true|false,"headline_ar":"final Arabic headline","summary_ar":"final Arabic summary","issue":"short note or empty"}}x6],"words_ar":{{"english word":"corrected Arabic meaning (only the ones you changed)"}}}}"""
+
+
+def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
+    """يطبّق تصحيحات العربية (إن احتوت عربية) ويعيد (أخطاء دلالية في الإنجليزية، ملخص المراجعة)."""
+    errs, issues, fixed = [], [], 0
+    by_n = {r.get("n"): r for r in (rev.get("stories") or []) if isinstance(r, dict)}
+    for n, st in enumerate(data["stories"], 1):
+        r = by_n.get(n)
+        if not r:
+            continue
+        if r.get("unsupported") is True:
+            errs.append(f"story {n}: reviewer says the English contains claims not supported by the source ({str(r.get('issue', ''))[:120]})")
+        for key in ("headline_ar", "summary_ar"):
+            new = str(r.get(key, "")).strip()
+            if new and dl.ARABIC.search(new) and new != st[key]:
+                st[key] = new
+                fixed += 1
+        if r.get("issue"):
+            issues.append(f"{n}: {str(r['issue'])[:160]}")
+    for w in data["words"]:
+        new = str((rev.get("words_ar") or {}).get(w["en"], "")).strip()
+        if new and dl.ARABIC.search(new) and new != w["ar"]:
+            w["ar"] = new
+            fixed += 1
+    return errs, {"corrections": fixed, "issues": issues[:12]}
 
 
 def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None) -> dict:
@@ -131,6 +174,8 @@ def validate(data: dict, cands: list[dict], budget: int | None = None, original_
             norm = lambda t: re.sub(r"\W+", " ", t).strip().lower()  # noqa: E731
             if not 2 <= len(head.split()) <= 14 or norm(head) in {norm(c["title"]) for c in srcs}:
                 errs.append(f"story {n}: write your own short headline (not the RSS title)")
+            if sum(w[:1].isupper() for w in head.split()) > max(2, len(head.split()) // 2):
+                errs.append(f"story {n}: headline must be in sentence case (not Title Case)")
         if not summ or not 1 <= sentences(summ) <= 2:
             errs.append(f"story {n}: summary must be 1-2 sentences")
         en = spoken(head or "x", summ or "x")
@@ -145,9 +190,12 @@ def validate(data: dict, cands: list[dict], budget: int | None = None, original_
             k = num.rstrip(".,").replace(",", "")
             if k and k not in flat:
                 errs.append(f"story {n}: number '{num}' not in source")
-        for cap in (re.sub(r"['’]s$", "", c) for c in CAPITALS.findall(body)):
-            if cap.lower() not in low and cap.lower().rstrip("s") not in feed_text and cap.lower() not in ALLOWED_TITLES and not body.startswith(cap):
-                errs.append(f"story {n}: name '{cap}' not in the feed text")
+        for m in CAPITALS.finditer(body):
+            cap = re.sub(r"['’]s$", "", m.group())
+            initial = m.start() == 0 or re.search(r"[.!?]\s+$", body[:m.start()])  # أول كلمة في الجملة تُكتب بحرف كبير دائمًا
+            if initial or cap.lower() in low or cap.lower().rstrip("s") in feed_text or cap.lower() in ALLOWED_TITLES:
+                continue
+            errs.append(f"story {n}: name '{cap}' not in the feed text")
         texts.append((en, spoken_ar(s.get("headline_ar", ""), s.get("summary_ar", ""))))
     toks = {t for en, _ in texts for t in dl.tokens(en)}
     words = data.get("words") or []
@@ -201,7 +249,8 @@ def to_lesson(data: dict, cands: list[dict], day: datetime) -> dict:
     lesson = {"key": day.strftime("%Y-%m-%d"), "date": dl.arabic_long_date(day), "archive_date": dl.arabic_short_date(day),
               "archive_title": "أخبار الجزيرة الإنجليزية", "default_level": nl.LEVEL, "levels": {nl.LEVEL: view},
               "generated": {"by": "gemini-free", "source": "Al Jazeera English RSS titles and descriptions",
-                            "at": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")}, "pending_audio": True}
+                            "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")},
+              "review": data.get("_review", {"status": "skipped"}), "pending_audio": True}
     for k in ("stories", "words", "translations", "exercises", "audio"):
         lesson[k] = view[k]
     return lesson
@@ -253,6 +302,26 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
             errs = validate(data, cands, budget, original)
             history.append(f"{model}: " + "; ".join(errs)[:260])
             if not errs:
+                # مراجعة جودة الترجمة العربية والدقة الدلالية بـGemini المجاني (طلب واحد؛ إن تعذّرت يُنشر الدرس ويُسجَّل أنها لم تتم)
+                snapshot = copy.deepcopy(data)
+                review = {"status": "skipped"}
+                for rmodel in MODELS:
+                    try:
+                        rev = gemini(review_prompt(data, cands), api_key, models=[rmodel])
+                    except nl.Stop as e:
+                        history.append(f"review {rmodel}: {e}"[:160])
+                        continue
+                    sem, review = apply_review(data, rev)
+                    review.update({"status": "done", "model": rmodel})
+                    if sem:
+                        errs = sem
+                        history.append(f"review {rmodel}: " + "; ".join(sem)[:260])
+                    elif validate(data, cands, budget, original):  # التصحيح كسر قيدًا (مثل الميزانية): نتجاهله
+                        data, review = snapshot, {"status": "done", "model": rmodel, "corrections": 0, "issues": ["corrections discarded"]}
+                    break
+                if errs:
+                    continue
+                data["_review"] = review
                 dl.write_json(path, to_lesson(data, cands, day))
                 break
         else:

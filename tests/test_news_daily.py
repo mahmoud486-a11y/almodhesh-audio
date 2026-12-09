@@ -172,6 +172,16 @@ class DailyTests(unittest.TestCase):
         self.run_daily(gem)
         self.assertEqual(used, [nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
 
+    def test_timeout_falls_through_to_next_free_model(self):
+        calls = []
+        def opener(req, timeout):
+            calls.append(req.full_url)
+            if len(calls) == 1:
+                raise TimeoutError("slow")
+            return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps({"ok": 1})}]}}]}).encode())
+        self.assertEqual(nd.call_gemini("x", "k", opener), {"ok": 1})
+        self.assertEqual(len(calls), 2)
+
     def test_possessive_names_are_not_false_positives(self):
         ok = copy.deepcopy(good_answer(self.cands))
         ok["stories"][3]["summary"] = "Israel's United Torah Judaism party is in talks with Eisenkot's team to join his government."

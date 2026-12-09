@@ -90,10 +90,12 @@ def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: 
         req = urllib.request.Request(GEMINI_URL.format(model=model), data=body, method="POST",
                                      headers={"x-goog-api-key": api_key, "Content-Type": "application/json"})
         try:
-            data = json.load(opener(req, timeout=120))
+            data = json.load(opener(req, timeout=240))
             return json.loads(data["candidates"][0]["content"]["parts"][0]["text"])
         except urllib.error.HTTPError as e:  # 429/404 على نموذج مجاني: جرّب التالي المجاني، ولا شيء مدفوع
             last = f"{model}: HTTP {e.code}"
+        except (urllib.error.URLError, TimeoutError, OSError) as e:  # مهلة/انقطاع: جرّب النموذج التالي
+            last = f"{model}: {type(e).__name__}"
         except (KeyError, IndexError, ValueError) as e:
             last = f"{model}: bad response {type(e).__name__}"
     raise nl.Stop(f"تعذّر الحصول على رد من Gemini المجاني ({last}). لا بديل مدفوعًا؛ لن يُنشر درس اليوم.")

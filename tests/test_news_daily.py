@@ -61,7 +61,7 @@ def good_answer(cands, original=False):
         for t in dl.tokens(nd.spoken(st["headline"], st["summary"])):
             if t not in toks:
                 toks.append(t)
-    words = [{"en": t, "ar": "معنى"} for t in toks[:20]]
+    words = [{"en": t, "ar": "معنى", "example_en": f"I like {t} every day.", "example_ar": "أحب ذلك كل يوم."} for t in toks[:20]]
     ex = [{"question": f"Q{i}?", "question_ar": "سؤال؟", "options": ["a", "b", "c", "d"], "answer": 0} for i in range(3)]
     return {"stories": stories, "words": words, "glossary": {t: "معنى" for t in toks}, "exercises": ex}
 
@@ -124,6 +124,15 @@ class DailyTests(unittest.TestCase):
             self.run_daily(gem)
         self.assertEqual(len(calls), 4)
         self.assertEqual(list(self.tmp.glob("*.json")), [])
+
+    def test_word_examples_required_simple_and_stored(self):
+        bad = copy.deepcopy(good_answer(self.cands))
+        bad["words"][0]["example_en"] = "A sentence without the target."
+        bad["words"][1]["example_ar"] = "no arabic"
+        errs = nd.validate(bad, self.cands, 5000)
+        self.assertTrue(any("needs a short English example" in e for e in errs) and any("Arabic translation" in e for e in errs))
+        w = json.loads(self.run_daily().read_text(encoding="utf-8"))["levels"]["intermediate"]["words"]
+        self.assertTrue(all(len(x) == 4 and x[2] and x[3] for x in w))
 
     def test_title_case_headline_rejected(self):
         bad = copy.deepcopy(good_answer(self.cands))

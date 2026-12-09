@@ -68,7 +68,7 @@ Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the
 BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the six stories, plus the 20 words, must be at most {budget}. Shorter is fine.
 Return JSON only:
 {{"stories":[{{"news_ids":[int],"headline":"...","headline_ar":"Arabic translation of the headline","summary":"...","summary_ar":"Arabic translation of the summary","topic_ar":"very short Arabic label"}}x6],
- "words":[{{"en":"word exactly as it appears in the headlines/summaries, lowercase","ar":"Arabic meaning"}}x20 distinct useful nouns/verbs/adjectives, no function words],
+ "words":[{{"en":"word exactly as it appears in the headlines/summaries, lowercase","ar":"Arabic meaning","example_en":"one VERY simple everyday English sentence (max 10 words, A2 level) that uses this exact word, about daily life, not about the news","example_ar":"its Arabic translation"}}x20 distinct useful nouns/verbs/adjectives, no function words],
  "glossary":{{"every distinct lowercase word of the six headline+summary texts (strip punctuation, keep apostrophes and hyphens)":"short Arabic meaning"}},
  "exercises":[{{"question":"English question","question_ar":"Arabic question","options":["4 distinct options"],"answer":0-3}}x3 testing the main idea or a detail]}}"""
 
@@ -90,14 +90,14 @@ def review_prompt(data: dict, cands: list[dict]) -> str:
         src = " | ".join(f'{by_id[i]["title"]} — {by_id[i]["desc"]}' for i in st["news_ids"])
         rows.append(f'{n}. SOURCE: {src}\n   EN headline: {st["headline"]}\n   EN summary: {st["summary"]}\n'
                     f'   AR headline: {st["headline_ar"]}\n   AR summary: {st["summary_ar"]}')
-    words = "; ".join(f'{w["en"]}={w["ar"]}' for w in data["words"])
+    words = "; ".join(f'{w["en"]}={w["ar"]} | "{w["example_en"]}" = "{w["example_ar"]}"' for w in data["words"])
     return f"""REVIEW TASK. You are a strict bilingual (English/Arabic) news editor. For each numbered story check:
 (a) every claim in the English headline and summary is supported by the SOURCE text (nothing invented, no wrong meaning);
 (b) the Arabic is faithful to the English (no omission, addition or distortion) and is natural, grammatical Modern Standard Arabic news style.
-Also check the Arabic meaning of each vocabulary word: {words}
+Also check the Arabic meaning of each vocabulary word and the faithful, natural Arabic of its example sentence: {words}
 Fix the Arabic only when needed (keep it faithful). Do NOT change the English.
 {chr(10).join(rows)}
-Return JSON only: {{"stories":[{{"n":int,"unsupported":true|false,"headline_ar":"final Arabic headline","summary_ar":"final Arabic summary","issue":"short note or empty"}}x6],"words_ar":{{"english word":"corrected Arabic meaning (only the ones you changed)"}}}}"""
+Return JSON only: {{"stories":[{{"n":int,"unsupported":true|false,"headline_ar":"final Arabic headline","summary_ar":"final Arabic summary","issue":"short note or empty"}}x6],"words_ar":{{"english word":"corrected Arabic meaning (only the ones you changed)"}},"examples_ar":{{"english word":"corrected Arabic example sentence (only the ones you changed)"}}}}"""
 
 
 def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
@@ -118,10 +118,11 @@ def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
         if r.get("issue"):
             issues.append(f"{n}: {str(r['issue'])[:160]}")
     for w in data["words"]:
-        new = str((rev.get("words_ar") or {}).get(w["en"], "")).strip()
-        if new and dl.ARABIC.search(new) and new != w["ar"]:
-            w["ar"] = new
-            fixed += 1
+        for field, key in (("ar", "words_ar"), ("example_ar", "examples_ar")):
+            new = str((rev.get(key) or {}).get(w["en"], "")).strip()
+            if new and dl.ARABIC.search(new) and new != w[field]:
+                w[field] = new
+                fixed += 1
     return errs, {"corrections": fixed, "issues": issues[:12]}
 
 
@@ -146,6 +147,14 @@ def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: 
 
 def sentences(text: str) -> int:
     return len([x for x in re.split(r"(?<=[.!?])\s+", text.strip()) if x])
+
+
+def example_errors(w: dict) -> list[str]:
+    """جملة المثال: بسيطة، تحتوي الكلمة نفسها، إنجليزية، ولها ترجمة عربية."""
+    en, ex, ar = w.get("en", "").strip().lower(), w.get("example_en", "").strip(), w.get("example_ar", "")
+    if not ex or en not in ex.lower() or dl.ARABIC.search(ex) or len(ex.split()) > 14:
+        return [f"word '{w.get('en')}': needs a short English example sentence containing the word"]
+    return [] if dl.ARABIC.search(ar) else [f"word '{w.get('en')}': example needs an Arabic translation"]
 
 
 def validate(data: dict, cands: list[dict], budget: int | None = None, original_headlines: bool = False) -> list[str]:
@@ -207,6 +216,7 @@ def validate(data: dict, cands: list[dict], budget: int | None = None, original_
             errs.append(f"word '{w.get('en')}' not in the texts")
         if not dl.ARABIC.search(w.get("ar", "")):
             errs.append(f"word '{w.get('en')}' has no Arabic")
+        errs += example_errors(w)
     gl = {k.lower() for k, v in (data.get("glossary") or {}).items() if dl.ARABIC.search(str(v))}
     missing = [t for t in toks if t not in gl]
     if len(missing) > max(2, len(toks) // 20):
@@ -242,7 +252,7 @@ def to_lesson(data: dict, cands: list[dict], day: datetime) -> dict:
         if video:
             st["video_url"] = video
         stories.append(st)
-    view = {"stories": stories, "words": [[w["en"].strip().lower(), w["ar"].strip()] for w in data["words"]],
+    view = {"stories": stories, "words": [[w["en"].strip().lower(), w["ar"].strip(), w["example_en"].strip(), w["example_ar"].strip()] for w in data["words"]],
             "translations": {k.lower(): str(v) for k, v in data["glossary"].items()},
             "exercises": data["exercises"], "audio": {"stories": None, "words": None, "stories_ar": None},
             "generated_by": "gemini-free"}

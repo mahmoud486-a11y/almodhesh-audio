@@ -130,6 +130,14 @@ class DailyTests(unittest.TestCase):
         bad["stories"][0]["headline"] = "Far Right Wins State Premier Vote"
         self.assertTrue(any("sentence case" in e for e in nd.validate(bad, self.cands, 5000)))
 
+    def test_sentence_initial_common_words_are_fine_but_invented_mid_sentence_names_are_not(self):
+        ok = copy.deepcopy(good_answer(self.cands))
+        ok["stories"][5]["summary"] = "Demonstrators gathered. These people want change."
+        self.assertFalse([e for e in nd.validate(ok, self.cands, 5000) if "story 6" in e and "name" in e])
+        bad = copy.deepcopy(good_answer(self.cands))
+        bad["stories"][5]["summary"] = "Brazil's government met Vladimir Putin. It aims to address fiscal concerns."
+        self.assertTrue(any("Vladimir" in e for e in nd.validate(bad, self.cands, 5000)))
+
     def test_summary_sentence_limit_and_duplicates(self):
         bad = copy.deepcopy(good_answer(self.cands))
         bad["stories"][0]["summary"] = "One. Two. Three sentences here."

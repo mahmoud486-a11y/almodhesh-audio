@@ -190,9 +190,12 @@ def validate(data: dict, cands: list[dict], budget: int | None = None, original_
             k = num.rstrip(".,").replace(",", "")
             if k and k not in flat:
                 errs.append(f"story {n}: number '{num}' not in source")
-        for cap in (re.sub(r"['’]s$", "", c) for c in CAPITALS.findall(body)):
-            if cap.lower() not in low and cap.lower().rstrip("s") not in feed_text and cap.lower() not in ALLOWED_TITLES and not body.startswith(cap):
-                errs.append(f"story {n}: name '{cap}' not in the feed text")
+        for m in CAPITALS.finditer(body):
+            cap = re.sub(r"['’]s$", "", m.group())
+            initial = m.start() == 0 or re.search(r"[.!?]\s+$", body[:m.start()])  # أول كلمة في الجملة تُكتب بحرف كبير دائمًا
+            if initial or cap.lower() in low or cap.lower().rstrip("s") in feed_text or cap.lower() in ALLOWED_TITLES:
+                continue
+            errs.append(f"story {n}: name '{cap}' not in the feed text")
         texts.append((en, spoken_ar(s.get("headline_ar", ""), s.get("summary_ar", ""))))
     toks = {t for en, _ in texts for t in dl.tokens(en)}
     words = data.get("words") or []

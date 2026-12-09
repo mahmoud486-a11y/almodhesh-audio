@@ -1,0 +1,565 @@
+{
+ "key": "2026-12-09",
+ "date": "الأربعاء، 9 ديسمبر 2026",
+ "archive_date": "9 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "عقوبات أمريكية جديدة على إيران",
+     "en": "Washington identified a shipping network it says smuggled Iranian oil past its blockade as part of new sanctions.",
+     "ar": "حددت واشنطن شبكة شحن قالت إنها هرّبت النفط الإيراني عبر حصارها، وذلك كجزء من عقوبات جديدة.",
+     "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target"
+    },
+    {
+     "topic": "هجوم حوثي على برج المملكة",
+     "en": "Riyadh's landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen's Houthis.",
+     "ar": "تعرض برج المملكة البارز في الرياض للأضرار في هجوم صاروخي ليلي شنته جماعة الحوثي اليمنية.",
+     "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack"
+    },
+    {
+     "topic": "احتجاجات في ألمانيا ضد اليمين المتطرف",
+     "en": "Thousands took to the streets across Germany to protest the far-right AfD's historic rise to power in Saxony-Anhalt.",
+     "ar": "خرج الآلاف إلى الشوارع في جميع أنحاء ألمانيا للاحتجاج على الصعود التاريخي لحزب البديل من أجل ألمانيا اليميني المتطرف إلى السلطة في ساكسونيا أنهالت.",
+     "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state"
+    },
+    {
+     "topic": "أزمة القمح في باكستان",
+     "en": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves, and a growing reliance on imports.",
+     "ar": "على الرغم من المحصول الأكبر، تواجه باكستان ارتفاعاً في أسعار الدقيق وتضاؤلاً في الاحتياطيات واعتماداً متزايداً على الواردات.",
+     "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer"
+    },
+    {
+     "topic": "زيارة عرقجي إلى العراق",
+     "en": "Iran's Araghchi visited Baghdad seeking to push back against US pressure on Iraq over border trade and armed groups.",
+     "ar": "زار عرقجي الإيراني بغداد ساعياً للتصدي للضغوط الأمريكية على العراق بشأن التجارة الحدودية والجماعات المسلحة.",
+     "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+    }
+   ],
+   "words": [
+    [
+     "identified",
+     "حدد / كشف"
+    ],
+    [
+     "shipping",
+     "الشحن"
+    ],
+    [
+     "network",
+     "شبكة"
+    ],
+    [
+     "smuggled",
+     "هرّب"
+    ],
+    [
+     "blockade",
+     "حصار"
+    ],
+    [
+     "sanctions",
+     "عقوبات"
+    ],
+    [
+     "landmark",
+     "معلم بارز"
+    ],
+    [
+     "damaged",
+     "متضرر / متلف"
+    ],
+    [
+     "overnight",
+     "خلال الليل / ليلي"
+    ],
+    [
+     "missile",
+     "صاروخ"
+    ],
+    [
+     "protest",
+     "يحتج / يتظاهر"
+    ],
+    [
+     "historic",
+     "تاريخي"
+    ],
+    [
+     "harvest",
+     "محصول / حصاد"
+    ],
+    [
+     "depleted",
+     "مستنزف / متضائل"
+    ],
+    [
+     "reliance",
+     "اعتماد / اتكال"
+    ],
+    [
+     "seeking",
+     "يسعى / باحثاً"
+    ],
+    [
+     "pressure",
+     "ضغط / ضغوط"
+    ],
+    [
+     "border",
+     "حدودي / حد"
+    ],
+    [
+     "trade",
+     "تجارة"
+    ],
+    [
+     "armed",
+     "مسلح"
+    ]
+   ],
+   "translations": {
+    "a": "أداة تنكير",
+    "across": "عبر / في جميع أنحاء",
+    "afd's": "لحزب البديل من أجل ألمانيا",
+    "against": "ضد",
+    "an": "أداة تنكير",
+    "and": "و",
+    "araghchi": "عرقجي",
+    "armed": "مسلحة",
+    "as": "كـ / باعتباره",
+    "attack": "هجوم",
+    "back": "إلى الخلف / تراجع",
+    "baghdad": "بغداد",
+    "been": "تم / كان",
+    "bigger": "أكبر",
+    "blockade": "حصار",
+    "border": "حدودي",
+    "by": "بواسطة / من قبل",
+    "damaged": "تضرر",
+    "despite": "على الرغم من",
+    "depleted": "مستنزفة / متضائلة",
+    "faces": "تواجه",
+    "far-right": "اليمين المتطرف",
+    "flour": "دقيق",
+    "germany": "ألمانيا",
+    "groups": "جماعات / مجموعات",
+    "growing": "متزايد",
+    "has": "قد / يملك",
+    "harvest": "محصول",
+    "historic": "تاريخي",
+    "houthis": "الحوثيون",
+    "identified": "حدد",
+    "imports": "واردات",
+    "in": "في",
+    "iran's": "لإيران / الإيراني",
+    "iranian": "إيراني",
+    "iraq": "العراق",
+    "it": "هو / هي",
+    "its": "خاصته / التابع له",
+    "kingdom": "المملكة",
+    "landmark": "بارز / معلم",
+    "missile": "صاروخي",
+    "network": "شبكة",
+    "new": "جديدة",
+    "of": "من",
+    "oil": "نفط",
+    "on": "على",
+    "over": "بشأن / حول",
+    "overnight": "ليلي / خلال الليل",
+    "pakistan": "باكستان",
+    "part": "جزء",
+    "past": "تجاوزاً لـ / عبر",
+    "power": "السلطة",
+    "pressure": "ضغوط",
+    "prices": "أسعار",
+    "protest": "للاحتجاج",
+    "push": "يدفع / يتصدى",
+    "reliance": "اعتماد",
+    "reserves": "احتياطيات",
+    "rise": "صعود",
+    "rising": "ارتفاع",
+    "riyadh's": "للرياض",
+    "sanctions": "عقوبات",
+    "saxony-anhalt": "ساكسونيا أنهالت",
+    "says": "تقول",
+    "seeking": "ساعياً",
+    "shipping": "شحن",
+    "smuggled": "هرّب",
+    "streets": "شوارع",
+    "the": "أداة التعريف",
+    "thousands": "آلاف",
+    "to": "إلى / لـ",
+    "took": "نزلوا",
+    "tower": "برج",
+    "trade": "تجارة",
+    "us": "الولايات المتحدة",
+    "visited": "زار",
+    "washington": "واشنطن",
+    "yemen's": "اليمن"
+   },
+   "exercises": [
+    {
+     "question": "Why did Washington target a specific shipping network with new sanctions?",
+     "question_ar": "لماذا استهدفت واشنطن شبكة شحن محددة بعقوبات جديدة؟",
+     "options": [
+      "For smuggling Iranian oil past its blockade",
+      "For attacking a landmark tower in Riyadh",
+      "For increasing flour prices in Pakistan",
+      "For backing armed groups along the Iraqi border"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Which landmark building was damaged in a missile attack by Yemen's Houthis?",
+     "question_ar": "أي مبنى بارز تعرض للضرر في هجوم صاروخي شنته جماعة الحوثي اليمنية؟",
+     "options": [
+      "The German Parliament",
+      "Kingdom Tower in Riyadh",
+      "A trade hub in Baghdad",
+      "A wheat storage facility in Pakistan"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What difficulty is Pakistan experiencing despite having a bigger harvest?",
+     "question_ar": "ما الصعوبة التي تواجهها باكستان رغم تحقيقها محصولاً أكبر؟",
+     "options": [
+      "A decline in imports from neighboring countries",
+      "Strict new sanctions on its agricultural trade",
+      "Protests over political election results",
+      "Rising flour prices and depleted reserves"
+     ],
+     "answer": 3
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-12-09/intermediate/news-1.mp3",
+     "audio/2026-12-09/intermediate/news-2.mp3",
+     "audio/2026-12-09/intermediate/news-3.mp3",
+     "audio/2026-12-09/intermediate/news-4.mp3",
+     "audio/2026-12-09/intermediate/news-5.mp3"
+    ],
+    "words": [
+     "audio/2026-12-09/intermediate/words/word-01.mp3",
+     "audio/2026-12-09/intermediate/words/word-02.mp3",
+     "audio/2026-12-09/intermediate/words/word-03.mp3",
+     "audio/2026-12-09/intermediate/words/word-04.mp3",
+     "audio/2026-11-30/intermediate/words/word-09.mp3",
+     "audio/2026-11-30/intermediate/words/word-08.mp3",
+     "audio/2026-12-09/intermediate/words/word-07.mp3",
+     "audio/2026-12-09/intermediate/words/word-08.mp3",
+     "audio/2026-12-09/intermediate/words/word-09.mp3",
+     "audio/2026-12-09/intermediate/words/word-10.mp3",
+     "audio/2026-12-09/intermediate/words/word-11.mp3",
+     "audio/2026-12-09/intermediate/words/word-12.mp3",
+     "audio/2026-12-09/intermediate/words/word-13.mp3",
+     "audio/2026-12-09/intermediate/words/word-14.mp3",
+     "audio/2026-12-09/intermediate/words/word-15.mp3",
+     "audio/2026-11-23/words/word-05.mp3",
+     "audio/2026-12-09/intermediate/words/word-17.mp3",
+     "audio/2026-12-09/intermediate/words/word-18.mp3",
+     "audio/2026-12-09/intermediate/words/word-19.mp3",
+     "audio/2026-12-09/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-09/intermediate/news-1-ar.mp3",
+     "audio/2026-12-09/intermediate/news-2-ar.mp3",
+     "audio/2026-12-09/intermediate/news-3-ar.mp3",
+     "audio/2026-12-09/intermediate/news-4-ar.mp3",
+     "audio/2026-12-09/intermediate/news-5-ar.mp3"
+    ]
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "at": "2026-12-09T11:13:13Z"
+ },
+ "stories": [
+  {
+   "topic": "عقوبات أمريكية جديدة على إيران",
+   "en": "Washington identified a shipping network it says smuggled Iranian oil past its blockade as part of new sanctions.",
+   "ar": "حددت واشنطن شبكة شحن قالت إنها هرّبت النفط الإيراني عبر حصارها، وذلك كجزء من عقوبات جديدة.",
+   "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target"
+  },
+  {
+   "topic": "هجوم حوثي على برج المملكة",
+   "en": "Riyadh's landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen's Houthis.",
+   "ar": "تعرض برج المملكة البارز في الرياض للأضرار في هجوم صاروخي ليلي شنته جماعة الحوثي اليمنية.",
+   "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack"
+  },
+  {
+   "topic": "احتجاجات في ألمانيا ضد اليمين المتطرف",
+   "en": "Thousands took to the streets across Germany to protest the far-right AfD's historic rise to power in Saxony-Anhalt.",
+   "ar": "خرج الآلاف إلى الشوارع في جميع أنحاء ألمانيا للاحتجاج على الصعود التاريخي لحزب البديل من أجل ألمانيا اليميني المتطرف إلى السلطة في ساكسونيا أنهالت.",
+   "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state"
+  },
+  {
+   "topic": "أزمة القمح في باكستان",
+   "en": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves, and a growing reliance on imports.",
+   "ar": "على الرغم من المحصول الأكبر، تواجه باكستان ارتفاعاً في أسعار الدقيق وتضاؤلاً في الاحتياطيات واعتماداً متزايداً على الواردات.",
+   "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer"
+  },
+  {
+   "topic": "زيارة عرقجي إلى العراق",
+   "en": "Iran's Araghchi visited Baghdad seeking to push back against US pressure on Iraq over border trade and armed groups.",
+   "ar": "زار عرقجي الإيراني بغداد ساعياً للتصدي للضغوط الأمريكية على العراق بشأن التجارة الحدودية والجماعات المسلحة.",
+   "source": "الجزيرة الإنجليزية · 9 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+  }
+ ],
+ "words": [
+  [
+   "identified",
+   "حدد / كشف"
+  ],
+  [
+   "shipping",
+   "الشحن"
+  ],
+  [
+   "network",
+   "شبكة"
+  ],
+  [
+   "smuggled",
+   "هرّب"
+  ],
+  [
+   "blockade",
+   "حصار"
+  ],
+  [
+   "sanctions",
+   "عقوبات"
+  ],
+  [
+   "landmark",
+   "معلم بارز"
+  ],
+  [
+   "damaged",
+   "متضرر / متلف"
+  ],
+  [
+   "overnight",
+   "خلال الليل / ليلي"
+  ],
+  [
+   "missile",
+   "صاروخ"
+  ],
+  [
+   "protest",
+   "يحتج / يتظاهر"
+  ],
+  [
+   "historic",
+   "تاريخي"
+  ],
+  [
+   "harvest",
+   "محصول / حصاد"
+  ],
+  [
+   "depleted",
+   "مستنزف / متضائل"
+  ],
+  [
+   "reliance",
+   "اعتماد / اتكال"
+  ],
+  [
+   "seeking",
+   "يسعى / باحثاً"
+  ],
+  [
+   "pressure",
+   "ضغط / ضغوط"
+  ],
+  [
+   "border",
+   "حدودي / حد"
+  ],
+  [
+   "trade",
+   "تجارة"
+  ],
+  [
+   "armed",
+   "مسلح"
+  ]
+ ],
+ "translations": {
+  "a": "أداة تنكير",
+  "across": "عبر / في جميع أنحاء",
+  "afd's": "لحزب البديل من أجل ألمانيا",
+  "against": "ضد",
+  "an": "أداة تنكير",
+  "and": "و",
+  "araghchi": "عرقجي",
+  "armed": "مسلحة",
+  "as": "كـ / باعتباره",
+  "attack": "هجوم",
+  "back": "إلى الخلف / تراجع",
+  "baghdad": "بغداد",
+  "been": "تم / كان",
+  "bigger": "أكبر",
+  "blockade": "حصار",
+  "border": "حدودي",
+  "by": "بواسطة / من قبل",
+  "damaged": "تضرر",
+  "despite": "على الرغم من",
+  "depleted": "مستنزفة / متضائلة",
+  "faces": "تواجه",
+  "far-right": "اليمين المتطرف",
+  "flour": "دقيق",
+  "germany": "ألمانيا",
+  "groups": "جماعات / مجموعات",
+  "growing": "متزايد",
+  "has": "قد / يملك",
+  "harvest": "محصول",
+  "historic": "تاريخي",
+  "houthis": "الحوثيون",
+  "identified": "حدد",
+  "imports": "واردات",
+  "in": "في",
+  "iran's": "لإيران / الإيراني",
+  "iranian": "إيراني",
+  "iraq": "العراق",
+  "it": "هو / هي",
+  "its": "خاصته / التابع له",
+  "kingdom": "المملكة",
+  "landmark": "بارز / معلم",
+  "missile": "صاروخي",
+  "network": "شبكة",
+  "new": "جديدة",
+  "of": "من",
+  "oil": "نفط",
+  "on": "على",
+  "over": "بشأن / حول",
+  "overnight": "ليلي / خلال الليل",
+  "pakistan": "باكستان",
+  "part": "جزء",
+  "past": "تجاوزاً لـ / عبر",
+  "power": "السلطة",
+  "pressure": "ضغوط",
+  "prices": "أسعار",
+  "protest": "للاحتجاج",
+  "push": "يدفع / يتصدى",
+  "reliance": "اعتماد",
+  "reserves": "احتياطيات",
+  "rise": "صعود",
+  "rising": "ارتفاع",
+  "riyadh's": "للرياض",
+  "sanctions": "عقوبات",
+  "saxony-anhalt": "ساكسونيا أنهالت",
+  "says": "تقول",
+  "seeking": "ساعياً",
+  "shipping": "شحن",
+  "smuggled": "هرّب",
+  "streets": "شوارع",
+  "the": "أداة التعريف",
+  "thousands": "آلاف",
+  "to": "إلى / لـ",
+  "took": "نزلوا",
+  "tower": "برج",
+  "trade": "تجارة",
+  "us": "الولايات المتحدة",
+  "visited": "زار",
+  "washington": "واشنطن",
+  "yemen's": "اليمن"
+ },
+ "exercises": [
+  {
+   "question": "Why did Washington target a specific shipping network with new sanctions?",
+   "question_ar": "لماذا استهدفت واشنطن شبكة شحن محددة بعقوبات جديدة؟",
+   "options": [
+    "For smuggling Iranian oil past its blockade",
+    "For attacking a landmark tower in Riyadh",
+    "For increasing flour prices in Pakistan",
+    "For backing armed groups along the Iraqi border"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Which landmark building was damaged in a missile attack by Yemen's Houthis?",
+   "question_ar": "أي مبنى بارز تعرض للضرر في هجوم صاروخي شنته جماعة الحوثي اليمنية؟",
+   "options": [
+    "The German Parliament",
+    "Kingdom Tower in Riyadh",
+    "A trade hub in Baghdad",
+    "A wheat storage facility in Pakistan"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What difficulty is Pakistan experiencing despite having a bigger harvest?",
+   "question_ar": "ما الصعوبة التي تواجهها باكستان رغم تحقيقها محصولاً أكبر؟",
+   "options": [
+    "A decline in imports from neighboring countries",
+    "Strict new sanctions on its agricultural trade",
+    "Protests over political election results",
+    "Rising flour prices and depleted reserves"
+   ],
+   "answer": 3
+  }
+ ],
+ "audio": {
+  "stories": [
+   "audio/2026-12-09/intermediate/news-1.mp3",
+   "audio/2026-12-09/intermediate/news-2.mp3",
+   "audio/2026-12-09/intermediate/news-3.mp3",
+   "audio/2026-12-09/intermediate/news-4.mp3",
+   "audio/2026-12-09/intermediate/news-5.mp3"
+  ],
+  "words": [
+   "audio/2026-12-09/intermediate/words/word-01.mp3",
+   "audio/2026-12-09/intermediate/words/word-02.mp3",
+   "audio/2026-12-09/intermediate/words/word-03.mp3",
+   "audio/2026-12-09/intermediate/words/word-04.mp3",
+   "audio/2026-11-30/intermediate/words/word-09.mp3",
+   "audio/2026-11-30/intermediate/words/word-08.mp3",
+   "audio/2026-12-09/intermediate/words/word-07.mp3",
+   "audio/2026-12-09/intermediate/words/word-08.mp3",
+   "audio/2026-12-09/intermediate/words/word-09.mp3",
+   "audio/2026-12-09/intermediate/words/word-10.mp3",
+   "audio/2026-12-09/intermediate/words/word-11.mp3",
+   "audio/2026-12-09/intermediate/words/word-12.mp3",
+   "audio/2026-12-09/intermediate/words/word-13.mp3",
+   "audio/2026-12-09/intermediate/words/word-14.mp3",
+   "audio/2026-12-09/intermediate/words/word-15.mp3",
+   "audio/2026-11-23/words/word-05.mp3",
+   "audio/2026-12-09/intermediate/words/word-17.mp3",
+   "audio/2026-12-09/intermediate/words/word-18.mp3",
+   "audio/2026-12-09/intermediate/words/word-19.mp3",
+   "audio/2026-12-09/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-12-09/intermediate/news-1-ar.mp3",
+   "audio/2026-12-09/intermediate/news-2-ar.mp3",
+   "audio/2026-12-09/intermediate/news-3-ar.mp3",
+   "audio/2026-12-09/intermediate/news-4-ar.mp3",
+   "audio/2026-12-09/intermediate/news-5-ar.mp3"
+  ]
+ }
+}

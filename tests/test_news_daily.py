@@ -125,6 +125,11 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(len(calls), 4)
         self.assertEqual(list(self.tmp.glob("*.json")), [])
 
+    def test_title_case_headline_rejected(self):
+        bad = copy.deepcopy(good_answer(self.cands))
+        bad["stories"][0]["headline"] = "Far Right Wins State Premier Vote"
+        self.assertTrue(any("sentence case" in e for e in nd.validate(bad, self.cands, 5000)))
+
     def test_summary_sentence_limit_and_duplicates(self):
         bad = copy.deepcopy(good_answer(self.cands))
         bad["stories"][0]["summary"] = "One. Two. Three sentences here."

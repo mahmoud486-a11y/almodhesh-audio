@@ -55,7 +55,7 @@ def candidates(items: list[dict]) -> list[dict]:
 def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool) -> str:
     rows = "\n".join(f'{c["id"]}. [{"video" if c["video"] else "article"}] {c["title"]} — {c["desc"]}' for c in cands)
     headline_rule = ("\"headline\" must be the candidate title copied EXACTLY, character for character." if original_headlines else
-                     "\"headline\": write your OWN short neutral English headline (4-12 words) in your own words; do NOT copy the candidate title.")
+                     "\"headline\": write your OWN short neutral English headline (4-12 words) in your own words, in sentence case (only the first word and proper names capitalized); do NOT copy the candidate title.")
     return f"""You prepare a private English-learning lesson (CEFR B1–B2) from Al Jazeera English headlines of {today}.
 CANDIDATES (title — one-sentence description; this is ALL the information you have):
 {rows}
@@ -63,7 +63,7 @@ CANDIDATES (title — one-sentence description; this is ALL the information you 
 Choose SIX different major international stories most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one).
 {headline_rule}
-"summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. NEVER add any name, number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
+"summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
 Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the English.
 BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the six stories, plus the 20 words, must be at most {budget}. Shorter is fine.
 Return JSON only:
@@ -174,6 +174,8 @@ def validate(data: dict, cands: list[dict], budget: int | None = None, original_
             norm = lambda t: re.sub(r"\W+", " ", t).strip().lower()  # noqa: E731
             if not 2 <= len(head.split()) <= 14 or norm(head) in {norm(c["title"]) for c in srcs}:
                 errs.append(f"story {n}: write your own short headline (not the RSS title)")
+            if sum(w[:1].isupper() for w in head.split()) > max(2, len(head.split()) // 2):
+                errs.append(f"story {n}: headline must be in sentence case (not Title Case)")
         if not summ or not 1 <= sentences(summ) <= 2:
             errs.append(f"story {n}: summary must be 1-2 sentences")
         en = spoken(head or "x", summ or "x")

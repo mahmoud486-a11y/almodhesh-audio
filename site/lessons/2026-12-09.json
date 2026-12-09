@@ -48,83 +48,123 @@
    "words": [
     [
      "identified",
-     "حدد / كشف"
+     "حدد / كشف",
+     "I identified my bag at the airport.",
+     "لقد حددت حقيبتي في المطار."
     ],
     [
      "shipping",
-     "الشحن"
+     "الشحن",
+     "The shipping cost is very low today.",
+     "تكلفة الشحن منخفضة جداً اليوم."
     ],
     [
      "network",
-     "شبكة"
+     "شبكة",
+     "Our home has a fast internet network.",
+     "منزلنا لديه شبكة إنترنت سريعة."
     ],
     [
      "smuggled",
-     "هرّب"
+     "هرّب",
+     "He smuggled a small cat into the house.",
+     "لقد هرّب قطة صغيرة إلى المنزل."
     ],
     [
      "blockade",
-     "حصار"
+     "حصار",
+     "The road blockade stopped all the cars.",
+     "أوقف حصار الطريق جميع السيارات."
     ],
     [
      "sanctions",
-     "عقوبات"
+     "عقوبات",
+     "The company faced sanctions for bad work.",
+     "واجهت الشركة عقوبات بسبب العمل السيئ."
     ],
     [
      "landmark",
-     "معلم بارز"
+     "معلم بارز",
+     "That tall tower is a famous landmark.",
+     "ذلك البرج الطويل هو معلم بارز مشهور."
     ],
     [
      "damaged",
-     "متضرر / متلف"
+     "متضرر / متلف",
+     "The rain damaged my old wooden chair.",
+     "تسبب المطر في إتلاف كرسي الخشبي القديم."
     ],
     [
      "overnight",
-     "خلال الليل / ليلي"
+     "خلال الليل / ليلي",
+     "The snow fell during the overnight hours.",
+     "تساقط الثلج خلال ساعات الليل."
     ],
     [
      "missile",
-     "صاروخ"
+     "صاروخ",
+     "The toy missile flew across the garden.",
+     "طار صاروخ اللعبة عبر الحديقة."
     ],
     [
      "protest",
-     "يحتج / يتظاهر"
+     "يحتج / يتظاهر",
+     "They will protest against the new rules.",
+     "سوف يحتجون ضد القواعد الجديدة."
     ],
     [
      "historic",
-     "تاريخي"
+     "تاريخي",
+     "We visited a very historic old house.",
+     "زرنا منزلاً قديماً تاريخياً جداً."
     ],
     [
      "harvest",
-     "محصول / حصاد"
+     "محصول / حصاد",
+     "It is time to harvest the corn.",
+     "حان وقت حصاد الذرة."
     ],
     [
      "depleted",
-     "مستنزف / متضائل"
+     "مستنزف / متضائل",
+     "The water in the bottle is depleted.",
+     "الماء في الزجاجة مستنزف."
     ],
     [
      "reliance",
-     "اعتماد / اتكال"
+     "اعتماد / اتكال",
+     "My reliance on coffee is too high.",
+     "اعتمادي على القهوة كبير جداً."
     ],
     [
      "seeking",
-     "يسعى / باحثاً"
+     "يسعى / باحثاً",
+     "I am seeking a new job today.",
+     "أنا أسعى للحصول على وظيفة جديدة اليوم."
     ],
     [
      "pressure",
-     "ضغط / ضغوط"
+     "ضغط / ضغوط",
+     "The water pressure in the shower is good.",
+     "ضغط الماء في الدش جيد."
     ],
     [
      "border",
-     "حدودي / حد"
+     "حدودي / حد",
+     "The garden has a flower border.",
+     "الحديقة لها حد من الزهور."
     ],
     [
      "trade",
-     "تجارة"
+     "تجارة",
+     "They trade apples for fresh oranges.",
+     "هم يتاجرون بالتفاح مقابل البرتقال الطازج."
     ],
     [
      "armed",
-     "مسلح"
+     "مسلح",
+     "The guard was armed with a flashlight.",
+     "كان الحارس مسلحاً بمصباح يدوي."
     ]
    ],
    "translations": {
@@ -330,83 +370,123 @@
  "words": [
   [
    "identified",
-   "حدد / كشف"
+   "حدد / كشف",
+   "I identified my bag at the airport.",
+   "لقد حددت حقيبتي في المطار."
   ],
   [
    "shipping",
-   "الشحن"
+   "الشحن",
+   "The shipping cost is very low today.",
+   "تكلفة الشحن منخفضة جداً اليوم."
   ],
   [
    "network",
-   "شبكة"
+   "شبكة",
+   "Our home has a fast internet network.",
+   "منزلنا لديه شبكة إنترنت سريعة."
   ],
   [
    "smuggled",
-   "هرّب"
+   "هرّب",
+   "He smuggled a small cat into the house.",
+   "لقد هرّب قطة صغيرة إلى المنزل."
   ],
   [
    "blockade",
-   "حصار"
+   "حصار",
+   "The road blockade stopped all the cars.",
+   "أوقف حصار الطريق جميع السيارات."
   ],
   [
    "sanctions",
-   "عقوبات"
+   "عقوبات",
+   "The company faced sanctions for bad work.",
+   "واجهت الشركة عقوبات بسبب العمل السيئ."
   ],
   [
    "landmark",
-   "معلم بارز"
+   "معلم بارز",
+   "That tall tower is a famous landmark.",
+   "ذلك البرج الطويل هو معلم بارز مشهور."
   ],
   [
    "damaged",
-   "متضرر / متلف"
+   "متضرر / متلف",
+   "The rain damaged my old wooden chair.",
+   "تسبب المطر في إتلاف كرسي الخشبي القديم."
   ],
   [
    "overnight",
-   "خلال الليل / ليلي"
+   "خلال الليل / ليلي",
+   "The snow fell during the overnight hours.",
+   "تساقط الثلج خلال ساعات الليل."
   ],
   [
    "missile",
-   "صاروخ"
+   "صاروخ",
+   "The toy missile flew across the garden.",
+   "طار صاروخ اللعبة عبر الحديقة."
   ],
   [
    "protest",
-   "يحتج / يتظاهر"
+   "يحتج / يتظاهر",
+   "They will protest against the new rules.",
+   "سوف يحتجون ضد القواعد الجديدة."
   ],
   [
    "historic",
-   "تاريخي"
+   "تاريخي",
+   "We visited a very historic old house.",
+   "زرنا منزلاً قديماً تاريخياً جداً."
   ],
   [
    "harvest",
-   "محصول / حصاد"
+   "محصول / حصاد",
+   "It is time to harvest the corn.",
+   "حان وقت حصاد الذرة."
   ],
   [
    "depleted",
-   "مستنزف / متضائل"
+   "مستنزف / متضائل",
+   "The water in the bottle is depleted.",
+   "الماء في الزجاجة مستنزف."
   ],
   [
    "reliance",
-   "اعتماد / اتكال"
+   "اعتماد / اتكال",
+   "My reliance on coffee is too high.",
+   "اعتمادي على القهوة كبير جداً."
   ],
   [
    "seeking",
-   "يسعى / باحثاً"
+   "يسعى / باحثاً",
+   "I am seeking a new job today.",
+   "أنا أسعى للحصول على وظيفة جديدة اليوم."
   ],
   [
    "pressure",
-   "ضغط / ضغوط"
+   "ضغط / ضغوط",
+   "The water pressure in the shower is good.",
+   "ضغط الماء في الدش جيد."
   ],
   [
    "border",
-   "حدودي / حد"
+   "حدودي / حد",
+   "The garden has a flower border.",
+   "الحديقة لها حد من الزهور."
   ],
   [
    "trade",
-   "تجارة"
+   "تجارة",
+   "They trade apples for fresh oranges.",
+   "هم يتاجرون بالتفاح مقابل البرتقال الطازج."
   ],
   [
    "armed",
-   "مسلح"
+   "مسلح",
+   "The guard was armed with a flashlight.",
+   "كان الحارس مسلحاً بمصباح يدوي."
   ]
  ],
  "translations": {

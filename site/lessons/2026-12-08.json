@@ -47,83 +47,123 @@
    "words": [
     [
      "elected",
-     "انتُخب"
+     "انتُخب",
+     "She was elected as the class leader.",
+     "تم انتخابها كقائدة للصف."
     ],
     [
      "premier",
-     "رئيس حكومة"
+     "رئيس حكومة",
+     "The premier spoke to the people today.",
+     "تحدث رئيس الحكومة إلى الناس اليوم."
     ],
     [
      "far-right",
-     "اليمين المتطرف"
+     "اليمين المتطرف",
+     "He does not support the far-right party.",
+     "هو لا يدعم حزب اليمين المتطرف."
     ],
     [
      "vote",
-     "تصويت"
+     "تصويت",
+     "I will vote in the election tomorrow.",
+     "سأقوم بالتصويت في الانتخابات غدًا."
     ],
     [
      "shutdown",
-     "إغلاق حكومي"
+     "إغلاق حكومي",
+     "The office had a temporary shutdown.",
+     "تعرض المكتب لإغلاق حكومي مؤقت."
     ],
     [
      "troop",
-     "قوات"
+     "قوات",
+     "The troop moved to the new camp.",
+     "تحركت القوات إلى المعسكر الجديد."
     ],
     [
      "withdrawals",
-     "انسحابات"
+     "انسحابات",
+     "The bank allows daily cash withdrawals.",
+     "يسمح البنك بعمليات سحب نقدي يومية."
     ],
     [
      "analysts",
-     "محللون"
+     "محللون",
+     "The analysts study the market every day.",
+     "يدرس المحللون السوق كل يوم."
     ],
     [
      "record",
-     "قياسي"
+     "قياسي",
+     "He set a new record for running.",
+     "لقد سجل رقمًا قياسيًا في الجري."
     ],
     [
      "office",
-     "منصب"
+     "منصب",
+     "She works in a big office.",
+     "هي تعمل في منصب كبير."
     ],
     [
      "ultra-orthodox",
-     "المتشددون دينيًا"
+     "المتشددون دينيًا",
+     "The ultra-orthodox family lives in this area.",
+     "تعيش العائلة من المتشددين دينيًا في هذه المنطقة."
     ],
     [
      "talks",
-     "محادثات"
+     "محادثات",
+     "They had long talks about their future.",
+     "أجروا محادثات طويلة حول مستقبلهم."
     ],
     [
      "joining",
-     "الانضمام إلى"
+     "الانضمام إلى",
+     "I am joining the gym next week.",
+     "سأقوم بالانضمام إلى النادي الرياضي الأسبوع القادم."
     ],
     [
      "treaty",
-     "معاهدة"
+     "معاهدة",
+     "They signed a peace treaty yesterday.",
+     "وقعوا على معاهدة سلام بالأمس."
     ],
     [
      "expires",
-     "تنتهي صلاحيتها"
+     "تنتهي صلاحيتها",
+     "My passport expires in one month.",
+     "تنتهي صلاحية جواز سفري خلال شهر."
     ],
     [
      "neighbours",
-     "الجيران"
+     "الجيران",
+     "My neighbours are very kind people.",
+     "جيراني أشخاص طيبون جدًا."
     ],
     [
      "question",
-     "يشكّك في"
+     "يشكّك في",
+     "Do not question my decision today.",
+     "لا تشكك في قراري اليوم."
     ],
     [
      "leaves",
-     "يغادر"
+     "يغادر",
+     "The bus leaves at eight o'clock.",
+     "الحافلة تغادر في الساعة الثامنة."
     ],
     [
      "plans",
-     "يخطط"
+     "يخطط",
+     "He plans to travel next summer.",
+     "هو يخطط للسفر في الصيف القادم."
     ],
     [
      "round",
-     "جولة"
+     "جولة",
+     "We played another round of the game.",
+     "لعبنا جولة أخرى من اللعبة."
     ]
    ],
    "translations": {
@@ -342,83 +382,123 @@
  "words": [
   [
    "elected",
-   "انتُخب"
+   "انتُخب",
+   "She was elected as the class leader.",
+   "تم انتخابها كقائدة للصف."
   ],
   [
    "premier",
-   "رئيس حكومة"
+   "رئيس حكومة",
+   "The premier spoke to the people today.",
+   "تحدث رئيس الحكومة إلى الناس اليوم."
   ],
   [
    "far-right",
-   "اليمين المتطرف"
+   "اليمين المتطرف",
+   "He does not support the far-right party.",
+   "هو لا يدعم حزب اليمين المتطرف."
   ],
   [
    "vote",
-   "تصويت"
+   "تصويت",
+   "I will vote in the election tomorrow.",
+   "سأقوم بالتصويت في الانتخابات غدًا."
   ],
   [
    "shutdown",
-   "إغلاق حكومي"
+   "إغلاق حكومي",
+   "The office had a temporary shutdown.",
+   "تعرض المكتب لإغلاق حكومي مؤقت."
   ],
   [
    "troop",
-   "قوات"
+   "قوات",
+   "The troop moved to the new camp.",
+   "تحركت القوات إلى المعسكر الجديد."
   ],
   [
    "withdrawals",
-   "انسحابات"
+   "انسحابات",
+   "The bank allows daily cash withdrawals.",
+   "يسمح البنك بعمليات سحب نقدي يومية."
   ],
   [
    "analysts",
-   "محللون"
+   "محللون",
+   "The analysts study the market every day.",
+   "يدرس المحللون السوق كل يوم."
   ],
   [
    "record",
-   "قياسي"
+   "قياسي",
+   "He set a new record for running.",
+   "لقد سجل رقمًا قياسيًا في الجري."
   ],
   [
    "office",
-   "منصب"
+   "منصب",
+   "She works in a big office.",
+   "هي تعمل في منصب كبير."
   ],
   [
    "ultra-orthodox",
-   "المتشددون دينيًا"
+   "المتشددون دينيًا",
+   "The ultra-orthodox family lives in this area.",
+   "تعيش العائلة من المتشددين دينيًا في هذه المنطقة."
   ],
   [
    "talks",
-   "محادثات"
+   "محادثات",
+   "They had long talks about their future.",
+   "أجروا محادثات طويلة حول مستقبلهم."
   ],
   [
    "joining",
-   "الانضمام إلى"
+   "الانضمام إلى",
+   "I am joining the gym next week.",
+   "سأقوم بالانضمام إلى النادي الرياضي الأسبوع القادم."
   ],
   [
    "treaty",
-   "معاهدة"
+   "معاهدة",
+   "They signed a peace treaty yesterday.",
+   "وقعوا على معاهدة سلام بالأمس."
   ],
   [
    "expires",
-   "تنتهي صلاحيتها"
+   "تنتهي صلاحيتها",
+   "My passport expires in one month.",
+   "تنتهي صلاحية جواز سفري خلال شهر."
   ],
   [
    "neighbours",
-   "الجيران"
+   "الجيران",
+   "My neighbours are very kind people.",
+   "جيراني أشخاص طيبون جدًا."
   ],
   [
    "question",
-   "يشكّك في"
+   "يشكّك في",
+   "Do not question my decision today.",
+   "لا تشكك في قراري اليوم."
   ],
   [
    "leaves",
-   "يغادر"
+   "يغادر",
+   "The bus leaves at eight o'clock.",
+   "الحافلة تغادر في الساعة الثامنة."
   ],
   [
    "plans",
-   "يخطط"
+   "يخطط",
+   "He plans to travel next summer.",
+   "هو يخطط للسفر في الصيف القادم."
   ],
   [
    "round",
-   "جولة"
+   "جولة",
+   "We played another round of the game.",
+   "لعبنا جولة أخرى من اللعبة."
   ]
  ],
  "translations": {

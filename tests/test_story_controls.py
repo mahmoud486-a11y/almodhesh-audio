@@ -70,6 +70,8 @@ class StoryControlTests(unittest.TestCase):
         self.assertEqual(row.count("<button"), 3)
         for gone in ("verySlow", "ultraSlow", "pauseResume", 'id="repeat"'):
             self.assertNotIn(gone, html)
+        css = (SITE / "enhancements.css").read_text(encoding="utf-8")
+        self.assertIn(".controls{flex-wrap:nowrap", css)  # الأزرار الأربعة في صف واحد
         src = (SITE / "story-controls.js").read_text(encoding="utf-8")
         for bad in ("fetch(", "elevenlabs", "XMLHttpRequest"):
             self.assertNotIn(bad, src)

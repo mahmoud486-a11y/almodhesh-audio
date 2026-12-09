@@ -11,3 +11,7 @@
 .story-summary{font-size:.72em;font-weight:500;line-height:1.5}
 .story-headline-ar,.story-summary-ar{display:block}
 .story-headline-ar{font-weight:700;margin-bottom:8px}
+
+/* جملة بسيطة تحت الكلمة في بطاقة الكلمة (إنجليزي وعربي) */
+.word-face .word-example{font-size:clamp(16px,3.6vw,21px);color:var(--ink);direction:ltr;line-height:1.45}
+.word-face .word-example-ar{font-size:clamp(15px,3.3vw,19px);color:var(--muted);direction:rtl;line-height:1.55}

@@ -1,4 +1,4 @@
-"""اختبارات خط الدرس اليومي (Gemini وRSS مزيّفان): دون شبكة ودون مفاتيح."""
+"""اختبارات خط الدرس اليومي (6 أخبار: عنوان + ملخص؛ Gemini وRSS وElevenLabs مزيّفة): دون شبكة ودون مفاتيح."""
 import copy
 import io
 import json
@@ -17,17 +17,28 @@ import news_daily as nd  # noqa: E402
 import news_lesson as nlz  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-TODAY = json.loads((ROOT / "site" / "lessons" / "2026-12-08.json").read_text(encoding="utf-8"))["levels"]["intermediate"]
+GOOD_SUB = {"max_credit_limit_extension": 0, "can_extend_character_limit": False, "character_limit": 155068, "character_count": 5000,
+            "next_character_count_reset_unix": int(__import__("time").time()) + 10 * 86400}
 
-SRC = [
-    ("Far-Right AfD's Ulrich Siegmund elected premier in Germany's Saxony-Anhalt", "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes, only one short of a majority, falling one vote short in the first round.", "News", "/news/2026/12/8/a"),
+REAL = [
+    ("Far-Right AfD's Ulrich Siegmund elected premier in Germany's Saxony-Anhalt", "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes in the 83-seat assembly after falling one vote short in the first round.", "News", "/news/2026/12/8/a"),
     ("US shutdown threat: Can Trump pull troops globally?", "Trump says a US government shutdown would force troop withdrawals from Asia, Europe and Africa, but analysts question whether he can.", "News", "/news/2026/12/8/b"),
-    ("UN Security Council plans record 11th poll to agree on new UN chief", "The UN Security Council plans a record eleventh round of voting to pick a new UN chief as Antonio Guterres leaves office at the end of the year.", "News", "/news/2026/12/8/c"),
-    ("How Israel's ultra-Orthodox parties hold spotlight", "Israel's ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot about joining his new government.", "Show Types", "/video/newsfeed/2026/12/8/d"),
-    ("Bangladesh and India face a Ganges dilemma", "The 30-year water treaty between Bangladesh and India over the Ganges expires this week, and the two neighbours have not discussed its future.", "News", "/news/2026/12/8/e"),
-    ("Filler one", "Something happened somewhere today.", "News", "/news/f1"), ("Filler two", "Something else happened today.", "News", "/news/f2"),
-    ("Filler three", "A third thing happened today.", "News", "/news/f3"), ("Opinion", "Someone thinks something.", "Opinions", "/opinions/x"),
+    ("UN Security Council plans record 11th poll to agree on new UN chief", "The council has less than a month to decide on a successor to Antonio Guterres, who leaves office at year-end.", "News", "/news/2026/12/8/c"),
+    ("How Israel's ultra-Orthodox parties hold spotlight", "Israel's ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot to join his government.", "Show Types", "/video/newsfeed/2026/12/8/d"),
+    ("Bangladesh and India face a Ganges dilemma", "The 30-year pact lapses this week, even as the neighbours have failed to talk about the future amid rising tensions.", "News", "/news/2026/12/8/e"),
+    ("Brazil proposes tax on Big Tech companies", "President Lula da Silva's government aims to address fiscal concerns by generating revenue, cuts and savings.", "News", "/news/2026/12/8/f"),
 ]
+FILLERS = [(f"Filler {i}", f"Something notable number {i} happened today.", "News", f"/news/x{i}") for i in range(7)] + [("Opinion", "Someone thinks something.", "Opinions", "/opinions/x")]
+SRC = REAL + FILLERS
+
+HEADS = ["Far-right AfD wins state premier vote", "Trump links shutdown to troop pullouts", "UN prepares record vote for new chief",
+         "Ultra-Orthodox party talks with Eisenkot", "Ganges water pact ends this week", "Brazil plans tax on tech giants"]
+SUMM = ["Ulrich Siegmund of the AfD was elected premier of Saxony-Anhalt. He fell one vote short in the first round.",
+        "Trump says a US shutdown would force troop withdrawals from Asia, Europe and Africa. Analysts question whether he can.",
+        "The UN Security Council plans a record 11th poll to agree on a new UN chief. Antonio Guterres leaves office at year-end.",
+        "Israel's United Torah Judaism party is in talks with Gadi Eisenkot to join his government.",
+        "The 30-year water pact between Bangladesh and India lapses this week. The neighbours have not talked about the future.",
+        "Brazil's government proposes a tax on Big Tech companies. It aims to address fiscal concerns."]
 
 
 def rss_xml():
@@ -40,89 +51,109 @@ def fake_rss():
     return nd.fetch_rss(lambda req, timeout: io.BytesIO(rss_xml()))
 
 
-def good_answer(cands):
+def good_answer(cands, original=False):
     ids = {c["url"].rsplit("/", 1)[-1]: c["id"] for c in cands}
-    order = ["a", "b", "c", "d", "e"]
-    return {"stories": [{"news_id": ids[k], "topic_ar": s["topic"], "en": s["en"], "ar": s["ar"]} for k, s in zip(order, TODAY["stories"])],
-            "words": [{"en": w[0], "ar": w[1]} for w in TODAY["words"]], "glossary": TODAY["translations"], "exercises": TODAY["exercises"]}
+    stories = []
+    for k, h, s, src in zip("abcdef", HEADS, SUMM, REAL):
+        stories.append({"news_ids": [ids[k]], "headline": src[0] if original else h, "headline_ar": "عنوان عربي", "summary": s, "summary_ar": "ملخص عربي دقيق.", "topic_ar": "موضوع"})
+    toks = []
+    for st in stories:
+        for t in dl.tokens(nd.spoken(st["headline"], st["summary"])):
+            if t not in toks:
+                toks.append(t)
+    words = [{"en": t, "ar": "معنى"} for t in toks[:20]]
+    ex = [{"question": f"Q{i}?", "question_ar": "سؤال؟", "options": ["a", "b", "c", "d"], "answer": 0} for i in range(3)]
+    return {"stories": stories, "words": words, "glossary": {t: "معنى" for t in toks}, "exercises": ex}
 
 
 class DailyTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
-        self.patches = [mock.patch.object(dl, "LESSONS_DIR", self.tmp)]
-        for p in self.patches:
-            p.start()
+        p = mock.patch.object(dl, "LESSONS_DIR", self.tmp)
+        p.start()
+        self.addCleanup(p.stop)
+        self.addCleanup(shutil.rmtree, self.tmp)
+        self.cands = nd.candidates(fake_rss())
 
-    def tearDown(self):
-        for p in self.patches:
-            p.stop()
-        shutil.rmtree(self.tmp)
+    def run_daily(self, gem=None, sub=lambda: GOOD_SUB, now=datetime(2026, 12, 9, 3)):
+        gem = gem or (lambda t, k, **kw: good_answer(self.cands))
+        return nd.run("k", rss=fake_rss, gemini=gem, now=now, subscription=sub, eleven_key="e")
 
     def test_rss_parse_and_filter(self):
-        c = nd.candidates(fake_rss())
-        self.assertEqual(len(c), 8)  # الرأي مستبعد
-        self.assertTrue(next(x for x in c if x["url"].endswith("/d"))["video"])
-        self.assertNotIn("?", c[0]["url"])
+        self.assertEqual(len(self.cands), 13)  # الرأي مستبعد
+        self.assertTrue(next(x for x in self.cands if x["url"].endswith("/d"))["video"])
+        self.assertNotIn("?", self.cands[0]["url"])
 
-    def test_missing_key_stops_without_calls(self):
+    def test_missing_key_or_expired_stop_without_calls(self):
         with self.assertRaises(nlz.Stop):
-            nd.run("", rss=lambda: self.fail("no fetch"), gemini=lambda *a, **k: self.fail("no call"))
-
-    def test_expired_stops(self):
-        with mock.patch.object(nlz, "check_not_expired", side_effect=nlz.Stop("x")):
-            with self.assertRaises(nlz.Stop):
+            nd.run("", rss=lambda: self.fail("no fetch"))
+        with mock.patch.object(nlz, "check_not_expired", side_effect=nlz.Expired("x")):
+            with self.assertRaises(nlz.Expired):
                 nd.run("k", rss=lambda: self.fail("no fetch"))
 
-    def test_valid_answer_writes_pending_lesson_with_links(self):
-        cands = nd.candidates(fake_rss())
-        path = nd.run("k", rss=fake_rss, gemini=lambda t, k, **kw: good_answer(cands), now=datetime(2026, 12, 9, 6))
+    def test_six_story_lesson_with_headline_summary_links(self):
+        path = self.run_daily()
         d = json.loads(path.read_text(encoding="utf-8"))
-        self.assertEqual(d["key"], "2026-12-09")
-        self.assertTrue(d["pending_audio"])
         st = d["levels"]["intermediate"]["stories"]
+        self.assertEqual(len(st), 6)
+        self.assertTrue(d["pending_audio"])
+        self.assertTrue(all(s["en"].startswith(s["headline"]) and s["summary"] in s["en"] for s in st))
+        self.assertTrue(all(s["ar"].startswith(s["headline_ar"]) for s in st))
+        self.assertEqual([bool(s.get("video_url")) for s in st], [False, False, False, True, False, False])
         self.assertTrue(all(s["url"].startswith("https://www.aljazeera.com/") and "?" not in s["url"] for s in st))
-        self.assertEqual([bool(s.get("video_url")) for s in st], [False, False, False, True, False])
+        self.assertEqual(len(d["levels"]["intermediate"]["words"]), 20)
 
-    def test_invented_facts_are_rejected(self):
-        cands = nd.candidates(fake_rss())
-        bad = copy.deepcopy(good_answer(cands))
-        bad["stories"][1]["en"] = "President Donald Trump says a US government shutdown would force 50000 troop withdrawals from Poland, but analysts question whether he can."
-        errs = nd.validate(bad, cands)
+    def test_default_never_copies_rss_headline_but_exact_mode_requires_it(self):
+        ans = good_answer(self.cands, original=True)  # عناوين حرفية
+        self.assertTrue(any("own short headline" in e for e in nd.validate(ans, self.cands, 5000, original_headlines=False)))
+        self.assertEqual(nd.validate(ans, self.cands, 5000, original_headlines=True), [])
+        bad = copy.deepcopy(ans)
+        bad["stories"][0]["headline"] = bad["stories"][0]["headline"].replace("Far-Right", "Far right")
+        self.assertTrue(any("exact RSS title" in e for e in nd.validate(bad, self.cands, 5000, original_headlines=True)))
+
+    def test_invented_facts_rejected_and_nothing_written(self):
+        bad = copy.deepcopy(good_answer(self.cands))
+        bad["stories"][1]["summary"] = "Trump says a US shutdown would force 50000 troop withdrawals from Poland. Analysts question whether he can."
+        errs = nd.validate(bad, self.cands, 5000)
         self.assertTrue(any("Poland" in e for e in errs) and any("50000" in e for e in errs), errs)
         calls = []
         def gem(t, k, **kw):
             calls.append(t)
             return bad
         with self.assertRaises(nlz.Stop):
-            nd.run("k", rss=fake_rss, gemini=gem, now=datetime(2026, 12, 9, 6))
-        self.assertEqual(len(calls), 4)  # النموذج الأول مرتين ثم بديلان مجانيان، ثم توقف
+            self.run_daily(gem)
+        self.assertEqual(len(calls), 4)
         self.assertEqual(list(self.tmp.glob("*.json")), [])
 
-    def test_duplicate_story_sources_rejected(self):
-        cands = nd.candidates(fake_rss())
-        bad = copy.deepcopy(good_answer(cands))
-        bad["stories"][1]["news_id"] = bad["stories"][0]["news_id"]
-        self.assertTrue(any("different" in e for e in nd.validate(bad, cands)))
+    def test_summary_sentence_limit_and_duplicates(self):
+        bad = copy.deepcopy(good_answer(self.cands))
+        bad["stories"][0]["summary"] = "One. Two. Three sentences here."
+        self.assertTrue(any("1-2 sentences" in e for e in nd.validate(bad, self.cands, 5000)))
+        dup = copy.deepcopy(good_answer(self.cands))
+        dup["stories"][1]["news_ids"] = dup["stories"][0]["news_ids"]
+        self.assertTrue(any("different" in e for e in nd.validate(dup, self.cands, 5000)))
 
-    def test_possessive_names_are_not_false_positives(self):
-        cands = nd.candidates(fake_rss())
-        ok = copy.deepcopy(good_answer(cands))
-        ok["stories"][3]["en"] = "Israel's ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot's team about joining his new government."
-        self.assertFalse([e for e in nd.validate(ok, cands) if "Eisenkot" in e or "Israel" in e])
+    def test_budget_is_enforced_and_lesson_fits_ceiling(self):
+        ans = good_answer(self.cands)
+        self.assertEqual(nd.validate(ans, self.cands, 4500), [])
+        self.assertTrue(any("exceed the budget" in e for e in nd.validate(ans, self.cands, 800)))
 
-    def test_falls_back_to_next_free_model_on_unavailable(self):
-        cands = nd.candidates(fake_rss())
-        used = []
-        def gem(t, k, models=None):
-            used.append(models[0])
-            if models[0] == nd.MODELS[0]:
-                raise nlz.Stop("404")
-            return good_answer(cands)
-        nd.run("k", rss=fake_rss, gemini=gem, now=datetime(2026, 12, 9, 6))
-        self.assertEqual(used, [nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
+    def test_dynamic_allowance_blocks_before_any_call(self):
+        low = {**GOOD_SUB, "character_count": 100000}  # قرب نهاية الحصة المتكررة
+        with self.assertRaises(nlz.Stop):
+            self.run_daily(gem=lambda *a, **k: self.fail("no gemini call"), sub=lambda: low)
+        unsafe = {**GOOD_SUB, "max_credit_limit_extension": 5}
+        with self.assertRaises(nlz.Stop):
+            self.run_daily(gem=lambda *a, **k: self.fail("no gemini call"), sub=lambda: unsafe)
 
-    def test_gemini_free_only_falls_back_between_free_models(self):
+    def test_allowance_math(self):
+        # 121000 متكررة × 85% = 102850 ناقص المستخدم ÷ الأيام المتبقية، بسقف 4500، ولا تُحتسب زيادة 155068 غير المؤكدة
+        now = GOOD_SUB["next_character_count_reset_unix"] - 10 * 86400 + 1
+        self.assertEqual(nlz.allowance({**GOOD_SUB, "character_count": 60000}, now), 4285)
+        self.assertEqual(nlz.allowance({**GOOD_SUB, "character_count": 0}, now), 4500)
+        self.assertEqual(nlz.allowance({**GOOD_SUB, "character_count": 110000}, now), 0)
+
+    def test_gemini_free_only_and_model_fallback(self):
         import urllib.error
         seen = []
         def opener(req, timeout):
@@ -132,6 +163,29 @@ class DailyTests(unittest.TestCase):
             nd.call_gemini("x", "k", opener)
         self.assertTrue(all("generativelanguage.googleapis.com" in u for u in seen))
         self.assertEqual(len(seen), len(nd.MODELS))
+        used = []
+        def gem(t, k, models=None):
+            used.append(models[0])
+            if models[0] == nd.MODELS[0]:
+                raise nlz.Stop("404")
+            return good_answer(self.cands)
+        self.run_daily(gem)
+        self.assertEqual(used, [nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
+
+    def test_timeout_falls_through_to_next_free_model(self):
+        calls = []
+        def opener(req, timeout):
+            calls.append(req.full_url)
+            if len(calls) == 1:
+                raise TimeoutError("slow")
+            return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps({"ok": 1})}]}}]}).encode())
+        self.assertEqual(nd.call_gemini("x", "k", opener), {"ok": 1})
+        self.assertEqual(len(calls), 2)
+
+    def test_possessive_names_are_not_false_positives(self):
+        ok = copy.deepcopy(good_answer(self.cands))
+        ok["stories"][3]["summary"] = "Israel's United Torah Judaism party is in talks with Eisenkot's team to join his government."
+        self.assertFalse([e for e in nd.validate(ok, self.cands, 5000) if "Eisenkot" in e or "Israel" in e])
 
 
 if __name__ == "__main__":

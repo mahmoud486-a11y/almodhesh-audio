@@ -23,7 +23,16 @@ import generate_audio as tts  # noqa: E402
 ROOT = dl.ROOT
 ACTIVATION = ROOT / "config" / "news_activation.json"
 LEVEL = "intermediate"
-DAILY_CAP = dl.DAILY_MAX_CHARS
+DEFAULTS = {"daily_ceiling": 4500, "recurring_monthly_chars": 121000, "reserve_fraction": 0.15, "original_headlines": False}
+
+
+def settings(path: Path = ACTIVATION) -> dict:
+    """إعدادات الدرس الشخصي (تُقرأ من config/news_activation.json فوق القيم الافتراضية)."""
+    cfg = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    return {**DEFAULTS, **{k: cfg[k] for k in DEFAULTS if k in cfg}}
+
+
+DAILY_CAP = DEFAULTS["daily_ceiling"]  # السقف اليومي الصلب (4500)
 
 
 class Stop(Exception):
@@ -61,8 +70,26 @@ def check_not_expired(today: date | None = None, path: Path = ACTIVATION) -> Non
         raise Expired(f"انتهت مدة الأشهر الستة ({end.isoformat()}): توقف توليد الدروس نهائيًا.")
 
 
-def check_subscription(info: dict, needed: int) -> int:
-    """يتأكد أن أي استهلاك زائد لا يمكن أن يُحاسَب (الحقل يجب أن يكون موجودًا ويساوي 0). يعيد الرصيد المتبقي."""
+def allowance(info: dict, now_ts: float | None = None, cfg: dict | None = None) -> int:
+    """الحصة اليومية الديناميكية بالأحرف.
+
+    الميزانية الدورية = الحصة المتكررة الموثوقة (121000 كما أبلغتَ؛ لا نحتسب أي زيادة غير مؤكدة في character_limit
+    كأرصدة ترويجية/مرحَّلة) ناقص احتياطي أمان (15%). تُقسَّم المتبقي على أيام الدورة المتبقية، وتُقيَّد بالسقف اليومي 4500.
+    """
+    import math
+    import time
+    cfg = cfg or settings()
+    recurring = min(int(cfg["recurring_monthly_chars"]), int(info["character_limit"]))
+    budget = recurring * (1 - float(cfg["reserve_fraction"]))
+    left = budget - int(info["character_count"])
+    reset = info.get("next_character_count_reset_unix")
+    now = time.time() if now_ts is None else now_ts
+    days = max(1, math.ceil((float(reset) - now) / 86400)) if reset else 30
+    return max(0, min(int(cfg["daily_ceiling"]), int(left / days)))
+
+
+def check_subscription(info: dict, needed: int, now_ts: float | None = None) -> int:
+    """يتأكد أن أي استهلاك زائد لا يمكن أن يُحاسَب (الحقل يجب أن يكون موجودًا ويساوي 0) وأن الحصة الديناميكية تكفي."""
     if info.get("max_credit_limit_extension") != 0:
         raise Stop("لم يُؤكَّد تعطيل الدفع حسب الاستخدام في ElevenLabs (max_credit_limit_extension ليس 0): لا توليد.")
     if info.get("can_extend_character_limit") is True:
@@ -70,6 +97,9 @@ def check_subscription(info: dict, needed: int) -> int:
     remaining = int(info["character_limit"]) - int(info["character_count"])
     if remaining < needed:
         raise Stop(f"رصيد ElevenLabs غير كافٍ (المتبقي {remaining}، المطلوب {needed}).")
+    allowed = allowance(info, now_ts)
+    if needed > allowed:
+        raise Stop(f"المطلوب {needed} حرفًا يتجاوز الحصة اليومية الديناميكية ({allowed}) مع احتياطي الأمان.")
     return remaining
 
 

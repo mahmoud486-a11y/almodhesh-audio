@@ -55,10 +55,25 @@ def notify(day: str, owner: str, run_url: str, test: bool, gh=run_gh, reasons: s
     return "created"
 
 
+def resolve(day: str, run_url: str, gh=run_gh) -> str:
+    """نجحت التشغيلة: يُغلق بلاغ الفشل المفتوح لهذا اليوم (إن وُجد) بتعليق."""
+    title, _ = build(day, "", run_url, False, "")
+    found = gh(["issue", "list", "--state", "open", "--search", f"in:title {title}", "--json", "number", "--jq", ".[0].number"])
+    number = (found.stdout or "").strip()
+    if not number:
+        return "no open issue"
+    gh(["issue", "close", number, "--comment", f"نُشر درس {day} بنجاح في تشغيلة لاحقة: {run_url}"])
+    return f"closed #{number}"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--test", action="store_true")
+    ap.add_argument("--resolve", action="store_true")
     a = ap.parse_args()
+    if a.resolve:
+        print(resolve(os.environ.get("DAY", ""), os.environ.get("RUN_URL", "")))
+        return 0
     print(notify(os.environ.get("DAY", ""), os.environ.get("OWNER", ""), os.environ.get("RUN_URL", ""), a.test))
     return 0
 

@@ -73,6 +73,9 @@ class DailyTests(unittest.TestCase):
         p.start()
         self.addCleanup(p.stop)
         self.addCleanup(shutil.rmtree, self.tmp)
+        q = mock.patch.object(nd, "story_count", lambda: 6)  # الفحوص الأساسية على ست قصص؛ العدد الفعلي من الإعدادات يُفحص أدناه
+        q.start()
+        self.addCleanup(q.stop)
         self.cands = nd.candidates(fake_rss())
 
     def run_daily(self, gem=None, sub=lambda: GOOD_SUB, now=datetime(2026, 12, 9, 3)):
@@ -182,9 +185,9 @@ class DailyTests(unittest.TestCase):
             seen.append(req.full_url)
             raise urllib.error.HTTPError(req.full_url, 429, "quota", {}, None)
         with self.assertRaises(nlz.Stop):
-            nd.call_gemini("x", "k", opener)
+            nd.call_gemini("x", "k", opener, sleep=lambda s: None)
         self.assertTrue(all("generativelanguage.googleapis.com" in u for u in seen))
-        self.assertEqual(len(seen), len(nd.MODELS))
+        self.assertEqual(len(seen), len(nd.MODELS) * (1 + len(nd.RETRY_WAITS)))  # كل نموذج مجاني يُعاد بتمهّل ثم ينتقل للتالي
         used = []
         def gem(t, k, models=None):
             if "REVIEW TASK" not in t:
@@ -245,6 +248,49 @@ class DailyTests(unittest.TestCase):
             return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps({"ok": 1})}]}}]}).encode())
         self.assertEqual(nd.call_gemini("x", "k", opener), {"ok": 1})
         self.assertEqual(len(calls), 2)
+
+    def test_503_is_retried_with_backoff_then_succeeds(self):
+        import urllib.error
+        calls, waits = [], []
+        def opener(req, timeout):
+            calls.append(req.full_url)
+            if len(calls) <= 2:
+                raise urllib.error.HTTPError(req.full_url, 503, "overloaded", {}, None)
+            return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps({"ok": 1})}]}}]}).encode())
+        self.assertEqual(nd.call_gemini("x", "k", opener, models=["m1"], sleep=waits.append), {"ok": 1})
+        self.assertEqual(len(calls), 3)
+        self.assertEqual(waits, list(nd.RETRY_WAITS[:2]))
+        self.assertTrue(all("m1" in u for u in calls))  # الإعادة على النموذج نفسه المجاني
+
+    def test_permanent_error_is_not_retried(self):
+        import urllib.error
+        calls, waits = [], []
+        def opener(req, timeout):
+            calls.append(1)
+            raise urllib.error.HTTPError(req.full_url, 404, "gone", {}, None)
+        with self.assertRaises(nlz.Stop) as cm:
+            nd.call_gemini("x", "k", opener, models=["m1"], sleep=waits.append)
+        self.assertEqual((len(calls), waits), (1, []))
+        self.assertIn("HTTP 404", str(cm.exception))
+
+    def test_failure_message_lists_every_attempt(self):
+        import urllib.error
+        def opener(req, timeout):
+            raise urllib.error.HTTPError(req.full_url, 503, "overloaded", {}, None)
+        with self.assertRaises(nlz.Stop) as cm:
+            nd.call_gemini("x", "k", opener, models=["m1"], sleep=lambda s: None)
+        self.assertGreaterEqual(str(cm.exception).count("HTTP 503"), 2)
+
+    def test_story_count_is_configured_to_five(self):
+        self.assertEqual(nlz.settings()["stories"], 5)
+        q = mock.patch.object(nd, "story_count", nlz.settings().get("stories") and (lambda: 5))
+        with q:
+            self.assertEqual(nd.story_count(), 5)
+            self.assertIn("FIVE different", nd.prompt(self.cands, "x", 4000, False))
+            ans = good_answer(self.cands)
+            ans5 = {**ans, "stories": ans["stories"][:5]}
+            self.assertEqual(nd.validate(ans5, self.cands, 5000), [])
+            self.assertTrue(any("need 5 stories" in e for e in nd.validate(ans, self.cands, 5000)))
 
     def test_possessive_names_are_not_false_positives(self):
         ok = copy.deepcopy(good_answer(self.cands))

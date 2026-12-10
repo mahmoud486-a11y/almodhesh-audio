@@ -125,7 +125,7 @@ class DailyTests(unittest.TestCase):
             return bad
         with self.assertRaises(nlz.Stop):
             self.run_daily(gem)
-        self.assertEqual(len(calls), 4)
+        self.assertEqual(len(calls), 5)
         self.assertEqual(list(self.tmp.glob("*.json")), [])
 
     def test_word_examples_required_simple_and_stored(self):
@@ -196,7 +196,7 @@ class DailyTests(unittest.TestCase):
                 raise nlz.Stop("404")
             return good_answer(self.cands)
         self.run_daily(gem)
-        self.assertEqual(used, [nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
+        self.assertEqual(used, [nd.MODELS[0], nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
 
     def test_review_corrects_arabic_and_is_recorded(self):
         def gem(t, k, **kw):
@@ -248,6 +248,21 @@ class DailyTests(unittest.TestCase):
             return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps({"ok": 1})}]}}]}).encode())
         self.assertEqual(nd.call_gemini("x", "k", opener), {"ok": 1})
         self.assertEqual(len(calls), 2)
+
+    def test_prompt_forces_names_exactly_as_in_sources(self):
+        self.assertIn("EXACTLY in the form it appears", nd.prompt(self.cands, "x", 4000, False))
+
+    def test_main_model_gets_three_tries_with_feedback(self):
+        used = []
+        def gem(t, k, models=None):
+            used.append((models[0], "rejected for" in t))
+            return {"stories": []} if len(used) < 3 else good_answer(self.cands)
+        try:
+            self.run_daily(gem)
+        except Exception:
+            pass
+        self.assertEqual([m for m, _ in used[:3]], [nd.MODELS[0]] * 3)
+        self.assertEqual([f for _, f in used[:3]], [False, True, True])
 
     def test_503_is_retried_with_backoff_then_succeeds(self):
         import urllib.error

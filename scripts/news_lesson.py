@@ -23,7 +23,7 @@ import generate_audio as tts  # noqa: E402
 ROOT = dl.ROOT
 ACTIVATION = ROOT / "config" / "news_activation.json"
 LEVEL = "intermediate"
-DEFAULTS = {"daily_ceiling": 4500, "recurring_monthly_chars": 121000, "reserve_fraction": 0.15, "original_headlines": False}
+DEFAULTS = {"daily_ceiling": 4500, "recurring_monthly_chars": 121000, "reserve_fraction": 0.15, "original_headlines": False, "stories": 5}
 
 
 def settings(path: Path = ACTIVATION) -> dict:

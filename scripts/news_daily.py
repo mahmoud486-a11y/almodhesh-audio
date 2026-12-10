@@ -1,4 +1,4 @@
-"""الدرس اليومي الشخصي: ستة أخبار من الجزيرة الإنجليزية (RSS الرسمي فقط) → Gemini (الطبقة المجانية) → تحقق → صوت ElevenLabs.
+"""الدرس اليومي الشخصي: خمسة أخبار (قابلة للضبط: stories في config/news_activation.json) من الجزيرة الإنجليزية (RSS الرسمي فقط) → Gemini (الطبقة المجانية) → تحقق → صوت ElevenLabs.
 
 - المصدر الوحيد: https://www.aljazeera.com/xml/rss/all.xml (عناوين وأوصاف فقط؛ لا كشط ولا نص مقالات).
 - لا يُكتب أي خبر لا يسنده عنوان/وصف العنصر المختار (تحقق آلي من الأسماء والأرقام)، وإلا يُرفض الدرس ولا يُنشر.
@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import copy
 import json
+import time
 import os
 import re
 import sys
@@ -29,7 +30,10 @@ MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.5-flash,gemini-3.
 SKIP_CATEGORIES = {"opinions", "sport", "features"}  # أخبار فقط (لا مقالات رأي ولا رياضة)
 CAPITALS = re.compile(r"\b[A-Z][A-Za-z'’-]{2,}\b")
 NUMBERS = re.compile(r"\d[\d,.]*")
-STORIES = 6
+def story_count() -> int:
+    return int(nl.settings().get("stories", 5))
+
+
 MIN_EN, MAX_EN = 60, 520
 MIN_BUDGET = 2400  # أقل حصة يومية تكفي ست أخبار بجملة ملخص واحدة
 ALLOWED_TITLES = {"president", "prime", "minister", "secretary", "secretary-general", "general", "donald"}  # ألقاب شائعة لا تُعدّ ادعاءً جديدًا
@@ -52,7 +56,12 @@ def candidates(items: list[dict]) -> list[dict]:
     return [{**i, "id": n} for n, i in enumerate(out, 1)]
 
 
-def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool) -> str:
+WORDS = {3: "THREE", 4: "FOUR", 5: "FIVE", 6: "SIX", 7: "SEVEN"}
+
+
+def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool, count: int | None = None) -> str:
+    count = count or story_count()
+    n_words, n_stories = WORDS.get(count, str(count)), WORDS.get(count, str(count)).lower()
     rows = "\n".join(f'{c["id"]}. [{"video" if c["video"] else "article"}] {c["title"]} — {c["desc"]}' for c in cands)
     headline_rule = ("\"headline\" must be the candidate title copied EXACTLY, character for character." if original_headlines else
                      "\"headline\": write your OWN short neutral English headline (4-12 words) in your own words, in sentence case (only the first word and proper names capitalized); do NOT copy the candidate title.")
@@ -60,16 +69,16 @@ def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool)
 CANDIDATES (title — one-sentence description; this is ALL the information you have):
 {rows}
 
-Choose SIX different major international stories most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
+Choose {n_words} different major international stories most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one).
 {headline_rule}
 "summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
 Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the English.
-BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the six stories, plus the 20 words, must be at most {budget}. Shorter is fine.
+BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the {n_stories} stories, plus the 20 words, must be at most {budget}. Shorter is fine.
 Return JSON only:
-{{"stories":[{{"news_ids":[int],"headline":"...","headline_ar":"Arabic translation of the headline","summary":"...","summary_ar":"Arabic translation of the summary","topic_ar":"very short Arabic label"}}x6],
+{{"stories":[{{"news_ids":[int],"headline":"...","headline_ar":"Arabic translation of the headline","summary":"...","summary_ar":"Arabic translation of the summary","topic_ar":"very short Arabic label"}}x{count}],
  "words":[{{"en":"word exactly as it appears in the headlines/summaries, lowercase","ar":"Arabic meaning","example_en":"one VERY simple everyday English sentence (max 10 words, A2 level) that uses this exact word, about daily life, not about the news","example_ar":"its Arabic translation"}}x20 distinct useful nouns/verbs/adjectives, no function words],
- "glossary":{{"every distinct lowercase word of the six headline+summary texts (strip punctuation, keep apostrophes and hyphens)":"short Arabic meaning"}},
+ "glossary":{{"every distinct lowercase word of the {n_stories} headline+summary texts (strip punctuation, keep apostrophes and hyphens)":"short Arabic meaning"}},
  "exercises":[{{"question":"English question","question_ar":"Arabic question","options":["4 distinct options"],"answer":0-3}}x3 testing the main idea or a detail]}}"""
 
 
@@ -97,7 +106,7 @@ def review_prompt(data: dict, cands: list[dict]) -> str:
 Also check the Arabic meaning of each vocabulary word and the faithful, natural Arabic of its example sentence: {words}
 Fix the Arabic only when needed (keep it faithful). Do NOT change the English.
 {chr(10).join(rows)}
-Return JSON only: {{"stories":[{{"n":int,"unsupported":true|false,"headline_ar":"final Arabic headline","summary_ar":"final Arabic summary","issue":"short note or empty"}}x6],"words_ar":{{"english word":"corrected Arabic meaning (only the ones you changed)"}},"examples_ar":{{"english word":"corrected Arabic example sentence (only the ones you changed)"}}}}"""
+Return JSON only: {{"stories":[{{"n":int,"unsupported":true|false,"headline_ar":"final Arabic headline","summary_ar":"final Arabic summary","issue":"short note or empty"}}x(one per story)],"words_ar":{{"english word":"corrected Arabic meaning (only the ones you changed)"}},"examples_ar":{{"english word":"corrected Arabic example sentence (only the ones you changed)"}}}}"""
 
 
 def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
@@ -126,23 +135,33 @@ def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
     return errs, {"corrections": fixed, "issues": issues[:12]}
 
 
-def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None) -> dict:
+TRANSIENT = {429, 500, 502, 503, 504}  # أعطال مؤقتة في الطبقة المجانية: تُعاد المحاولة بتمهّل قبل الانتقال لنموذج آخر
+RETRY_WAITS = (15, 45, 90)  # ثوانٍ؛ أسوأ انتظار لكل نموذج 150 ث، والمجموع يبقى ضمن مهلة المهمة (25 د)
+
+
+def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None,
+                sleep=time.sleep, waits=RETRY_WAITS) -> dict:
     body = json.dumps({"contents": [{"parts": [{"text": text}]}],
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3, "maxOutputTokens": 16000}}).encode()
-    last = ""
+    reasons: list[str] = []
     for model in (models or MODELS):
-        req = urllib.request.Request(GEMINI_URL.format(model=model), data=body, method="POST",
-                                     headers={"x-goog-api-key": api_key, "Content-Type": "application/json"})
-        try:
-            data = json.load(opener(req, timeout=240))
-            return json.loads(data["candidates"][0]["content"]["parts"][0]["text"])
-        except urllib.error.HTTPError as e:  # 429/404 على نموذج مجاني: جرّب التالي المجاني، ولا شيء مدفوع
-            last = f"{model}: HTTP {e.code}"
-        except (urllib.error.URLError, TimeoutError, OSError) as e:  # مهلة/انقطاع: جرّب النموذج التالي
-            last = f"{model}: {type(e).__name__}"
-        except (KeyError, IndexError, ValueError) as e:
-            last = f"{model}: bad response {type(e).__name__}"
-    raise nl.Stop(f"تعذّر الحصول على رد من Gemini المجاني ({last}). لا بديل مدفوعًا؛ لن يُنشر درس اليوم.")
+        for attempt in range(len(waits) + 1):
+            req = urllib.request.Request(GEMINI_URL.format(model=model), data=body, method="POST",
+                                         headers={"x-goog-api-key": api_key, "Content-Type": "application/json"})
+            try:
+                data = json.load(opener(req, timeout=240))
+                return json.loads(data["candidates"][0]["content"]["parts"][0]["text"])
+            except urllib.error.HTTPError as e:  # 404/400: لا فائدة من الإعادة؛ 429/5xx: إعادة بتمهّل
+                reasons.append(f"{model}: HTTP {e.code}")
+                if e.code in TRANSIENT and attempt < len(waits):
+                    sleep(waits[attempt])
+                    continue
+            except (urllib.error.URLError, TimeoutError, OSError) as e:  # مهلة/انقطاع: النموذج التالي
+                reasons.append(f"{model}: {type(e).__name__}")
+            except (KeyError, IndexError, ValueError) as e:
+                reasons.append(f"{model}: bad response {type(e).__name__}")
+            break
+    raise nl.Stop(f"تعذّر الحصول على رد من Gemini المجاني ({'; '.join(reasons)[-300:]}). لا بديل مدفوعًا؛ لن يُنشر درس اليوم.")
 
 
 def sentences(text: str) -> int:
@@ -157,16 +176,17 @@ def example_errors(w: dict) -> list[str]:
     return [] if dl.ARABIC.search(ar) else [f"word '{w.get('en')}': example needs an Arabic translation"]
 
 
-def validate(data: dict, cands: list[dict], budget: int | None = None, original_headlines: bool = False) -> list[str]:
+def validate(data: dict, cands: list[dict], budget: int | None = None, original_headlines: bool = False, count: int | None = None) -> list[str]:
+    count = count or story_count()
     errs = []
     by_id = {c["id"]: c for c in cands}
     feed_text = " ".join(f'{c["title"]} {c["desc"]}' for c in cands).lower()  # أسماء عامة (مثل لقب الرئيس) ترد في الخلاصة نفسها
     stories = data.get("stories") or []
-    if len(stories) != STORIES:
-        return [f"need {STORIES} stories, got {len(stories)}"]
+    if len(stories) != count:
+        return [f"need {count} stories, got {len(stories)}"]
     primaries = [(s.get("news_ids") or [None])[0] for s in stories]
     all_ids = [i for s in stories for i in (s.get("news_ids") or [])]
-    if len(set(primaries)) != STORIES or len(all_ids) != len(set(all_ids)):
+    if len(set(primaries)) != count or len(all_ids) != len(set(all_ids)):
         errs.append("stories must come from different candidates (no id repeated)")
     texts = []
     for n, s in enumerate(stories, 1):

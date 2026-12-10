@@ -1,0 +1,761 @@
+{
+ "key": "2026-12-10",
+ "date": "الخميس، 10 ديسمبر 2026",
+ "archive_date": "10 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "سياسة إسرائيلية",
+     "en": "Gadi Eisenkot seeks vote of confidence in Israel. Ex-general Gadi Eisenkot seeks a vote of confidence to form a minority government after elections. Tehran will watch closely to see if Israel's threshold for war changes.",
+     "ar": "غادي أيزنكوت يسعى للحصول على تصويت بالثقة في إسرائيل. يسعى الجنرال السابق غادي أيزنكوت للحصول على تصويت بالثقة لتشكيل حكومة أقلية بعد الانتخابات. وستراقب طهران عن كثب لمعرفة ما إذا كانت العتبة الإسرائيلية للحرب ستتغير.",
+     "headline": "Gadi Eisenkot seeks vote of confidence in Israel",
+     "headline_ar": "غادي أيزنكوت يسعى للحصول على تصويت بالثقة في إسرائيل",
+     "summary": "Ex-general Gadi Eisenkot seeks a vote of confidence to form a minority government after elections. Tehran will watch closely to see if Israel's threshold for war changes.",
+     "summary_ar": "يسعى الجنرال السابق غادي أيزنكوت للحصول على تصويت بالثقة لتشكيل حكومة أقلية بعد الانتخابات. وستراقب طهران عن كثب لمعرفة ما إذا كانت العتبة الإسرائيلية للحرب ستتغير.",
+     "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
+    },
+    {
+     "topic": "الحرب في أوكرانيا",
+     "en": "Putin refuses to set timeline for ending Ukraine war. The Russian president has refused to give a timeline for ending the Ukraine war. However, Putin says Russia is ready to sign security guarantees.",
+     "ar": "بوتين يرفض تحديد جدول زمني لإنهاء حرب أوكرانيا. رفض الرئيس الروسي تقديم جدول زمني لإنهاء الحرب في أوكرانيا. ومع ذلك، يقول بوتين إن روسيا مستعدة لتوقيع ضمانات أمنية.",
+     "headline": "Putin refuses to set timeline for ending Ukraine war",
+     "headline_ar": "بوتين يرفض تحديد جدول زمني لإنهاء حرب أوكرانيا",
+     "summary": "The Russian president has refused to give a timeline for ending the Ukraine war. However, Putin says Russia is ready to sign security guarantees.",
+     "summary_ar": "رفض الرئيس الروسي تقديم جدول زمني لإنهاء الحرب في أوكرانيا. ومع ذلك، يقول بوتين إن روسيا مستعدة لتوقيع ضمانات أمنية.",
+     "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war"
+    },
+    {
+     "topic": "الاقتصاد الأمريكي",
+     "en": "US Fed raises interest rates to combat rising inflation. Analysts say the decision by the US Fed to raise interest rates should help tame rising prices. However, this move may possibly come at the expense of higher unemployment.",
+     "ar": "الاحتياطي الفيدرالي الأمريكي يرفع أسعار الفائدة لمكافحة التضخم المتزايد. يقول محللون إن قرار الاحتياطي الفيدرالي الأمريكي برفع أسعار الفائدة ينبغي أن يساعد في كبح الأسعار المرتفعة. ومع ذلك، قد تأتي هذه الخطوة على حساب ارتفاع معدلات البطالة.",
+     "headline": "US Fed raises interest rates to combat rising inflation",
+     "headline_ar": "الاحتياطي الفيدرالي الأمريكي يرفع أسعار الفائدة لمكافحة التضخم المتزايد",
+     "summary": "Analysts say the decision by the US Fed to raise interest rates should help tame rising prices. However, this move may possibly come at the expense of higher unemployment.",
+     "summary_ar": "يقول محللون إن قرار الاحتياطي الفيدرالي الأمريكي برفع أسعار الفائدة ينبغي أن يساعد في كبح الأسعار المرتفعة. ومع ذلك، قد تأتي هذه الخطوة على حساب ارتفاع معدلات البطالة.",
+     "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation"
+    },
+    {
+     "topic": "شؤون كوريا الجنوبية",
+     "en": "South Korea parliament votes to impeach top judge Jo Hee-de. South Korea's parliament has voted to impeach Supreme Court chief justice Jo Hee-de over martial law cases. This impeachment of the top judge is a first in South Korea's history.",
+     "ar": "برلمان كوريا الجنوبية يصوت لصالح عزل كبير القضاة جو هي-دي. صوّت برلمان كوريا الجنوبية لصالح عزل رئيس المحكمة العليا جو هي-دي بسبب قضايا القانون العرفي. ويعد هذا العزل لكبير القضاة سابقة هي الأولى من نوعها في تاريخ كوريا الجنوبية.",
+     "headline": "South Korea parliament votes to impeach top judge Jo Hee-de",
+     "headline_ar": "برلمان كوريا الجنوبية يصوت لصالح عزل كبير القضاة جو هي-دي",
+     "summary": "South Korea's parliament has voted to impeach Supreme Court chief justice Jo Hee-de over martial law cases. This impeachment of the top judge is a first in South Korea's history.",
+     "summary_ar": "صوّت برلمان كوريا الجنوبية لصالح عزل رئيس المحكمة العليا جو هي-دي بسبب قضايا القانون العرفي. ويعد هذا العزل لكبير القضاة سابقة هي الأولى من نوعها في تاريخ كوريا الجنوبية.",
+     "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+    },
+    {
+     "topic": "اقتصاد قطر",
+     "en": "Qatar targets expanded budget deficit as Iran war affects revenue. Qatar targets an expanded budget deficit in 2027 as the Iran war hits revenue. The minister of finance says the past year was the hardest period for public finances in decades.",
+     "ar": "قطر تستهدف توسيع عجز الميزانية مع تضرر الإيرادات بسبب حرب إيران. تستهدف قطر توسيع عجز الميزانية في عام 2027 حيث أضرت حرب إيران بالإيرادات. وصرح وزير المالية بأن العام الماضي كان أصعب فترة للمالية العامة منذ عقود.",
+     "headline": "Qatar targets expanded budget deficit as Iran war affects revenue",
+     "headline_ar": "قطر تستهدف توسيع عجز الميزانية مع تضرر الإيرادات بسبب حرب إيران",
+     "summary": "Qatar targets an expanded budget deficit in 2027 as the Iran war hits revenue. The minister of finance says the past year was the hardest period for public finances in decades.",
+     "summary_ar": "تستهدف قطر توسيع عجز الميزانية في عام 2027 حيث أضرت حرب إيران بالإيرادات. وصرح وزير المالية بأن العام الماضي كان أصعب فترة للمالية العامة منذ عقود.",
+     "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue"
+    }
+   ],
+   "words": [
+    [
+     "confidence",
+     "ثقة",
+     "She spoke with great confidence during the presentation.",
+     "تحدثت بثقة كبيرة خلال العرض التقديمي."
+    ],
+    [
+     "minority",
+     "أقلية",
+     "Only a small minority of students walked to school.",
+     "مشت أقلية صغيرة فقط من الطلاب إلى المدرسة."
+    ],
+    [
+     "government",
+     "حكومة",
+     "The local government built a new park in town.",
+     "بنت الحكومة المحلية حديقة جديدة في المدينة."
+    ],
+    [
+     "elections",
+     "انتخابات",
+     "People vote for new leaders during local elections.",
+     "يصوت الناس لقادة جُدد خلال الانتخابات المحلية."
+    ],
+    [
+     "timeline",
+     "جدول زمني",
+     "We need a clear timeline for our work project.",
+     "نحتاج إلى جدول زمني واضح لمشروع عملنا."
+    ],
+    [
+     "guarantees",
+     "ضمانات",
+     "The shop guarantees that this machine will work.",
+     "يضمن المتجر أن هذه الآلة ستعمل."
+    ],
+    [
+     "analysts",
+     "محللون",
+     "Financial analysts help people plan their money spending.",
+     "يساعد المحللون الماليون الناس في التخطيط لإنفاق أموالهم."
+    ],
+    [
+     "inflation",
+     "تضخم",
+     "High inflation makes everyday food items more expensive.",
+     "يجعل التضخم العالي المواد الغذائية اليومية أكثر غلاءً."
+    ],
+    [
+     "decision",
+     "قرار",
+     "Making a good decision takes time and thought.",
+     "اتخاذ قرار جيد يتطلب وقتاً وتفكيراً."
+    ],
+    [
+     "expense",
+     "نفقة / حساب",
+     "Buying a new car is a very big expense.",
+     "شراء سيارة جديدة هو نفقة كبيرة جداً."
+    ],
+    [
+     "unemployment",
+     "بطالة",
+     "High unemployment makes it hard to find good jobs.",
+     "تجعل البطالة المرتفعة من الصعب العثور على وظائف جيدة."
+    ],
+    [
+     "parliament",
+     "برلمان",
+     "The parliament passed a new law for clean streets.",
+     "أقر البرلمان قانوناً جديداً لنظافة الشوارع."
+    ],
+    [
+     "justice",
+     "عدالة / قاضٍ",
+     "Everyone deserves fair treatment and justice in life.",
+     "يستحق الجميع معاملة عادلة وعدالة في الحياة."
+    ],
+    [
+     "history",
+     "تاريخ",
+     "I love reading books about the history of art.",
+     "أحب قراءة الكتب حول تاريخ الفن."
+    ],
+    [
+     "deficit",
+     "عجز",
+     "The sports club has a small budget deficit.",
+     "يعاني نادي الرياضة من عجز صغير في الميزانية."
+    ],
+    [
+     "revenue",
+     "إيرادات / دخل",
+     "The shop earns revenue by selling fresh coffee.",
+     "يحقق المتجر إيرادات عن طريق بيع القهوة الطازجة."
+    ],
+    [
+     "finance",
+     "مالية",
+     "He studies finance to manage his money better.",
+     "يدرس المالية لإدارة أمواله بشكل أفضل."
+    ],
+    [
+     "period",
+     "فترة",
+     "We had a short rest period after our exercise.",
+     "حصلنا على فترة راحة قصيرة بعد التمارين."
+    ],
+    [
+     "security",
+     "أمن / أمان",
+     "The school hired extra security for the big event.",
+     "وظفت المدرسة أمناً إضافياً للحدث الكبير."
+    ],
+    [
+     "budget",
+     "ميزانية",
+     "We must stick to our monthly food budget.",
+     "يجب أن نلتزم بميزانية الطعام الشهرية."
+    ]
+   ],
+   "translations": {
+    "2027": "2027",
+    "a": "أداة تنكير",
+    "affects": "يؤثر على",
+    "after": "بعد",
+    "analysts": "محللون",
+    "an": "أداة تنكير",
+    "as": "مع / بينما",
+    "at": "على / في",
+    "budget": "ميزانية",
+    "by": "من قبل / بواسطة",
+    "cases": "قضايا / حالات",
+    "changes": "يتغير / تغييرات",
+    "chief": "رئيسي / كبير",
+    "closely": "عن كثب",
+    "combat": "مكافحة",
+    "confidence": "ثقة",
+    "court": "محكمة",
+    "decades": "عقود",
+    "decision": "قرار",
+    "deficit": "عجز",
+    "eisenkot": "أيزنكوت",
+    "elections": "انتخابات",
+    "ending": "إنهاء",
+    "expanded": "مُوسع",
+    "expense": "نفقة / حساب",
+    "ex-general": "جنرال سابق",
+    "fed": "الاحتياطي الفيدرالي",
+    "finance": "مالية",
+    "finances": "مالية / موارد مالية",
+    "first": "أول / سابقة",
+    "for": "لـ / لأجل",
+    "form": "تشكيل",
+    "gadi": "غادي",
+    "give": "تقديم / أعطاء",
+    "government": "حكومة",
+    "guarantees": "ضمانات",
+    "has": "يمتلك / قام بـ",
+    "hardest": "الأصعب",
+    "hee-de": "هي-دي",
+    "higher": "أعلى / مرتفع",
+    "history": "تاريخ",
+    "hits": "يصيب / يضر",
+    "however": "مع ذلك",
+    "if": "إذا / ما إذا",
+    "impeach": "عزل / إقالة",
+    "impeachment": "عزل / مساءلة",
+    "in": "في",
+    "inflation": "تضخم",
+    "interest": "فائدة",
+    "iran": "إيران",
+    "is": "يكون",
+    "israel": "إسرائيل",
+    "israel's": "الإسرائيلي / الخاص بإسرائيل",
+    "jo": "جو",
+    "judge": "قاضٍ",
+    "justice": "قاضٍ / عدالة",
+    "korea": "كوريا",
+    "korea's": "الكوري / الخاص بكوريا",
+    "law": "قانون",
+    "martial": "عرفي / عسكري",
+    "may": "قد",
+    "minister": "وزير",
+    "minority": "أقلية",
+    "move": "خطوة / تحرك",
+    "of": "من / لـ",
+    "over": "بسبب / حول",
+    "parliament": "برلمان",
+    "past": "الماضي",
+    "period": "فترة",
+    "possibly": "ربما / محتمل",
+    "president": "رئيس",
+    "prices": "أسعار",
+    "public": "عامة",
+    "qatar": "قطر",
+    "raise": "رفع",
+    "raises": "يرفع",
+    "rates": "أسعار / معدلات",
+    "ready": "مستعد",
+    "refused": "رفض",
+    "refuses": "يرفض",
+    "revenue": "إيرادات",
+    "rising": "ارتفاع / متزايد",
+    "russia": "روسيا",
+    "russian": "روسي",
+    "say": "يقولون",
+    "says": "يقول",
+    "see": "يرى / لمعرفة",
+    "seeks": "يسعى",
+    "security": "أمن",
+    "set": "تحديد / وضع",
+    "should": "ينبغي أن",
+    "sign": "توقيع",
+    "south": "جنوب",
+    "supreme": "عليا",
+    "tame": "كبح / الترويض",
+    "targets": "يستهدف",
+    "tehran": "طهران",
+    "the": "الـ",
+    "this": "هذا / هذه",
+    "threshold": "عتبة",
+    "timeline": "جدول زمني",
+    "to": "أن / إلى",
+    "top": "كبير / أعلى",
+    "ukraine": "أوكرانيا",
+    "unemployment": "بطالة",
+    "us": "الولايات المتحدة",
+    "vote": "تصويت",
+    "voted": "صوّت",
+    "votes": "يصوت",
+    "war": "حرب",
+    "was": "كان",
+    "watch": "مراقبة",
+    "will": "سوف",
+    "year": "عام / سنة"
+   },
+   "exercises": [
+    {
+     "question": "Why is Gadi Eisenkot seeking a vote of confidence in Israel?",
+     "question_ar": "لماذا يسعى غادي أيزنكوت للحصول على تصويت بالثقة في إسرائيل؟",
+     "options": [
+      "To form a minority government.",
+      "To end the election campaign early.",
+      "To sign new security guarantees.",
+      "To change interest rates."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What did South Korea's parliament vote to do regarding Supreme Court chief justice Jo Hee-de?",
+     "question_ar": "ما الذي صوّت برلمان كوريا الجنوبية لفعله بشأن رئيس المحكمة العليا جو هي-دي؟",
+     "options": [
+      "Appoint him to a new term.",
+      "Impeach him over martial law cases.",
+      "Cancel all martial law trials.",
+      "Pass a legislative budget."
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Why is Qatar targeting an expanded budget deficit in 2027?",
+     "question_ar": "لماذا تستهدف قطر توسيع عجز الميزانية في عام 2027؟",
+     "options": [
+      "Because of rising interest rates.",
+      "Because the Iran war has hit revenue.",
+      "Because of public sports spending.",
+      "Because of high unemployment rates."
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-12-10/intermediate/news-1.mp3",
+     "audio/2026-12-10/intermediate/news-2.mp3",
+     "audio/2026-12-10/intermediate/news-3.mp3",
+     "audio/2026-12-10/intermediate/news-4.mp3",
+     "audio/2026-12-10/intermediate/news-5.mp3"
+    ],
+    "words": [
+     "audio/2026-12-10/intermediate/words/word-01.mp3",
+     "audio/2026-12-10/intermediate/words/word-02.mp3",
+     "audio/2026-11-25/words/word-06.mp3",
+     "audio/2026-11-29/intermediate/words/word-05.mp3",
+     "audio/2026-12-10/intermediate/words/word-05.mp3",
+     "audio/2026-12-10/intermediate/words/word-06.mp3",
+     "audio/2026-12-08/intermediate/words/word-08.mp3",
+     "audio/2026-12-10/intermediate/words/word-08.mp3",
+     "audio/2026-11-29/advanced/words/word-08.mp3",
+     "audio/2026-12-10/intermediate/words/word-10.mp3",
+     "audio/2026-12-10/intermediate/words/word-11.mp3",
+     "audio/2026-12-10/intermediate/words/word-12.mp3",
+     "audio/2026-12-10/intermediate/words/word-13.mp3",
+     "audio/2026-11-23/words/word-11.mp3",
+     "audio/2026-12-10/intermediate/words/word-15.mp3",
+     "audio/2026-12-10/intermediate/words/word-16.mp3",
+     "audio/2026-12-10/intermediate/words/word-17.mp3",
+     "audio/2026-12-10/intermediate/words/word-18.mp3",
+     "audio/2026-12-10/intermediate/words/word-19.mp3",
+     "audio/2026-12-10/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-10/intermediate/news-1-ar.mp3",
+     "audio/2026-12-10/intermediate/news-2-ar.mp3",
+     "audio/2026-12-10/intermediate/news-3-ar.mp3",
+     "audio/2026-12-10/intermediate/news-4-ar.mp3",
+     "audio/2026-12-10/intermediate/news-5-ar.mp3"
+    ]
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "at": "2026-12-10T15:03:52Z"
+ },
+ "review": {
+  "corrections": 1,
+  "issues": [],
+  "status": "done",
+  "model": "gemini-3.5-flash"
+ },
+ "stories": [
+  {
+   "topic": "سياسة إسرائيلية",
+   "en": "Gadi Eisenkot seeks vote of confidence in Israel. Ex-general Gadi Eisenkot seeks a vote of confidence to form a minority government after elections. Tehran will watch closely to see if Israel's threshold for war changes.",
+   "ar": "غادي أيزنكوت يسعى للحصول على تصويت بالثقة في إسرائيل. يسعى الجنرال السابق غادي أيزنكوت للحصول على تصويت بالثقة لتشكيل حكومة أقلية بعد الانتخابات. وستراقب طهران عن كثب لمعرفة ما إذا كانت العتبة الإسرائيلية للحرب ستتغير.",
+   "headline": "Gadi Eisenkot seeks vote of confidence in Israel",
+   "headline_ar": "غادي أيزنكوت يسعى للحصول على تصويت بالثقة في إسرائيل",
+   "summary": "Ex-general Gadi Eisenkot seeks a vote of confidence to form a minority government after elections. Tehran will watch closely to see if Israel's threshold for war changes.",
+   "summary_ar": "يسعى الجنرال السابق غادي أيزنكوت للحصول على تصويت بالثقة لتشكيل حكومة أقلية بعد الانتخابات. وستراقب طهران عن كثب لمعرفة ما إذا كانت العتبة الإسرائيلية للحرب ستتغير.",
+   "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
+  },
+  {
+   "topic": "الحرب في أوكرانيا",
+   "en": "Putin refuses to set timeline for ending Ukraine war. The Russian president has refused to give a timeline for ending the Ukraine war. However, Putin says Russia is ready to sign security guarantees.",
+   "ar": "بوتين يرفض تحديد جدول زمني لإنهاء حرب أوكرانيا. رفض الرئيس الروسي تقديم جدول زمني لإنهاء الحرب في أوكرانيا. ومع ذلك، يقول بوتين إن روسيا مستعدة لتوقيع ضمانات أمنية.",
+   "headline": "Putin refuses to set timeline for ending Ukraine war",
+   "headline_ar": "بوتين يرفض تحديد جدول زمني لإنهاء حرب أوكرانيا",
+   "summary": "The Russian president has refused to give a timeline for ending the Ukraine war. However, Putin says Russia is ready to sign security guarantees.",
+   "summary_ar": "رفض الرئيس الروسي تقديم جدول زمني لإنهاء الحرب في أوكرانيا. ومع ذلك، يقول بوتين إن روسيا مستعدة لتوقيع ضمانات أمنية.",
+   "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war"
+  },
+  {
+   "topic": "الاقتصاد الأمريكي",
+   "en": "US Fed raises interest rates to combat rising inflation. Analysts say the decision by the US Fed to raise interest rates should help tame rising prices. However, this move may possibly come at the expense of higher unemployment.",
+   "ar": "الاحتياطي الفيدرالي الأمريكي يرفع أسعار الفائدة لمكافحة التضخم المتزايد. يقول محللون إن قرار الاحتياطي الفيدرالي الأمريكي برفع أسعار الفائدة ينبغي أن يساعد في كبح الأسعار المرتفعة. ومع ذلك، قد تأتي هذه الخطوة على حساب ارتفاع معدلات البطالة.",
+   "headline": "US Fed raises interest rates to combat rising inflation",
+   "headline_ar": "الاحتياطي الفيدرالي الأمريكي يرفع أسعار الفائدة لمكافحة التضخم المتزايد",
+   "summary": "Analysts say the decision by the US Fed to raise interest rates should help tame rising prices. However, this move may possibly come at the expense of higher unemployment.",
+   "summary_ar": "يقول محللون إن قرار الاحتياطي الفيدرالي الأمريكي برفع أسعار الفائدة ينبغي أن يساعد في كبح الأسعار المرتفعة. ومع ذلك، قد تأتي هذه الخطوة على حساب ارتفاع معدلات البطالة.",
+   "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation"
+  },
+  {
+   "topic": "شؤون كوريا الجنوبية",
+   "en": "South Korea parliament votes to impeach top judge Jo Hee-de. South Korea's parliament has voted to impeach Supreme Court chief justice Jo Hee-de over martial law cases. This impeachment of the top judge is a first in South Korea's history.",
+   "ar": "برلمان كوريا الجنوبية يصوت لصالح عزل كبير القضاة جو هي-دي. صوّت برلمان كوريا الجنوبية لصالح عزل رئيس المحكمة العليا جو هي-دي بسبب قضايا القانون العرفي. ويعد هذا العزل لكبير القضاة سابقة هي الأولى من نوعها في تاريخ كوريا الجنوبية.",
+   "headline": "South Korea parliament votes to impeach top judge Jo Hee-de",
+   "headline_ar": "برلمان كوريا الجنوبية يصوت لصالح عزل كبير القضاة جو هي-دي",
+   "summary": "South Korea's parliament has voted to impeach Supreme Court chief justice Jo Hee-de over martial law cases. This impeachment of the top judge is a first in South Korea's history.",
+   "summary_ar": "صوّت برلمان كوريا الجنوبية لصالح عزل رئيس المحكمة العليا جو هي-دي بسبب قضايا القانون العرفي. ويعد هذا العزل لكبير القضاة سابقة هي الأولى من نوعها في تاريخ كوريا الجنوبية.",
+   "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+  },
+  {
+   "topic": "اقتصاد قطر",
+   "en": "Qatar targets expanded budget deficit as Iran war affects revenue. Qatar targets an expanded budget deficit in 2027 as the Iran war hits revenue. The minister of finance says the past year was the hardest period for public finances in decades.",
+   "ar": "قطر تستهدف توسيع عجز الميزانية مع تضرر الإيرادات بسبب حرب إيران. تستهدف قطر توسيع عجز الميزانية في عام 2027 حيث أضرت حرب إيران بالإيرادات. وصرح وزير المالية بأن العام الماضي كان أصعب فترة للمالية العامة منذ عقود.",
+   "headline": "Qatar targets expanded budget deficit as Iran war affects revenue",
+   "headline_ar": "قطر تستهدف توسيع عجز الميزانية مع تضرر الإيرادات بسبب حرب إيران",
+   "summary": "Qatar targets an expanded budget deficit in 2027 as the Iran war hits revenue. The minister of finance says the past year was the hardest period for public finances in decades.",
+   "summary_ar": "تستهدف قطر توسيع عجز الميزانية في عام 2027 حيث أضرت حرب إيران بالإيرادات. وصرح وزير المالية بأن العام الماضي كان أصعب فترة للمالية العامة منذ عقود.",
+   "source": "الجزيرة الإنجليزية · 10 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue"
+  }
+ ],
+ "words": [
+  [
+   "confidence",
+   "ثقة",
+   "She spoke with great confidence during the presentation.",
+   "تحدثت بثقة كبيرة خلال العرض التقديمي."
+  ],
+  [
+   "minority",
+   "أقلية",
+   "Only a small minority of students walked to school.",
+   "مشت أقلية صغيرة فقط من الطلاب إلى المدرسة."
+  ],
+  [
+   "government",
+   "حكومة",
+   "The local government built a new park in town.",
+   "بنت الحكومة المحلية حديقة جديدة في المدينة."
+  ],
+  [
+   "elections",
+   "انتخابات",
+   "People vote for new leaders during local elections.",
+   "يصوت الناس لقادة جُدد خلال الانتخابات المحلية."
+  ],
+  [
+   "timeline",
+   "جدول زمني",
+   "We need a clear timeline for our work project.",
+   "نحتاج إلى جدول زمني واضح لمشروع عملنا."
+  ],
+  [
+   "guarantees",
+   "ضمانات",
+   "The shop guarantees that this machine will work.",
+   "يضمن المتجر أن هذه الآلة ستعمل."
+  ],
+  [
+   "analysts",
+   "محللون",
+   "Financial analysts help people plan their money spending.",
+   "يساعد المحللون الماليون الناس في التخطيط لإنفاق أموالهم."
+  ],
+  [
+   "inflation",
+   "تضخم",
+   "High inflation makes everyday food items more expensive.",
+   "يجعل التضخم العالي المواد الغذائية اليومية أكثر غلاءً."
+  ],
+  [
+   "decision",
+   "قرار",
+   "Making a good decision takes time and thought.",
+   "اتخاذ قرار جيد يتطلب وقتاً وتفكيراً."
+  ],
+  [
+   "expense",
+   "نفقة / حساب",
+   "Buying a new car is a very big expense.",
+   "شراء سيارة جديدة هو نفقة كبيرة جداً."
+  ],
+  [
+   "unemployment",
+   "بطالة",
+   "High unemployment makes it hard to find good jobs.",
+   "تجعل البطالة المرتفعة من الصعب العثور على وظائف جيدة."
+  ],
+  [
+   "parliament",
+   "برلمان",
+   "The parliament passed a new law for clean streets.",
+   "أقر البرلمان قانوناً جديداً لنظافة الشوارع."
+  ],
+  [
+   "justice",
+   "عدالة / قاضٍ",
+   "Everyone deserves fair treatment and justice in life.",
+   "يستحق الجميع معاملة عادلة وعدالة في الحياة."
+  ],
+  [
+   "history",
+   "تاريخ",
+   "I love reading books about the history of art.",
+   "أحب قراءة الكتب حول تاريخ الفن."
+  ],
+  [
+   "deficit",
+   "عجز",
+   "The sports club has a small budget deficit.",
+   "يعاني نادي الرياضة من عجز صغير في الميزانية."
+  ],
+  [
+   "revenue",
+   "إيرادات / دخل",
+   "The shop earns revenue by selling fresh coffee.",
+   "يحقق المتجر إيرادات عن طريق بيع القهوة الطازجة."
+  ],
+  [
+   "finance",
+   "مالية",
+   "He studies finance to manage his money better.",
+   "يدرس المالية لإدارة أمواله بشكل أفضل."
+  ],
+  [
+   "period",
+   "فترة",
+   "We had a short rest period after our exercise.",
+   "حصلنا على فترة راحة قصيرة بعد التمارين."
+  ],
+  [
+   "security",
+   "أمن / أمان",
+   "The school hired extra security for the big event.",
+   "وظفت المدرسة أمناً إضافياً للحدث الكبير."
+  ],
+  [
+   "budget",
+   "ميزانية",
+   "We must stick to our monthly food budget.",
+   "يجب أن نلتزم بميزانية الطعام الشهرية."
+  ]
+ ],
+ "translations": {
+  "2027": "2027",
+  "a": "أداة تنكير",
+  "affects": "يؤثر على",
+  "after": "بعد",
+  "analysts": "محللون",
+  "an": "أداة تنكير",
+  "as": "مع / بينما",
+  "at": "على / في",
+  "budget": "ميزانية",
+  "by": "من قبل / بواسطة",
+  "cases": "قضايا / حالات",
+  "changes": "يتغير / تغييرات",
+  "chief": "رئيسي / كبير",
+  "closely": "عن كثب",
+  "combat": "مكافحة",
+  "confidence": "ثقة",
+  "court": "محكمة",
+  "decades": "عقود",
+  "decision": "قرار",
+  "deficit": "عجز",
+  "eisenkot": "أيزنكوت",
+  "elections": "انتخابات",
+  "ending": "إنهاء",
+  "expanded": "مُوسع",
+  "expense": "نفقة / حساب",
+  "ex-general": "جنرال سابق",
+  "fed": "الاحتياطي الفيدرالي",
+  "finance": "مالية",
+  "finances": "مالية / موارد مالية",
+  "first": "أول / سابقة",
+  "for": "لـ / لأجل",
+  "form": "تشكيل",
+  "gadi": "غادي",
+  "give": "تقديم / أعطاء",
+  "government": "حكومة",
+  "guarantees": "ضمانات",
+  "has": "يمتلك / قام بـ",
+  "hardest": "الأصعب",
+  "hee-de": "هي-دي",
+  "higher": "أعلى / مرتفع",
+  "history": "تاريخ",
+  "hits": "يصيب / يضر",
+  "however": "مع ذلك",
+  "if": "إذا / ما إذا",
+  "impeach": "عزل / إقالة",
+  "impeachment": "عزل / مساءلة",
+  "in": "في",
+  "inflation": "تضخم",
+  "interest": "فائدة",
+  "iran": "إيران",
+  "is": "يكون",
+  "israel": "إسرائيل",
+  "israel's": "الإسرائيلي / الخاص بإسرائيل",
+  "jo": "جو",
+  "judge": "قاضٍ",
+  "justice": "قاضٍ / عدالة",
+  "korea": "كوريا",
+  "korea's": "الكوري / الخاص بكوريا",
+  "law": "قانون",
+  "martial": "عرفي / عسكري",
+  "may": "قد",
+  "minister": "وزير",
+  "minority": "أقلية",
+  "move": "خطوة / تحرك",
+  "of": "من / لـ",
+  "over": "بسبب / حول",
+  "parliament": "برلمان",
+  "past": "الماضي",
+  "period": "فترة",
+  "possibly": "ربما / محتمل",
+  "president": "رئيس",
+  "prices": "أسعار",
+  "public": "عامة",
+  "qatar": "قطر",
+  "raise": "رفع",
+  "raises": "يرفع",
+  "rates": "أسعار / معدلات",
+  "ready": "مستعد",
+  "refused": "رفض",
+  "refuses": "يرفض",
+  "revenue": "إيرادات",
+  "rising": "ارتفاع / متزايد",
+  "russia": "روسيا",
+  "russian": "روسي",
+  "say": "يقولون",
+  "says": "يقول",
+  "see": "يرى / لمعرفة",
+  "seeks": "يسعى",
+  "security": "أمن",
+  "set": "تحديد / وضع",
+  "should": "ينبغي أن",
+  "sign": "توقيع",
+  "south": "جنوب",
+  "supreme": "عليا",
+  "tame": "كبح / الترويض",
+  "targets": "يستهدف",
+  "tehran": "طهران",
+  "the": "الـ",
+  "this": "هذا / هذه",
+  "threshold": "عتبة",
+  "timeline": "جدول زمني",
+  "to": "أن / إلى",
+  "top": "كبير / أعلى",
+  "ukraine": "أوكرانيا",
+  "unemployment": "بطالة",
+  "us": "الولايات المتحدة",
+  "vote": "تصويت",
+  "voted": "صوّت",
+  "votes": "يصوت",
+  "war": "حرب",
+  "was": "كان",
+  "watch": "مراقبة",
+  "will": "سوف",
+  "year": "عام / سنة"
+ },
+ "exercises": [
+  {
+   "question": "Why is Gadi Eisenkot seeking a vote of confidence in Israel?",
+   "question_ar": "لماذا يسعى غادي أيزنكوت للحصول على تصويت بالثقة في إسرائيل؟",
+   "options": [
+    "To form a minority government.",
+    "To end the election campaign early.",
+    "To sign new security guarantees.",
+    "To change interest rates."
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What did South Korea's parliament vote to do regarding Supreme Court chief justice Jo Hee-de?",
+   "question_ar": "ما الذي صوّت برلمان كوريا الجنوبية لفعله بشأن رئيس المحكمة العليا جو هي-دي؟",
+   "options": [
+    "Appoint him to a new term.",
+    "Impeach him over martial law cases.",
+    "Cancel all martial law trials.",
+    "Pass a legislative budget."
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Why is Qatar targeting an expanded budget deficit in 2027?",
+   "question_ar": "لماذا تستهدف قطر توسيع عجز الميزانية في عام 2027؟",
+   "options": [
+    "Because of rising interest rates.",
+    "Because the Iran war has hit revenue.",
+    "Because of public sports spending.",
+    "Because of high unemployment rates."
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": {
+  "stories": [
+   "audio/2026-12-10/intermediate/news-1.mp3",
+   "audio/2026-12-10/intermediate/news-2.mp3",
+   "audio/2026-12-10/intermediate/news-3.mp3",
+   "audio/2026-12-10/intermediate/news-4.mp3",
+   "audio/2026-12-10/intermediate/news-5.mp3"
+  ],
+  "words": [
+   "audio/2026-12-10/intermediate/words/word-01.mp3",
+   "audio/2026-12-10/intermediate/words/word-02.mp3",
+   "audio/2026-11-25/words/word-06.mp3",
+   "audio/2026-11-29/intermediate/words/word-05.mp3",
+   "audio/2026-12-10/intermediate/words/word-05.mp3",
+   "audio/2026-12-10/intermediate/words/word-06.mp3",
+   "audio/2026-12-08/intermediate/words/word-08.mp3",
+   "audio/2026-12-10/intermediate/words/word-08.mp3",
+   "audio/2026-11-29/advanced/words/word-08.mp3",
+   "audio/2026-12-10/intermediate/words/word-10.mp3",
+   "audio/2026-12-10/intermediate/words/word-11.mp3",
+   "audio/2026-12-10/intermediate/words/word-12.mp3",
+   "audio/2026-12-10/intermediate/words/word-13.mp3",
+   "audio/2026-11-23/words/word-11.mp3",
+   "audio/2026-12-10/intermediate/words/word-15.mp3",
+   "audio/2026-12-10/intermediate/words/word-16.mp3",
+   "audio/2026-12-10/intermediate/words/word-17.mp3",
+   "audio/2026-12-10/intermediate/words/word-18.mp3",
+   "audio/2026-12-10/intermediate/words/word-19.mp3",
+   "audio/2026-12-10/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-12-10/intermediate/news-1-ar.mp3",
+   "audio/2026-12-10/intermediate/news-2-ar.mp3",
+   "audio/2026-12-10/intermediate/news-3-ar.mp3",
+   "audio/2026-12-10/intermediate/news-4-ar.mp3",
+   "audio/2026-12-10/intermediate/news-5-ar.mp3"
+  ]
+ }
+}

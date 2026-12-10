@@ -72,7 +72,7 @@ CANDIDATES (title — one-sentence description; this is ALL the information you 
 Choose {n_words} different major international stories most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one).
 {headline_rule}
-"summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
+"summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. Write every name EXACTLY in the form it appears in the candidates: do NOT expand abbreviations (e.g. Fed, EU, UN, US), do NOT turn a country into a demonym or the reverse (Korea/Korean), and do NOT shorten or lengthen a name. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
 Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the English.
 BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the {n_stories} stories, plus the 20 words, must be at most {budget}. Shorter is fine.
 Return JSON only:
@@ -291,7 +291,7 @@ def fetch_subscription(api_key: str) -> dict:
     return json.loads(tts.api_request("GET", "/user/subscription", api_key, timeout=30))
 
 
-def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = None, attempts: int = 4,
+def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = None, attempts: int = 5,
         subscription=None, eleven_key: str | None = None) -> Path:
     nl.check_not_expired()
     if not api_key:
@@ -318,7 +318,7 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
         errs: list[str] = []
         history: list[str] = []
         # الأفضل أولًا مع إعادة بملاحظات الرفض، ثم النماذج المجانية البديلة (كلها مجانية؛ لا شيء مدفوع)
-        sequence = [MODELS[0], MODELS[0], *MODELS[1:]][:max(attempts, 1)]
+        sequence = [MODELS[0], MODELS[0], MODELS[0], *MODELS[1:]][:max(attempts, 1)]
         for model in sequence:
             text = prompt(cands, day.strftime("%A %d %B %Y"), budget, original)
             if errs:

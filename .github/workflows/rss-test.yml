@@ -1,4 +1,3 @@
-# فحص مؤقت وللقراءة فقط: لا كتابة ولا نشر ولا استهلاك رصيد. يطبع حقائق (لا أسرارًا) كتعليقات.
 name: RSS connectivity test (temporary)
 on:
   push:
@@ -9,50 +8,34 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 3
-    env:
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
-      - name: Read-only probes
+      - name: Read-only probes (official feeds only, no secrets)
         run: |
           python3 - <<'PY'
-          import json, os, urllib.request, xml.etree.ElementTree as ET
-          def note(title, msg):
-              msg = msg.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
-              print(f"::notice title={title}::{msg}")
-          note("secrets", "gemini_present=%s anthropic_present=%s elevenlabs_present=%s" % (
-              bool(os.environ.get("GEMINI_API_KEY")), bool(os.environ.get("ANTHROPIC_API_KEY")), bool(os.environ.get("ELEVENLABS_API_KEY"))))
-          # 1) ElevenLabs: قراءة الاشتراك فقط
+          import urllib.request, re, xml.etree.ElementTree as ET
+          def note(t, m):
+              m = m.replace('%','%25').replace('\r','%0D').replace('\n','%0A'); print(f"::notice title={t}::{m}")
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent":"almodhesh-personal-learning/1.0 (feasibility check)"}), timeout=30).read()
+          # 1) RSS الرسمي الذي نستخدمه: هل فيه بنود فيديو لـ Newshour/The World Now؟
           try:
-              req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", ""), "User-Agent": "almodhesh-readonly/1.0"})
-              d = json.load(urllib.request.urlopen(req, timeout=30))
-              keys = ["tier", "status", "billing_period", "character_refresh_period", "character_count", "character_limit",
-                      "max_credit_limit_extension", "max_character_limit_extension", "can_extend_character_limit",
-                      "allowed_to_extend_character_limit", "next_character_count_reset_unix", "currency"]
-              note("elevenlabs", json.dumps({k: d.get(k, "<absent>") for k in keys}))
-          except Exception as e:
-              note("elevenlabs", "error: %s" % type(e).__name__ + " " + str(e)[:150])
-          # 2) Gemini: قائمة النماذج فقط (استدعاء مجاني لا يحاسَب)
-          try:
-              if os.environ.get("GEMINI_API_KEY"):
-                  req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
-                  d = json.load(urllib.request.urlopen(req, timeout=30))
-                  names = [m["name"].split("/")[-1] for m in d.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
-                  note("gemini-models", ", ".join(sorted(names))[:1500])
-              else:
-                  note("gemini-models", "no key")
-          except Exception as e:
-              note("gemini-models", "error: %s" % type(e).__name__ + " " + str(e)[:150])
-          # 3) RSS الحي: العناوين والأوصاف
-          try:
-              req = urllib.request.Request("https://www.aljazeera.com/xml/rss/all.xml", headers={"User-Agent": "almodhesh-personal-learning/1.0 (single read test)"})
-              root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+              root = ET.fromstring(get("https://www.aljazeera.com/xml/rss/all.xml"))
               rows = []
               for it in root.iter("item"):
-                  g = lambda t: (it.findtext(t) or "").strip()
-                  rows.append("%s | %s | %s | %s | %s" % (g("pubDate"), g("link").replace("https://www.aljazeera.com", ""), g("title"), g("description"), g("category")))
-              note("rss-items", "\n".join(rows)[:60000])
-          except Exception as e:
-              note("rss-items", "error: %s" % type(e).__name__ + " " + str(e)[:150])
+                  link = it.findtext("link") or ""; title = it.findtext("title") or ""
+                  if re.search(r"newshour|world-now|the world now", link + title, re.I): rows.append(title[:80] + " | " + link[:120])
+              note("rss-newshour", f"matches={len(rows)}\n" + "\n".join(rows[:8]))
+          except Exception as e: note("rss-newshour", "error " + repr(e)[:200])
+          # 2) خلاصة RSS الرسمية لقناة الجزيرة الإنجليزية على يوتيوب (خلاصة منصوص عليها من يوتيوب)
+          try:
+              root = ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id=UCNye-wNBqNL5ZzHSJj3l8Bg"))
+              ns = {"a":"http://www.w3.org/2005/Atom"}
+              ents = root.findall("a:entry", ns)
+              note("yt-feed", f"entries={len(ents)}\n" + "\n".join((e.findtext("a:published", namespaces=ns) or "")[:16] + " " + (e.findtext("a:title", namespaces=ns) or "")[:90] for e in ents[:15]))
+          except Exception as e: note("yt-feed", "error " + repr(e)[:200])
+          # 3) robots.txt
+          try:
+              t = get("https://www.aljazeera.com/robots.txt").decode("utf8", "replace")
+              note("robots", t[:700])
+          except Exception as e: note("robots", "error " + repr(e)[:200])
           PY

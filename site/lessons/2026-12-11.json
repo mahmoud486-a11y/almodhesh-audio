@@ -1,0 +1,739 @@
+{
+ "key": "2026-12-11",
+ "date": "الجمعة، 11 ديسمبر 2026",
+ "archive_date": "11 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "سياسة دولية",
+     "en": "Gadi Eisenkot forms new cabinet after replacing Benjamin Netanyahu. Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel. The new cabinet includes a former head of Shin Bet and a retired major-general.",
+     "ar": "غادي آيزنكوت يشكل حكومة جديدة بعد استبدال بنيامين نتنياهو. حل غادي آيزنكوت محل بنيامين نتنياهو كرئيس لوزراء إسرائيل. وتضم الحكومة الجديدة رئيساً سابقاً لجهاز الشاباك ولواءً متقاعداً.",
+     "headline": "Gadi Eisenkot forms new cabinet after replacing Benjamin Netanyahu",
+     "headline_ar": "غادي آيزنكوت يشكل حكومة جديدة بعد استبدال بنيامين نتنياهو",
+     "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel. The new cabinet includes a former head of Shin Bet and a retired major-general.",
+     "summary_ar": "حل غادي آيزنكوت محل بنيامين نتنياهو كرئيس لوزراء إسرائيل. وتضم الحكومة الجديدة رئيساً سابقاً لجهاز الشاباك ولواءً متقاعداً.",
+     "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians"
+    },
+    {
+     "topic": "اقتصاد عالمي",
+     "en": "Asian stock markets drop amid investor fears. Stock markets across Asia plunged due to fears over interest rates and artificial intelligence. Benchmark indexes in Taiwan and South Korea dropped by 5.3 percent.",
+     "ar": "انخفاض أسواق الأسهم الآسيوية وسط مخاوف المستثمرين. هوت أسواق الأسهم في جميع أنحاء آسيا بسبب المخاوف بشأن أسعار الفائدة والذكاء الاصطناعي. وانخفضت المؤشرات المرجعية في تايوان وكوريا الجنوبية بنسبة 5.3 بالمئة.",
+     "headline": "Asian stock markets drop amid investor fears",
+     "headline_ar": "انخفاض أسواق الأسهم الآسيوية وسط مخاوف المستثمرين",
+     "summary": "Stock markets across Asia plunged due to fears over interest rates and artificial intelligence. Benchmark indexes in Taiwan and South Korea dropped by 5.3 percent.",
+     "summary_ar": "هوت أسواق الأسهم في جميع أنحاء آسيا بسبب المخاوف بشأن أسعار الفائدة والذكاء الاصطناعي. وانخفضت المؤشرات المرجعية في تايوان وكوريا الجنوبية بنسبة 5.3 بالمئة.",
+     "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+    },
+    {
+     "topic": "شؤون أمريكية",
+     "en": "US congressional leaders work to prevent government shutdown. Congressional leaders are working quickly to avoid a government shutdown. They face a deadline on Friday to reach an agreement.",
+     "ar": "قادة الكونغرس الأمريكي يعملون لمنع إغلاق الحكومة. يعمل قادة الكونغرس بسرعة لتجنب إغلاق الحكومة. ويواجهون موعداً نهائياً يوم الجمعة للتوصل إلى اتفاق.",
+     "headline": "US congressional leaders work to prevent government shutdown",
+     "headline_ar": "قادة الكونغرس الأمريكي يعملون لمنع إغلاق الحكومة",
+     "summary": "Congressional leaders are working quickly to avoid a government shutdown. They face a deadline on Friday to reach an agreement.",
+     "summary_ar": "يعمل قادة الكونغرس بسرعة لتجنب إغلاق الحكومة. ويواجهون موعداً نهائياً يوم الجمعة للتوصل إلى اتفاق.",
+     "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+    },
+    {
+     "topic": "نزاعات وأزمات",
+     "en": "Troops battle armed gangs in Haitian neighborhood. Troops are fighting armed gangs in Carrefour in Port-au-Prince. The ongoing battles have left local residents trapped inside the neighborhood.",
+     "ar": "القوات تقاتل العصابات المسلحة في حي في هايتي. تقاتل القوات عصابات مسلحة في كارفور بمدينة بورت أو برنس. وأدت المعارك المستمرة إلى حصار السكان المحليين داخل الحي.",
+     "headline": "Troops battle armed gangs in Haitian neighborhood",
+     "headline_ar": "القوات تقاتل العصابات المسلحة في حي في هايتي",
+     "summary": "Troops are fighting armed gangs in Carrefour in Port-au-Prince. The ongoing battles have left local residents trapped inside the neighborhood.",
+     "summary_ar": "تقاتل القوات عصابات مسلحة في كارفور بمدينة بورت أو برنس. وأدت المعارك المستمرة إلى حصار السكان المحليين داخل الحي.",
+     "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"
+    },
+    {
+     "topic": "دبلوماسية وسياسة",
+     "en": "US House votes to end war on Iran. The US House voted again to end the war on Iran. Four Republicans joined Democrats to support the measure and push for funding cuts.",
+     "ar": "مجلس النواب الأمريكي يصوت لإنهاء الحرب على إيران. صوت مجلس النواب الأمريكي مجدداً لإنهاء الحرب على إيران. وانضم أربعة من الجمهوريين إلى الديمقراطيين لدعم الإجراء والمطالبة بخفض التمويل.",
+     "headline": "US House votes to end war on Iran",
+     "headline_ar": "مجلس النواب الأمريكي يصوت لإنهاء الحرب على إيران",
+     "summary": "The US House voted again to end the war on Iran. Four Republicans joined Democrats to support the measure and push for funding cuts.",
+     "summary_ar": "صوت مجلس النواب الأمريكي مجدداً لإنهاء الحرب على إيران. وانضم أربعة من الجمهوريين إلى الديمقراطيين لدعم الإجراء والمطالبة بخفض التمويل.",
+     "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+    }
+   ],
+   "words": [
+    [
+     "cabinet",
+     "مجلس الوزراء / خزانة",
+     "We put the clean dishes in the kitchen cabinet.",
+     "نضع الأطباق النظيفة في خزانة المطبخ."
+    ],
+    [
+     "replaced",
+     "استبدل / حل محل",
+     "I replaced my old phone with a new one.",
+     "استبدلت هاتفي القديم بهاتف جديد."
+    ],
+    [
+     "head",
+     "رئيس / رأس",
+     "He wore a warm hat on his head.",
+     "ارتدى قبعة دافئة على رأسه."
+    ],
+    [
+     "retired",
+     "متقاعد",
+     "My grandfather retired after working for thirty years.",
+     "تقاعد جدي بعد العمل لمدة ثلاثين عاماً."
+    ],
+    [
+     "markets",
+     "أسواق",
+     "She buys fresh fruit from local markets every weekend.",
+     "تشتري الفاكهة الطازجة من الأسواق المحلية كل عطلة نهاية أسبوع."
+    ],
+    [
+     "investor",
+     "مستثمر",
+     "The investor bought a small house in the city.",
+     "اشترى المستثمر بيتاً صغيراً في المدينة."
+    ],
+    [
+     "fears",
+     "مخاوف",
+     "She has fears of walking alone in the dark.",
+     "لديها مخاوف من المشي بمفردها في الظلام."
+    ],
+    [
+     "plunged",
+     "انخفض بشدة / اندفع",
+     "The child plunged into the cold pool water.",
+     "قفز الطفل في ماء المسبح البارد."
+    ],
+    [
+     "leaders",
+     "قادة",
+     "Good leaders listen carefully to their team members.",
+     "القادة الجيدون يستمعون بعناية لأعضاء فريقهم."
+    ],
+    [
+     "prevent",
+     "يمنع / يتفادى",
+     "Washing your hands can prevent many common illnesses.",
+     "غسل يديك يمكن أن يمنع العديد من الأمراض الشائعة."
+    ],
+    [
+     "shutdown",
+     "إغلاق / إيقاف تشغيل",
+     "The unexpected shutdown of the machine stopped our work.",
+     "التوقف التلقائي للآلة أوقف عملنا."
+    ],
+    [
+     "deadline",
+     "موعد نهائي",
+     "We must finish the project before Friday's deadline.",
+     "يجب أن ننهي المشروع قبل الموعد النهائي يوم الجمعة."
+    ],
+    [
+     "agreement",
+     "اتفاق",
+     "They signed a simple agreement to share the rent.",
+     "وقعوا اتفاقاً بسيطاً لمشاركة الإيجار."
+    ],
+    [
+     "troops",
+     "قوات / جنود",
+     "Many troops marched together during the parade.",
+     "سار العديد من الجنود معاً خلال العرض."
+    ],
+    [
+     "gangs",
+     "عصابات",
+     "Police stopped two dangerous gangs in the town.",
+     "أوقفت الشرطة عصابتين خطيرتين في المدينة."
+    ],
+    [
+     "residents",
+     "سكان",
+     "All local residents are invited to the community meeting.",
+     "جميع السكان المحليين مدعوون إلى اجتماع المجتمع."
+    ],
+    [
+     "trapped",
+     "محاصر / عالق",
+     "The small bird was trapped in the kitchen.",
+     "علق الطائر الصغير في المطبخ."
+    ],
+    [
+     "voted",
+     "صوّت",
+     "The students voted for their new class president.",
+     "صوت الطلاب لرئيس فصلهم الجديد."
+    ],
+    [
+     "support",
+     "يدعم / دعم",
+     "Friends always support each other in hard times.",
+     "الأصدقاء يدعمون بعضهم البعض دائماً في الأوقات الصعبة."
+    ],
+    [
+     "measure",
+     "إجراء / قياس",
+     "We need to measure the size of the room.",
+     "نحن بحاجة إلى قياس حجم الغرفة."
+    ]
+   ],
+   "translations": {
+    "a": "أداة تنكير",
+    "across": "عبر / في جميع أنحاء",
+    "after": "بعد",
+    "again": "مرة أخرى",
+    "agreement": "اتفاق",
+    "amid": "وسط / في ظل",
+    "an": "أداة تنكير",
+    "and": "و",
+    "are": "يكونون",
+    "armed": "مسلح",
+    "artificial": "اصطناعي",
+    "as": "كـ / بصفته",
+    "asia": "آسيا",
+    "asian": "آسيوي",
+    "avoid": "تجنب",
+    "battle": "معركة / يقاتل",
+    "battles": "معارك",
+    "benjamin": "بنيامين",
+    "benchmark": "مرجعي / معياري",
+    "bet": "بيت (الشاباك)",
+    "by": "بنسبة / بواسطة",
+    "cabinet": "مجلس الوزراء",
+    "carrefour": "كارفور",
+    "congressional": "مؤتمري / متعلق بالكونغرس",
+    "cuts": "تخفيضات",
+    "deadline": "موعد نهائي",
+    "democrats": "الديمقراطيون",
+    "drop": "انخفاض / هبوط",
+    "dropped": "انخفض",
+    "due": "بسبب",
+    "eisenkot": "آيزنكوت",
+    "end": "إنهاء / نهاية",
+    "face": "يواجهون",
+    "fears": "مخاوف",
+    "fighting": "يقاتل",
+    "for": "لـ / أجل",
+    "former": "سابق",
+    "forms": "يشكل",
+    "four": "أربعة",
+    "friday": "الجمعة",
+    "gadi": "غادي",
+    "gangs": "عصابات",
+    "government": "حكومة",
+    "haitian": "هايتي",
+    "has": "قام بـ",
+    "head": "رئيس / قائد",
+    "house": "مجلس النواب",
+    "in": "في",
+    "includes": "يتضمن / يشمل",
+    "indexes": "مؤشرات",
+    "inside": "داخل",
+    "intelligence": "ذكاء",
+    "interest": "فائدة",
+    "investor": "مستثمر",
+    "iran": "إيران",
+    "israel": "إسرائيل",
+    "joined": "انضم",
+    "korea": "كوريا",
+    "leaders": "قادة",
+    "left": "ترك / جعل",
+    "major-general": "لواء (رتبة عسكرية)",
+    "markets": "أسواق",
+    "measure": "إجراء / تدبير",
+    "minister": "وزير",
+    "neighborhood": "حي / منطقة سكنية",
+    "netanyahu": "نتنياهو",
+    "new": "جديد",
+    "of": "من / لـ",
+    "on": "على",
+    "ongoing": "مستمر",
+    "percent": "بالمئة",
+    "plunged": "هوت / انخفضت بشدة",
+    "port-au-prince": "بورت أو برنس",
+    "prevent": "منع / تفادي",
+    "prime": "رئيسي / رئيس",
+    "push": "ضغط / دفع",
+    "quickly": "بسرعة",
+    "rates": "أسعار / معدلات",
+    "reach": "الوصول إلى",
+    "replaced": "حل محل / استبدل",
+    "replacing": "استبدال",
+    "republicans": "الجمهوريون",
+    "residents": "سكان",
+    "retired": "متقاعد",
+    "shin": "شين (الشاباك)",
+    "shutdown": "إغلاق",
+    "south": "جنوب",
+    "stock": "أسهم / بورصة",
+    "support": "دعم / تأييد",
+    "taiwan": "تايوان",
+    "the": "أل التعريف",
+    "they": "هم",
+    "to": "إلى / لـ",
+    "trapped": "محاصرين / عالقين",
+    "troops": "قوات",
+    "us": "الولايات المتحدة",
+    "voted": "صوت",
+    "votes": "يصوت",
+    "war": "حرب",
+    "work": "يعمل",
+    "working": "يعملون"
+   },
+   "exercises": [
+    {
+     "question": "Who replaced Benjamin Netanyahu as Prime Minister of Israel?",
+     "question_ar": "من حل محل بنيامين نتنياهو كرئيس لوزراء إسرائيل؟",
+     "options": [
+      "Gadi Eisenkot",
+      "Jensen Huang",
+      "Anutin Charnvirakul",
+      "Hadi Matar"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "By how much did benchmark stock indexes drop in Taiwan and South Korea?",
+     "question_ar": "ما هي نسبة تراجع المؤشرات المرجعية في تايوان وكوريا الجنوبية؟",
+     "options": [
+      "10 percent",
+      "5.3 percent",
+      "7 percent",
+      "346 percent"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What are US congressional leaders working to avoid before Friday?",
+     "question_ar": "ما الذي يعمل قادة الكونغرس الأمريكي على تجنبه قبل يوم الجمعة؟",
+     "options": [
+      "A stock market plunge",
+      "A nuclear negotiation",
+      "A government shutdown",
+      "A no-confidence vote"
+     ],
+     "answer": 2
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-12-11/intermediate/news-1.mp3",
+     "audio/2026-12-11/intermediate/news-2.mp3",
+     "audio/2026-12-11/intermediate/news-3.mp3",
+     "audio/2026-12-11/intermediate/news-4.mp3",
+     "audio/2026-12-11/intermediate/news-5.mp3"
+    ],
+    "words": [
+     "audio/2026-12-11/intermediate/words/word-01.mp3",
+     "audio/2026-12-11/intermediate/words/word-02.mp3",
+     "audio/2026-11-29/intermediate/words/word-16.mp3",
+     "audio/2026-12-11/intermediate/words/word-04.mp3",
+     "audio/2026-12-11/intermediate/words/word-05.mp3",
+     "audio/2026-12-11/intermediate/words/word-06.mp3",
+     "audio/2026-12-11/intermediate/words/word-07.mp3",
+     "audio/2026-12-11/intermediate/words/word-08.mp3",
+     "audio/2026-12-11/intermediate/words/word-09.mp3",
+     "audio/2026-12-11/intermediate/words/word-10.mp3",
+     "audio/2026-12-08/intermediate/words/word-05.mp3",
+     "audio/2026-12-11/intermediate/words/word-12.mp3",
+     "audio/2026-11-26/intermediate/words/word-06.mp3",
+     "audio/2026-12-11/intermediate/words/word-14.mp3",
+     "audio/2026-12-11/intermediate/words/word-15.mp3",
+     "audio/2026-12-11/intermediate/words/word-16.mp3",
+     "audio/2026-12-11/intermediate/words/word-17.mp3",
+     "audio/2026-12-11/intermediate/words/word-18.mp3",
+     "audio/2026-11-24/words/word-02.mp3",
+     "audio/2026-12-11/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-11/intermediate/news-1-ar.mp3",
+     "audio/2026-12-11/intermediate/news-2-ar.mp3",
+     "audio/2026-12-11/intermediate/news-3-ar.mp3",
+     "audio/2026-12-11/intermediate/news-4-ar.mp3",
+     "audio/2026-12-11/intermediate/news-5-ar.mp3"
+    ]
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "at": "2026-12-11T09:36:09Z"
+ },
+ "review": {
+  "corrections": 3,
+  "issues": [
+   "1: Fixed typo in Arabic summary ('كريس' to 'كرئيس').",
+   "4: Improved Arabic headline phrasing ('في حي بـ هايتي' to 'في حي في هايتي').",
+   "5: Fixed grammar in Arabic headline ('أنهى' to 'لإنهاء')."
+  ],
+  "status": "done",
+  "model": "gemini-3.5-flash"
+ },
+ "stories": [
+  {
+   "topic": "سياسة دولية",
+   "en": "Gadi Eisenkot forms new cabinet after replacing Benjamin Netanyahu. Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel. The new cabinet includes a former head of Shin Bet and a retired major-general.",
+   "ar": "غادي آيزنكوت يشكل حكومة جديدة بعد استبدال بنيامين نتنياهو. حل غادي آيزنكوت محل بنيامين نتنياهو كرئيس لوزراء إسرائيل. وتضم الحكومة الجديدة رئيساً سابقاً لجهاز الشاباك ولواءً متقاعداً.",
+   "headline": "Gadi Eisenkot forms new cabinet after replacing Benjamin Netanyahu",
+   "headline_ar": "غادي آيزنكوت يشكل حكومة جديدة بعد استبدال بنيامين نتنياهو",
+   "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel. The new cabinet includes a former head of Shin Bet and a retired major-general.",
+   "summary_ar": "حل غادي آيزنكوت محل بنيامين نتنياهو كرئيس لوزراء إسرائيل. وتضم الحكومة الجديدة رئيساً سابقاً لجهاز الشاباك ولواءً متقاعداً.",
+   "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians"
+  },
+  {
+   "topic": "اقتصاد عالمي",
+   "en": "Asian stock markets drop amid investor fears. Stock markets across Asia plunged due to fears over interest rates and artificial intelligence. Benchmark indexes in Taiwan and South Korea dropped by 5.3 percent.",
+   "ar": "انخفاض أسواق الأسهم الآسيوية وسط مخاوف المستثمرين. هوت أسواق الأسهم في جميع أنحاء آسيا بسبب المخاوف بشأن أسعار الفائدة والذكاء الاصطناعي. وانخفضت المؤشرات المرجعية في تايوان وكوريا الجنوبية بنسبة 5.3 بالمئة.",
+   "headline": "Asian stock markets drop amid investor fears",
+   "headline_ar": "انخفاض أسواق الأسهم الآسيوية وسط مخاوف المستثمرين",
+   "summary": "Stock markets across Asia plunged due to fears over interest rates and artificial intelligence. Benchmark indexes in Taiwan and South Korea dropped by 5.3 percent.",
+   "summary_ar": "هوت أسواق الأسهم في جميع أنحاء آسيا بسبب المخاوف بشأن أسعار الفائدة والذكاء الاصطناعي. وانخفضت المؤشرات المرجعية في تايوان وكوريا الجنوبية بنسبة 5.3 بالمئة.",
+   "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+  },
+  {
+   "topic": "شؤون أمريكية",
+   "en": "US congressional leaders work to prevent government shutdown. Congressional leaders are working quickly to avoid a government shutdown. They face a deadline on Friday to reach an agreement.",
+   "ar": "قادة الكونغرس الأمريكي يعملون لمنع إغلاق الحكومة. يعمل قادة الكونغرس بسرعة لتجنب إغلاق الحكومة. ويواجهون موعداً نهائياً يوم الجمعة للتوصل إلى اتفاق.",
+   "headline": "US congressional leaders work to prevent government shutdown",
+   "headline_ar": "قادة الكونغرس الأمريكي يعملون لمنع إغلاق الحكومة",
+   "summary": "Congressional leaders are working quickly to avoid a government shutdown. They face a deadline on Friday to reach an agreement.",
+   "summary_ar": "يعمل قادة الكونغرس بسرعة لتجنب إغلاق الحكومة. ويواجهون موعداً نهائياً يوم الجمعة للتوصل إلى اتفاق.",
+   "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+  },
+  {
+   "topic": "نزاعات وأزمات",
+   "en": "Troops battle armed gangs in Haitian neighborhood. Troops are fighting armed gangs in Carrefour in Port-au-Prince. The ongoing battles have left local residents trapped inside the neighborhood.",
+   "ar": "القوات تقاتل العصابات المسلحة في حي في هايتي. تقاتل القوات عصابات مسلحة في كارفور بمدينة بورت أو برنس. وأدت المعارك المستمرة إلى حصار السكان المحليين داخل الحي.",
+   "headline": "Troops battle armed gangs in Haitian neighborhood",
+   "headline_ar": "القوات تقاتل العصابات المسلحة في حي في هايتي",
+   "summary": "Troops are fighting armed gangs in Carrefour in Port-au-Prince. The ongoing battles have left local residents trapped inside the neighborhood.",
+   "summary_ar": "تقاتل القوات عصابات مسلحة في كارفور بمدينة بورت أو برنس. وأدت المعارك المستمرة إلى حصار السكان المحليين داخل الحي.",
+   "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"
+  },
+  {
+   "topic": "دبلوماسية وسياسة",
+   "en": "US House votes to end war on Iran. The US House voted again to end the war on Iran. Four Republicans joined Democrats to support the measure and push for funding cuts.",
+   "ar": "مجلس النواب الأمريكي يصوت لإنهاء الحرب على إيران. صوت مجلس النواب الأمريكي مجدداً لإنهاء الحرب على إيران. وانضم أربعة من الجمهوريين إلى الديمقراطيين لدعم الإجراء والمطالبة بخفض التمويل.",
+   "headline": "US House votes to end war on Iran",
+   "headline_ar": "مجلس النواب الأمريكي يصوت لإنهاء الحرب على إيران",
+   "summary": "The US House voted again to end the war on Iran. Four Republicans joined Democrats to support the measure and push for funding cuts.",
+   "summary_ar": "صوت مجلس النواب الأمريكي مجدداً لإنهاء الحرب على إيران. وانضم أربعة من الجمهوريين إلى الديمقراطيين لدعم الإجراء والمطالبة بخفض التمويل.",
+   "source": "الجزيرة الإنجليزية · 11 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+  }
+ ],
+ "words": [
+  [
+   "cabinet",
+   "مجلس الوزراء / خزانة",
+   "We put the clean dishes in the kitchen cabinet.",
+   "نضع الأطباق النظيفة في خزانة المطبخ."
+  ],
+  [
+   "replaced",
+   "استبدل / حل محل",
+   "I replaced my old phone with a new one.",
+   "استبدلت هاتفي القديم بهاتف جديد."
+  ],
+  [
+   "head",
+   "رئيس / رأس",
+   "He wore a warm hat on his head.",
+   "ارتدى قبعة دافئة على رأسه."
+  ],
+  [
+   "retired",
+   "متقاعد",
+   "My grandfather retired after working for thirty years.",
+   "تقاعد جدي بعد العمل لمدة ثلاثين عاماً."
+  ],
+  [
+   "markets",
+   "أسواق",
+   "She buys fresh fruit from local markets every weekend.",
+   "تشتري الفاكهة الطازجة من الأسواق المحلية كل عطلة نهاية أسبوع."
+  ],
+  [
+   "investor",
+   "مستثمر",
+   "The investor bought a small house in the city.",
+   "اشترى المستثمر بيتاً صغيراً في المدينة."
+  ],
+  [
+   "fears",
+   "مخاوف",
+   "She has fears of walking alone in the dark.",
+   "لديها مخاوف من المشي بمفردها في الظلام."
+  ],
+  [
+   "plunged",
+   "انخفض بشدة / اندفع",
+   "The child plunged into the cold pool water.",
+   "قفز الطفل في ماء المسبح البارد."
+  ],
+  [
+   "leaders",
+   "قادة",
+   "Good leaders listen carefully to their team members.",
+   "القادة الجيدون يستمعون بعناية لأعضاء فريقهم."
+  ],
+  [
+   "prevent",
+   "يمنع / يتفادى",
+   "Washing your hands can prevent many common illnesses.",
+   "غسل يديك يمكن أن يمنع العديد من الأمراض الشائعة."
+  ],
+  [
+   "shutdown",
+   "إغلاق / إيقاف تشغيل",
+   "The unexpected shutdown of the machine stopped our work.",
+   "التوقف التلقائي للآلة أوقف عملنا."
+  ],
+  [
+   "deadline",
+   "موعد نهائي",
+   "We must finish the project before Friday's deadline.",
+   "يجب أن ننهي المشروع قبل الموعد النهائي يوم الجمعة."
+  ],
+  [
+   "agreement",
+   "اتفاق",
+   "They signed a simple agreement to share the rent.",
+   "وقعوا اتفاقاً بسيطاً لمشاركة الإيجار."
+  ],
+  [
+   "troops",
+   "قوات / جنود",
+   "Many troops marched together during the parade.",
+   "سار العديد من الجنود معاً خلال العرض."
+  ],
+  [
+   "gangs",
+   "عصابات",
+   "Police stopped two dangerous gangs in the town.",
+   "أوقفت الشرطة عصابتين خطيرتين في المدينة."
+  ],
+  [
+   "residents",
+   "سكان",
+   "All local residents are invited to the community meeting.",
+   "جميع السكان المحليين مدعوون إلى اجتماع المجتمع."
+  ],
+  [
+   "trapped",
+   "محاصر / عالق",
+   "The small bird was trapped in the kitchen.",
+   "علق الطائر الصغير في المطبخ."
+  ],
+  [
+   "voted",
+   "صوّت",
+   "The students voted for their new class president.",
+   "صوت الطلاب لرئيس فصلهم الجديد."
+  ],
+  [
+   "support",
+   "يدعم / دعم",
+   "Friends always support each other in hard times.",
+   "الأصدقاء يدعمون بعضهم البعض دائماً في الأوقات الصعبة."
+  ],
+  [
+   "measure",
+   "إجراء / قياس",
+   "We need to measure the size of the room.",
+   "نحن بحاجة إلى قياس حجم الغرفة."
+  ]
+ ],
+ "translations": {
+  "a": "أداة تنكير",
+  "across": "عبر / في جميع أنحاء",
+  "after": "بعد",
+  "again": "مرة أخرى",
+  "agreement": "اتفاق",
+  "amid": "وسط / في ظل",
+  "an": "أداة تنكير",
+  "and": "و",
+  "are": "يكونون",
+  "armed": "مسلح",
+  "artificial": "اصطناعي",
+  "as": "كـ / بصفته",
+  "asia": "آسيا",
+  "asian": "آسيوي",
+  "avoid": "تجنب",
+  "battle": "معركة / يقاتل",
+  "battles": "معارك",
+  "benjamin": "بنيامين",
+  "benchmark": "مرجعي / معياري",
+  "bet": "بيت (الشاباك)",
+  "by": "بنسبة / بواسطة",
+  "cabinet": "مجلس الوزراء",
+  "carrefour": "كارفور",
+  "congressional": "مؤتمري / متعلق بالكونغرس",
+  "cuts": "تخفيضات",
+  "deadline": "موعد نهائي",
+  "democrats": "الديمقراطيون",
+  "drop": "انخفاض / هبوط",
+  "dropped": "انخفض",
+  "due": "بسبب",
+  "eisenkot": "آيزنكوت",
+  "end": "إنهاء / نهاية",
+  "face": "يواجهون",
+  "fears": "مخاوف",
+  "fighting": "يقاتل",
+  "for": "لـ / أجل",
+  "former": "سابق",
+  "forms": "يشكل",
+  "four": "أربعة",
+  "friday": "الجمعة",
+  "gadi": "غادي",
+  "gangs": "عصابات",
+  "government": "حكومة",
+  "haitian": "هايتي",
+  "has": "قام بـ",
+  "head": "رئيس / قائد",
+  "house": "مجلس النواب",
+  "in": "في",
+  "includes": "يتضمن / يشمل",
+  "indexes": "مؤشرات",
+  "inside": "داخل",
+  "intelligence": "ذكاء",
+  "interest": "فائدة",
+  "investor": "مستثمر",
+  "iran": "إيران",
+  "israel": "إسرائيل",
+  "joined": "انضم",
+  "korea": "كوريا",
+  "leaders": "قادة",
+  "left": "ترك / جعل",
+  "major-general": "لواء (رتبة عسكرية)",
+  "markets": "أسواق",
+  "measure": "إجراء / تدبير",
+  "minister": "وزير",
+  "neighborhood": "حي / منطقة سكنية",
+  "netanyahu": "نتنياهو",
+  "new": "جديد",
+  "of": "من / لـ",
+  "on": "على",
+  "ongoing": "مستمر",
+  "percent": "بالمئة",
+  "plunged": "هوت / انخفضت بشدة",
+  "port-au-prince": "بورت أو برنس",
+  "prevent": "منع / تفادي",
+  "prime": "رئيسي / رئيس",
+  "push": "ضغط / دفع",
+  "quickly": "بسرعة",
+  "rates": "أسعار / معدلات",
+  "reach": "الوصول إلى",
+  "replaced": "حل محل / استبدل",
+  "replacing": "استبدال",
+  "republicans": "الجمهوريون",
+  "residents": "سكان",
+  "retired": "متقاعد",
+  "shin": "شين (الشاباك)",
+  "shutdown": "إغلاق",
+  "south": "جنوب",
+  "stock": "أسهم / بورصة",
+  "support": "دعم / تأييد",
+  "taiwan": "تايوان",
+  "the": "أل التعريف",
+  "they": "هم",
+  "to": "إلى / لـ",
+  "trapped": "محاصرين / عالقين",
+  "troops": "قوات",
+  "us": "الولايات المتحدة",
+  "voted": "صوت",
+  "votes": "يصوت",
+  "war": "حرب",
+  "work": "يعمل",
+  "working": "يعملون"
+ },
+ "exercises": [
+  {
+   "question": "Who replaced Benjamin Netanyahu as Prime Minister of Israel?",
+   "question_ar": "من حل محل بنيامين نتنياهو كرئيس لوزراء إسرائيل؟",
+   "options": [
+    "Gadi Eisenkot",
+    "Jensen Huang",
+    "Anutin Charnvirakul",
+    "Hadi Matar"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "By how much did benchmark stock indexes drop in Taiwan and South Korea?",
+   "question_ar": "ما هي نسبة تراجع المؤشرات المرجعية في تايوان وكوريا الجنوبية؟",
+   "options": [
+    "10 percent",
+    "5.3 percent",
+    "7 percent",
+    "346 percent"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What are US congressional leaders working to avoid before Friday?",
+   "question_ar": "ما الذي يعمل قادة الكونغرس الأمريكي على تجنبه قبل يوم الجمعة؟",
+   "options": [
+    "A stock market plunge",
+    "A nuclear negotiation",
+    "A government shutdown",
+    "A no-confidence vote"
+   ],
+   "answer": 2
+  }
+ ],
+ "audio": {
+  "stories": [
+   "audio/2026-12-11/intermediate/news-1.mp3",
+   "audio/2026-12-11/intermediate/news-2.mp3",
+   "audio/2026-12-11/intermediate/news-3.mp3",
+   "audio/2026-12-11/intermediate/news-4.mp3",
+   "audio/2026-12-11/intermediate/news-5.mp3"
+  ],
+  "words": [
+   "audio/2026-12-11/intermediate/words/word-01.mp3",
+   "audio/2026-12-11/intermediate/words/word-02.mp3",
+   "audio/2026-11-29/intermediate/words/word-16.mp3",
+   "audio/2026-12-11/intermediate/words/word-04.mp3",
+   "audio/2026-12-11/intermediate/words/word-05.mp3",
+   "audio/2026-12-11/intermediate/words/word-06.mp3",
+   "audio/2026-12-11/intermediate/words/word-07.mp3",
+   "audio/2026-12-11/intermediate/words/word-08.mp3",
+   "audio/2026-12-11/intermediate/words/word-09.mp3",
+   "audio/2026-12-11/intermediate/words/word-10.mp3",
+   "audio/2026-12-08/intermediate/words/word-05.mp3",
+   "audio/2026-12-11/intermediate/words/word-12.mp3",
+   "audio/2026-11-26/intermediate/words/word-06.mp3",
+   "audio/2026-12-11/intermediate/words/word-14.mp3",
+   "audio/2026-12-11/intermediate/words/word-15.mp3",
+   "audio/2026-12-11/intermediate/words/word-16.mp3",
+   "audio/2026-12-11/intermediate/words/word-17.mp3",
+   "audio/2026-12-11/intermediate/words/word-18.mp3",
+   "audio/2026-11-24/words/word-02.mp3",
+   "audio/2026-12-11/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-12-11/intermediate/news-1-ar.mp3",
+   "audio/2026-12-11/intermediate/news-2-ar.mp3",
+   "audio/2026-12-11/intermediate/news-3-ar.mp3",
+   "audio/2026-12-11/intermediate/news-4-ar.mp3",
+   "audio/2026-12-11/intermediate/news-5-ar.mp3"
+  ]
+ }
+}

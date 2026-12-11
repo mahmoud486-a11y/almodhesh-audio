@@ -70,6 +70,7 @@ CANDIDATES (title — one-sentence description; this is ALL the information you 
 {rows}
 
 Choose {n_words} different major international stories most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
+Selection signals (you only see the RSS, so never claim a story was shown on any TV programme): prefer stories that have a [video] item, or several candidates about the same event, because those are the signs of major, continuing coverage; apply no category or region quotas.
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one).
 {headline_rule}
 "summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. Write every name EXACTLY in the form it appears in the candidates: do NOT expand abbreviations (e.g. Fed, EU, UN, US), do NOT turn a country into a demonym or the reverse (Korea/Korean), and do NOT shorten or lengthen a name. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
@@ -279,6 +280,7 @@ def to_lesson(data: dict, cands: list[dict], day: datetime) -> dict:
     lesson = {"key": day.strftime("%Y-%m-%d"), "date": dl.arabic_long_date(day), "archive_date": dl.arabic_short_date(day),
               "archive_title": "أخبار الجزيرة الإنجليزية", "default_level": nl.LEVEL, "levels": {nl.LEVEL: view},
               "generated": {"by": "gemini-free", "source": "Al Jazeera English RSS titles and descriptions",
+                            "selection": {"basis": "official RSS + video indicators", "programme_coverage": "unverified"},
                             "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")},
               "review": data.get("_review", {"status": "skipped"}), "pending_audio": True}
     for k in ("stories", "words", "translations", "exercises", "audio"):

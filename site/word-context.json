@@ -1,0 +1,1359 @@
+{
+ "version": 1,
+ "lessons": {
+  "2026-12-12": {
+   "0": {
+    "former": {
+     "m": "سابق",
+     "e": "The former manager returned to visit his old team.",
+     "a": "عاد المدير السابق لزيارة فريقه القديم."
+    },
+    "leader": {
+     "m": "قائد",
+     "e": "The team leader assigned new tasks to everyone today.",
+     "a": "عَيَّن قائد الفريق مهام جديدة للجميع اليوم."
+    },
+    "returns": {
+     "m": "يعود",
+     "e": "He returns home every evening after a long workday.",
+     "a": "يعود إلى المنزل كل مساء بعد يوم عمل طويل."
+    },
+    "nine": {
+     "m": "تسعة",
+     "e": "I will meet you at nine o'clock tomorrow morning.",
+     "a": "سألتقي بك في الساعة التاسعة صباح غد."
+    },
+    "years": {
+     "m": "سنوات",
+     "e": "She lived in Chicago for five years before moving here.",
+     "a": "عاشت في شيكاغو لمدة خمس سنوات قبل الانتقال إلى هنا."
+    },
+    "exile": {
+     "m": "منفى",
+     "e": "The political activist lived in exile for many years.",
+     "a": "عاش الناشط السياسي في المنفى لسنوات عديدة."
+    },
+    "returned": {
+     "m": "عاد",
+     "e": "She returned to her hometown after finishing college.",
+     "a": "عادت إلى مسقط رأسها بعد إنهاء الدراسة الجامعية."
+    },
+    "fled": {
+     "m": "فرّ / هرب",
+     "e": "Hundreds of families fled the war zone last night.",
+     "a": "فرت مئات العائلات من منطقة الحرب ليلة أمس."
+    },
+    "avoid": {
+     "m": "تجنب / تفادي",
+     "e": "You should avoid heavy traffic by leaving early.",
+     "a": "عليك تجنب الازدحام المروري الشديد بالمغادرة مبكراً."
+    },
+    "arrest": {
+     "m": "اعتقال / توقيف",
+     "e": "The police made an arrest following the investigation.",
+     "a": "قامت الشرطة بإجراء اعتقال بعد التحقيق."
+    },
+    "amnesty": {
+     "m": "عفو عام",
+     "e": "The government granted an amnesty to nonviolent offenders.",
+     "a": "منحت الحكومة عفواً عاماً لمرتكبي الجرائم غير العنيفة."
+    },
+    "decision": {
+     "m": "قرار",
+     "e": "Making an important decision requires careful thought.",
+     "a": "اتخاذ قرار مهم يتطلب تفكيراً عميقاً."
+    }
+   },
+   "1": {
+    "agree": {
+     "m": "يتفقان / يوافقان",
+     "e": "Both companies agree to sign the contract tomorrow.",
+     "a": "توافق كلا الشركتين على توقيع العقد غداً."
+    },
+    "holiday": {
+     "m": "عطلة / عيد",
+     "e": "We are planning a family trip for the holiday.",
+     "a": "نحن نخطط لرحلة عائلية بمناسبة العطلة."
+    },
+    "ceasefire": {
+     "m": "وقف إطلاق النار",
+     "e": "Both sides agreed to a temporary ceasefire.",
+     "a": "وافق الطرفان على وقف مؤقت لإطلاق النار."
+    },
+    "backed": {
+     "m": "دعم / أيد",
+     "e": "Several members backed the new community proposal.",
+     "a": "أيد العديد من الأعضاء المقترح المجتمعي الجديد."
+    },
+    "two": {
+     "m": "اثنتين / اثنين",
+     "e": "I bought two tickets for the concert next week.",
+     "a": "اشتريت تذكرتين للحفل الموسيقي الأسبوع القادم."
+    },
+    "short": {
+     "m": "قصير",
+     "e": "We took a short break after the long meeting.",
+     "a": "أخذنا استراحة قصيرة بعد الاجتماع الطويل."
+    },
+    "truces": {
+     "m": "هدنات",
+     "e": "Temporary truces allowed civilians to leave the city safely.",
+     "a": "سمحت الهدنات المؤقتة للمدنيين بمغادرة المدينة بسلام."
+    },
+    "person": {
+     "m": "شخص",
+     "e": "Only one person is allowed in the office at a time.",
+     "a": "يُسمح لشخص واحد فقط بالتواجد في المكتب في كل مرة."
+    },
+    "prisoner": {
+     "m": "سجين / أسير",
+     "e": "The prisoner was released after serving his full sentence.",
+     "a": "أُطلق سراح السجين بعد قضاء مدة عقوبته كاملة."
+    },
+    "swap": {
+     "m": "تبادل",
+     "e": "The two nations arranged a quick prisoner swap.",
+     "a": "نظمت الدولتان تبادلاً سريعا للأسرى."
+    },
+    "occurred": {
+     "m": "حدث / وقع",
+     "e": "The accident occurred near the main city intersection.",
+     "a": "وقع الحادث بالقرب من التقاطع الرئيسي للمدينة."
+    },
+    "called": {
+     "m": "اتصل بـ",
+     "e": "She called her doctor to change her appointment time.",
+     "a": "اتصلت بطبيبها لتغيير موعدها."
+    }
+   },
+   "2": {
+    "government": {
+     "m": "حكومة",
+     "e": "The local government launched a new recycling initiative.",
+     "a": "أطلقت الحكومة المحلية مبادرة جديدة لإعادة التدوير."
+    },
+    "collapses": {
+     "m": "تنهار",
+     "e": "A government collapses when parties fail to reach agreements.",
+     "a": "تنهار الحكومة عندما تفشل الأحزاب في التوصل إلى اتفاقات."
+    },
+    "prime": {
+     "m": "رئيس (في رئيس الوزراء)",
+     "e": "The prime minister gave a speech on national television.",
+     "a": "ألقى رئيس الوزراء خطاباً على التلفزيون الوطني."
+    },
+    "minister": {
+     "m": "وزير",
+     "e": "The defense minister answered questions from reporters today.",
+     "a": "أجاب وزير الدفاع على أسئلة الصحفيين اليوم."
+    },
+    "resigns": {
+     "m": "يستقيل",
+     "e": "The manager resigns after ten years of dedicated service.",
+     "a": "يستقيل المدير بعد عشر سنوات من الخدمة التفانية."
+    },
+    "accepted": {
+     "m": "قبل",
+     "e": "The board accepted the proposal after a brief discussion.",
+     "a": "قبل مجلس الإدارة المقترح بعد مناقشة قصيرة."
+    },
+    "resignation": {
+     "m": "استقالة",
+     "e": "He handed in his resignation to the company president.",
+     "a": "قدم استقالته إلى رئيس الشركة."
+    },
+    "collapsed": {
+     "m": "انهارت",
+     "e": "The talks collapsed after hours of difficult negotiations.",
+     "a": "انهارت المحادثات بعد ساعات من المفاوضات الصعبة."
+    },
+    "failed": {
+     "m": "فشلت",
+     "e": "The company failed to reach its annual sales target.",
+     "a": "فشلت الشركة في تحقيق هدف مبيعاتها السنوي."
+    },
+    "break": {
+     "m": "كسر (الجمود)",
+     "e": "Negotiations helped break the long agreement deadlock.",
+     "a": "ساعدت المفاوضات في كسر الجمود الطويل في الاتفاقية."
+    },
+    "budget": {
+     "m": "ميزانية / موازنة",
+     "e": "The city council approved the new annual budget.",
+     "a": "وافق مجلس المدينة على الميزانية السنوية الجديدة."
+    },
+    "deadlock": {
+     "m": "جمود / طريق مسدود",
+     "e": "Both parties hope to break the current budget deadlock.",
+     "a": "يأمل كلا الطرفين كسر الجمود الحالي في الميزانية."
+    }
+   },
+   "3": {
+    "tensions": {
+     "m": "توترات",
+     "e": "Tensions between the two rival companies remain very high.",
+     "a": "تظل التوترات بين الشركتين المتنافستين مرتفعة للغاية."
+    },
+    "between": {
+     "m": "بين",
+     "e": "The store is located between the bank and the pharmacy.",
+     "a": "يقع المتجر بين البنك والصيدلية."
+    },
+    "government": {
+     "m": "حكومة",
+     "e": "The federal government passed a new environmental protection law.",
+     "a": "أقرت الحكومة الفيدرالية قانوناً جديداً لحماية البيئة."
+    },
+    "trigger": {
+     "m": "تثير / تسبب",
+     "e": "High stress levels can trigger severe migraine headaches.",
+     "a": "يمكن لمستويات التوتر العالية أن تثير صداعاً نصفياً حاداً."
+    },
+    "protests": {
+     "m": "احتجاجات",
+     "e": "The new tax policy sparked protests across the city.",
+     "a": "أثارت السياسة الضريبية الجديدة احتجاجات في جميع أنحاء المدينة."
+    },
+    "rising": {
+     "m": "تتصاعد / ترتفع",
+     "e": "Housing prices have been rising steadily over the past year.",
+     "a": "كانت أسعار المساكن ترتفع بثبات خلال العام الماضي."
+    },
+    "sparked": {
+     "m": "أشعلت / أثارت",
+     "e": "The news report sparked a major public debate yesterday.",
+     "a": "أثار التقرير الإخباري جدلاً عاماً كبيراً يوم أمس."
+    },
+    "across": {
+     "m": "في جميع أنحاء / عبر",
+     "e": "We traveled across the country during our summer vacation.",
+     "a": "سافرنا عبر البلاد خلال عطلتنا الصيفية."
+    }
+   },
+   "4": {
+    "deliver": {
+     "m": "يولّدون",
+     "e": "Doctors worked quickly to deliver the baby safely tonight.",
+     "a": "عمل الأطباء بسرعة لتوليد الطفل بسلام الليلة."
+    },
+    "baby": {
+     "m": "طفل رضيع",
+     "e": "The new parents brought their healthy baby home today.",
+     "a": "أحضر الأبوان الجديدان طفلهما السليم إلى المنزل اليوم."
+    },
+    "attack": {
+     "m": "هجوم",
+     "e": "Security forces responded immediately to the sudden attack.",
+     "a": "استجابت قوات الأمن فوراً للهجوم المفاجئ."
+    },
+    "kills": {
+     "m": "يقتل",
+     "e": "Extreme heat kills hundreds of plants in the desert.",
+     "a": "تقتل الحرارة الشديدة مئات النباتات في الصحراء."
+    },
+    "parents": {
+     "m": "والدين",
+     "e": "Her parents visited her during her first week at college.",
+     "a": "زارها والداها خلال أسبوعها الأول في الكلية."
+    },
+    "delivered": {
+     "m": "توليده / وُلِد",
+     "e": "The baby was delivered by a skilled medical team.",
+     "a": "تم توليد الطفل بواسطة فريق طبي ماهر."
+    },
+    "emergency": {
+     "m": "طارئ / طوارئ",
+     "e": "Please call the emergency number if you need immediate help.",
+     "a": "يرجى الاتصال برقم الطوارئ إذا كنت بحاجة إلى مساعدة فورية."
+    },
+    "caesarean": {
+     "m": "قيصرية",
+     "e": "The doctor performed a caesarean section to deliver the baby.",
+     "a": "أجرى الطبيب عملية قيصرية لتوليد الطفل."
+    },
+    "section": {
+     "m": "عملية (قيصرية)",
+     "e": "She had a successful caesarean section at the hospital.",
+     "a": "خضعت لعملية قيصرية ناجحة في المستشفى."
+    },
+    "pregnant": {
+     "m": "حامل",
+     "e": "The pregnant woman attended a prenatal health class today.",
+     "a": "حضرت المرأة الحامل حصة صحية لقبل الولادة اليوم."
+    },
+    "mother": {
+     "m": "أم",
+     "e": "My mother bakes delicious bread every weekend morning.",
+     "a": "تخبز أمي خبزاً لذيذاً كل صباح في عطلة نهاية الأسبوع."
+    },
+    "father": {
+     "m": "أب",
+     "e": "Her father works as an engineer for a construction firm.",
+     "a": "يعمل والدها كمهندس في شركة بناء."
+    },
+    "killed": {
+     "m": "قُتلوا",
+     "e": "Two civilians were killed in the sudden building collapse.",
+     "a": "قُتل مدنيان في انهيار المبنى المفاجئ."
+    },
+    "attacks": {
+     "m": "هجمات",
+     "e": "The city increased security after a series of cyber attacks.",
+     "a": "زادت المدينة الأمن بعد سلسلة من الهجمات الإلكترونية."
+    },
+    "enclave": {
+     "m": "جيب / منطقة محاطة",
+     "e": "Thousands of residents live in the small coastal enclave.",
+     "a": "يعيش آلاف السكان في الجيب الساحلي الصغير."
+    },
+    "continued": {
+     "m": "استمرت",
+     "e": "Heavy rain continued for three days without any pause.",
+     "a": "استمر المطر الغزير لمدة ثلاثة أيام دون أي توقف."
+    },
+    "second": {
+     "m": "ثاني",
+     "e": "This is the second time I have visited this city.",
+     "a": "هذه هي المرة الثانية التي أزور فيها هذه المدينة."
+    },
+    "day": {
+     "m": "يوم",
+     "e": "Today is a bright and sunlit day for a walk.",
+     "a": "اليوم يوم مشرق ومضيء للشمس للقيام بنزهة."
+    },
+    "taking": {
+     "m": "تولي (السلطة)",
+     "e": "The new president is taking power after winning the vote.",
+     "a": "يتولى الرئيس الجديد السلطة بعد الفوز بالانتخابات."
+    },
+    "power": {
+     "m": "سلطة / حكم",
+     "e": "The political party gained power after the election results.",
+     "a": "اكتسب الحزب السياسي السلطة بعد نتائج الانتخابات."
+    }
+   }
+  },
+  "2026-12-11": {
+   "0": {
+    "forms": {
+     "m": "يشكّل",
+     "e": "The new prime minister forms a cabinet after the election.",
+     "a": "يشكل رئيس الوزراء الجديد حكومة بعد الانتخابات."
+    },
+    "cabinet": {
+     "m": "مجلس الوزراء / حكومة",
+     "e": "The president met with his cabinet to discuss economic policy.",
+     "a": "التقى الرئيس بمجلس وزرائه لمناقشة السياسة الاقتصادية."
+    },
+    "replacing": {
+     "m": "استبدال / حلول محل",
+     "e": "The company is replacing old computers with modern models.",
+     "a": "تقوم الشركة باستبدال أجهزة الكمبيوتر القديمة بطرازات حديثة."
+    },
+    "replaced": {
+     "m": "حل محل / استبدل",
+     "e": "The new manager replaced the previous director last week.",
+     "a": "حل المدير الجديد محل المدير السابق الأسبوع الماضي."
+    },
+    "prime": {
+     "m": "رئيس (في رئيس الوزراء)",
+     "e": "The prime minister held a news conference yesterday morning.",
+     "a": "عقد رئيس الوزراء مؤتمراً صحفياً صباح أمس."
+    },
+    "minister": {
+     "m": "وزير",
+     "e": "The foreign minister met with international diplomats today.",
+     "a": "التقى وزير الخارجية بدبلوماسيين دوليين اليوم."
+    },
+    "includes": {
+     "m": "يتضمن / يشمل",
+     "e": "The package tour includes breakfast and transportation.",
+     "a": "تتضمن الجولة السياحية الشاملة الإفطار والمواصلات."
+    },
+    "former": {
+     "m": "سابق",
+     "e": "The former president gave a speech at the university.",
+     "a": "ألقى الرئيس السابق خطاباً في الجامعة."
+    },
+    "head": {
+     "m": "رئيس / مدير",
+     "e": "She was appointed as the head of the marketing department.",
+     "a": "تم تعيينها رئيسة لقسم التسويق."
+    },
+    "retired": {
+     "m": "متقاعد",
+     "e": "The retired officer now teaches history at the local college.",
+     "a": "يُدرّس الضابط المتقاعد الآن التاريخ في الكلية المحلية."
+    },
+    "major-general": {
+     "m": "لواء (رتبة عسكرية)",
+     "e": "The major-general led the peacekeeping operations in the region.",
+     "a": "قاد اللواء عمليات حفظ السلام في المنطقة."
+    }
+   },
+   "1": {
+    "stock": {
+     "m": "أسهم / بورصة",
+     "e": "Investors closely monitor stock market movements every afternoon.",
+     "a": "يراقب المستثمرون تحركات سوق الأسهم عن كثب كل بعد ظهر."
+    },
+    "markets": {
+     "m": "أسواق",
+     "e": "Financial markets reacted quickly to the inflation report.",
+     "a": "تفاعلت الأسواق المالية بسرعة مع تقرير التضخم."
+    },
+    "drop": {
+     "m": "يهبط / ينخفض",
+     "e": "Gas prices often drop during the winter season.",
+     "a": "غالباً ما تنخفض أسعار البنزين خلال فصل الشتاء."
+    },
+    "amid": {
+     "m": "وسط / في ظل",
+     "e": "The company expanded amid growing demand for green energy.",
+     "a": "توسعت الشركة وسط الطلب المتزايد على الطاقة الخضراء."
+    },
+    "investor": {
+     "m": "مستثمر",
+     "e": "Each investor expressed concern about rising interest rates.",
+     "a": "أعرب كل مستثمر عن قلقه بشأن ارتفاع أسعار الفائدة."
+    },
+    "fears": {
+     "m": "مخاوف",
+     "e": "Economic fears caused stock prices to fluctuate sharply today.",
+     "a": "تسببت المخاوف الاقتصادية في تقلب أسعار الأسهم بشدة اليوم."
+    },
+    "across": {
+     "m": "في جميع أنحاء / عبر",
+     "e": "Tech sales increased across all major markets this quarter.",
+     "a": "زادت مبيعات التكنولوجيا في جميع الأسواق الرئيسية هذا الربع."
+    },
+    "plunged": {
+     "m": "هبطت بشدة / انخفضت",
+     "e": "Market indexes plunged after the sudden announcement today.",
+     "a": "هبطت مؤشرات السوق بشدة بعد الإعلان المفاجئ اليوم."
+    },
+    "due": {
+     "m": "بسبب / جراء",
+     "e": "The flight was delayed due to heavy snowfall.",
+     "a": "تأخرت الرحلة الجوية بسبب تساقط الثلوج الغزير."
+    },
+    "interest": {
+     "m": "فائدة (في أسعار الفائدة)",
+     "e": "The central bank raised interest rates to control inflation.",
+     "a": "رفع البنك المركزي أسعار الفائدة للسيطرة على التضخم."
+    },
+    "rates": {
+     "m": "أسعار (في أسعار الفائدة)",
+     "e": "Higher interest rates make borrowing money more expensive.",
+     "a": "تكون أسعار الفائدة الأعلى سبباً في جعل اقتراض الأموال أكثر تكلفة."
+    },
+    "artificial": {
+     "m": "اصطناعي",
+     "e": "Companies invest heavily in artificial intelligence technology today.",
+     "a": "تستثمر الشركات بكثافة في تكنولوجيا الذكاء الاصطناعي اليوم."
+    },
+    "intelligence": {
+     "m": "ذكاء (في الذكاء الاصطناعي)",
+     "e": "Artificial intelligence helps automate repetitive computer tasks.",
+     "a": "يساعد الذكاء الاصطناعي في أتمتة مهام الحاسوب المتكررة."
+    },
+    "indexes": {
+     "m": "مؤشرات",
+     "e": "Main stock indexes rose following positive quarterly earnings.",
+     "a": "ارتفعت مؤشرات الأسهم الرئيسية بعد أرباح ربع سنوية إيجابية."
+    },
+    "dropped": {
+     "m": "انخفضت / هبطت",
+     "e": "Car sales dropped significantly during the slow winter months.",
+     "a": "انخفضت مبيعات السيارات بشكل كبير خلال أشهر الشتاء البطيئة."
+    },
+    "percent": {
+     "m": "بالمئة",
+     "e": "Unemployment fell by two percent over the past year.",
+     "a": "انخفضت البطالة بنسبة اثنين بالمئة خلال العام الماضي."
+    }
+   },
+   "2": {
+    "congressional": {
+     "m": "في الكونغرس / نيابي",
+     "e": "Congressional leaders met to discuss the upcoming federal budget.",
+     "a": "التقى قادة الكونغرس لمناقشة الميزانية الفيدرالية القادمة."
+    },
+    "leaders": {
+     "m": "قادة",
+     "e": "Political leaders met to draft a new economic policy.",
+     "a": "التقى القادة السياسيون لصياغة سياسة اقتصادية جديدة."
+    },
+    "work": {
+     "m": "يعملون / يعكفون",
+     "e": "Lawmakers work hard to solve the nation's financial issues.",
+     "a": "يعمل المشرعون بجد لحل المشكلات المالية للبلاد."
+    },
+    "prevent": {
+     "m": "منع / تفادي",
+     "e": "Regular maintenance helps prevent sudden car breakdowns.",
+     "a": "تساعد الصيانة المنتظمة في منع أعطال السيارات المفاجئة."
+    },
+    "government": {
+     "m": "حكومي",
+     "e": "A government shutdown can affect many public services.",
+     "a": "يمكن أن يؤثر الإغلاق الحكومي على العديد من الخدمات العامة."
+    },
+    "shutdown": {
+     "m": "إغلاق (حكومي)",
+     "e": "Lawmakers reached a deal to avoid a government shutdown.",
+     "a": "توصل المشرعون إلى اتفاق لتجنب إغلاق حكومي."
+    },
+    "working": {
+     "m": "يعملون",
+     "e": "Engineers are working quickly to fix the damaged road.",
+     "a": "يعمل المهندسون بسرعة لإصلاح الطريق المتضرر."
+    },
+    "quickly": {
+     "m": "بسرعة",
+     "e": "Emergency responders arrived quickly at the accident scene.",
+     "a": "وصل مستجيبو الطوارئ بسرعة إلى موقع الحادث."
+    },
+    "avoid": {
+     "m": "تجنب / تفادي",
+     "e": "Drivers should avoid drinking coffee right before bedtime.",
+     "a": "يجب على السائقين تجنب شرب القهوة قبل النوم مباشرة."
+    },
+    "face": {
+     "m": "يواجهون",
+     "e": "Small businesses face severe challenges during economic downturns.",
+     "a": "تواجه الشركات الصغيرة تحديات حادة خلال الركود الاقتصادي."
+    },
+    "deadline": {
+     "m": "موعد نهائي",
+     "e": "The team worked late to meet the project deadline.",
+     "a": "عمل الفريق حتى وقت متأخر للوفاء بالموعد النهائي للمشروع."
+    },
+    "reach": {
+     "m": "التوصل إلى",
+     "e": "Negotiators hope to reach an agreement before midnight tonight.",
+     "a": "يأمل المفاوضون في التوصل إلى اتفاق قبل منتصف الليل الليلة."
+    },
+    "agreement": {
+     "m": "اتفاق",
+     "e": "Both companies signed a formal partnership agreement today.",
+     "a": "وقعت كلا الشركتين اتفاقية شراكة رسمية اليوم."
+    }
+   },
+   "3": {
+    "battle": {
+     "m": "يخوضون معركة / يقاتلون",
+     "e": "Firefighters battle violent wildfires in the dry forest area.",
+     "a": "يخوض رجال الإطفاء معركة ضد حرائق الغابات العنيفة في المنطقة الجافة."
+    },
+    "armed": {
+     "m": "مسلحة",
+     "e": "Police arrested several armed suspects near the bank.",
+     "a": "اعتقلت الشرطة عدة مشتبه بهم مسلحين بالقرب من البنك."
+    },
+    "gangs": {
+     "m": "عصابات",
+     "e": "Local authorities are working to dismantle criminal gangs.",
+     "a": "تعمل السلطات المحلية على تفكيك العصابات الإجرامية."
+    },
+    "neighborhood": {
+     "m": "حي / منطقة سكنية",
+     "e": "We opened a small grocery store in our neighborhood.",
+     "a": "افتحنا متجر بقالة صغير في حينا."
+    },
+    "fighting": {
+     "m": "تقاتل / يقاتلون",
+     "e": "Security forces are fighting armed groups in the region.",
+     "a": "تقاتل قوات الأمن مجموعات مسلحة في المنطقة."
+    },
+    "ongoing": {
+     "m": "مستمر / جاري",
+     "e": "Police provided an update on the ongoing investigation today.",
+     "a": "قدمت الشرطة مستجداً حول التحقيق المستمر اليوم."
+    },
+    "battles": {
+     "m": "اشتباكات / معارك",
+     "e": "Violent battles broke out between rival forces downtown.",
+     "a": "اندلعت اشتباكات عنيفة بين القوات المتنافسة وسط المدينة."
+    },
+    "left": {
+     "m": "تركت",
+     "e": "The sudden storm left many homes without electric power.",
+     "a": "تركت العاصفة المفاجئة العديد من المنازل بدون طاقة كهربائية."
+    },
+    "local": {
+     "m": "محليون",
+     "e": "Local residents voiced their concerns at the town council meeting.",
+     "a": "أعرب السكان المحليون عن مخاوفهم في اجتماع مجلس المدينة."
+    },
+    "residents": {
+     "m": "سكان",
+     "e": "City residents gathered to clean up the neighborhood park.",
+     "a": "تجمع سكان المدينة لتنظيف حديقة الحي."
+    },
+    "trapped": {
+     "m": "عالقين / محاصرين",
+     "e": "Rescue workers saved passengers trapped inside the broken elevator.",
+     "a": "أنقذ عمال الإنقاذ الركاب العالقين داخل المصعد المعطل."
+    },
+    "inside": {
+     "m": "داخل",
+     "e": "Children stayed inside the house because of the rain.",
+     "a": "بقي الأطفال داخل المنزل بسبب المطر."
+    }
+   },
+   "4": {
+    "votes": {
+     "m": "يصوت",
+     "e": "Parliament votes on the proposed tax bill today.",
+     "a": "يصوت البرلمان على مشروع قانون الضرائب المقترح اليوم."
+    },
+    "end": {
+     "m": "إنهاء",
+     "e": "Lawmakers hope to end the dispute through open dialogue.",
+     "a": "يأمل المشرعون في إنهاء الخلاف من خلال الحوار المفتوح."
+    },
+    "war": {
+     "m": "حرب",
+     "e": "Diplomatic efforts aim to end the war peacefully.",
+     "a": "تهدف الجهود الدبلوماسية إلى إنهاء الحرب بشكل سلمي."
+    },
+    "voted": {
+     "m": "صوتت",
+     "e": "The committee voted to approve the new building project.",
+     "a": "صوتت اللجنة لصالح الموافقة على مشروع البناء الجديد."
+    },
+    "again": {
+     "m": "مجدداً / مرة أخرى",
+     "e": "We will meet again next week to discuss the project.",
+     "a": "سألتقي مجدداً الأسبوع القادم لمناقشة المشروع."
+    },
+    "joined": {
+     "m": "انضموا إلى",
+     "e": "Several key members joined the initiative to support clean energy.",
+     "a": "انضم عدة أعضاء رئيسيين إلى المبادرة لدعم الطاقة النظيفة."
+    },
+    "support": {
+     "m": "دعم / تأييد",
+     "e": "Voters showed strong support for the new public healthcare plan.",
+     "a": "أظهر الناخبون دعماً قوياً لخطة الرعاية الصحية العامة الجديدة."
+    },
+    "measure": {
+     "m": "إجراء / تدبير",
+     "e": "Parliament passed a legislative measure to reduce traffic pollution.",
+     "a": "أقر البرلمان إجراءً تشريعياً للحد من تلوث المرور."
+    },
+    "push": {
+     "m": "السعي إلى / المطالبة",
+     "e": "Community groups push for better funding for local schools.",
+     "a": "تسعى مجموعات المجتمع للمطالبة بتمويل أفضل للمدارس المحلية."
+    },
+    "funding": {
+     "m": "تمويل",
+     "e": "The hospital received additional funding to expand its clinic.",
+     "a": "تلقى المستشفى تمويلاً إضافياً لتوسيع عيادته."
+    },
+    "cuts": {
+     "m": "تخفيضات / اقتطاعات",
+     "e": "The company announced budget cuts across several departments.",
+     "a": "أعلنت الشركة عن تخفيضات في الميزانية عبر عدة أقسام."
+    }
+   }
+  },
+  "2026-12-10": {
+   "0": {
+    "seeks": {
+     "m": "يسعى إلى / يطلب",
+     "e": "The new prime minister seeks a vote of confidence today.",
+     "a": "يسعى رئيس الوزراء الجديد للحصول على تصويت بالثقة اليوم."
+    },
+    "vote": {
+     "m": "تصويت (بالثقة)",
+     "e": "Parliament will hold a vote to confirm the cabinet.",
+     "a": "سيجري البرلمان تصويتاً لتأكيد مجلس الوزراء."
+    },
+    "confidence": {
+     "m": "ثقة (في تصويت بالثقة)",
+     "e": "The new leader easily won a vote of confidence today.",
+     "a": "فاز الزعيم الجديد بتصويت بالثقة بسهولة اليوم."
+    },
+    "form": {
+     "m": "يشكّل / يؤلف",
+     "e": "The local community agreed to form a new safety committee.",
+     "a": "وافقت الجماعة المحلية على تشكيل لجنة سلامة جديدة."
+    },
+    "minority": {
+     "m": "أقلية",
+     "e": "The committee made decisions that protected the rights of the minority.",
+     "a": "اتخذت اللجنة قرارات حمت حقوق الأقلية."
+    },
+    "government": {
+     "m": "حكومة",
+     "e": "The federal government announced a new program to create local jobs.",
+     "a": "أعلنت الحكومة الاتحادية عن برنامج جديد لإيجاد وظائف محلية."
+    },
+    "elections": {
+     "m": "انتخابات",
+     "e": "Citizens will vote in the upcoming municipal elections next month.",
+     "a": "سيصوت المواطنون في الانتخابات البلدية القادمة الشهر المقبل."
+    },
+    "watch": {
+     "m": "يراقب / يتابع",
+     "e": "Security cameras watch the store entrance twenty-four hours a day.",
+     "a": "تراقب كاميرات الأمن مدخل المتجر على مدار الساعة."
+    },
+    "closely": {
+     "m": "عن كثب / بدقة",
+     "e": "Our manager monitors the progress of each project very closely.",
+     "a": "يراقب مديرنا تقدم كل مشروع عن كثب شديد."
+    },
+    "see": {
+     "m": "يرى / يعرف",
+     "e": "We need to test the software to see if it works.",
+     "a": "نحتاج إلى اختبار البرنامج لنرى ما إذا كان يعمل."
+    },
+    "threshold": {
+     "m": "عتبة / حد",
+     "e": "The company raised the revenue threshold for earning an annual bonus.",
+     "a": "رفعت الشركة عتبة الإيرادات للحصول على مكافأة سنوية."
+    },
+    "war": {
+     "m": "حرب",
+     "e": "Diplomats are working hard to prevent a full-scale regional war.",
+     "a": "يعمل الدبلوماسيون بجد لمنع حرب إقليمية شاملة."
+    },
+    "changes": {
+     "m": "يتغير",
+     "e": "The weather pattern changes quickly during the late autumn months.",
+     "a": "يتغير النمط الجوي بسرعة خلال أشهر الخريف المتأخرة."
+    }
+   },
+   "1": {
+    "refuses": {
+     "m": "يرفض",
+     "e": "The landlord refuses to repair the heating system in winter.",
+     "a": "يرفض صاحب العقار إصلاح نظام التدفئة في الشتاء."
+    },
+    "set": {
+     "m": "يحدد / يضع",
+     "e": "The team needs to set clear goals for the next quarter.",
+     "a": "يحتاج الفريق إلى تحديد أهداف واضحة للربع القادم."
+    },
+    "timeline": {
+     "m": "جدول زمني",
+     "e": "The project manager created a detailed timeline for the software release.",
+     "a": "أنشأ مدير المشروع جدولاً زمنياً مفصلاً لإطلاق البرنامج."
+    },
+    "ending": {
+     "m": "إنهاء",
+     "e": "Signing the agreement played a key role in ending the conflict.",
+     "a": "لعب توقيع الاتفاقية دوراً رئيسياً في إنهاء النزاع."
+    },
+    "war": {
+     "m": "حرب",
+     "e": "Economic sanctions were imposed to help end the bloody war.",
+     "a": "فُرضت عقوبات اقتصادية للمساعدة في إنهاء الحرب الدموية."
+    },
+    "president": {
+     "m": "رئيس",
+     "e": "The company president addressed the employees at the annual meeting.",
+     "a": "ألقى رئيس الشركة كلمة أمام الموظفين في الاجتماع السنوي."
+    },
+    "refused": {
+     "m": "رفض",
+     "e": "The applicant refused to answer questions about her past employers.",
+     "a": "رفض المتقدم الإجابة عن أسئلة حول أرباب عملها السابقين."
+    },
+    "give": {
+     "m": "يعطي / يقدم",
+     "e": "Please give your supervisor an update on the project status.",
+     "a": "يرجى تقديم تحديث لمشرفك حول حالة المشروع."
+    },
+    "says": {
+     "m": "يقول",
+     "e": "The weather forecast says it will rain heavily this afternoon.",
+     "a": "تفيد توقعات الطقس بأنه سيمطر بغزارة بعد ظهر اليوم."
+    },
+    "ready": {
+     "m": "مستعد / جاهز",
+     "e": "The medical team is ready to respond to any emergency.",
+     "a": "الفريق الطبي مستعد للاستجابة لأي حالة طوارئ."
+    },
+    "sign": {
+     "m": "يوقع",
+     "e": "You must sign the contract before starting your new job.",
+     "a": "يجب عليك توقيع العقد قبل البدء في عملك الجديد."
+    },
+    "security": {
+     "m": "أمنية / الأمن",
+     "e": "Airport staff introduced new security procedures for international passengers.",
+     "a": "قدم موظفو المطار إجراءات أمنية جديدة للمسافرين الدوليين."
+    },
+    "guarantees": {
+     "m": "ضمانات",
+     "e": "The contract provides financial guarantees in case of contract cancellation.",
+     "a": "يوفر العقد ضمانات مالية في حالة إلغاء العقد."
+    }
+   },
+   "2": {
+    "raises": {
+     "m": "يرفع",
+     "e": "The central bank raises interest rates to manage market inflation.",
+     "a": "يرفع البنك المركزي أسعار الفائدة لإدارة التضخم في السوق."
+    },
+    "interest": {
+     "m": "فائدة",
+     "e": "High interest rates make borrowing money more expensive for homebuyers.",
+     "a": "تجعل أسعار الفائدة المرتفعة اقتراض الأموال أكثر تكلفة لمشتري المنازل."
+    },
+    "rates": {
+     "m": "أسعار / معدلات",
+     "e": "The bank adjusted its mortgage rates for new property buyers.",
+     "a": "عدل البنك أسعار الفائدة على الرهن العقاري لمشتري العقارات الجدد."
+    },
+    "combat": {
+     "m": "مكافحة / محاربة",
+     "e": "The health department launched a campaign to combat infectious diseases.",
+     "a": "أطلقت إدارة الصحة حملة لمكافحة الأمراض المعدية."
+    },
+    "rising": {
+     "m": "متزايد / مرتفع",
+     "e": "Rising fuel prices are affecting delivery costs for small businesses.",
+     "a": "تؤثر أسعار الوقود المرتفعة على تكاليف التوصيل للشركات الصغيرة."
+    },
+    "inflation": {
+     "m": "التضخم",
+     "e": "Severe inflation reduced the purchasing power of average middle-class families.",
+     "a": "أدى التضخم الحاد إلى تقليل القدرة الشرائية لأسر الطبقة المتوسطة العادية."
+    },
+    "analysts": {
+     "m": "محللون",
+     "e": "Financial analysts predict steady growth in the technology sector this year.",
+     "a": "يتوقع المحللون الماليون نمواً ثابتاً في قطاع التكنولوجيا هذا العام."
+    },
+    "say": {
+     "m": "يقولون",
+     "e": "Experts say regular exercise improves overall health and energy levels.",
+     "a": "يقول الخبراء إن التمارين المنتظمة تحسن الصحة العامة ومستويات الطاقة."
+    },
+    "decision": {
+     "m": "قرار",
+     "e": "The board made a unanimous decision to expand into foreign markets.",
+     "a": "اتخذ مجلس الإدارة قراراً بالإجماع للتوسع في الأسواق الخارجية."
+    },
+    "raise": {
+     "m": "رفع",
+     "e": "The board voted to raise the minimum wage for all workers.",
+     "a": "صوت مجلس الإدارة على رفع الحد الأدنى لأجور جميع العمال."
+    },
+    "help": {
+     "m": "يساعد",
+     "e": "New safety training will help reduce accidents in the factory.",
+     "a": "سيساعد التدريب الجديد على السلامة في تقليل الحوادث في المصنع."
+    },
+    "tame": {
+     "m": "كبح / كبح جماح",
+     "e": "The government took swift measures to tame soaring food inflation.",
+     "a": "اتخذت الحكومة تدابير سريعة لكبح جماح تضخم أسعار الغذاء المتصاعد."
+    },
+    "prices": {
+     "m": "أسعار",
+     "e": "The store lowered its prices to attract more shoppers during holidays.",
+     "a": "خفض المتجر أسعاره لجذب المزيد من المتسوقين خلال العطلات."
+    },
+    "move": {
+     "m": "خطوة / إجراء",
+     "e": "Opening a branch downtown was a strategic move for the business.",
+     "a": "كان افتتاح فرع في وسط المدينة خطوة استراتيجية للشركة."
+    },
+    "possibly": {
+     "m": "من المحتمل / ربما",
+     "e": "This new policy could possibly improve customer service response times.",
+     "a": "يمكن لهذه السياسة الجديدة أن تحسن من المحتمل أوقات الاستجابة لخدمة العملاء."
+    },
+    "come": {
+     "m": "يأتي",
+     "e": "Great professional success often comes after years of dedicated effort.",
+     "a": "غالباً ما يأتي النجاح المهني الكبير بعد سنوات من الجهد المتواصل."
+    },
+    "expense": {
+     "m": "حساب / نفقة",
+     "e": "Rapid business growth should not come at the expense of safety.",
+     "a": "ينبغي ألا يأتي النمو السريع للشركات على حساب السلامة."
+    },
+    "higher": {
+     "m": "أعلى / مرتفع",
+     "e": "Candidates with relevant experience usually command higher starting salaries.",
+     "a": "يحصل المرشحون ذوو الخبرة ذات الصلة عادةً على رواتب ابتدائية أعلى."
+    },
+    "unemployment": {
+     "m": "البطالة",
+     "e": "The county reported lower unemployment after new factories opened locally.",
+     "a": "سجلت المقاطعة انخفاضاً في البطالة بعد افتتاح مصانع جديدة محلياً."
+    }
+   },
+   "3": {
+    "parliament": {
+     "m": "برلمان",
+     "e": "Members of parliament debated the new environmental legislation all afternoon.",
+     "a": "ناقش أعضاء البرلمان التشريع البيئي الجديد طوال بعد الظهر."
+    },
+    "votes": {
+     "m": "يصوت",
+     "e": "The council votes on the annual budget during tomorrow's session.",
+     "a": "يصوت المجلس على الميزانية السنوية خلال جلسة الغد."
+    },
+    "impeach": {
+     "m": "يعزل / يقيل دستورياً",
+     "e": "Lawmakers voted to impeach the official for abuse of power.",
+     "a": "صوت المشرعون على عزل المسؤول بسبب إساءة استخدام السلطة."
+    },
+    "top": {
+     "m": "كبار / كبير",
+     "e": "The company hired a top legal expert to handle the lawsuit.",
+     "a": "استأجرت الشركة خبيراً قانونياً كبيراً للتعامل مع الدعوى القضائية."
+    },
+    "judge": {
+     "m": "قاضٍ",
+     "e": "The federal judge carefully reviewed all evidence before issuing a verdict.",
+     "a": "راجع القاضي الاتحادي جميع الأدلة بعناية قبل إصدار الحكم."
+    },
+    "voted": {
+     "m": "صوّت",
+     "e": "The committee voted unanimously to approve the revised construction plan.",
+     "a": "صوتت اللجنة بالإجماع على الموافقة على خطة البناء المعدلة."
+    },
+    "chief": {
+     "m": "رئيس",
+     "e": "The chief medical officer updated the public on health protocols.",
+     "a": "أطلع رئيس الأطباء الجمهور على أحدث البروتوكولات الصحية."
+    },
+    "justice": {
+     "m": "قاضٍ / رئيس المحكمة",
+     "e": "The senior justice wrote the final opinion for the high court.",
+     "a": "كتب كبير القضاة الرأي النهائي للمحكمة العليا."
+    },
+    "martial": {
+     "m": "عرفي / عسكري",
+     "e": "The government declared martial law after public disorder escalated rapidly.",
+     "a": "أعلنت الحكومة القانون العرفي بعد تصاعد الاضطرابات العامة بسرعة."
+    },
+    "law": {
+     "m": "قانون",
+     "e": "The city council passed a law prohibiting noise after ten PM.",
+     "a": "أقر مجلس المدينة قانوناً يحظر الضوضاء بعد العاشرة مساءً."
+    },
+    "cases": {
+     "m": "قضايا",
+     "e": "The attorney handles complex civil cases for international corporate clients.",
+     "a": "يتولى المحامي قضايا مدنية معقدة لعملاء شركات دوليين."
+    },
+    "impeachment": {
+     "m": "عزل / إقالة دستورية",
+     "e": "The congress initiated impeachment proceedings against the corrupt official.",
+     "a": "بدأ الكونغرس إجراءات العزل ضد المسؤول الفاسد."
+    },
+    "first": {
+     "m": "سابقة / المرة الأولى",
+     "e": "Winning the regional championship was a historic first for our team.",
+     "a": "كان الفوز بالبطولة الإقليمية سابقة تاريخية لفريقنا."
+    },
+    "history": {
+     "m": "تاريخ",
+     "e": "This museum displays artifacts from the ancient history of the region.",
+     "a": "يعرض هذا المتحف قطعاً أثرية من التاريخ القديم للمنطقة."
+    }
+   },
+   "4": {
+    "targets": {
+     "m": "يستهدف",
+     "e": "The regional plan targets a ten percent reduction in carbon emissions.",
+     "a": "تستهدف الخطة الإقليمية خفض الانبعاثات الكربونية بنسبة عشرة في المائة."
+    },
+    "expanded": {
+     "m": "موسع / أكبر",
+     "e": "The airport completed its expanded terminal to welcome more international flights.",
+     "a": "أكمل المطار مبنى الركاب الموسع لاستقبال المزيد من الرحلات الدولية."
+    },
+    "budget": {
+     "m": "ميزانية",
+     "e": "The department submitted its proposed budget for the upcoming fiscal year.",
+     "a": "قدمت الإدارة ميزانيتها المقترحة للسنة المالية القادمة."
+    },
+    "deficit": {
+     "m": "عجز",
+     "e": "The government implemented spending cuts to reduce the national budget deficit.",
+     "a": "نفذت الحكومة تخفيضات في الإنفاق لتقليل عجز الميزانية الوطنية."
+    },
+    "war": {
+     "m": "حرب",
+     "e": "The prolonged regional war devastated local trade and economic activity.",
+     "a": "دمرت الحرب الإقليمية الطويلة التجارة المحلية والنشاط الاقتصادي."
+    },
+    "affects": {
+     "m": "يؤثر على",
+     "e": "Rising fuel cost directly affects shipping rates for small businesses.",
+     "a": "يؤثر ارتفاع تكلفة الوقود مباشرة على أسعار الشحن للشركات الصغيرة."
+    },
+    "revenue": {
+     "m": "إيرادات / عوائد",
+     "e": "The retail chain reported increased total revenue during the holiday season.",
+     "a": "أبلغت سلسلة المتاجر عن زيادة في إجمالي الإيرادات خلال موسم العطلات."
+    },
+    "hits": {
+     "m": "يضرب / يضر",
+     "e": "The sudden economic recession hits small independent retailers the hardest.",
+     "a": "يضر الركود الاقتصادي المفاجئ بتجار التجزئة المستقلين الصغار أكثر من غيرهم."
+    },
+    "minister": {
+     "m": "وزير",
+     "e": "The government minister held a press conference regarding the new policy.",
+     "a": "عقد الوزير الحكومي مؤتمراً صحفياً بشأن السياسة الجديدة."
+    },
+    "finance": {
+     "m": "المالية",
+     "e": "She earned a degree in finance and works at an investment bank.",
+     "a": "حصلت على شهادة في المالية وتعمل في بنك استثماري."
+    },
+    "says": {
+     "m": "يقول",
+     "e": "The company director says sales will rebound in the second half.",
+     "a": "يقول مدير الشركة إن المبيعات ستنتعش في النصف الثاني."
+    },
+    "past": {
+     "m": "الماضي",
+     "e": "Inflation has dropped significantly over the past six months.",
+     "a": "انخفض التضخم بشكل ملحوظ خلال الأشهر الستة الماضية."
+    },
+    "year": {
+     "m": "عام / سنة",
+     "e": "Our business doubled its sales volume within a single calendar year.",
+     "a": "ضاعفت شركتنا حجم مبيعاتها خلال عام تقويمي واحد."
+    },
+    "hardest": {
+     "m": "أصعب",
+     "e": "Finding affordable housing remains the hardest challenge for young workers.",
+     "a": "يبدو العثور على سكن بأسعار معقولة التحدي الأصعب للعمال الشباب."
+    },
+    "period": {
+     "m": "فترة / مرحلة",
+     "e": "Employees received extra support during the restructuring period.",
+     "a": "تلقى الموظفون دعماً إضافياً خلال فترة إعادة الهيكلة."
+    },
+    "public": {
+     "m": "عامة",
+     "e": "The city allocated funds to improve public transportation infrastructure.",
+     "a": "خصصت المدينة أموالاً لتحسين البنية التحتية للنقل العام."
+    },
+    "finances": {
+     "m": "شؤون مالية",
+     "e": "The audit committee examined the finances of the non-profit organization.",
+     "a": "فحصت لجنة التدقيق الشؤون المالية للمنظمة غير الربحية."
+    },
+    "decades": {
+     "m": "عقود",
+     "e": "The family business has operated successfully in this town for decades.",
+     "a": "عملت شركة العائلة بنجاح في هذه المدينة لعقود."
+    }
+   }
+  },
+  "2026-12-09": {
+   "0": {
+    "identified": {
+     "m": "حدد / كشف",
+     "e": "Researchers identified the main factors contributing to the decline in sales.",
+     "a": "حدد الباحثون العوامل الرئيسية التي تساهم في انخفاض المبيعات."
+    },
+    "shipping": {
+     "m": "شحن",
+     "e": "The logistics company offers express shipping services worldwide.",
+     "a": "تقدم شركة اللوجستيات خدمات شحن سريعة حول العالم."
+    },
+    "network": {
+     "m": "شبكة",
+     "e": "Engineers upgraded the regional telecommunications network to improve connectivity.",
+     "a": "قام المهندسون بترقية شبكة الاتصالات الإقليمية لتحسين الاتصال."
+    },
+    "says": {
+     "m": "تقول",
+     "e": "The report says renewable energy production increased significantly last year.",
+     "a": "يقول التقرير إن إنتاج الطاقة المتجددة زاد بشكل كبير العام الماضي."
+    },
+    "smuggled": {
+     "m": "هرّب",
+     "e": "Border agents seized illegal goods smuggled across the international line.",
+     "a": "ضبط ضباط الحدود بضائع غير قانونية تم تهريبها عبر الخط الدولي."
+    },
+    "oil": {
+     "m": "نفط",
+     "e": "Rising oil prices led to higher transportation costs for logistics firms.",
+     "a": "أدت أسعار النفط المرتفعة إلى ارتفاع تكاليف النقل لشركات اللوجستيات."
+    },
+    "past": {
+     "m": "متجاوزاً / عبر",
+     "e": "The cargo boat managed to sail safely past the rocky reef.",
+     "a": "تمكن قارب البضائع من الإبحار بأمان متجاوزاً الشعب الصخرية."
+    },
+    "blockade": {
+     "m": "حصار",
+     "e": "Naval forces established a blockade around the port to stop smuggling.",
+     "a": "أنشأت القوات البحرية حصاراً حول الميناء لوقف التهريب."
+    },
+    "part": {
+     "m": "جزء",
+     "e": "Proper risk management is an essential part of any financial plan.",
+     "a": "تعد إدارة المخاطر المناسبة جزءاً أساسياً من أي خطة مالية."
+    },
+    "sanctions": {
+     "m": "عقوبات",
+     "e": "International trade sanctions forced the country to seek alternative suppliers.",
+     "a": "أجبرت العقوبات التجارية الدولية البلاد على البحث عن موردين بدائل."
+    }
+   },
+   "1": {
+    "landmark": {
+     "m": "معلم شهير / بارز",
+     "e": "The old clock tower is a famous landmark in the historic district.",
+     "a": "برج الساعة القديم هو معلم شهير في الحي التاريخي."
+    },
+    "damaged": {
+     "m": "تضرر",
+     "e": "The roof was severely damaged during the heavy thunderstorm last night.",
+     "a": "تضرر السقف بشدة خلال العاصفة الرعدية الشديدة الليلة الماضية."
+    },
+    "overnight": {
+     "m": "خلال الليل / ليلي",
+     "e": "Heavy snow fell overnight and covered the city streets completely.",
+     "a": "تساقطت ثلوج كثيفة خلال الليل وغطت شوارع المدينة بالكامل."
+    },
+    "missile": {
+     "m": "صاروخ / صاروخي",
+     "e": "Military inspectors examined the fragments of the intercepted missile.",
+     "a": "فحص المفتشون العسكريون شظايا الصاروخ المعتَرَض."
+    },
+    "attack": {
+     "m": "هجوم",
+     "e": "Security forces responded quickly to defend the headquarters from the attack.",
+     "a": "استجابت قوات الأمن بسرعة للدفاع عن المقر الرئيسي من الهجوم."
+    }
+   },
+   "2": {
+    "took": {
+     "m": "خرجوا إلى",
+     "e": "Hundreds of peaceful citizens took to the streets to demand lower taxes.",
+     "a": "خرج مئات المواطنين السلميين إلى الشوارع للمطالبة بتخفيض الضرائب."
+    },
+    "streets": {
+     "m": "شوارع",
+     "e": "Volunteers cleaned the city streets after the annual festival ended.",
+     "a": "نظف المتطوعون شوارع المدينة بعد انتهاء المهرجان السنوي."
+    },
+    "across": {
+     "m": "في جميع أنحاء / عبر",
+     "e": "The store chain opened several new branches across the state.",
+     "a": "فتحت سلسلة المتاجر عدة فروع جديدة في جميع أنحاء الولاية."
+    },
+    "protest": {
+     "m": "يحتج على",
+     "e": "Residents gathered in front of city hall to protest the price hike.",
+     "a": "تجمع السكان أمام مجلس المدينة للاحتجاج على زيادة الأسعار."
+    },
+    "far-right": {
+     "m": "أقصى اليمين",
+     "e": "Political commentators discussed the growing influence of far-right movements.",
+     "a": "ناقش المعلقون السياسيون النفوذ المتزايد لحركات أقصى اليمين."
+    },
+    "historic": {
+     "m": "تاريخي",
+     "e": "The two nations signed a historic treaty to promote peaceful cooperation.",
+     "a": "وقعت الأمتان معاهدة تاريخية لتعزيز التعاون السلمي."
+    },
+    "rise": {
+     "m": "صعود",
+     "e": "The rapid rise of online retail reshaped traditional shopping habits.",
+     "a": "أعاد الصعود السريع لتجارة التجزئة عبر الإنترنت تشكيل عادات التسوق التقليدية."
+    },
+    "power": {
+     "m": "سلطة / حكم",
+     "e": "The new administration assumed power after winning the national vote.",
+     "a": "تولت الإدارة الجديدة السلطة بعد فوزها في الاقتراع الوطني."
+    }
+   },
+   "3": {
+    "bigger": {
+     "m": "أكبر",
+     "e": "The company moved into a bigger building to accommodate more staff.",
+     "a": "انتقلت الشركة إلى مبنى أكبر لاستيعاب المزيد من الموظفين."
+    },
+    "harvest": {
+     "m": "حصاد / محصول",
+     "e": "Farmers expect a rich wheat harvest thanks to favorable rainfall.",
+     "a": "يتوقع المزارعون حصاد قمح وفير بفضل هطول الأمطار المناسب."
+    },
+    "faces": {
+     "m": "يواجه",
+     "e": "The manufacturing industry faces high material costs this quarter.",
+     "a": "تواجه صناعة التعدين والإنتاج تكاليف مواد مرتفعة هذا الربع."
+    },
+    "rising": {
+     "m": "مرتفع / متزايد",
+     "e": "Rising shipping costs led the company to raise product retail prices.",
+     "a": "أدى ارتفاع تكاليف الشحن بالشركة إلى رفع أسعار بيع المنتجات."
+    },
+    "flour": {
+     "m": "طحين / دقيق",
+     "e": "The local bakery buys bulk flour from local grain farmers.",
+     "a": "يشتري المخبز المحلي الطحين بكميات كبيرة من مزارعي الحبوب المحليين."
+    },
+    "prices": {
+     "m": "أسعار",
+     "e": "Consumers complained about the high prices of essential grocery items.",
+     "a": "اشتكى المستهلكون من الأسعار المرتفعة للسلع الاستهلاكية الأساسية."
+    },
+    "depleted": {
+     "m": "مستنزف / منضب",
+     "e": "Severe drought left the groundwater reserves completely depleted.",
+     "a": "ترك الجفاف الشديد احتياطيات المياه الجوفية مستنزفة بالكامل."
+    },
+    "reserves": {
+     "m": "احتياطيات",
+     "e": "The central bank maintains large foreign currency reserves to stabilize markets.",
+     "a": "يحتفظ البنك المركزي باحتياطيات ضخمة من العملات الأجنبية لتحقيق الاستقرار في الأسواق."
+    },
+    "growing": {
+     "m": "متزايد",
+     "e": "There is a growing demand for skilled software engineers worldwide.",
+     "a": "هناك طلب متزايد على مهندسي البرمجيات المهرة في جميع أنحاء العالم."
+    },
+    "reliance": {
+     "m": "اعتماد",
+     "e": "Heavy reliance on a single supplier created risks for the supply chain.",
+     "a": "خلق الاعتماد الشديد على مورد واحد مخاطر لسلسلة التوريد."
+    },
+    "imports": {
+     "m": "واردات",
+     "e": "The nation reduced its reliance on foreign agricultural imports this season.",
+     "a": "قللت الدولة اعتمادها على الواردات الزراعية الأجنبية هذا الموسم."
+    }
+   },
+   "4": {
+    "visited": {
+     "m": "زار",
+     "e": "The foreign delegation visited several manufacturing plants during the trade tour.",
+     "a": "زار الوفد الأجنبي عدة مصانع خلال الجولة التجارية."
+    },
+    "seeking": {
+     "m": "يسعى إلى",
+     "e": "The startup firm is seeking fresh capital from early investors.",
+     "a": "تسعى الشركة الناشئة إلى الحصول على رأس مال جديد من المستثمرين الأوائل."
+    },
+    "push": {
+     "m": "يصد / يقاوم",
+     "e": "Local merchants tried to push back against new zoning restrictions.",
+     "a": "حاول التجار المحليون التصدّي لفيود التنظيم الجديدة."
+    },
+    "back": {
+     "m": "رداً / للخلف",
+     "e": "The team fought back and secured a draw in the final minutes.",
+     "a": "قاتل الفريق رداً على النتيجة وحقق التعادل في الدقائق الأخيرة."
+    },
+    "against": {
+     "m": "ضد",
+     "e": "The union rallied against proposed pay cuts for factory workers.",
+     "a": "احتجت النقابة ضد تخفيضات الأجور المقترحة لعمال المصنع."
+    },
+    "pressure": {
+     "m": "ضغط",
+     "e": "Rising operating costs put pressure on small business profit margins.",
+     "a": "يضع ارتفاع تكاليف التشغيل ضغطاً على هامش أرباح الشركات الصغيرة."
+    },
+    "border": {
+     "m": "حدودي / الحدود",
+     "e": "Customs officers conduct thorough security checks at the border crossing.",
+     "a": "يجري ضباط الجمارك فحصاً أمنياً شاملاً عند المعبر الحدودي."
+    },
+    "trade": {
+     "m": "تجارة",
+     "e": "International trade between neighboring countries grew rapidly last year.",
+     "a": "نمت التجارة الدولية بين الدول المجاورة بسرعة العام الماضي."
+    },
+    "armed": {
+     "m": "مسلح",
+     "e": "Guards armed with modern security gear protected the convoy.",
+     "a": "حمى الحراس المسلحون بمعدات أمنية حديثة القافلة."
+    },
+    "groups": {
+     "m": "مجموعات / جماعات",
+     "e": "Community groups organized clean-up activities in local public parks.",
+     "a": "نظمت الجماعات المحلية أنشطة تنظيف في الحدائق العامة المحلية."
+    }
+   }
+  },
+  "2026-12-08": {
+   "0": {
+    "far-right": {
+     "m": "اليمين المتطرف",
+     "e": "Voters debated the rising influence of far-right political parties.",
+     "a": "ناقش الناخبون النفوذ المتزايد لأحزاب اليمين المتطرف."
+    },
+    "elected": {
+     "m": "انتُخب",
+     "e": "She was elected mayor of the city by a large majority.",
+     "a": "انتُخبت عمدة للمدينة بأغلبية كبيرة."
+    },
+    "premier": {
+     "m": "رئيس الحكومة / رئيس الوزراء",
+     "e": "The provincial premier announced a new healthcare funding initiative.",
+     "a": "أعلن رئيس حكومة المقاطعة عن مبادرة جديدة لتمويل الرعاية الصحية."
+    },
+    "falling": {
+     "m": "يقل / ينقص",
+     "e": "The candidate lost the election after falling short of the required votes.",
+     "a": "خسر المرشح الانتخابات بعد نقصه عن الأصوات المطلوبة."
+    },
+    "one": {
+     "m": "واحد",
+     "e": "Only one member dissented during the final voting session.",
+     "a": "عارض عضو واحد فقط خلال جلسة التصويت النهائية."
+    },
+    "vote": {
+     "m": "صوت",
+     "e": "Each council member cast a vote on the proposed budget proposal.",
+     "a": "أدلى كل عضو في المجلس بصوتٍ حول مقترح الميزانية المعروض."
+    },
+    "short": {
+     "m": "قاصر / ناقص",
+     "e": "Sales figures fell short of the company target for this quarter.",
+     "a": "جاءت أرقام المبيعات قاصرة عن هدف الشركة لهذا الربع."
+    },
+    "first": {
+     "m": "الأول",
+     "e": "This is the first time the company has reported a quarterly loss.",
+     "a": "هذه هي المرة الأولى التي تسجل فيها الشركة خسارة ربع سنوية."
+    },
+    "round": {
+     "m": "جولة",
+     "e": "Negotiators completed the first round of peace talks today.",
+     "a": "أكمل المفاوضون الجولة الأولى من محادثات السلام اليوم."
+    }
+   },
+   "1": {
+    "president": {
+     "m": "رئيس",
+     "e": "The president of the university addressed the graduating students yesterday.",
+     "a": "ألقى رئيس الجامعة كلمة أمام الطلاب الخريجين يوم أمس."
+    },
+    "says": {
+     "m": "يقول",
+     "e": "The company spokesperson says normal operations will resume tomorrow.",
+     "a": "يقول المتحدث باسم الشركة إن العمليات الطبيعية ستستأنف غداً."
+    },
+    "government": {
+     "m": "حكومي",
+     "e": "A temporary government shutdown halted non-essential public services.",
+     "a": "أدى الإغلاق الحكومي المؤقت إلى إيقاف الخدمات العامة غير الأساسية."
+    }
+   }
+  }
+ }
+}

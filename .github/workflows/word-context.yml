@@ -1,0 +1,66 @@
+# معنى سياقي + مثال لكل كلمة قابلة للاختيار في كل خبر (للكلمات المضافة يدويًا). الدرس أولًا: يعمل بعد اكتمال «News daily lesson» ناجحًا
+# أو يدويًا، ولا يعمل قبل اكتمال درس اليوم. Gemini المجاني فقط، بحد طلبين يوميًا، وتوقف فوري عند HTTP 429.
+# المفتاح في أسرار Actions فقط (خطوة التوليد وحدها). لا صوت جديد ولا ElevenLabs.
+name: Word context (Almodhesh)
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["News daily lesson (Almodhesh)"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: word-context
+  cancel-in-progress: false
+
+env:
+  TIMEZONE: America/Toronto
+
+jobs:
+  context:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: |
+          pip install -q -r requirements.txt
+          python -m unittest discover -s tests
+      - name: Generate contextual meanings and examples (free Gemini, max 2 requests/day)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/word_context.py
+      - name: Commit
+        id: commit
+        if: ${{ always() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/word-context.json audio/word-context-usage.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "Word context $(TZ="$TIMEZONE" date +%F) [skip ci]"
+          for i in 1 2 3; do
+            if git pull --rebase -q && git push -q; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep $((i * 5))
+          done
+          exit 1
+
+  deploy:
+    needs: context
+    if: ${{ !cancelled() && needs.context.outputs.changed == 'true' }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-pages.yml

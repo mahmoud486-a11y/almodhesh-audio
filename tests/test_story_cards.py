@@ -62,12 +62,14 @@ res.opened = [btn().attrs['aria-expanded'], panel().querySelector('.word-counter
 res.front = panel().querySelector('.word-front strong').textContent;
 const fr = () => panel().querySelector('.word-front').children;
 res.example = fr().map(n => [n.className, n.textContent]);
+res.backExample = panel().querySelector('.word-back').children.map(n => [n.className, n.textContent]);
+res.backMeaning = panel().querySelector('.word-back span').textContent;
 const card = () => panel().querySelector('.word');
 card().onclick(); res.flipped = card().cls.has('open');
 panel().querySelector('.sc-next').onclick(); res.afterNext = [panel()._html.includes('البطاقة 2 من 2'), panel().querySelector('.word-front strong').textContent, card().cls.has('open')];
 panel().querySelector('.sc-slow').onclick(); panel().querySelector('.sc-normal').onclick(); res.audio = [played[0], played[1]];
 panel().querySelector('.sc-next').onclick(); res.wrap = panel()._html.includes('البطاقة 1 من 2');
-panel().querySelector('.sc-prev').onclick(); res.prevWrap = panel()._html.includes('البطاقة 2 من 2');
+card().onclick(); panel().querySelector('.sc-prev').onclick(); res.prevWrap = panel()._html.includes('البطاقة 2 من 2'); res.prevFront = card().cls.has('open');
 // تبديل الخبر: الجلسة تُصفَّر والكلمات تتغير
 ctx.current = 1; ctx.render();
 res.switched = [btn().textContent, btn().attrs['aria-expanded'], host.children.length];
@@ -143,8 +145,11 @@ class StoryCardsTests(unittest.TestCase):
         self.assertTrue(u["flipped"])
         self.assertEqual(u["afterNext"], [True, "war", False])         # البطاقة التالية تبدأ بوجهها الإنجليزي
         self.assertEqual(u["audio"], [[1, "war", 0.7], [1, "war", 1]])   # بطيء 0.70 وعادي 1.0، فهرس الكلمة في قائمة الدرس
-        self.assertEqual(u["example"], [["word-example", "I vote every year."], ["word-example-ar", "أصوّت كل سنة."]])
+        self.assertEqual(u["example"], [["word-example", "I vote every year."]])          # الأمام: إنجليزي فقط، بلا عربية
+        self.assertEqual(u["backExample"], [["word-example-ar", "أصوّت كل سنة."]])       # الخلف: ترجمة الجملة
+        self.assertEqual(u["backMeaning"], "تصويت")                                      # وأيضًا معنى الكلمة
         self.assertTrue(u["wrap"] and u["prevWrap"])
+        self.assertFalse(u["prevFront"])                                 # التنقل بالسابق يبدأ دائمًا بالوجه الإنجليزي
 
     def test_session_resets_and_story_two_has_only_its_words(self):
         u = self.ui

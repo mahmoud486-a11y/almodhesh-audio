@@ -23,3 +23,5 @@
 .story-cards-panel{margin-top:16px;text-align:center}
 .story-cards-controls{grid-template-columns:1fr 1fr 1.1fr 1fr}
 .story-cards-controls button{padding:12px 4px;white-space:nowrap}
+/* ترجمة جملة المثال على ظهر البطاقة: لون النص الأبيض الموروث من الظهر نفسه (بلا لون جديد) */
+.story-cards .word-back .word-example-ar{color:inherit;opacity:.85}

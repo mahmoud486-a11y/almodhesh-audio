@@ -63,12 +63,16 @@
       <div class="word-controls story-cards-controls"><button type="button" class="sc-prev">السابق</button><button type="button" class="sc-slow slow-word">🐢 بطيء</button><button type="button" class="sc-normal speak-word">🔊 عادي</button><button type="button" class="sc-next">التالي</button></div>`;
     panel.querySelector(".word-front strong").textContent = en;
     panel.querySelector(".word-back span").textContent = ar;
-    if (exEn) { // جملة مثال قصيرة مع ترجمتها تحتها (محفوظة في الدرس؛ لا توليد). الدروس القديمة بلا أمثلة تعرض الكلمة فقط
-      const front = panel.querySelector(".word-front"), hint = front.querySelector(".word-hint");
-      const e1 = document.createElement("span"), e2 = document.createElement("span");
-      e1.className = "word-example"; e1.textContent = exEn;
-      e2.className = "word-example-ar"; e2.textContent = exAr || "";
-      front.insertBefore(e1, hint); front.insertBefore(e2, hint);
+    // الأمام: الكلمة + جملة المثال بالإنجليزية فقط. الخلف: معنى الكلمة بالعربية + ترجمة الجملة (محفوظة في الدرس؛ لا توليد).
+    // الدروس القديمة بلا أمثلة تعرض الكلمة ومعناها فقط.
+    if (exEn) {
+      const front = panel.querySelector(".word-front"), back = panel.querySelector(".word-back");
+      const e1 = document.createElement("span"); e1.className = "word-example"; e1.textContent = exEn;
+      front.insertBefore(e1, front.querySelector(".word-hint"));
+      if (exAr) {
+        const e2 = document.createElement("span"); e2.className = "word-example-ar"; e2.textContent = exAr;
+        back.insertBefore(e2, back.querySelector(".word-hint"));
+      }
     }
     const card = panel.querySelector(".word");
     const flip = () => { flipped = !flipped; card.classList.toggle("open", flipped); };

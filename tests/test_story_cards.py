@@ -37,6 +37,7 @@ function makeEl(tag) {
   e.append = (...c) => { e.children.push(...c); };
   e.replaceChildren = () => { e.children = []; e._q = {}; };
   e.after = n => { e._after = n; };
+  e.insertBefore = (n, ref) => { e.children.push(n); };
   Object.defineProperty(e, 'innerHTML', { set(v) { e._html = v; e._q = {}; }, get() { return e._html; } });
   e.querySelector = sel => {
     if (!e._q[sel]) { const n = makeEl('q'); n.sel = sel; e._q[sel] = n; if (sel === '.word') n.cls = new Set(); }
@@ -47,7 +48,7 @@ function makeEl(tag) {
 const controls = makeEl('div');
 const doc = { createElement: makeEl, querySelector: s => s === '.lesson-card .controls' ? controls : null };
 const played = [], stops = [];
-const lessonsData = { k: { words: [['vote', 'تصويت'], ['war', 'حرب'], ['border', 'حدود'], ['trade', 'تجارة']] } };
+const lessonsData = { k: { words: [['vote', 'تصويت', 'I vote every year.', 'أصوّت كل سنة.'], ['war', 'حرب', 'War is terrible.', 'الحرب فظيعة.'], ['border', 'حدود'], ['trade', 'تجارة']] } };
 const ctx = { document: doc, lessons: lessonsData, activeKey: 'k', current: 0,
   activeStories: [{ headline: 'Vote in the capital', summary: 'Voters back the war effort.', en: '' }, { headline: 'Border trade rises', summary: 'Officials cheer.', en: '' }],
   playWord: (i, t, r) => played.push([i, t, r]), stopPlayback: () => stops.push(1), renderCalls: 0,
@@ -59,17 +60,19 @@ res.initial = [btn().textContent, btn().disabled, host.children.length];       /
 btn().onclick();
 res.opened = [btn().attrs['aria-expanded'], panel().querySelector('.word-counter') && panel()._html.includes('البطاقة 1 من 2')];
 res.front = panel().querySelector('.word-front strong').textContent;
+const fr = () => panel().querySelector('.word-front').children;
+res.example = fr().map(n => [n.className, n.textContent]);
 const card = () => panel().querySelector('.word');
 card().onclick(); res.flipped = card().cls.has('open');
 panel().querySelector('.sc-next').onclick(); res.afterNext = [panel()._html.includes('البطاقة 2 من 2'), panel().querySelector('.word-front strong').textContent, card().cls.has('open')];
-panel().querySelector('.sc-speak').onclick(); res.audio = played[0];
+panel().querySelector('.sc-slow').onclick(); panel().querySelector('.sc-normal').onclick(); res.audio = [played[0], played[1]];
 panel().querySelector('.sc-next').onclick(); res.wrap = panel()._html.includes('البطاقة 1 من 2');
 panel().querySelector('.sc-prev').onclick(); res.prevWrap = panel()._html.includes('البطاقة 2 من 2');
 // تبديل الخبر: الجلسة تُصفَّر والكلمات تتغير
 ctx.current = 1; ctx.render();
 res.switched = [btn().textContent, btn().attrs['aria-expanded'], host.children.length];
 btn().onclick(); res.story2 = [panel()._html.includes('البطاقة 1 من 2'), panel().querySelector('.word-front strong').textContent];
-panel().querySelector('.sc-speak').onclick(); res.audio2 = played[1];
+res.noExample = panel().querySelector('.word-front').children.length; panel().querySelector('.sc-slow').onclick(); res.audio2 = played[2];
 // خبر بلا كلمات: الزر معطّل
 ctx.activeStories.push({ headline: 'Nothing here', summary: 'Zzz.', en: '' }); ctx.current = 2; ctx.render();
 res.empty = [btn().disabled, btn().textContent];
@@ -139,15 +142,26 @@ class StoryCardsTests(unittest.TestCase):
         self.assertEqual(u["front"], "vote")
         self.assertTrue(u["flipped"])
         self.assertEqual(u["afterNext"], [True, "war", False])         # البطاقة التالية تبدأ بوجهها الإنجليزي
-        self.assertEqual(u["audio"], [1, "war", 0.78])                   # فهرس الكلمة في قائمة الدرس لملف ElevenLabs
+        self.assertEqual(u["audio"], [[1, "war", 0.7], [1, "war", 1]])   # بطيء 0.70 وعادي 1.0، فهرس الكلمة في قائمة الدرس
+        self.assertEqual(u["example"], [["word-example", "I vote every year."], ["word-example-ar", "أصوّت كل سنة."]])
         self.assertTrue(u["wrap"] and u["prevWrap"])
 
     def test_session_resets_and_story_two_has_only_its_words(self):
         u = self.ui
         self.assertEqual(u["switched"], ["🃏 Flashcards – بطاقات الكلمات (2)", "false", 1])   # طُوِيت اللوحة
         self.assertEqual(u["story2"], [True, "border"])
-        self.assertEqual(u["audio2"], [2, "border", 0.78])
+        self.assertEqual(u["audio2"], [2, "border", 0.7])
+        self.assertEqual(u["noExample"], 0)                              # كلمة بلا مثال محفوظ: لا يُختلق مثال
         self.assertEqual(u["empty"][0], True)
+
+    def test_personal_lessons_have_examples_for_every_story_word(self):
+        for f in sorted(SITE.joinpath("lessons").glob("2026-12-*.json")):
+            if f.stem < "2026-12-08":
+                continue
+            L = json.loads(f.read_text(encoding="utf-8"))["levels"]["intermediate"]
+            for w in L["words"]:
+                self.assertTrue(len(w) >= 4 and w[2] and w[3], f"{f.name}: {w[0]} has no example")
+                self.assertIn(w[0].lower(), w[2].lower())
 
     def test_wiring_and_no_new_costs(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")

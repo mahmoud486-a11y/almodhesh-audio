@@ -11,6 +11,14 @@
     (lessons[key].words || []).forEach((w, i) => { const u = lessonWordAudio[key]?.[i]; if (u && !recordings.has(norm(w[0]))) recordings.set(norm(w[0]), u); });
   });
 
+  // فهرس تسجيلات كلمات الأخبار (يبنيه word_audio.py في Actions): كلمة ← ملف. يُجلب دائمًا بإعادة تحقق كي يظهر ما أُضيف بعد النشر.
+  // وجوده اختياري: إن تعذّر تحميله يبقى ما سبق من تسجيلات الدروس. لا يُستخدم صوت المتصفح في أي حال.
+  fetch("audio/word-index.json", { cache: "no-cache" })
+    .then(r => (r.ok ? r.json() : null))
+    .then(j => { if (j && j.words) Object.keys(j.words).forEach(k => { if (!recordings.has(k)) recordings.set(k, j.words[k]); }); })
+    .catch(() => {});
+  const lookup = t => { const n = norm(t).replace(/\u2019/g, "'"); return recordings.get(n) || recordings.get(n.replace(/'s$/, "")); };
+
   let timer = null;
   function notice() {
     let el = document.getElementById("audioNotice");
@@ -28,7 +36,7 @@
   }
 
   speechSynthesis.speak = function (u) {
-    const url = recordings.get(norm(u && u.text));
+    const url = lookup(u && u.text);
     if (!url) { notice(); return; }
     const audio = new Audio(url);
     activeHumanAudio = audio;

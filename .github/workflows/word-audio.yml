@@ -1,0 +1,67 @@
+# تسجيلات ElevenLabs لكلمات الأخبار القابلة للاختيار (للكلمات المضافة يدويًا). الدرس أولًا: تعمل بعد اكتمال «News daily lesson»
+# أو يدويًا، ولا تولّد إلا بعد اكتمال درس اليوم. حمايات scripts/word_audio.py: إعادة استخدام التسجيلات الموجودة أولًا، 600 حرف يوميًا،
+# سقف اليوم المشترك 4500، تأكيد تعطيل الدفع الزائد والزيادة التلقائية، واحتياطي درس الغد. المفتاح في أسرار Actions فقط.
+name: Word audio (Almodhesh)
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["News daily lesson (Almodhesh)"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: elevenlabs
+  cancel-in-progress: false
+
+env:
+  TIMEZONE: America/Toronto
+
+jobs:
+  words:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: |
+          pip install -q -r requirements.txt
+          python -m unittest discover -s tests
+      - name: Generate word recordings (guarded)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_LESSON_VOICE_ID: ${{ vars.ELEVENLABS_LESSON_VOICE_ID }}
+          ELEVENLABS_LESSON_MODEL_ID: ${{ vars.ELEVENLABS_LESSON_MODEL_ID }}
+        run: python scripts/word_audio.py
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/audio audio/usage.json audio/word-usage.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "Word audio $(TZ="$TIMEZONE" date +%F) [skip ci]"
+          for i in 1 2 3; do
+            if git pull --rebase -q && git push -q; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep $((i * 5))
+          done
+          exit 1
+
+  deploy:
+    needs: words
+    if: ${{ !cancelled() && needs.words.outputs.changed == 'true' }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-pages.yml

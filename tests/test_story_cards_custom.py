@@ -56,7 +56,12 @@ let a = load();
 res.initial = a.btn().textContent;
 // إضافة كلمة من الخبر 1 (غير موجودة في الدرس): تظهر فورًا والزر والعدّاد يتحدثان والبطاقة مفتوحة
 a.add('capital', 'عاصمة');
-res.afterAdd = [a.btn().textContent, a.btn().attrs['aria-expanded'], a.panel()._html.includes('البطاقة 3 من 3'), a.panel().querySelector('.word-front strong').textContent];
+res.afterAdd = [a.btn().textContent, a.btn().attrs['aria-expanded'], a.host.children.length];     // لا تُفتح اللوحة تلقائيًا
+a.btn().onclick();                                                                                   // فتحها يدويًا: البطاقة موجودة
+res.openedLater = [a.panel()._html.includes('البطاقة 1 من 3'), a.panel().querySelector('.word-front strong').textContent];
+a.panel().querySelector('.sc-next').onclick(); a.panel().querySelector('.sc-next').onclick();
+res.lastCard = a.panel().querySelector('.word-front strong').textContent;
+a.btn().onclick();                                                                                   // إغلاق
 res.stored = JSON.parse(storage['story-words-2026-12-12']);
 // تكرار: نفس الكلمة بحروف مختلفة، وكلمة من الدرس: لا بطاقة جديدة
 a.add('CAPITAL', 'عاصمة'); a.add('vote', 'تصويت');
@@ -113,8 +118,10 @@ class CustomWordTests(unittest.TestCase):
     def test_button_counts_start_with_lesson_words_only(self):
         self.assertEqual(self.r["initial"], "🃏 Flashcards – بطاقات الكلمات (2)")
 
-    def test_added_word_appears_immediately_with_updated_counter_and_button(self):
-        self.assertEqual(self.r["afterAdd"], ["🃏 Flashcards – بطاقات الكلمات (3)", "true", True, "capital"])
+    def test_added_word_updates_counter_without_opening_the_panel(self):
+        self.assertEqual(self.r["afterAdd"], ["🃏 Flashcards – بطاقات الكلمات (3)", "false", 1])
+        self.assertEqual(self.r["openedLater"], [True, "vote"])
+        self.assertEqual(self.r["lastCard"], "capital")
 
     def test_association_saved_with_story_and_lesson_date(self):
         self.assertEqual(self.r["stored"], [{"en": "capital", "story": 0, "date": "2026-12-12"}])

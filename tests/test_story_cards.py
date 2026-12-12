@@ -46,7 +46,7 @@ function makeEl(tag) {
   return e;
 }
 const controls = makeEl('div');
-const doc = { createElement: makeEl, querySelector: s => s === '.lesson-card .controls' ? controls : null };
+const doc = { createElement: makeEl, getElementById: () => null, querySelector: s => s === '.lesson-card .controls' ? controls : null };
 const played = [], stops = [];
 const lessonsData = { k: { words: [['vote', 'تصويت', 'I vote every year.', 'أصوّت كل سنة.'], ['war', 'حرب', 'War is terrible.', 'الحرب فظيعة.'], ['border', 'حدود'], ['trade', 'تجارة']] } };
 const ctx = { document: doc, lessons: lessonsData, activeKey: 'k', current: 0,

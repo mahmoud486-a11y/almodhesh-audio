@@ -26,8 +26,26 @@
     (lessonWords || []).forEach((w, index) => { if (w && w[0] && occurs(w[0], text)) out.push({ index, word: w }); });
     return out;
   }
-  if (typeof window !== "undefined") window.almodheshStoryWords = { occurs, wordsForStory };
-  if (typeof module !== "undefined") module.exports = { occurs, wordsForStory };
+  // كلمات الخبر = كلمات الدرس الأصلية الواردة فيه + كلمات المستخدم المرتبطة به. الارتباط المحفوظ (links) هو المرجع؛
+  // وللكلمات القديمة بلا ارتباط نستنتجه فقط إذا وردت في خبر واحد بالضبط (وإلا فلا ارتباط موثوق وتبقى في البطاقات العامة).
+  function cardsForStory(stories, storyIdx, lessonWords, customWords, links) {
+    const out = wordsForStory(stories[storyIdx], lessonWords).map(x => ({ index: x.index, word: x.word, custom: false }));
+    const seen = new Set(out.map(c => c.word[0].toLowerCase()));
+    const linked = new Map((links || []).map(l => [String(l.en).toLowerCase(), l.story]));
+    (customWords || []).forEach((w, i) => {
+      const key = String((w && w[0]) || "").toLowerCase();
+      if (!key || seen.has(key)) return;                                  // لا تكرار (مع كلمات الدرس ولا مع كلمة مضافة سابقًا)
+      let home = linked.get(key);
+      if (home === undefined) {
+        const hits = stories.map((st, n) => occurs(key, storyText(st)) ? n : -1).filter(n => n >= 0);
+        home = hits.length === 1 ? hits[0] : -1;
+      }
+      if (home === storyIdx) { seen.add(key); out.push({ index: (lessonWords || []).length + i, word: w, custom: true }); }
+    });
+    return out;
+  }
+  if (typeof window !== "undefined") window.almodheshStoryWords = { occurs, wordsForStory, cardsForStory };
+  if (typeof module !== "undefined") module.exports = { occurs, wordsForStory, cardsForStory };
   if (typeof document === "undefined" || typeof lessons === "undefined") return;
 
   const host = document.createElement("div");
@@ -40,7 +58,11 @@
   let open = false, pos = 0, flipped = false, list = [], storyKey = "";
   const lessonWords = () => ((lessons[activeKey] || {}).words) || [];
 
-  function compute() { list = wordsForStory(activeStories[current], lessonWords()); }
+  const LINKS = () => "story-words-" + activeKey;
+  function readLinks() { try { return JSON.parse(localStorage.getItem(LINKS()) || "[]"); } catch (e) { return []; } }
+  function writeLinks(a) { try { localStorage.setItem(LINKS(), JSON.stringify(a)); } catch (e) { /* التخزين غير متاح: تبقى الجلسة الحالية فقط */ } }
+  const customWords = () => (typeof savedCustomWords === "function" ? savedCustomWords(activeKey) : []);
+  function compute() { list = cardsForStory(activeStories, current, lessonWords(), customWords(), readLinks()); }
   function reset() { open = false; pos = 0; flipped = false; compute(); paint(); }
 
   function paint() {
@@ -84,6 +106,28 @@
     panel.querySelector(".sc-prev").onclick = () => { stopPlayback(); pos = (pos - 1 + list.length) % list.length; flipped = false; paint(); };
     panel.querySelector(".sc-next").onclick = () => { stopPlayback(); pos = (pos + 1) % list.length; flipped = false; paint(); };
     host.append(panel);
+  }
+
+  // عند إضافة كلمة من نص خبر إلى الكروت: نربطها بالخبر الحالي وتاريخ الدرس ونعرض بطاقتها فورًا (دون تحديث الصفحة)
+  const addBtn = document.getElementById("addWordToCards");
+  if (addBtn && typeof addBtn.onclick === "function") {
+    const original = addBtn.onclick;
+    addBtn.onclick = function (ev) {
+      const key = activeKey, story = current, before = customWords().length;
+      const result = original.call(this, ev);                              // سلوك التطبيق الحالي كما هو (حفظ الكلمة وبطاقاتها العامة)
+      const after = customWords();
+      if (activeKey === key && after.length > before) {
+        const added = after[after.length - 1], links = readLinks();
+        if (!links.some(l => String(l.en).toLowerCase() === String(added[0]).toLowerCase())) {
+          links.push({ en: added[0], story, date: key }); writeLinks(links);
+        }
+        compute();
+        const at = list.findIndex(c => c.custom && c.word[0].toLowerCase() === String(added[0]).toLowerCase());
+        if (at >= 0) { open = true; pos = at; flipped = false; }
+        paint();
+      }
+      return result;
+    };
   }
 
   // كل عرض جديد للخبر (تبديل الخبر أو درس جديد) يبدأ جلسة جديدة

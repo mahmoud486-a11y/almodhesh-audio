@@ -70,122 +70,122 @@
     [
      "leader",
      "قائد / زعيم",
-     "She is the team leader at work.",
-     "هي قائدة الفريق في العمل."
+     "She's a born leader, and everyone trusts her.",
+     "هي قائدة بالفطرة ويثق بها الجميع."
     ],
     [
      "exile",
      "منفى",
-     "He lived in exile for many years.",
-     "عاش في المنفى لسنوات عديدة."
+     "He lived in exile for years before he came home.",
+     "عاش في المنفى سنوات قبل أن يعود إلى وطنه."
     ],
     [
      "agree",
      "يوافق",
-     "We agree on the weekend plans.",
-     "نحن نتفق على خطط عطلة نهاية الأسبوع."
+     "I agree with you, but let's wait and see.",
+     "أتفق معك، لكن لننتظر ونرى."
     ],
     [
      "ceasefire",
      "وقف إطلاق النار",
-     "The children agreed to a ceasefire in their game.",
-     "وافق الأطفال على وقف إطلاق النار في لعبتهم."
+     "Both sides agreed to a ceasefire last night.",
+     "وافق الطرفان على وقف إطلاق النار ليلة أمس."
     ],
     [
      "short",
      "قصير",
-     "He bought a short jacket yesterday.",
-     "اشترى سترة قصيرة أمس."
+     "Let's take a short break before we continue.",
+     "لنأخذ استراحة قصيرة قبل أن نكمل."
     ],
     [
      "truces",
      "هدن",
-     "The brothers made small truces during their game.",
-     "عقد الأخوة هدنًا صغيرة أثناء لعبتهم."
+     "Earlier truces between the two sides did not last.",
+     "لم تصمد الهدن السابقة بين الطرفين."
     ],
     [
      "government",
      "حكومة",
-     "The local government opened a new park.",
-     "افتتحت الحكومة المحلية متنزهًا جديدًا."
+     "The government announced new rules this week.",
+     "أعلنت الحكومة قواعد جديدة هذا الأسبوع."
     ],
     [
      "budget",
      "ميزانية",
-     "I have a small budget for groceries.",
-     "لدي ميزانية صغيرة للبقالة."
+     "We need to stick to our budget this month.",
+     "علينا الالتزام بميزانيتنا هذا الشهر."
     ],
     [
      "deadlock",
      "طريق مسدود / جمود",
-     "The chess game ended in a deadlock.",
-     "انتهت لعبة الشطرنج بطريق مسدود."
+     "Talks ended in a deadlock after three days.",
+     "انتهت المحادثات بجمود بعد ثلاثة أيام."
     ],
     [
      "tensions",
      "توترات",
-     "Music helps reduce tensions after a long day.",
-     "تساعد الموسيقى على تقليل التوترات بعد يوم طويل."
+     "Tensions are rising between the two countries.",
+     "تتصاعد التوترات بين البلدين."
     ],
     [
      "protests",
      "احتجاجات",
-     "Noise protests filled the quiet neighborhood street.",
-     "ملأت احتجاجات الضوضاء شارع الحي الهادئ."
+     "Thousands joined the protests downtown on Saturday.",
+     "انضم الآلاف إلى الاحتجاجات في وسط المدينة يوم السبت."
     ],
     [
      "deliver",
-     "يولد / يوصل",
-     "The shop will deliver our pizza soon.",
-     "سيوصل المتجر بيتزانا قريبًا."
+     "يولّد (يساعد على الولادة) / يوصل",
+     "The nurse helped deliver the baby at midnight.",
+     "ساعدت الممرضة في توليد الطفل عند منتصف الليل."
     ],
     [
      "baby",
      "طفل رضيع",
-     "The baby is sleeping in her bed.",
-     "الطفلة تنام في سريرها."
+     "Our baby finally slept through the night.",
+     "نام طفلنا الرضيع أخيرًا طوال الليل."
     ],
     [
      "emergency",
      "طوارئ",
-     "Call this number in an emergency.",
-     "اتصل بهذا الرقم في حالة الطوارئ."
+     "In an emergency, call 911.",
+     "في حالة الطوارئ، اتصل بالرقم 911."
     ],
     [
      "pregnant",
      "حامل",
-     "My sister is pregnant with her first child.",
-     "أختي حامل بطفلها الأول."
+     "She's seven months pregnant, so she works from home.",
+     "هي حامل في شهرها السابع، لذلك تعمل من المنزل."
     ],
     [
      "attack",
      "هجوم",
-     "The dog did not attack the cat.",
-     "لم يهاجم الكلب القط."
+     "Police said the attack happened just after midnight.",
+     "قالت الشرطة إن الهجوم وقع بعد منتصف الليل بقليل."
     ],
     [
      "attacks",
      "هجمات",
-     "Panic attacks can make your heart beat fast.",
-     "يمكن أن تجعل نوبات الهلع قلبك ينبض بسرعة."
+     "The attacks forced thousands of people to leave their homes.",
+     "أجبرت الهجمات آلاف الأشخاص على ترك منازلهم."
     ],
     [
      "power",
      "سلطة / طاقة",
-     "The power went out during the rain.",
-     "انقطعت الكهرباء أثناء المطر."
+     "The party took power after the election.",
+     "تولّى الحزب السلطة بعد الانتخابات."
     ],
     [
      "decision",
      "قرار",
-     "It was a good decision to sleep early.",
-     "كان قرارًا جيدًا النوم مبكرًا."
+     "It was a hard decision, but it was the right one.",
+     "كان قرارًا صعبًا، لكنه كان القرار الصحيح."
     ],
     [
      "resignation",
      "استقالة",
-     "He gave his resignation to the boss.",
-     "قدم استقالته إلى المدير."
+     "The board accepted her resignation on Monday.",
+     "قبل المجلس استقالتها يوم الاثنين."
     ]
    ],
    "translations": {
@@ -459,122 +459,122 @@
   [
    "leader",
    "قائد / زعيم",
-   "She is the team leader at work.",
-   "هي قائدة الفريق في العمل."
+   "She's a born leader, and everyone trusts her.",
+   "هي قائدة بالفطرة ويثق بها الجميع."
   ],
   [
    "exile",
    "منفى",
-   "He lived in exile for many years.",
-   "عاش في المنفى لسنوات عديدة."
+   "He lived in exile for years before he came home.",
+   "عاش في المنفى سنوات قبل أن يعود إلى وطنه."
   ],
   [
    "agree",
    "يوافق",
-   "We agree on the weekend plans.",
-   "نحن نتفق على خطط عطلة نهاية الأسبوع."
+   "I agree with you, but let's wait and see.",
+   "أتفق معك، لكن لننتظر ونرى."
   ],
   [
    "ceasefire",
    "وقف إطلاق النار",
-   "The children agreed to a ceasefire in their game.",
-   "وافق الأطفال على وقف إطلاق النار في لعبتهم."
+   "Both sides agreed to a ceasefire last night.",
+   "وافق الطرفان على وقف إطلاق النار ليلة أمس."
   ],
   [
    "short",
    "قصير",
-   "He bought a short jacket yesterday.",
-   "اشترى سترة قصيرة أمس."
+   "Let's take a short break before we continue.",
+   "لنأخذ استراحة قصيرة قبل أن نكمل."
   ],
   [
    "truces",
    "هدن",
-   "The brothers made small truces during their game.",
-   "عقد الأخوة هدنًا صغيرة أثناء لعبتهم."
+   "Earlier truces between the two sides did not last.",
+   "لم تصمد الهدن السابقة بين الطرفين."
   ],
   [
    "government",
    "حكومة",
-   "The local government opened a new park.",
-   "افتتحت الحكومة المحلية متنزهًا جديدًا."
+   "The government announced new rules this week.",
+   "أعلنت الحكومة قواعد جديدة هذا الأسبوع."
   ],
   [
    "budget",
    "ميزانية",
-   "I have a small budget for groceries.",
-   "لدي ميزانية صغيرة للبقالة."
+   "We need to stick to our budget this month.",
+   "علينا الالتزام بميزانيتنا هذا الشهر."
   ],
   [
    "deadlock",
    "طريق مسدود / جمود",
-   "The chess game ended in a deadlock.",
-   "انتهت لعبة الشطرنج بطريق مسدود."
+   "Talks ended in a deadlock after three days.",
+   "انتهت المحادثات بجمود بعد ثلاثة أيام."
   ],
   [
    "tensions",
    "توترات",
-   "Music helps reduce tensions after a long day.",
-   "تساعد الموسيقى على تقليل التوترات بعد يوم طويل."
+   "Tensions are rising between the two countries.",
+   "تتصاعد التوترات بين البلدين."
   ],
   [
    "protests",
    "احتجاجات",
-   "Noise protests filled the quiet neighborhood street.",
-   "ملأت احتجاجات الضوضاء شارع الحي الهادئ."
+   "Thousands joined the protests downtown on Saturday.",
+   "انضم الآلاف إلى الاحتجاجات في وسط المدينة يوم السبت."
   ],
   [
    "deliver",
-   "يولد / يوصل",
-   "The shop will deliver our pizza soon.",
-   "سيوصل المتجر بيتزانا قريبًا."
+   "يولّد (يساعد على الولادة) / يوصل",
+   "The nurse helped deliver the baby at midnight.",
+   "ساعدت الممرضة في توليد الطفل عند منتصف الليل."
   ],
   [
    "baby",
    "طفل رضيع",
-   "The baby is sleeping in her bed.",
-   "الطفلة تنام في سريرها."
+   "Our baby finally slept through the night.",
+   "نام طفلنا الرضيع أخيرًا طوال الليل."
   ],
   [
    "emergency",
    "طوارئ",
-   "Call this number in an emergency.",
-   "اتصل بهذا الرقم في حالة الطوارئ."
+   "In an emergency, call 911.",
+   "في حالة الطوارئ، اتصل بالرقم 911."
   ],
   [
    "pregnant",
    "حامل",
-   "My sister is pregnant with her first child.",
-   "أختي حامل بطفلها الأول."
+   "She's seven months pregnant, so she works from home.",
+   "هي حامل في شهرها السابع، لذلك تعمل من المنزل."
   ],
   [
    "attack",
    "هجوم",
-   "The dog did not attack the cat.",
-   "لم يهاجم الكلب القط."
+   "Police said the attack happened just after midnight.",
+   "قالت الشرطة إن الهجوم وقع بعد منتصف الليل بقليل."
   ],
   [
    "attacks",
    "هجمات",
-   "Panic attacks can make your heart beat fast.",
-   "يمكن أن تجعل نوبات الهلع قلبك ينبض بسرعة."
+   "The attacks forced thousands of people to leave their homes.",
+   "أجبرت الهجمات آلاف الأشخاص على ترك منازلهم."
   ],
   [
    "power",
    "سلطة / طاقة",
-   "The power went out during the rain.",
-   "انقطعت الكهرباء أثناء المطر."
+   "The party took power after the election.",
+   "تولّى الحزب السلطة بعد الانتخابات."
   ],
   [
    "decision",
    "قرار",
-   "It was a good decision to sleep early.",
-   "كان قرارًا جيدًا النوم مبكرًا."
+   "It was a hard decision, but it was the right one.",
+   "كان قرارًا صعبًا، لكنه كان القرار الصحيح."
   ],
   [
    "resignation",
    "استقالة",
-   "He gave his resignation to the boss.",
-   "قدم استقالته إلى المدير."
+   "The board accepted her resignation on Monday.",
+   "قبل المجلس استقالتها يوم الاثنين."
   ]
  ],
  "translations": {

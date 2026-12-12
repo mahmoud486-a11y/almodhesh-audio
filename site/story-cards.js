@@ -44,8 +44,21 @@
     });
     return out;
   }
-  if (typeof window !== "undefined") window.almodheshStoryWords = { occurs, wordsForStory, cardsForStory };
-  if (typeof module !== "undefined") module.exports = { occurs, wordsForStory, cardsForStory };
+  // المعنى والمثال السياقيان (يُولَّدان مسبقًا في word-context.json): المفتاح = تاريخ الدرس + رقم الخبر + الكلمة كما وردت،
+  // وليس الكلمة وحدها، فالكلمة نفسها قد يكون لها معنى مختلف في خبر آخر.
+  const ctxKey = en => String(en || "").trim().toLowerCase().replace(/[’‘]/g, "'");
+  function contextFor(store, date, story, en) {
+    const lessons = store && store.lessons, byDate = lessons && lessons[date], byStory = byDate && byDate[String(story)];
+    const e = byStory && Object.prototype.hasOwnProperty.call(byStory, ctxKey(en)) ? byStory[ctxKey(en)] : null;
+    return e && e.m ? e : null;
+  }
+  // بطاقة كلمة مضافة يدويًا: [الكلمة، المعنى السياقي، المثال، ترجمته] إن وُجد السياق، وإلا ما حُفظ عند الإضافة كما هو
+  function withContext(store, date, story, w) {
+    const c = contextFor(store, date, story, w && w[0]);
+    return c ? [w[0], c.m, c.e || "", c.a || ""] : w;
+  }
+  if (typeof window !== "undefined") window.almodheshStoryWords = { occurs, wordsForStory, cardsForStory, contextFor, withContext };
+  if (typeof module !== "undefined") module.exports = { occurs, wordsForStory, cardsForStory, contextFor, withContext };
   if (typeof document === "undefined" || typeof lessons === "undefined") return;
 
   const host = document.createElement("div");
@@ -62,7 +75,29 @@
   function readLinks() { try { return JSON.parse(localStorage.getItem(LINKS()) || "[]"); } catch (e) { return []; } }
   function writeLinks(a) { try { localStorage.setItem(LINKS(), JSON.stringify(a)); } catch (e) { /* التخزين غير متاح: تبقى الجلسة الحالية فقط */ } }
   const customWords = () => (typeof savedCustomWords === "function" ? savedCustomWords(activeKey) : []);
-  function compute() { list = cardsForStory(activeStories, current, lessonWords(), customWords(), readLinks()); }
+  let ctxStore = (typeof window !== "undefined" && window.almodheshWordContext && window.almodheshWordContext.store) || null;
+  function compute() {
+    list = cardsForStory(activeStories, current, lessonWords(), customWords(), readLinks())
+      .map(c => c.custom ? { ...c, word: withContext(ctxStore, activeKey, current, c.word) } : c);
+  }
+  // الملف الثابت (مُولَّد داخل GitHub Actions) يحمّله word-context.js؛ إن لم يُحمَّل تبقى البطاقات كما هي.
+  if (typeof window !== "undefined" && window.addEventListener) {
+    window.addEventListener("almodhesh-word-context", () => { ctxStore = (window.almodheshWordContext || {}).store || null; compute(); paint(); });
+  }
+  // عند اختيار كلمة من نص خبر: إن وُجد لها معنى سياقي في هذا الخبر نعرضه (حتى لو لم يكن لها ترجمة في القاموس)
+  if (typeof chooseWord === "function") {
+    const appChoose = chooseWord;
+    chooseWord = function (word) {
+      appChoose(word);
+      const known = activeWords.some(([en]) => String(en).toLowerCase() === String(word).toLowerCase());
+      const c = known ? null : contextFor(ctxStore, activeKey, current, word);
+      if (c) {
+        document.getElementById("wordTranslation").value = c.m;
+        document.getElementById("addWordToCards").disabled = false;
+        document.getElementById("addWordStatus").textContent = "الترجمة جاهزة — اضغط لإضافتها إلى الكروت.";
+      }
+    };
+  }
   function reset() { open = false; pos = 0; flipped = false; compute(); paint(); }
 
   function paint() {

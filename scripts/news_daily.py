@@ -59,6 +59,14 @@ def candidates(items: list[dict]) -> list[dict]:
 WORDS = {3: "THREE", 4: "FOUR", 5: "FIVE", 6: "SIX", 7: "SEVEN"}
 
 
+EXAMPLE_STYLE = ("Example sentences: natural, idiomatic AMERICAN English that a native speaker would really say, 6-14 words, B1-B2 level, "
+                 "memorable and useful in real conversation. Use the word's most common collocation, in the same sense it has in the story. "
+                 "For everyday words use a practical daily-life situation (work, home, travel, shopping, health). For political, economic or "
+                 "specialized words use a natural generic news-style sentence WITHOUT real names, dates or real current events. "
+                 "NEVER childish, artificial, forced or odd (no 'in their game', no animals fighting, no sentences about toys or kids' play). "
+                 "The Arabic translation must be accurate, natural Modern Standard Arabic of that exact sentence.")
+
+
 def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool, count: int | None = None) -> str:
     count = count or story_count()
     n_words, n_stories = WORDS.get(count, str(count)), WORDS.get(count, str(count)).lower()
@@ -73,12 +81,13 @@ Choose {n_words} different major international stories most likely to stay in te
 Selection signals (you only see the RSS, so never claim a story was shown on any TV programme): prefer stories that have a [video] item, or several candidates about the same event, because those are the signs of major, continuing coverage; apply no category or region quotas.
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one).
 {headline_rule}
+EXAMPLES rule — {EXAMPLE_STYLE}
 "summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. Write every name EXACTLY in the form it appears in the candidates: do NOT expand abbreviations (e.g. Fed, EU, UN, US), do NOT turn a country into a demonym or the reverse (Korea/Korean), and do NOT shorten or lengthen a name. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
 Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the English.
 BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the {n_stories} stories, plus the 20 words, must be at most {budget}. Shorter is fine.
 Return JSON only:
 {{"stories":[{{"news_ids":[int],"headline":"...","headline_ar":"Arabic translation of the headline","summary":"...","summary_ar":"Arabic translation of the summary","topic_ar":"very short Arabic label"}}x{count}],
- "words":[{{"en":"word exactly as it appears in the headlines/summaries, lowercase","ar":"Arabic meaning","example_en":"one VERY simple everyday English sentence (max 10 words, A2 level) that uses this exact word, about daily life, not about the news","example_ar":"its Arabic translation"}}x20 distinct useful nouns/verbs/adjectives, no function words],
+ "words":[{{"en":"word exactly as it appears in the headlines/summaries, lowercase","ar":"Arabic meaning","example_en":"one natural example sentence that uses this exact word (see EXAMPLES rule)","example_ar":"its accurate Arabic translation"}}x20 distinct useful nouns/verbs/adjectives, no function words],
  "glossary":{{"every distinct lowercase word of the {n_stories} headline+summary texts (strip punctuation, keep apostrophes and hyphens)":"short Arabic meaning"}},
  "exercises":[{{"question":"English question","question_ar":"Arabic question","options":["4 distinct options"],"answer":0-3}}x3 testing the main idea or a detail]}}"""
 
@@ -105,9 +114,9 @@ def review_prompt(data: dict, cands: list[dict]) -> str:
 (a) every claim in the English headline and summary is supported by the SOURCE text (nothing invented, no wrong meaning);
 (b) the Arabic is faithful to the English (no omission, addition or distortion) and is natural, grammatical Modern Standard Arabic news style.
 Also check the Arabic meaning of each vocabulary word and the faithful, natural Arabic of its example sentence: {words}
-Fix the Arabic only when needed (keep it faithful). Do NOT change the English.
+Fix the Arabic only when needed (keep it faithful). Do NOT change the English headlines or summaries.\nAlso judge each example sentence against this rule: {EXAMPLE_STYLE}\nIf an example is awkward, unnatural, childish, forced or in the wrong sense, give a better one in \"examples_en\" (it must contain the exact word) AND its Arabic in \"examples_ar\". Leave good examples out.
 {chr(10).join(rows)}
-Return JSON only: {{"stories":[{{"n":int,"unsupported":true|false,"headline_ar":"final Arabic headline","summary_ar":"final Arabic summary","issue":"short note or empty"}}x(one per story)],"words_ar":{{"english word":"corrected Arabic meaning (only the ones you changed)"}},"examples_ar":{{"english word":"corrected Arabic example sentence (only the ones you changed)"}}}}"""
+Return JSON only: {{"stories":[{{"n":int,"unsupported":true|false,"headline_ar":"final Arabic headline","summary_ar":"final Arabic summary","issue":"short note or empty"}}x(one per story)],"words_ar":{{"english word":"corrected Arabic meaning (only the ones you changed)"}},"examples_en":{{"english word":"better English example (only the ones you changed)"}},"examples_ar":{{"english word":"Arabic example sentence (corrected or matching the new English; only the ones you changed)"}}}}"""
 
 
 def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
@@ -128,6 +137,14 @@ def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
         if r.get("issue"):
             issues.append(f"{n}: {str(r['issue'])[:160]}")
     for w in data["words"]:
+        new_en = str((rev.get("examples_en") or {}).get(w["en"], "")).strip()
+        new_ar = str((rev.get("examples_ar") or {}).get(w["en"], "")).strip()
+        if new_en and new_en != w["example_en"]:
+            if not example_errors({"en": w["en"], "example_en": new_en, "example_ar": new_ar}):  # يحوي الكلمة، قصيرة، وبترجمة عربية معها
+                w["example_en"], w["example_ar"] = new_en, new_ar
+                fixed += 1
+            else:
+                issues.append(f"example for '{w['en']}' not replaced (invalid)")
         for field, key in (("ar", "words_ar"), ("example_ar", "examples_ar")):
             new = str((rev.get(key) or {}).get(w["en"], "")).strip()
             if new and dl.ARABIC.search(new) and new != w[field]:
@@ -172,7 +189,7 @@ def sentences(text: str) -> int:
 def example_errors(w: dict) -> list[str]:
     """جملة المثال: بسيطة، تحتوي الكلمة نفسها، إنجليزية، ولها ترجمة عربية."""
     en, ex, ar = w.get("en", "").strip().lower(), w.get("example_en", "").strip(), w.get("example_ar", "")
-    if not ex or en not in ex.lower() or dl.ARABIC.search(ex) or len(ex.split()) > 14:
+    if not ex or en not in ex.lower() or dl.ARABIC.search(ex) or not 4 <= len(ex.split()) <= 14:
         return [f"word '{w.get('en')}': needs a short English example sentence containing the word"]
     return [] if dl.ARABIC.search(ar) else [f"word '{w.get('en')}': example needs an Arabic translation"]
 

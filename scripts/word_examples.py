@@ -15,8 +15,8 @@ import news_lesson as nl  # noqa: E402
 
 def prompt(words: list[list[str]]) -> str:
     rows = "\n".join(f"{w[0]} = {w[1]}" for w in words)
-    return f"""For each English vocabulary word below (with its Arabic meaning) write ONE very simple everyday English sentence
-(max 10 words, A2 level, about daily life, NOT about news or real people/places) that uses this exact word, plus its natural, correct Arabic translation.
+    return f"""For each English vocabulary word below (with its Arabic meaning) write ONE example sentence that uses this exact word, plus its Arabic translation.
+{nd.EXAMPLE_STYLE}
 {rows}
 Return JSON only: {{"examples":[{{"en":"the word exactly as given","example_en":"...","example_ar":"..."}}]}}"""
 

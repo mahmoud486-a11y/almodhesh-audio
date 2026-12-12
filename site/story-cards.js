@@ -31,16 +31,17 @@
   function cardsForStory(stories, storyIdx, lessonWords, customWords, links) {
     const out = wordsForStory(stories[storyIdx], lessonWords).map(x => ({ index: x.index, word: x.word, custom: false }));
     const seen = new Set(out.map(c => c.word[0].toLowerCase()));
-    const linked = new Map((links || []).map(l => [String(l.en).toLowerCase(), l.story]));
+    const linked = new Map();                                              // الكلمة ← مجموعة الأخبار المرتبطة بها (يجوز أكثر من خبر)
+    (links || []).forEach(l => { const k = String(l.en).toLowerCase(); if (!linked.has(k)) linked.set(k, new Set()); linked.get(k).add(l.story); });
     (customWords || []).forEach((w, i) => {
       const key = String((w && w[0]) || "").toLowerCase();
       if (!key || seen.has(key)) return;                                  // لا تكرار (مع كلمات الدرس ولا مع كلمة مضافة سابقًا)
-      let home = linked.get(key);
-      if (home === undefined) {
+      let homes = linked.get(key);
+      if (!homes) {                                                        // قديمة بلا ارتباط: تُنسب فقط إذا وردت في خبر واحد بالضبط
         const hits = stories.map((st, n) => occurs(key, storyText(st)) ? n : -1).filter(n => n >= 0);
-        home = hits.length === 1 ? hits[0] : -1;
+        homes = new Set(hits.length === 1 ? hits : []);
       }
-      if (home === storyIdx) { seen.add(key); out.push({ index: (lessonWords || []).length + i, word: w, custom: true }); }
+      if (homes.has(storyIdx)) { seen.add(key); out.push({ index: (lessonWords || []).length + i, word: w, custom: true }); }
     });
     return out;
   }
@@ -53,12 +54,28 @@
     return e && e.m ? e : null;
   }
   // بطاقة كلمة مضافة يدويًا: [الكلمة، المعنى السياقي، المثال، ترجمته] إن وُجد السياق، وإلا ما حُفظ عند الإضافة كما هو
-  function withContext(store, date, story, w) {
+  function withContext(store, date, story, w, fallbackMeaning) {
     const c = contextFor(store, date, story, w && w[0]);
-    return c ? [w[0], c.m, c.e || "", c.a || ""] : w;
+    if (c) return [w[0], c.m, c.e || "", c.a || ""];
+    return fallbackMeaning ? [w[0], fallbackMeaning] : w;                  // معنى حُفظ عند الإضافة لهذا الخبر إن لم يتوفر سياق بعد
   }
-  if (typeof window !== "undefined") window.almodheshStoryWords = { occurs, wordsForStory, cardsForStory, contextFor, withContext };
-  if (typeof module !== "undefined") module.exports = { occurs, wordsForStory, cardsForStory, contextFor, withContext };
+  // إضافة كلمة موجودة أصلًا في الكروت (مضافة يدويًا) إلى خبر آخر: نضيف ارتباطًا جديدًا بهذا الخبر دون إدخال مكرر في البطاقات العامة.
+  // نفس الخبر = تكرار (يتولاه سلوك التطبيق الأصلي). كلمات الدرس الأصلية تظهر أصلًا في كل خبر ترد فيه.
+  function planAdd(o) {
+    const k = ctxKey(o.word);
+    if (!k || (o.lessonWords || []).some(w => ctxKey(w[0]) === k)) return { mode: "original" };
+    const custom = (o.customWords || []).find(w => ctxKey(w[0]) === k);
+    if (!custom || (o.listKeys || []).includes(k)) return { mode: "original" };
+    const links = [...(o.links || [])];
+    if (!links.some(l => ctxKey(l.en) === k)) {                           // نثبّت الخبر الأصلي المستنتج قبل إضافة خبر ثانٍ
+      const hits = (o.stories || []).map((st, n) => occurs(k, storyText(st)) ? n : -1).filter(n => n >= 0);
+      if (hits.length === 1) links.push({ en: custom[0], story: hits[0], date: o.date });
+    }
+    links.push({ en: custom[0], story: o.story, date: o.date, m: o.translation || "" });
+    return { mode: "link", links };
+  }
+  if (typeof window !== "undefined") window.almodheshStoryWords = { occurs, wordsForStory, cardsForStory, contextFor, withContext, planAdd };
+  if (typeof module !== "undefined") module.exports = { occurs, wordsForStory, cardsForStory, contextFor, withContext, planAdd };
   if (typeof document === "undefined" || typeof lessons === "undefined") return;
 
   const host = document.createElement("div");
@@ -78,7 +95,11 @@
   let ctxStore = (typeof window !== "undefined" && window.almodheshWordContext && window.almodheshWordContext.store) || null;
   function compute() {
     list = cardsForStory(activeStories, current, lessonWords(), customWords(), readLinks())
-      .map(c => c.custom ? { ...c, word: withContext(ctxStore, activeKey, current, c.word) } : c);
+      .map(c => {
+        if (!c.custom) return c;
+        const k = ctxKey(c.word[0]), l = readLinks().find(x => ctxKey(x.en) === k && x.story === current);
+        return { ...c, word: withContext(ctxStore, activeKey, current, c.word, l && l.m) };
+      });
   }
   // الملف الثابت (مُولَّد داخل GitHub Actions) يحمّله word-context.js؛ إن لم يُحمَّل تبقى البطاقات كما هي.
   if (typeof window !== "undefined" && window.addEventListener) {
@@ -89,8 +110,8 @@
     const appChoose = chooseWord;
     chooseWord = function (word) {
       appChoose(word);
-      const known = activeWords.some(([en]) => String(en).toLowerCase() === String(word).toLowerCase());
-      const c = known ? null : contextFor(ctxStore, activeKey, current, word);
+      const k = ctxKey(word), inLesson = lessonWords().some(w => ctxKey(w[0]) === k);
+      const c = inLesson ? null : contextFor(ctxStore, activeKey, current, word);
       if (c) {
         document.getElementById("wordTranslation").value = c.m;
         document.getElementById("addWordToCards").disabled = false;
@@ -149,6 +170,15 @@
     const original = addBtn.onclick;
     addBtn.onclick = function (ev) {
       const key = activeKey, story = current, before = customWords().length;
+      const wordNow = typeof selectedCardWord === "string" ? selectedCardWord : "";
+      const tr = ((document.getElementById("wordTranslation") || {}).value || "").trim();
+      const plan = wordNow && tr ? planAdd({ word: wordNow, translation: tr, lessonWords: lessonWords(), customWords: customWords(), links: readLinks(),
+        stories: activeStories, story, date: key, listKeys: list.map(c => ctxKey(c.word[0])) }) : { mode: "original" };
+      if (plan.mode === "link") {                                          // كلمة معروفة تُضاف الآن إلى هذا الخبر بمعناها فيه
+        writeLinks(plan.links); compute(); if (pos >= list.length) pos = 0; paint();
+        const st = document.getElementById("addWordStatus"); if (st) st.textContent = "تمت إضافة الكلمة إلى بطاقات هذا الخبر ✓";
+        return;
+      }
       const result = original.call(this, ev);                              // سلوك التطبيق الحالي كما هو (حفظ الكلمة وبطاقاتها العامة)
       const after = customWords();
       if (activeKey === key && after.length > before) {

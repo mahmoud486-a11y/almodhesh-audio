@@ -1,4 +1,4 @@
-"""بطاقات كلمات الخبر: «بطيء» = 0.70 و«عادي» = 1.00 فعليًا حتى على Safari/iOS.
+"""بطاقات كلمات الخبر: «بطيء» = 0.65 و«عادي» = 1.00 فعليًا حتى على Safari/iOS.
 
 Safari قد يعيد playbackRate إلى defaultPlaybackRate عند تحميل الملف أو بدء تشغيله، فكانت السرعة المضبوطة قبل التحميل تضيع
 ويُسمع «بطيء» مثل «عادي». هذا الاختبار يحاكي ذلك السلوك ويتحقق من السرعة الفعلية عند بدء الصوت ونهايته،
@@ -51,8 +51,8 @@ vm.runInContext(only, ctx);
   await new Promise(r => setTimeout(r, 10));               // فهرس الكلمات (word-index.json)
   const out = [];
   for (const [label, run] of [
-    ['auto-slow', () => ctx.playWord(0, 'alpha', .70)], ['auto-normal', () => ctx.playWord(0, 'alpha', 1)],
-    ['custom-slow', () => ctx.playWord(5, 'gamma', .70)], ['custom-normal', () => ctx.playWord(5, 'gamma', 1)]]) {
+    ['auto-slow', () => ctx.playWord(0, 'alpha', .65)], ['auto-normal', () => ctx.playWord(0, 'alpha', 1)],
+    ['custom-slow', () => ctx.playWord(5, 'gamma', .65)], ['custom-normal', () => ctx.playWord(5, 'gamma', 1)]]) {
     run(); await new Promise(r => setTimeout(r, 0));
     const a = made[made.length - 1];
     a.fire('ended');
@@ -71,15 +71,15 @@ class SafariWordRateTests(unittest.TestCase):
         got = {r["label"]: r for r in json.loads(out)}
         for kind, url in (("auto", "w0.mp3"), ("custom", "audio/words/gamma.mp3")):   # الكلمة المضافة يدويًا تستعمل تسجيل ElevenLabs الموجود
             self.assertEqual(got[f"{kind}-slow"]["url"], url)
-            self.assertEqual(got[f"{kind}-slow"]["engineRate"], 0.7)
-            self.assertEqual(got[f"{kind}-slow"]["rateAtEnd"], 0.7)
+            self.assertEqual(got[f"{kind}-slow"]["engineRate"], 0.65)
+            self.assertEqual(got[f"{kind}-slow"]["rateAtEnd"], 0.65)
             self.assertEqual(got[f"{kind}-normal"]["engineRate"], 1)
             self.assertEqual(got[f"{kind}-normal"]["rateAtEnd"], 1)
             self.assertTrue(got[f"{kind}-slow"]["pitch"] and got[f"{kind}-normal"]["pitch"])  # النبرة محفوظة
 
     def test_story_card_buttons_unchanged(self):
         src = (SITE / "story-cards.js").read_text(encoding="utf-8")
-        self.assertIn('panel.querySelector(".sc-slow").onclick = () => playWord(index, en, .70);', src)
+        self.assertIn('panel.querySelector(".sc-slow").onclick = () => playWord(index, en, .65);', src)
         self.assertIn('panel.querySelector(".sc-normal").onclick = () => playWord(index, en, 1);', src)
         self.assertIn('>🐢 بطيء</button><button type="button" class="sc-normal speak-word">🔊 عادي</button>', src)
 

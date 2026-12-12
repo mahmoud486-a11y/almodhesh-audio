@@ -157,7 +157,7 @@
     card.onclick = flip;
     card.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } };
     // تسجيل ElevenLabs المحفوظ للكلمة نفسها؛ playWord يحافظ على النبرة (preservesPitch)
-    panel.querySelector(".sc-slow").onclick = () => playWord(index, en, .70);
+    panel.querySelector(".sc-slow").onclick = () => playWord(index, en, .65);
     panel.querySelector(".sc-normal").onclick = () => playWord(index, en, 1);
     panel.querySelector(".sc-prev").onclick = () => { stopPlayback(); pos = (pos - 1 + list.length) % list.length; flipped = false; paint(); };
     panel.querySelector(".sc-next").onclick = () => { stopPlayback(); pos = (pos + 1) % list.length; flipped = false; paint(); };

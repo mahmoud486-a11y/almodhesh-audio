@@ -144,7 +144,7 @@ class StoryCardsTests(unittest.TestCase):
         self.assertEqual(u["front"], "vote")
         self.assertTrue(u["flipped"])
         self.assertEqual(u["afterNext"], [True, "war", False])         # البطاقة التالية تبدأ بوجهها الإنجليزي
-        self.assertEqual(u["audio"], [[1, "war", 0.7], [1, "war", 1]])   # بطيء 0.70 وعادي 1.0، فهرس الكلمة في قائمة الدرس
+        self.assertEqual(u["audio"], [[1, "war", 0.65], [1, "war", 1]])   # بطيء 0.65 وعادي 1.0، فهرس الكلمة في قائمة الدرس
         self.assertEqual(u["example"], [["word-example", "I vote every year."]])          # الأمام: إنجليزي فقط، بلا عربية
         self.assertEqual(u["backExample"], [["word-example-ar", "أصوّت كل سنة."]])       # الخلف: ترجمة الجملة
         self.assertEqual(u["backMeaning"], "تصويت")                                      # وأيضًا معنى الكلمة
@@ -155,7 +155,7 @@ class StoryCardsTests(unittest.TestCase):
         u = self.ui
         self.assertEqual(u["switched"], ["🃏 Flashcards – بطاقات الكلمات (2)", "false", 1])   # طُوِيت اللوحة
         self.assertEqual(u["story2"], [True, "border"])
-        self.assertEqual(u["audio2"], [2, "border", 0.7])
+        self.assertEqual(u["audio2"], [2, "border", 0.65])
         self.assertEqual(u["noExample"], 0)                              # كلمة بلا مثال محفوظ: لا يُختلق مثال
         self.assertEqual(u["empty"][0], True)
 

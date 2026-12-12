@@ -146,7 +146,7 @@ class CustomWordTests(unittest.TestCase):
     def test_custom_card_front_has_word_only_and_audio_buttons_reuse_play_word(self):
         self.assertTrue(self.r["capShown"])
         self.assertEqual(self.r["capFront"], 0)       # لا مثال مختلق
-        self.assertEqual([x[2] for x in self.r["capAudio"]], [0.7, 1])
+        self.assertEqual([x[2] for x in self.r["capAudio"]], [0.65, 1])
         self.assertEqual(self.r["noBrowserVoice"], 0)
 
     def test_pure_cards_dedupe_and_respect_links(self):

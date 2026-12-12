@@ -108,7 +108,7 @@
     host.append(panel);
   }
 
-  // عند إضافة كلمة من نص خبر إلى الكروت: نربطها بالخبر الحالي وتاريخ الدرس ونعرض بطاقتها فورًا (دون تحديث الصفحة)
+  // عند إضافة كلمة من نص خبر إلى الكروت: نربطها بالخبر الحالي وتاريخ الدرس ونحدّث عدّاد البطاقات فورًا (دون تحديث الصفحة ودون فتح اللوحة)
   const addBtn = document.getElementById("addWordToCards");
   if (addBtn && typeof addBtn.onclick === "function") {
     const original = addBtn.onclick;
@@ -121,9 +121,8 @@
         if (!links.some(l => String(l.en).toLowerCase() === String(added[0]).toLowerCase())) {
           links.push({ en: added[0], story, date: key }); writeLinks(links);
         }
-        compute();
-        const at = list.findIndex(c => c.custom && c.word[0].toLowerCase() === String(added[0]).toLowerCase());
-        if (at >= 0) { open = true; pos = at; flipped = false; }
+        compute();                                                            // يتحدّث العدّاد والرقم على الزر فورًا
+        if (pos >= list.length) pos = 0;                                       // اللوحة المفتوحة تبقى كما هي، ولا تُفتح تلقائيًا
         paint();
       }
       return result;

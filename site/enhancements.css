@@ -15,3 +15,10 @@
 /* جملة بسيطة تحت الكلمة في بطاقة الكلمة (إنجليزي وعربي) */
 .word-face .word-example{font-size:clamp(16px,3.6vw,21px);color:var(--ink);direction:ltr;line-height:1.45}
 .word-face .word-example-ar{font-size:clamp(15px,3.3vw,19px);color:var(--muted);direction:rtl;line-height:1.55}
+/* بطاقات كلمات الخبر: تعيد استخدام تصميم البطاقات الحالي (.word) دون تغيير */
+.story-cards{margin:0 0 22px}
+.story-cards-btn{width:100%;border:1px solid var(--gold);background:var(--white);color:var(--ink);border-radius:30px;padding:12px 18px;font-weight:700;cursor:pointer}
+.story-cards-btn[aria-expanded="true"]{background:var(--gold)}
+.story-cards-btn:disabled{opacity:.5;cursor:default}
+.story-cards-panel{margin-top:16px;text-align:center}
+.story-cards-controls{grid-template-columns:1fr 1.2fr 1fr}

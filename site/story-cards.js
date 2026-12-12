@@ -53,21 +53,30 @@
     btn.onclick = () => { open = !open; pos = 0; flipped = false; paint(); };
     host.append(btn);
     if (!open || !list.length) return;
-    const { index, word } = list[pos], [en, ar] = word;
+    const { index, word } = list[pos], [en, ar, exEn, exAr] = word;
     const panel = document.createElement("div");
     panel.className = "story-cards-panel";
     panel.innerHTML = `<div class="word-counter">البطاقة ${pos + 1} من ${list.length}</div>
       <div class="word${flipped ? " open" : ""}" tabindex="0" role="button" aria-label="اقلب البطاقة لرؤية الترجمة"><div class="word-inner">
         <div class="word-face word-front"><strong></strong><span class="word-hint">اضغط على البطاقة للترجمة</span></div>
         <div class="word-face word-back"><span></span><span class="word-hint">اضغط للعودة إلى الإنجليزية</span></div></div></div>
-      <div class="word-controls story-cards-controls"><button type="button" class="sc-prev">السابق</button><button type="button" class="sc-speak speak-word">🔊 استمع</button><button type="button" class="sc-next">التالي</button></div>`;
+      <div class="word-controls story-cards-controls"><button type="button" class="sc-prev">السابق</button><button type="button" class="sc-slow slow-word">🐢 بطيء</button><button type="button" class="sc-normal speak-word">🔊 عادي</button><button type="button" class="sc-next">التالي</button></div>`;
     panel.querySelector(".word-front strong").textContent = en;
     panel.querySelector(".word-back span").textContent = ar;
+    if (exEn) { // جملة مثال قصيرة مع ترجمتها تحتها (محفوظة في الدرس؛ لا توليد). الدروس القديمة بلا أمثلة تعرض الكلمة فقط
+      const front = panel.querySelector(".word-front"), hint = front.querySelector(".word-hint");
+      const e1 = document.createElement("span"), e2 = document.createElement("span");
+      e1.className = "word-example"; e1.textContent = exEn;
+      e2.className = "word-example-ar"; e2.textContent = exAr || "";
+      front.insertBefore(e1, hint); front.insertBefore(e2, hint);
+    }
     const card = panel.querySelector(".word");
     const flip = () => { flipped = !flipped; card.classList.toggle("open", flipped); };
     card.onclick = flip;
     card.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } };
-    panel.querySelector(".sc-speak").onclick = () => playWord(index, en, .78);
+    // تسجيل ElevenLabs المحفوظ للكلمة نفسها؛ playWord يحافظ على النبرة (preservesPitch)
+    panel.querySelector(".sc-slow").onclick = () => playWord(index, en, .70);
+    panel.querySelector(".sc-normal").onclick = () => playWord(index, en, 1);
     panel.querySelector(".sc-prev").onclick = () => { stopPlayback(); pos = (pos - 1 + list.length) % list.length; flipped = false; paint(); };
     panel.querySelector(".sc-next").onclick = () => { stopPlayback(); pos = (pos + 1) % list.length; flipped = false; paint(); };
     host.append(panel);

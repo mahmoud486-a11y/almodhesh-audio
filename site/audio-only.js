@@ -40,8 +40,8 @@
     if (!url) { notice(); return; }
     const audio = new Audio(url);
     activeHumanAudio = audio;
-    audio.playbackRate = (u && u.rate) || 1;
-    audio.preservesPitch = true;
+    const rate = (u && u.rate) || 1;                 // holdRate (app.js): يثبّت السرعة على Safari/iOS ويحافظ على النبرة
+    if (typeof holdRate === "function") holdRate(audio, rate); else { audio.playbackRate = rate; audio.preservesPitch = true; }
     audio.onended = () => { if (activeHumanAudio === audio) activeHumanAudio = null; if (u && u.onend) u.onend(); };
     audio.onerror = () => { if (activeHumanAudio === audio) activeHumanAudio = null; notice(); };
     audio.play().catch(() => notice());

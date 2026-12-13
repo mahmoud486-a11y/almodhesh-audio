@@ -1352,6 +1352,669 @@
      "m": "حكومي",
      "e": "A temporary government shutdown halted non-essential public services.",
      "a": "أدى الإغلاق الحكومي المؤقت إلى إيقاف الخدمات العامة غير الأساسية."
+    },
+    "shutdown": {
+     "m": "إغلاق",
+     "e": "A federal government shutdown disrupted non-essential services.",
+     "a": "تسبب إغلاق الحكومة الفيدرالية في تعطيل الخدمات غير الأساسية."
+    },
+    "force": {
+     "m": "يجبر / يفرض",
+     "e": "High budget cuts force the school to reduce elective classes.",
+     "a": "تفرض الاقتطاعات الكبيرة في الميزانية على المدرسة تقليل المناهج الاختيارية."
+    },
+    "troop": {
+     "m": "جنود / قوات",
+     "e": "The army deployed troop units to assist in disaster relief.",
+     "a": "نشر الجيش وحدات من الجنود للمساعدة في الإغاثة من الكوارث."
+    },
+    "withdrawals": {
+     "m": "انسحابات",
+     "e": "The planned troop withdrawals will begin later this autumn.",
+     "a": "ستبدأ انسحابات القوات المخطط لها في وقت لاحق من هذا الخريف."
+    },
+    "analysts": {
+     "m": "محللون",
+     "e": "Economic analysts predict a gradual recovery in market trends.",
+     "a": "يتوقع المحللون الاقتصاديون تعافياً تدريجياً في اتجاهات السوق."
+    },
+    "question": {
+     "m": "يشككون في",
+     "e": "Critics question whether the new policy will actually succeed.",
+     "a": "يشكك النقاد في ما إذا كانت السياسة الجديدة ستنجح بالفعل."
+    },
+    "whether": {
+     "m": "ما إذا كان",
+     "e": "We have not decided whether to buy a house yet.",
+     "a": "لم نقرر ما إذا كنا سنشتري بيتاً بعد."
+    }
+   },
+   "2": {
+    "security": {
+     "m": "الأمن",
+     "e": "Airport security checked all passenger bags carefully.",
+     "a": "فحص أمن المطار جميع حقائب الركاب بعناية."
+    },
+    "plans": {
+     "m": "يخطط / يعتزم",
+     "e": "The city plans to build a new sports stadium downtown.",
+     "a": "تخطط المدينة لبناء استاد رياضي جديد في وسط المدينة."
+    },
+    "record": {
+     "m": "قياسي",
+     "e": "The company set a record number for quarterly sales.",
+     "a": "حققت الشركة رقماً قياسياً في المبيعات الربع سنوية."
+    },
+    "eleventh": {
+     "m": "الحادية عشرة",
+     "e": "He won the championship for the eleventh consecutive year.",
+     "a": "فاز بالبطولة للسنة الحادية عشرة على التوالي."
+    },
+    "round": {
+     "m": "جولة",
+     "e": "The boxers entered the final round of the match.",
+     "a": "دخل الملاكمان الجولة الأخيرة من المباراة."
+    },
+    "voting": {
+     "m": "تصويت",
+     "e": "Parliament held a formal voting process on the tax bill.",
+     "a": "عقد البرلمان عملية تصويت رسمية على مشروع قانون الضرائب."
+    },
+    "pick": {
+     "m": "اختيار / انتقاء",
+     "e": "The committee will pick a new manager by tomorrow morning.",
+     "a": "ستختار اللجنة مديراً جديداً بحلول صباح الغد."
+    },
+    "chief": {
+     "m": "رئيس / قائد",
+     "e": "The chief executive officer announced the company merger.",
+     "a": "أعلن الرئيس التنفيذي عن اندماج الشركة."
+    },
+    "leaves": {
+     "m": "يترك / يغادر",
+     "e": "The train leaves the central station every thirty minutes.",
+     "a": "يغادر القطار المحطة المركزية كل ثلاثين دقيقة."
+    },
+    "office": {
+     "m": "منصب / مكتب",
+     "e": "She moved into her new corporate office downtown today.",
+     "a": "انتقلت إلى مكتبها التجاري الجديد في وسط المدينة اليوم."
+    },
+    "end": {
+     "m": "نهاية",
+     "e": "The team celebrated their victory at the end of the season.",
+     "a": "احتفل الفريق بفوزه في نهاية الموسم."
+    },
+    "year": {
+     "m": "عام / سنة",
+     "e": "We plan to travel abroad twice during the coming year.",
+     "a": "نخطط للسفر إلى الخارج مرتين خلال العام القادم."
+    }
+   },
+   "3": {
+    "ultra-orthodox": {
+     "m": "الأرثوذكس المتطرفون",
+     "e": "The neighborhood includes many ultra-Orthodox religious communities.",
+     "a": "يضم الحي العديد من المجتمعات الدينية الأرثوذكسية المتطرفة."
+    },
+    "party": {
+     "m": "حزب",
+     "e": "The political party launched its official platform for the election.",
+     "a": "أطلق الحزب السياسي برنامجه الرسمي لانتخابات."
+    },
+    "talks": {
+     "m": "محادثات",
+     "e": "Peace talks continued between delegates behind closed doors.",
+     "a": "استمرت محادثات السلام بين المندوبين خلف الأبواب المغلقة."
+    },
+    "joining": {
+     "m": "انضمام",
+     "e": "She is interested in joining our local volunteer group.",
+     "a": "هي مهتمة بالانضمام إلى مجموعتنا التطوعية المحلية."
+    },
+    "government": {
+     "m": "حكومة",
+     "e": "The national government passed new legislation to protect consumers.",
+     "a": "أقرت الحكومة الوطنية تشريعات جديدة لحماية المستهلكين."
+    }
+   },
+   "4": {
+    "water": {
+     "m": "مياه",
+     "e": "Clean drinking water is essential for human health.",
+     "a": "مياه الشرب النظيفة ضرورية لصحة الإنسان."
+    },
+    "treaty": {
+     "m": "معاهدة",
+     "e": "Both nations signed a historic international trade treaty.",
+     "a": "وقعت كلا الأمتين معاهدة تجارية دولية تاريخية."
+    },
+    "between": {
+     "m": "بين",
+     "e": "There is a close friendship between the two neighbors.",
+     "a": "توجد صداقة وثيقة بين الجارين."
+    },
+    "expires": {
+     "m": "تنتهي صلاحيتها",
+     "e": "My passport expires at the end of next month.",
+     "a": "تنتهي صلاحية جواز سفري في نهاية الشهر المقبل."
+    },
+    "week": {
+     "m": "أسبوع",
+     "e": "We scheduled our team meeting for next week.",
+     "a": "حددنا موعد اجتماع فريقنا للأسبوع المقبل."
+    },
+    "two": {
+     "m": "اثنان / كِلا",
+     "e": "The two partners decided to open a second store.",
+     "a": "قرر الشريكان فتح متجر ثانٍ."
+    },
+    "neighbours": {
+     "m": "الجاران / الجيران",
+     "e": "Friendly neighbours helped clean up the shared garden path.",
+     "a": "ساعد الجيران الودودون في تنظيف ممر الحديقة المشترك."
+    },
+    "discussed": {
+     "m": "ناقش / بحث",
+     "e": "The board discussed several options for reducing production costs.",
+     "a": "ناقش مجلس الإدارة عدة خيارات لخفض تكاليف الإنتاج."
+    },
+    "future": {
+     "m": "مستقبل",
+     "e": "The young graduate looks forward to a bright career future.",
+     "a": "يتطلع الخريج الشاب إلى مستقبل مهني مشرق."
+    }
+   }
+  },
+  "2026-12-13": {
+   "0": {
+    "begins": {
+     "m": "تبدأ",
+     "e": "The new concert series begins early next month in Chicago.",
+     "a": "تبدأ سلسلة الحفلات الموسيقية الجديدة في أوائل الشهر المقبل في شيكاغو."
+    },
+    "mourning": {
+     "m": "حداد",
+     "e": "The nation observed a day of mourning for the victims.",
+     "a": "أحيت الأمة يوماً من الحداد على الضحايا."
+    },
+    "fatal": {
+     "m": "مميت",
+     "e": "The police investigated a fatal car crash on the highway.",
+     "a": "حققت الشرطة في حادث سيارة مميت على الطريق السريع."
+    },
+    "factory": {
+     "m": "مصنع",
+     "e": "My uncle worked in a textile factory for twenty years.",
+     "a": "عمل عمي في مصنع للنسيج لمدة عشرين عاماً."
+    },
+    "explosions": {
+     "m": "انفجارات",
+     "e": "Gas leaks caused several small explosions in the building.",
+     "a": "تسببت تسربات الغاز في عدة انفجارات صغيرة في المبنى."
+    },
+    "near": {
+     "m": "بالقرب من",
+     "e": "There is a good grocery store near my new apartment.",
+     "a": "يوجد متجر بقالة جيد بالقرب من شقتي الجديدة."
+    },
+    "days": {
+     "m": "أيام",
+     "e": "We spent three days exploring the historic city center.",
+     "a": "قضينا ثلاثة أيام في استكشاف وسط المدينة التاريخي."
+    },
+    "begun": {
+     "m": "بدأ",
+     "e": "Construction has already begun on the new bridge project.",
+     "a": "لقد بدأ البناء بالفعل في مشروع الجسر الجديد."
+    },
+    "blasts": {
+     "m": "انفجارات",
+     "e": "Construction workers used controlled blasts to break the rock.",
+     "a": "استخدم عمال البناء تفجيرات محكومة لتكسير الصخور."
+    },
+    "killed": {
+     "m": "قتلت",
+     "e": "The heavy storm killed three people in the coastal town.",
+     "a": "أودت العاصفة الشديدة بحياة ثلاثة أشخاص في المدينة الساحلية."
+    },
+    "people": {
+     "m": "أشخاص / ناس",
+     "e": "Many people attended the community meeting last night.",
+     "a": "حضر العديد من الأشخاص اجتماع المجتمع المحلي ليلة أمس."
+    },
+    "injured": {
+     "m": "أُصيبوا",
+     "e": "Several passengers were injured in the train derailment.",
+     "a": "أُصيب العديد من الركاب في حادث خروج القطار عن السكة."
+    },
+    "others": {
+     "m": "آخرين",
+     "e": "Some students passed the exam while others failed it.",
+     "a": "نجح بعض الطلاب في الامتحان بينما فشل آخرون."
+    },
+    "residents": {
+     "m": "سكان",
+     "e": "Local residents complained about the noisy street traffic.",
+     "a": "شكى السكان المحليون من حركة المرور المزعجة في الشارع."
+    },
+    "described": {
+     "m": "وصفوا",
+     "e": "Witnesses described the suspect to the investigating officers.",
+     "a": "وصف الشهود المشتبه به لضباط التحقيق."
+    },
+    "scenes": {
+     "m": "مشاهد",
+     "e": "Firefighters encountered terrible scenes of damage inside the hall.",
+     "a": "واجه رجال الإطفاء مشاهد مروعة من الدمار داخل القاعة."
+    },
+    "destruction": {
+     "m": "دمار",
+     "e": "The earthquake caused widespread destruction across the valley.",
+     "a": "تسبب الزلزال في دمار واسع النطاق عبر الوادي."
+    },
+    "around": {
+     "m": "حول",
+     "e": "We walked around the lake during our morning break.",
+     "a": "مشين حول البحيرة خلال استراحتنا الصباحية."
+    },
+    "site": {
+     "m": "موقع",
+     "e": "Engineers visited the construction site to inspect the foundation.",
+     "a": "زار المهندسون موقع البناء لفحص الأساسات."
+    },
+    "following": {
+     "m": "عقب / بعد",
+     "e": "Traffic returned to normal following the cleanup effort.",
+     "a": "عادت حركة المرور إلى طبيعتها عقب جهود التنظيف."
+    },
+    "serbia": {
+     "m": "صربيا (دولة)",
+     "e": "We visited historic landmarks during our vacation in Serbia.",
+     "a": "زرنا معالم تاريخية خلال عطلتنا في صربيا."
+    },
+    "belgrade": {
+     "m": "بلغراد (عاصمة صربيا)",
+     "e": "The international conference was hosted in Belgrade this week.",
+     "a": "استُضيف المؤتمر الدولي في بلغراد هذا الأسبوع."
+    },
+    "three": {
+     "m": "ثلاثة",
+     "e": "She bought three apples from the local grocery market.",
+     "a": "اشترت ثلاثة تفاحات من سوق البقالة المحلي."
+    },
+    "baric": {
+     "m": "باريج (منطقة في صربيا)",
+     "e": "The small town of Baric lies near the riverbank.",
+     "a": "تقع بلدة باريج الصغيرة بالقرب من ضفة النهر."
+    }
+   },
+   "1": {
+    "finalize": {
+     "m": "ينهي / يبرم",
+     "e": "We hope to finalize the contract by Friday afternoon.",
+     "a": "نأمل في إبرام العقد بحلول بعد ظهر الجمعة."
+    },
+    "free": {
+     "m": "حر / طليق",
+     "e": "The international agreement promotes free trade between both nations.",
+     "a": "تعزز الاتفاقية الدولية التجارة الحرة بين كلا البلدين."
+    },
+    "trade": {
+     "m": "تجارة",
+     "e": "Global trade increased significantly after the tariff cuts.",
+     "a": "نمات التجارة العالمية بشكل كبير بعد خفض الرسوم الجمركية."
+    },
+    "agreement": {
+     "m": "اتفاقية",
+     "e": "The two companies signed a binding partnership agreement.",
+     "a": "وقعت الشركتان اتفاقية شراكة ملزمة."
+    },
+    "prime": {
+     "m": "رئيس (الوزراء)",
+     "e": "The Prime Minister delivered a speech at the summit.",
+     "a": "ألقى رئيس الوزراء كلمة في القمة."
+    },
+    "hailed": {
+     "m": "أشاد بـ",
+     "e": "Critics hailed the novel as a literary masterpiece.",
+     "a": "أشاد النقاد بالرواية باعتبارها تحفة أدبية."
+    },
+    "momentum": {
+     "m": "زخم / قوة دفع",
+     "e": "The political campaign gained momentum after the debate.",
+     "a": "اكتسبت الحملة السياسية زخماً بعد المناظرة."
+    },
+    "relations": {
+     "m": "علاقات",
+     "e": "Diplomats worked hard to improve bilateral relations.",
+     "a": "عمل الدبلوماسيون بجد لتحسين العلاقات الثنائية."
+    },
+    "between": {
+     "m": "بين",
+     "e": "The railway connects the region between the two rivers.",
+     "a": "يربط السكة الحديدية المنطقة الواقعة بين النهرين."
+    },
+    "finalizing": {
+     "m": "إبرام / إنهاء",
+     "e": "Finalizing the budget details took several grueling hours.",
+     "a": "استغرق إنهاء تفاصيل الميزانية عدة ساعات مضنية."
+    },
+    "deal": {
+     "m": "صفقة / اتفاق",
+     "e": "The business partners agreed on a lucrative merger deal.",
+     "a": "اتفق شركاء الأعمال على صفقة اندماج مربحة."
+    },
+    "countries": {
+     "m": "دول / بلدان",
+     "e": "Several European countries participated in the climate conference.",
+     "a": "شاركت عدة دول أوروبية في مؤتمر المناخ."
+    },
+    "announced": {
+     "m": "أعلنت",
+     "e": "The airline announced new flights to major international cities.",
+     "a": "أعلنت شركة الطيران عن رحلات جديدة إلى مدن دولية رئيسية."
+    },
+    "boost": {
+     "m": "تعزيز / دعم",
+     "e": "New investments will boost the regional economic recovery.",
+     "a": "ستعزز الاستثمارات الجديدة التعافي الاقتصادي الإقليمي."
+    },
+    "mutual": {
+     "m": "متبادل / مشترك",
+     "e": "The two business partners share a mutual respect for each other.",
+     "a": "يتشارك شريكا الأعمال الاحترام المتبادل بينهما."
+    },
+    "economic": {
+     "m": "اقتصادي",
+     "e": "Inflation poses a serious economic challenge for many families.",
+     "a": "يشكل التضخم تحدياً اقتصادياً خطيراً للعديد من العائلات."
+    },
+    "gains": {
+     "m": "مكاسب / أرباح",
+     "e": "The tech company reported strong financial gains this quarter.",
+     "a": "حققت شركة التكنولوجيا مكاسب مالية قوية هذا الربع."
+    },
+    "india": {
+     "m": "الهند (دولة)",
+     "e": "Many tech firms import software services from India.",
+     "a": "تستورد العديد من شركات التكنولوجيا خدمات البرمجيات من الهند."
+    },
+    "canada": {
+     "m": "كندا (دولة)",
+     "e": "My brother moved to Canada to work as an engineer.",
+     "a": "انتقل أخي إلى كندا للعمل كمهندس."
+    },
+    "ministers": {
+     "m": "وزراء",
+     "e": "Government ministers gathered to discuss pressing economic matters.",
+     "a": "اجتمع وزراء الحكومة لمناقشة القضايا الاقتصادية المُلحة."
+    },
+    "narendra": {
+     "m": "ناريندرا (اسم علم)",
+     "e": "Narendra met with international diplomats at the economic forum.",
+     "a": "التقى ناريندرا بالدبلوماسيين الدوليين في المنتدى الاقتصادي."
+    },
+    "modi": {
+     "m": "مودي (اسم علم)",
+     "e": "Modi presented the new agricultural policy at the press conference.",
+     "a": "قدّم مودي السياسة الزراعية الجديدة في المؤتمر الصحفي."
+    },
+    "mark": {
+     "m": "مارك (اسم علم)",
+     "e": "Mark accepted a senior managerial position at the firm.",
+     "a": "قبل مارك منصب إدارة عليا في الشركة."
+    }
+   },
+   "2": {
+    "leader": {
+     "m": "قائد / زعيم",
+     "e": "The political leader addressed thousands of supporters yesterday.",
+     "a": "ألقى الزعيم السياسي كلمة أمام آلاف المؤيدين يوم أمس."
+    },
+    "moves": {
+     "m": "يتجه / يخطو",
+     "e": "The administration moves to implement stricter environmental standards.",
+     "a": "تتجه الإدارة إلى تطبيق معايير بيئية أشد صرامة."
+    },
+    "set": {
+     "m": "يؤكّد / يشكّل",
+     "e": "The committee plans to set up a new advisory board.",
+     "a": "تخطط اللجنة لتشكيل مجلس استشاري جديد."
+    },
+    "inquiry": {
+     "m": "تحقيق",
+     "e": "The city launched an official inquiry into the budget deficit.",
+     "a": "أطلقت المدينة تحقيقاً رسمياً في عجز الميزانية."
+    },
+    "prime": {
+     "m": "رئيس (الوزراء)",
+     "e": "The prime minister met with foreign delegates at the embassy.",
+     "a": "التقى رئيس الوزراء بالمندوبين الأجانب في السفارة."
+    },
+    "minister": {
+     "m": "وزير",
+     "e": "The finance minister presented the annual economic budget.",
+     "a": "قدّم وزير المالية الميزانية الاقتصادية السنوية."
+    },
+    "establish": {
+     "m": "يؤسس / ينشئ",
+     "e": "The university hopes to establish a research center next year.",
+     "a": "تأمل الجامعة في إنشاء مركز أبواث العام المقبل."
+    },
+    "independent": {
+     "m": "مستقل",
+     "e": "An independent panel reviewed the laboratory safety procedures.",
+     "a": "راجعت لجنة مستقلة إجراءات السلامة في المختبر."
+    },
+    "attack": {
+     "m": "هجوم",
+     "e": "Cybersecurity experts defended the network against a major attack.",
+     "a": "دافع خبراء الأمن السيبراني عن الشبكة ضد هجوم كبير."
+    },
+    "failures": {
+     "m": "إخفاقات",
+     "e": "Management analyzed system failures to prevent future outages.",
+     "a": "حللت الإدارة إخفاقات النظام لمنع الانقطاعات المستقبلية."
+    },
+    "predecessor": {
+     "m": "سلف",
+     "e": "The new mayor adopted policies distinct from those of her predecessor.",
+     "a": "اعتمدت العمدة الجديدة سياسات مختلفة عن سياسات سلفها."
+    },
+    "previously": {
+     "m": "سابقاً",
+     "e": "The manager had previously worked as a software engineer.",
+     "a": "كان المدير قد عمل سابقاً كمهندس برمجيات."
+    },
+    "resisted": {
+     "m": "قاومت / قاوم",
+     "e": "The local community resisted plans to build a highway nearby.",
+     "a": "قاوم المجتمع المحلي خطط بناء طريق سريع بالقرب منها."
+    },
+    "calls": {
+     "m": "مطالبات / دعوات",
+     "e": "The board answered urgent calls for higher safety standards.",
+     "a": "استجابت الهيئة لمطالبات عاجلة بمعايير سلامة أعلى."
+    },
+    "investigation": {
+     "m": "تحقيق",
+     "e": "Investigators completed a thorough investigation of the incident.",
+     "a": "أكمل المحققون تحقيقاً شاملاً في الحادثة."
+    }
+   },
+   "3": {
+    "outlines": {
+     "m": "يعرض / يحدد",
+     "e": "The report outlines key strategies for reducing carbon emissions.",
+     "a": "يعرض التقرير استراتيجيات رئيسية لتقليل انبعاثات الكربون."
+    },
+    "traditional": {
+     "m": "تقليدي",
+     "e": "We enjoyed a traditional home-cooked meal with our relatives.",
+     "a": "استمتعنا بوجبة تقليدية مطبوخة في المنزل مع أقاربنا."
+    },
+    "approach": {
+     "m": "نهج / أسلوب",
+     "e": "Our team takes a practical approach to solving tech problems.",
+     "a": "يتبع فريقنا نهجاً عملياً لحل المشكلات التقنية."
+    },
+    "upcoming": {
+     "m": "قادم / مرتقب",
+     "e": "Students are preparing intensively for the upcoming exams.",
+     "a": "يستعد الطلاب بجدية للامتحانات القادمة."
+    },
+    "summit": {
+     "m": "قمة",
+     "e": "World leaders gathered in Geneva for the annual climate summit.",
+     "a": "اجتمع قادة العالم في جنيف لحضور قمة المناخ السنوية."
+    },
+    "established": {
+     "m": "أسس / اعتمد",
+     "e": "The company established clear guidelines for remote work.",
+     "a": "أسست الشركة إرشادات واضحة للعمل عن بُعد."
+    },
+    "back": {
+     "m": "عودة إلى",
+     "e": "The teacher insisted on a back to basics approach in math class.",
+     "a": "أصرت المعلمة على العودة إلى الأساسيات في حصة الرياضيات."
+    },
+    "basics": {
+     "m": "أساسيات",
+     "e": "Every beginner programmer must learn the basics of coding.",
+     "a": "يجب على كل مبرمج مبتدئ تعلم أساسيات البرمجة."
+    },
+    "experts": {
+     "m": "خبراء",
+     "e": "Financial experts predict steady job growth in the service sector.",
+     "a": "يتوقع الخبراء الماليون نمواً وثيقاً في الوظائف في قطاع الخدمات."
+    },
+    "claim": {
+     "m": "يدّعون / يزعمون",
+     "e": "Some critics claim that the new policy will raise taxes.",
+     "a": "يدّعي بعض النقاد أن السياسة الجديدة سترفع الضرائب."
+    },
+    "meeting": {
+     "m": "اجتماع",
+     "e": "The board held an emergency meeting to address the crisis.",
+     "a": "عقد مجلس الإدارة اجتماعاً طارئاً لمعالجة الأزمة."
+    },
+    "inconsequential": {
+     "m": "غير ذي أثر / غير مهم",
+     "e": "The minor price change was inconsequential to regular customers.",
+     "a": "كان التغيير البسيط في السعر غير ذي أثر بالنسبة للزبائن المنتظمين."
+    },
+    "due": {
+     "m": "بسبب",
+     "e": "The outdoor concert was canceled due to heavy rain.",
+     "a": "أُلغي الحفل الموسيقي الخارجي بسبب الأمطار الغزيرة."
+    },
+    "world": {
+     "m": "العالم",
+     "e": "The Internet changed how people across the world communicate.",
+     "a": "غيّر الإنترنت كيفية تواصل الناس في جميع أنحاء العالم."
+    },
+    "splintering": {
+     "m": "انقسام / تشرذم",
+     "e": "Internal disagreement led to the splintering of the political party.",
+     "a": "أدى الخلاف الداخلي إلى تشرذم الحزب السياسي."
+    },
+    "policies": {
+     "m": "سياسات",
+     "e": "The university updated its strict policies regarding student attendance.",
+     "a": "حدّثت الجامعة سياساتها الصارمة بشأن حضور الطلاب."
+    }
+   },
+   "4": {
+    "fighting": {
+     "m": "قتال / مواجهات",
+     "e": "Heavy fighting erupted along the border between the forces.",
+     "a": "اندلع قتال عنيف على طول الحدود بين القوات."
+    },
+    "escalates": {
+     "m": "يتصاعد",
+     "e": "Tension escalates when negotiations fail to reach a settlement.",
+     "a": "يتصاعد التوتر عندما تفشل المفاوضات في الوصول إلى تسوية."
+    },
+    "drone": {
+     "m": "طائرة مسيرة",
+     "e": "The delivery company tested a new commercial drone system.",
+     "a": "اختبرت شركة التوصيل نظام طائرات مسيرة تجاري جديد."
+    },
+    "shot": {
+     "m": "أُسقطت",
+     "e": "The military air defense shot down an unidentified target.",
+     "a": "أسقط الدفاع الجوي العسكري هدفاً غير محدد."
+    },
+    "down": {
+     "m": "أسفل / أرضاً",
+     "e": "The storm knocked down several large trees in the park.",
+     "a": "أسقطت العاصفة عدة أشجار كبيرة في الحديقة."
+    },
+    "near": {
+     "m": "بالقرب من",
+     "e": "Our hotel is located near the central train station.",
+     "a": "يقع فندقنا بالقرب من محطة القطار المركزية."
+    },
+    "military": {
+     "m": "عسكري",
+     "e": "The base conducts routine military exercises every summer.",
+     "a": "تجري القاعدة تدريبات عسكرية روتينية كل صيف."
+    },
+    "intensified": {
+     "m": "اشتد / احتدام",
+     "e": "The debate intensified as both candidates presented their arguments.",
+     "a": "اشتد النقاش عندما قدم كلا المرشحين حُججهما."
+    },
+    "armed": {
+     "m": "مسلحة",
+     "e": "The armed guards protected the convoy during the trip.",
+     "a": "حمت الحراس المسلحون القافلة خلال الرحلة."
+    },
+    "forces": {
+     "m": "قوات",
+     "e": "Peacekeeping forces arrived to secure the troubled region.",
+     "a": "وصلت قوات حفظ السلام لتأمين المنطقة المضطربة."
+    },
+    "claimed": {
+     "m": "أعلنت / تبنت",
+     "e": "The organization claimed responsibility for the charity campaign.",
+     "a": "أعلنت المنظمة مسؤوليتها عن الحملة الخيرية."
+    },
+    "attacks": {
+     "m": "هجمات",
+     "e": "The server successfully repelled several automated cyber attacks.",
+     "a": "صد الخادم بنجاح عدة هجمات سيبرانية آلية."
+    },
+    "positions": {
+     "m": "مواضع / مواقع",
+     "e": "The soldiers defended their strategically important positions.",
+     "a": "دفع الجنود عن مواضعهم ذات الأهمية الاستراتيجية."
+    },
+    "fourth": {
+     "m": "الرابع",
+     "e": "Today is the fourth time we have met this week.",
+     "a": "اليوم هو المرة الرابعة التي نلتقي فيها هذا الأسبوع."
+    },
+    "day": {
+     "m": "يوم",
+     "e": "It was a bright and sunny day in early spring.",
+     "a": "كان يوماً مشرقاً ومشمساً في أوائل الربيع."
+    },
+    "battles": {
+     "m": "معارك",
+     "e": "The general fought many difficult battles during the war.",
+     "a": "خاض الجنرال معارك كثيرة صعبة خلال الحرب."
+    },
+    "control": {
+     "m": "سيطر / تحكّم",
+     "e": "The pilot managed to keep control of the aircraft.",
+     "a": "تمكن الطيار من الحفاظ على السيطرة على الطائرة."
+    },
+    "city": {
+     "m": "مدينة",
+     "e": "The city council approved funding for a new public library.",
+     "a": "وافق مجلس المدينة على تمويل مكتبة عامة جديدة."
     }
    }
   }

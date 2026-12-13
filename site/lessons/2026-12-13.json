@@ -1,0 +1,809 @@
+{
+ "key": "2026-12-13",
+ "date": "الأحد، 13 ديسمبر 2026",
+ "archive_date": "13 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "كوارث وحوادث",
+     "en": "Serbia begins mourning after fatal factory explosions near Belgrade. Three days of mourning have begun in Serbia after factory blasts near Belgrade killed 13 people and injured more than 1,700 others. Residents in Baric described scenes of destruction around the factory site following the explosions.",
+     "ar": "صربيا تبدأ الحداد بعد انفجارات مصنع مميتة بالقرب من بلغراد. بدأت ثلاثة أيام من الحداد في صربيا بعد أن أدت انفجارات مصنع بالقرب من بلغراد إلى مقتل 13 شخصاً وإصابة أكثر من 1700 آخرين. ووصف سكان باريتش مشاهد الدمار حول موقع المصنع عقب الانفجارات.",
+     "headline": "Serbia begins mourning after fatal factory explosions near Belgrade",
+     "headline_ar": "صربيا تبدأ الحداد بعد انفجارات مصنع مميتة بالقرب من بلغراد",
+     "summary": "Three days of mourning have begun in Serbia after factory blasts near Belgrade killed 13 people and injured more than 1,700 others. Residents in Baric described scenes of destruction around the factory site following the explosions.",
+     "summary_ar": "بدأت ثلاثة أيام من الحداد في صربيا بعد أن أدت انفجارات مصنع بالقرب من بلغراد إلى مقتل 13 شخصاً وإصابة أكثر من 1700 آخرين. ووصف سكان باريتش مشاهد الدمار حول موقع المصنع عقب الانفجارات.",
+     "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion"
+    },
+    {
+     "topic": "اقتصاد ودبلوماسية",
+     "en": "India and Canada finalize a new free trade agreement. Prime Ministers Narendra Modi and Mark Carney hailed new momentum in relations between India and Canada after finalizing a free trade deal. Both countries announced the agreement to boost mutual economic gains.",
+     "ar": "الهند وكندا تبرمان اتفاقية تجارة حرة جديدة. أشاد رئيسَا الوزراء ناريندرا مودي ومارك كارني بزخم جديد في العلاقات بين الهند وكندا بعد إبرام اتفاقية تجارة حرة. وأعلن البلدان عن الاتفاقية لتعزيز المكاسب الاقتصادية المتبادلة.",
+     "headline": "India and Canada finalize a new free trade agreement",
+     "headline_ar": "الهند وكندا تبرمان اتفاقية تجارة حرة جديدة",
+     "summary": "Prime Ministers Narendra Modi and Mark Carney hailed new momentum in relations between India and Canada after finalizing a free trade deal. Both countries announced the agreement to boost mutual economic gains.",
+     "summary_ar": "أشاد رئيسَا الوزراء ناريندرا مودي ومارك كارني بزخم جديد في العلاقات بين الهند وكندا بعد إبرام اتفاقية تجارة حرة. وأعلن البلدان عن الاتفاقية لتعزيز المكاسب الاقتصادية المتبادلة.",
+     "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+    },
+    {
+     "topic": "سياسة وتحقيقات",
+     "en": "Israeli leader moves to set up October 7 inquiry. The new prime minister of Israel, Eisenkot, will establish an independent inquiry into the October 7 attack failures. His predecessor Netanyahu had previously resisted calls for such an investigation.",
+     "ar": "الزعيم الإسرائيلي يتجه لإنشاء لجنة تحقيق في أحداث 7 أكتوبر. سيعمل رئيس الوزراء الإسرائيلي الجديد، آيزنكوت، على فتح تحقيق مستقل في إخفاقات هجوم 7 أكتوبر. وكان سلفه نتنياهو قد قاوم في السابق الدعوات لإجراء مثل هذا التحقيق.",
+     "headline": "Israeli leader moves to set up October 7 inquiry",
+     "headline_ar": "الزعيم الإسرائيلي يتجه لإنشاء لجنة تحقيق في أحداث 7 أكتوبر",
+     "summary": "The new prime minister of Israel, Eisenkot, will establish an independent inquiry into the October 7 attack failures. His predecessor Netanyahu had previously resisted calls for such an investigation.",
+     "summary_ar": "سيعمل رئيس الوزراء الإسرائيلي الجديد، آيزنكوت، على فتح تحقيق مستقل في إخفاقات هجوم 7 أكتوبر. وكان سلفه نتنياهو قد قاوم في السابق الدعوات لإجراء مثل هذا التحقيق.",
+     "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+    },
+    {
+     "topic": "دبلوماسية دولية",
+     "en": "Trump outlines a traditional approach for the upcoming G20 summit. Trump has established a back to basics approach for the G20 summit. Some experts claim the meeting will be inconsequential due to the world splintering under Trump's policies.",
+     "ar": "ترامب يحدد نهجاً تقليدياً لقمة مجموعة العشرين المقبلة. حدد ترامب نهج العودة إلى الأساسيات لقمة مجموعة العشرين. ويرى بعض الخبراء أن الاجتماع لن يكون ذا أهمية بسبب تشرذم العالم تحت سياسات ترامب.",
+     "headline": "Trump outlines a traditional approach for the upcoming G20 summit",
+     "headline_ar": "ترامب يحدد نهجاً تقليدياً لقمة مجموعة العشرين المقبلة",
+     "summary": "Trump has established a back to basics approach for the G20 summit. Some experts claim the meeting will be inconsequential due to the world splintering under Trump's policies.",
+     "summary_ar": "حدد ترامب نهج العودة إلى الأساسيات لقمة مجموعة العشرين. ويرى بعض الخبراء أن الاجتماع لن يكون ذا أهمية بسبب تشرذم العالم تحت سياسات ترامب.",
+     "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
+    },
+    {
+     "topic": "نزاعات وتطورات عسكرية",
+     "en": "Yemen fighting escalates as drone is shot down near Riyadh. A Houthi drone was shot down near Riyadh while military fighting intensified in Taiz. Armed forces in Yemen claimed 68 attacks on Houthi positions on the fourth day of battles for control of the city.",
+     "ar": "القتال في اليمن يتصاعد مع إسقاط طائرة مسيرة بالقرب من الرياض. تم إسقاط طائرة مسيرة للحوثيين بالقرب من الرياض بينما تكثف القتال العسكري في تعز. وادعت القوات المسلحة في اليمن تنفيذ 68 هجوماً على مواقع الحوثيين في اليوم الرابع من المعارك للسيطرة على المدينة.",
+     "headline": "Yemen fighting escalates as drone is shot down near Riyadh",
+     "headline_ar": "القتال في اليمن يتصاعد مع إسقاط طائرة مسيرة بالقرب من الرياض",
+     "summary": "A Houthi drone was shot down near Riyadh while military fighting intensified in Taiz. Armed forces in Yemen claimed 68 attacks on Houthi positions on the fourth day of battles for control of the city.",
+     "summary_ar": "تم إسقاط طائرة مسيرة للحوثيين بالقرب من الرياض بينما تكثف القتال العسكري في تعز. وادعت القوات المسلحة في اليمن تنفيذ 68 هجوماً على مواقع الحوثيين في اليوم الرابع من المعارك للسيطرة على المدينة.",
+     "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
+    }
+   ],
+   "words": [
+    [
+     "mourning",
+     "حداد",
+     "The entire country observed a day of mourning for the victims.",
+     "أحيت البلاد بأكملها يوم حداد على الضحايا."
+    ],
+    [
+     "explosions",
+     "انفجارات",
+     "Loud explosions were heard near the industrial zone last night.",
+     "سُمِعت انفجارات قوية بالقرب من المنطقة الصناعية الليلة الماضية."
+    ],
+    [
+     "injured",
+     "مصاب / مصابون",
+     "Two passengers were injured in the car accident yesterday morning.",
+     "أُصيب راكبان في حادث السيارة صباح أمس."
+    ],
+    [
+     "described",
+     "وصف / وصفت",
+     "She described her new office as quiet and comfortable.",
+     "وصفت مكتبها الجديد بأنه هادئ ومريح."
+    ],
+    [
+     "destruction",
+     "دمار",
+     "The heavy storm caused severe destruction across the coastal region.",
+     "تسببت العاصفة الشديدة في دمار هائل عبر المنطقة الساحلية."
+    ],
+    [
+     "finalize",
+     "يبرم / ينهي",
+     "We need to finalize the contract before the end of the day.",
+     "نحتاج إلى إتمام العقد قبل نهاية اليوم."
+    ],
+    [
+     "agreement",
+     "اتفاقية",
+     "The two companies signed a new trade agreement this week.",
+     "وقعت الشركتان اتفاقية تجارية جديدة هذا الأسبوع."
+    ],
+    [
+     "announced",
+     "أعلن / أعلنت",
+     "The manager announced a new schedule during the morning meeting.",
+     "أعلن المدير عن جدول زمني جديد خلال اجتماع الصباح."
+    ],
+    [
+     "inquiry",
+     "تحقيق / تقصي",
+     "The government launched an official inquiry into the safety standards.",
+     "فتحت الحكومة تحقيقاً رسمياً في معايير السلامة."
+    ],
+    [
+     "establish",
+     "ينشئ / يؤسس",
+     "The university plans to establish a new research institute next year.",
+     "تخطط الجامعة لإنشاء معهد بحثي جديد العام المقبل."
+    ],
+    [
+     "investigation",
+     "تحقيق / تقصي",
+     "Police opened an investigation to determine the cause of the fire.",
+     "فتحت الشرطة تحقيقاً لتحديد سبب الحريق."
+    ],
+    [
+     "predecessor",
+     "سلف",
+     "The new mayor built upon the achievements of her predecessor.",
+     "بنت رئيسة البلدية الجديدة على إنجازات سلفها."
+    ],
+    [
+     "approach",
+     "نهج / أسلوب",
+     "Our team adopted a practical approach to solve the project issues.",
+     "اعتمد فريقنا نهجاً عملياً لحل مشكلات المشروع."
+    ],
+    [
+     "experts",
+     "خبراء",
+     "Financial experts advise saving a portion of your income every month.",
+     "ينصح الخبراء الماليون بادخار جزء من دخلك كل شهر."
+    ],
+    [
+     "policies",
+     "سياسات",
+     "The company introduced new environmental policies to reduce carbon emissions.",
+     "قدمت الشركة سياسات بيئية جديدة لتقليل الانبعاثات الكربونية."
+    ],
+    [
+     "drone",
+     "طائرة مسيرة",
+     "The photographer used a drone to capture high quality aerial pictures.",
+     "استخدم المصور طائرة مسيرة لالتقاط صور جوية عالية الجودة."
+    ],
+    [
+     "intensified",
+     "اشتد / تكثف",
+     "The rain intensified, forcing everyone to seek shelter indoors.",
+     "اشتد المطر، مما أجبر الجميع على البحث عن مأوى في الداخل."
+    ],
+    [
+     "positions",
+     "مواقع",
+     "Soldiers defended their positions during the military exercise.",
+     "دافع الجنود عن مواقعهم خلال التمرين العسكري."
+    ],
+    [
+     "economic",
+     "اقتصادي",
+     "The country experienced strong economic growth over the past decade.",
+     "شهدت البلاد نمواً اقتصادياً قوياً خلال العقد الماضي."
+    ],
+    [
+     "independent",
+     "مستقل",
+     "An independent committee will review the proposal before final approval.",
+     "ستراجع لجنة مستقلة المقترح قبل الموافقة النهائية."
+    ]
+   ],
+   "translations": {
+    "13": "13",
+    "1700": "1700",
+    "68": "68",
+    "7": "7",
+    "a": "ـ",
+    "after": "بعد",
+    "agreement": "اتفاقية",
+    "an": "ـ",
+    "and": "و",
+    "announced": "أعلنا",
+    "approach": "نهج",
+    "armed": "مسلحة",
+    "as": "مع",
+    "attack": "هجوم",
+    "attacks": "هجمات",
+    "back": "عودة",
+    "baric": "باريتش",
+    "battles": "معارك",
+    "be": "يكون",
+    "begins": "يبدأ",
+    "begun": "بدأت",
+    "belgrade": "بلغراد",
+    "between": "بين",
+    "blasts": "انفجارات",
+    "boost": "تعزيز",
+    "both": "كلا",
+    "canada": "كندا",
+    "carney": "كارني",
+    "city": "مدينة",
+    "claim": "يدعون",
+    "claimed": "ادعت",
+    "control": "سيطرة",
+    "countries": "بلدان",
+    "day": "يوم",
+    "days": "أيام",
+    "deal": "صفقة",
+    "described": "وصفوا",
+    "destruction": "دمار",
+    "down": "أسفل",
+    "drone": "طائرة مسيرة",
+    "due": "بسبب",
+    "economic": "اقتصادي",
+    "eisenkot": "آيزنكوت",
+    "escalates": "يتصاعد",
+    "establish": "ينشئ",
+    "established": "حدد",
+    "experts": "خبراء",
+    "factory": "مصنع",
+    "failures": "إخفاقات",
+    "fatal": "قاتل",
+    "fighting": "قتال",
+    "finalize": "يبرمان",
+    "finalizing": "إبرام",
+    "following": "عقب",
+    "for": "لـ",
+    "forces": "قوات",
+    "fourth": "رابع",
+    "free": "حرة",
+    "g20": "مجموعة العشرين",
+    "gains": "مكاسب",
+    "had": "كان",
+    "hailed": "أشادا",
+    "has": "قام",
+    "have": "قد",
+    "his": "له",
+    "houthi": "حوثي",
+    "in": "في",
+    "inconsequential": "غير ذي أهمية",
+    "independent": "مستقل",
+    "india": "الهند",
+    "injured": "أصابت",
+    "inquiry": "تحقيق",
+    "intensified": "اشتد",
+    "into": "في",
+    "investigation": "تحقيق",
+    "is": "يكون",
+    "israel": "إسرائيل",
+    "israeli": "إسرائيلي",
+    "killed": "قتلت",
+    "leader": "زعيم",
+    "mark": "مارك",
+    "meeting": "اجتماع",
+    "military": "عسكري",
+    "minister": "وزير",
+    "ministers": "وزراء",
+    "modi": "مودي",
+    "momentum": "زخم",
+    "more": "أكثر",
+    "mourning": "حداد",
+    "moves": "يتحرك",
+    "mutual": "متبادل",
+    "narendra": "ناريندرا",
+    "near": "بالقرب من",
+    "netanyahu": "نتنياهو",
+    "new": "جديد",
+    "october": "أكتوبر",
+    "of": "من",
+    "on": "على",
+    "others": "آخرين",
+    "outlines": "يحدد",
+    "people": "أشخاص",
+    "policies": "سياسات",
+    "positions": "مواضع",
+    "predecessor": "سلف",
+    "previously": "سابقاً",
+    "prime": "رئيس",
+    "relations": "علاقات",
+    "residents": "سكان",
+    "resisted": "قاوم",
+    "riyadh": "الرياض",
+    "scenes": "مشاهد",
+    "serbia": "صربيا",
+    "set": "إعداد",
+    "shot": "مُسقَط",
+    "site": "موقع",
+    "some": "بعض",
+    "splintering": "تشرذم",
+    "such": "مثل",
+    "summit": "قمة",
+    "taiz": "تعز",
+    "than": "من",
+    "the": "الـ",
+    "three": "ثلاثة",
+    "to": "لـ",
+    "trade": "تجارة",
+    "traditional": "تقليدي",
+    "trump": "ترامب",
+    "trump's": "خاص بترامب",
+    "under": "تحت",
+    "up": "إنشاء",
+    "upcoming": "مقبل",
+    "was": "كان",
+    "while": "بينما",
+    "will": "سوف",
+    "world": "عالم",
+    "yemen": "اليمن"
+   },
+   "exercises": [
+    {
+     "question": "How many days of mourning were announced in Serbia following the factory explosions?",
+     "question_ar": "كم عدد أيام الحداد التي عُمِمَت في صربيا عقب انفجارات المصنع؟",
+     "options": [
+      "One day",
+      "Three days",
+      "Five days",
+      "Seven days"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Who had previously resisted an independent inquiry into the October 7 failures?",
+     "question_ar": "من الذي قاوم في السابق إجراء تحقيق مستقل في إخفاقات 7 أكتوبر؟",
+     "options": [
+      "Carney",
+      "Modi",
+      "Netanyahu",
+      "Eisenkot"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "What deal did India and Canada finalize to boost their economic gains?",
+     "question_ar": "ما هي الصفقة التي أبرمتها الهند وكندا لتعزيز مكاسبهما الاقتصادية؟",
+     "options": [
+      "A free trade agreement",
+      "A military defense pact",
+      "A climate action plan",
+      "A space exploration project"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": [
+     "audio/2026-12-13/intermediate/news-1.mp3",
+     "audio/2026-12-13/intermediate/news-2.mp3",
+     "audio/2026-12-13/intermediate/news-3.mp3",
+     "audio/2026-12-13/intermediate/news-4.mp3",
+     "audio/2026-12-13/intermediate/news-5.mp3"
+    ],
+    "words": [
+     "audio/2026-12-13/intermediate/words/word-01.mp3",
+     "audio/2026-12-13/intermediate/words/word-02.mp3",
+     "audio/2026-12-13/intermediate/words/word-03.mp3",
+     "audio/2026-12-13/intermediate/words/word-04.mp3",
+     "audio/2026-12-13/intermediate/words/word-05.mp3",
+     "audio/2026-12-13/intermediate/words/word-06.mp3",
+     "audio/2026-11-26/intermediate/words/word-06.mp3",
+     "audio/2026-12-13/intermediate/words/word-08.mp3",
+     "audio/2026-12-13/intermediate/words/word-09.mp3",
+     "audio/2026-12-13/intermediate/words/word-10.mp3",
+     "audio/2026-12-13/intermediate/words/word-11.mp3",
+     "audio/2026-12-13/intermediate/words/word-12.mp3",
+     "audio/2026-12-13/intermediate/words/word-13.mp3",
+     "audio/2026-12-13/intermediate/words/word-14.mp3",
+     "audio/2026-12-13/intermediate/words/word-15.mp3",
+     "audio/2026-12-13/intermediate/words/word-16.mp3",
+     "audio/2026-12-13/intermediate/words/word-17.mp3",
+     "audio/2026-12-13/intermediate/words/word-18.mp3",
+     "audio/2026-11-30/intermediate/words/word-06.mp3",
+     "audio/2026-12-13/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-13/intermediate/news-1-ar.mp3",
+     "audio/2026-12-13/intermediate/news-2-ar.mp3",
+     "audio/2026-12-13/intermediate/news-3-ar.mp3",
+     "audio/2026-12-13/intermediate/news-4-ar.mp3",
+     "audio/2026-12-13/intermediate/news-5-ar.mp3"
+    ]
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-13T15:04:28Z"
+ },
+ "review": {
+  "corrections": 7,
+  "issues": [],
+  "status": "done",
+  "model": "gemini-3.5-flash"
+ },
+ "stories": [
+  {
+   "topic": "كوارث وحوادث",
+   "en": "Serbia begins mourning after fatal factory explosions near Belgrade. Three days of mourning have begun in Serbia after factory blasts near Belgrade killed 13 people and injured more than 1,700 others. Residents in Baric described scenes of destruction around the factory site following the explosions.",
+   "ar": "صربيا تبدأ الحداد بعد انفجارات مصنع مميتة بالقرب من بلغراد. بدأت ثلاثة أيام من الحداد في صربيا بعد أن أدت انفجارات مصنع بالقرب من بلغراد إلى مقتل 13 شخصاً وإصابة أكثر من 1700 آخرين. ووصف سكان باريتش مشاهد الدمار حول موقع المصنع عقب الانفجارات.",
+   "headline": "Serbia begins mourning after fatal factory explosions near Belgrade",
+   "headline_ar": "صربيا تبدأ الحداد بعد انفجارات مصنع مميتة بالقرب من بلغراد",
+   "summary": "Three days of mourning have begun in Serbia after factory blasts near Belgrade killed 13 people and injured more than 1,700 others. Residents in Baric described scenes of destruction around the factory site following the explosions.",
+   "summary_ar": "بدأت ثلاثة أيام من الحداد في صربيا بعد أن أدت انفجارات مصنع بالقرب من بلغراد إلى مقتل 13 شخصاً وإصابة أكثر من 1700 آخرين. ووصف سكان باريتش مشاهد الدمار حول موقع المصنع عقب الانفجارات.",
+   "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion"
+  },
+  {
+   "topic": "اقتصاد ودبلوماسية",
+   "en": "India and Canada finalize a new free trade agreement. Prime Ministers Narendra Modi and Mark Carney hailed new momentum in relations between India and Canada after finalizing a free trade deal. Both countries announced the agreement to boost mutual economic gains.",
+   "ar": "الهند وكندا تبرمان اتفاقية تجارة حرة جديدة. أشاد رئيسَا الوزراء ناريندرا مودي ومارك كارني بزخم جديد في العلاقات بين الهند وكندا بعد إبرام اتفاقية تجارة حرة. وأعلن البلدان عن الاتفاقية لتعزيز المكاسب الاقتصادية المتبادلة.",
+   "headline": "India and Canada finalize a new free trade agreement",
+   "headline_ar": "الهند وكندا تبرمان اتفاقية تجارة حرة جديدة",
+   "summary": "Prime Ministers Narendra Modi and Mark Carney hailed new momentum in relations between India and Canada after finalizing a free trade deal. Both countries announced the agreement to boost mutual economic gains.",
+   "summary_ar": "أشاد رئيسَا الوزراء ناريندرا مودي ومارك كارني بزخم جديد في العلاقات بين الهند وكندا بعد إبرام اتفاقية تجارة حرة. وأعلن البلدان عن الاتفاقية لتعزيز المكاسب الاقتصادية المتبادلة.",
+   "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+  },
+  {
+   "topic": "سياسة وتحقيقات",
+   "en": "Israeli leader moves to set up October 7 inquiry. The new prime minister of Israel, Eisenkot, will establish an independent inquiry into the October 7 attack failures. His predecessor Netanyahu had previously resisted calls for such an investigation.",
+   "ar": "الزعيم الإسرائيلي يتجه لإنشاء لجنة تحقيق في أحداث 7 أكتوبر. سيعمل رئيس الوزراء الإسرائيلي الجديد، آيزنكوت، على فتح تحقيق مستقل في إخفاقات هجوم 7 أكتوبر. وكان سلفه نتنياهو قد قاوم في السابق الدعوات لإجراء مثل هذا التحقيق.",
+   "headline": "Israeli leader moves to set up October 7 inquiry",
+   "headline_ar": "الزعيم الإسرائيلي يتجه لإنشاء لجنة تحقيق في أحداث 7 أكتوبر",
+   "summary": "The new prime minister of Israel, Eisenkot, will establish an independent inquiry into the October 7 attack failures. His predecessor Netanyahu had previously resisted calls for such an investigation.",
+   "summary_ar": "سيعمل رئيس الوزراء الإسرائيلي الجديد، آيزنكوت، على فتح تحقيق مستقل في إخفاقات هجوم 7 أكتوبر. وكان سلفه نتنياهو قد قاوم في السابق الدعوات لإجراء مثل هذا التحقيق.",
+   "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+  },
+  {
+   "topic": "دبلوماسية دولية",
+   "en": "Trump outlines a traditional approach for the upcoming G20 summit. Trump has established a back to basics approach for the G20 summit. Some experts claim the meeting will be inconsequential due to the world splintering under Trump's policies.",
+   "ar": "ترامب يحدد نهجاً تقليدياً لقمة مجموعة العشرين المقبلة. حدد ترامب نهج العودة إلى الأساسيات لقمة مجموعة العشرين. ويرى بعض الخبراء أن الاجتماع لن يكون ذا أهمية بسبب تشرذم العالم تحت سياسات ترامب.",
+   "headline": "Trump outlines a traditional approach for the upcoming G20 summit",
+   "headline_ar": "ترامب يحدد نهجاً تقليدياً لقمة مجموعة العشرين المقبلة",
+   "summary": "Trump has established a back to basics approach for the G20 summit. Some experts claim the meeting will be inconsequential due to the world splintering under Trump's policies.",
+   "summary_ar": "حدد ترامب نهج العودة إلى الأساسيات لقمة مجموعة العشرين. ويرى بعض الخبراء أن الاجتماع لن يكون ذا أهمية بسبب تشرذم العالم تحت سياسات ترامب.",
+   "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
+  },
+  {
+   "topic": "نزاعات وتطورات عسكرية",
+   "en": "Yemen fighting escalates as drone is shot down near Riyadh. A Houthi drone was shot down near Riyadh while military fighting intensified in Taiz. Armed forces in Yemen claimed 68 attacks on Houthi positions on the fourth day of battles for control of the city.",
+   "ar": "القتال في اليمن يتصاعد مع إسقاط طائرة مسيرة بالقرب من الرياض. تم إسقاط طائرة مسيرة للحوثيين بالقرب من الرياض بينما تكثف القتال العسكري في تعز. وادعت القوات المسلحة في اليمن تنفيذ 68 هجوماً على مواقع الحوثيين في اليوم الرابع من المعارك للسيطرة على المدينة.",
+   "headline": "Yemen fighting escalates as drone is shot down near Riyadh",
+   "headline_ar": "القتال في اليمن يتصاعد مع إسقاط طائرة مسيرة بالقرب من الرياض",
+   "summary": "A Houthi drone was shot down near Riyadh while military fighting intensified in Taiz. Armed forces in Yemen claimed 68 attacks on Houthi positions on the fourth day of battles for control of the city.",
+   "summary_ar": "تم إسقاط طائرة مسيرة للحوثيين بالقرب من الرياض بينما تكثف القتال العسكري في تعز. وادعت القوات المسلحة في اليمن تنفيذ 68 هجوماً على مواقع الحوثيين في اليوم الرابع من المعارك للسيطرة على المدينة.",
+   "source": "الجزيرة الإنجليزية · 13 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
+  }
+ ],
+ "words": [
+  [
+   "mourning",
+   "حداد",
+   "The entire country observed a day of mourning for the victims.",
+   "أحيت البلاد بأكملها يوم حداد على الضحايا."
+  ],
+  [
+   "explosions",
+   "انفجارات",
+   "Loud explosions were heard near the industrial zone last night.",
+   "سُمِعت انفجارات قوية بالقرب من المنطقة الصناعية الليلة الماضية."
+  ],
+  [
+   "injured",
+   "مصاب / مصابون",
+   "Two passengers were injured in the car accident yesterday morning.",
+   "أُصيب راكبان في حادث السيارة صباح أمس."
+  ],
+  [
+   "described",
+   "وصف / وصفت",
+   "She described her new office as quiet and comfortable.",
+   "وصفت مكتبها الجديد بأنه هادئ ومريح."
+  ],
+  [
+   "destruction",
+   "دمار",
+   "The heavy storm caused severe destruction across the coastal region.",
+   "تسببت العاصفة الشديدة في دمار هائل عبر المنطقة الساحلية."
+  ],
+  [
+   "finalize",
+   "يبرم / ينهي",
+   "We need to finalize the contract before the end of the day.",
+   "نحتاج إلى إتمام العقد قبل نهاية اليوم."
+  ],
+  [
+   "agreement",
+   "اتفاقية",
+   "The two companies signed a new trade agreement this week.",
+   "وقعت الشركتان اتفاقية تجارية جديدة هذا الأسبوع."
+  ],
+  [
+   "announced",
+   "أعلن / أعلنت",
+   "The manager announced a new schedule during the morning meeting.",
+   "أعلن المدير عن جدول زمني جديد خلال اجتماع الصباح."
+  ],
+  [
+   "inquiry",
+   "تحقيق / تقصي",
+   "The government launched an official inquiry into the safety standards.",
+   "فتحت الحكومة تحقيقاً رسمياً في معايير السلامة."
+  ],
+  [
+   "establish",
+   "ينشئ / يؤسس",
+   "The university plans to establish a new research institute next year.",
+   "تخطط الجامعة لإنشاء معهد بحثي جديد العام المقبل."
+  ],
+  [
+   "investigation",
+   "تحقيق / تقصي",
+   "Police opened an investigation to determine the cause of the fire.",
+   "فتحت الشرطة تحقيقاً لتحديد سبب الحريق."
+  ],
+  [
+   "predecessor",
+   "سلف",
+   "The new mayor built upon the achievements of her predecessor.",
+   "بنت رئيسة البلدية الجديدة على إنجازات سلفها."
+  ],
+  [
+   "approach",
+   "نهج / أسلوب",
+   "Our team adopted a practical approach to solve the project issues.",
+   "اعتمد فريقنا نهجاً عملياً لحل مشكلات المشروع."
+  ],
+  [
+   "experts",
+   "خبراء",
+   "Financial experts advise saving a portion of your income every month.",
+   "ينصح الخبراء الماليون بادخار جزء من دخلك كل شهر."
+  ],
+  [
+   "policies",
+   "سياسات",
+   "The company introduced new environmental policies to reduce carbon emissions.",
+   "قدمت الشركة سياسات بيئية جديدة لتقليل الانبعاثات الكربونية."
+  ],
+  [
+   "drone",
+   "طائرة مسيرة",
+   "The photographer used a drone to capture high quality aerial pictures.",
+   "استخدم المصور طائرة مسيرة لالتقاط صور جوية عالية الجودة."
+  ],
+  [
+   "intensified",
+   "اشتد / تكثف",
+   "The rain intensified, forcing everyone to seek shelter indoors.",
+   "اشتد المطر، مما أجبر الجميع على البحث عن مأوى في الداخل."
+  ],
+  [
+   "positions",
+   "مواقع",
+   "Soldiers defended their positions during the military exercise.",
+   "دافع الجنود عن مواقعهم خلال التمرين العسكري."
+  ],
+  [
+   "economic",
+   "اقتصادي",
+   "The country experienced strong economic growth over the past decade.",
+   "شهدت البلاد نمواً اقتصادياً قوياً خلال العقد الماضي."
+  ],
+  [
+   "independent",
+   "مستقل",
+   "An independent committee will review the proposal before final approval.",
+   "ستراجع لجنة مستقلة المقترح قبل الموافقة النهائية."
+  ]
+ ],
+ "translations": {
+  "13": "13",
+  "1700": "1700",
+  "68": "68",
+  "7": "7",
+  "a": "ـ",
+  "after": "بعد",
+  "agreement": "اتفاقية",
+  "an": "ـ",
+  "and": "و",
+  "announced": "أعلنا",
+  "approach": "نهج",
+  "armed": "مسلحة",
+  "as": "مع",
+  "attack": "هجوم",
+  "attacks": "هجمات",
+  "back": "عودة",
+  "baric": "باريتش",
+  "battles": "معارك",
+  "be": "يكون",
+  "begins": "يبدأ",
+  "begun": "بدأت",
+  "belgrade": "بلغراد",
+  "between": "بين",
+  "blasts": "انفجارات",
+  "boost": "تعزيز",
+  "both": "كلا",
+  "canada": "كندا",
+  "carney": "كارني",
+  "city": "مدينة",
+  "claim": "يدعون",
+  "claimed": "ادعت",
+  "control": "سيطرة",
+  "countries": "بلدان",
+  "day": "يوم",
+  "days": "أيام",
+  "deal": "صفقة",
+  "described": "وصفوا",
+  "destruction": "دمار",
+  "down": "أسفل",
+  "drone": "طائرة مسيرة",
+  "due": "بسبب",
+  "economic": "اقتصادي",
+  "eisenkot": "آيزنكوت",
+  "escalates": "يتصاعد",
+  "establish": "ينشئ",
+  "established": "حدد",
+  "experts": "خبراء",
+  "factory": "مصنع",
+  "failures": "إخفاقات",
+  "fatal": "قاتل",
+  "fighting": "قتال",
+  "finalize": "يبرمان",
+  "finalizing": "إبرام",
+  "following": "عقب",
+  "for": "لـ",
+  "forces": "قوات",
+  "fourth": "رابع",
+  "free": "حرة",
+  "g20": "مجموعة العشرين",
+  "gains": "مكاسب",
+  "had": "كان",
+  "hailed": "أشادا",
+  "has": "قام",
+  "have": "قد",
+  "his": "له",
+  "houthi": "حوثي",
+  "in": "في",
+  "inconsequential": "غير ذي أهمية",
+  "independent": "مستقل",
+  "india": "الهند",
+  "injured": "أصابت",
+  "inquiry": "تحقيق",
+  "intensified": "اشتد",
+  "into": "في",
+  "investigation": "تحقيق",
+  "is": "يكون",
+  "israel": "إسرائيل",
+  "israeli": "إسرائيلي",
+  "killed": "قتلت",
+  "leader": "زعيم",
+  "mark": "مارك",
+  "meeting": "اجتماع",
+  "military": "عسكري",
+  "minister": "وزير",
+  "ministers": "وزراء",
+  "modi": "مودي",
+  "momentum": "زخم",
+  "more": "أكثر",
+  "mourning": "حداد",
+  "moves": "يتحرك",
+  "mutual": "متبادل",
+  "narendra": "ناريندرا",
+  "near": "بالقرب من",
+  "netanyahu": "نتنياهو",
+  "new": "جديد",
+  "october": "أكتوبر",
+  "of": "من",
+  "on": "على",
+  "others": "آخرين",
+  "outlines": "يحدد",
+  "people": "أشخاص",
+  "policies": "سياسات",
+  "positions": "مواضع",
+  "predecessor": "سلف",
+  "previously": "سابقاً",
+  "prime": "رئيس",
+  "relations": "علاقات",
+  "residents": "سكان",
+  "resisted": "قاوم",
+  "riyadh": "الرياض",
+  "scenes": "مشاهد",
+  "serbia": "صربيا",
+  "set": "إعداد",
+  "shot": "مُسقَط",
+  "site": "موقع",
+  "some": "بعض",
+  "splintering": "تشرذم",
+  "such": "مثل",
+  "summit": "قمة",
+  "taiz": "تعز",
+  "than": "من",
+  "the": "الـ",
+  "three": "ثلاثة",
+  "to": "لـ",
+  "trade": "تجارة",
+  "traditional": "تقليدي",
+  "trump": "ترامب",
+  "trump's": "خاص بترامب",
+  "under": "تحت",
+  "up": "إنشاء",
+  "upcoming": "مقبل",
+  "was": "كان",
+  "while": "بينما",
+  "will": "سوف",
+  "world": "عالم",
+  "yemen": "اليمن"
+ },
+ "exercises": [
+  {
+   "question": "How many days of mourning were announced in Serbia following the factory explosions?",
+   "question_ar": "كم عدد أيام الحداد التي عُمِمَت في صربيا عقب انفجارات المصنع؟",
+   "options": [
+    "One day",
+    "Three days",
+    "Five days",
+    "Seven days"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Who had previously resisted an independent inquiry into the October 7 failures?",
+   "question_ar": "من الذي قاوم في السابق إجراء تحقيق مستقل في إخفاقات 7 أكتوبر؟",
+   "options": [
+    "Carney",
+    "Modi",
+    "Netanyahu",
+    "Eisenkot"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "What deal did India and Canada finalize to boost their economic gains?",
+   "question_ar": "ما هي الصفقة التي أبرمتها الهند وكندا لتعزيز مكاسبهما الاقتصادية؟",
+   "options": [
+    "A free trade agreement",
+    "A military defense pact",
+    "A climate action plan",
+    "A space exploration project"
+   ],
+   "answer": 0
+  }
+ ],
+ "audio": {
+  "stories": [
+   "audio/2026-12-13/intermediate/news-1.mp3",
+   "audio/2026-12-13/intermediate/news-2.mp3",
+   "audio/2026-12-13/intermediate/news-3.mp3",
+   "audio/2026-12-13/intermediate/news-4.mp3",
+   "audio/2026-12-13/intermediate/news-5.mp3"
+  ],
+  "words": [
+   "audio/2026-12-13/intermediate/words/word-01.mp3",
+   "audio/2026-12-13/intermediate/words/word-02.mp3",
+   "audio/2026-12-13/intermediate/words/word-03.mp3",
+   "audio/2026-12-13/intermediate/words/word-04.mp3",
+   "audio/2026-12-13/intermediate/words/word-05.mp3",
+   "audio/2026-12-13/intermediate/words/word-06.mp3",
+   "audio/2026-11-26/intermediate/words/word-06.mp3",
+   "audio/2026-12-13/intermediate/words/word-08.mp3",
+   "audio/2026-12-13/intermediate/words/word-09.mp3",
+   "audio/2026-12-13/intermediate/words/word-10.mp3",
+   "audio/2026-12-13/intermediate/words/word-11.mp3",
+   "audio/2026-12-13/intermediate/words/word-12.mp3",
+   "audio/2026-12-13/intermediate/words/word-13.mp3",
+   "audio/2026-12-13/intermediate/words/word-14.mp3",
+   "audio/2026-12-13/intermediate/words/word-15.mp3",
+   "audio/2026-12-13/intermediate/words/word-16.mp3",
+   "audio/2026-12-13/intermediate/words/word-17.mp3",
+   "audio/2026-12-13/intermediate/words/word-18.mp3",
+   "audio/2026-11-30/intermediate/words/word-06.mp3",
+   "audio/2026-12-13/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-12-13/intermediate/news-1-ar.mp3",
+   "audio/2026-12-13/intermediate/news-2-ar.mp3",
+   "audio/2026-12-13/intermediate/news-3-ar.mp3",
+   "audio/2026-12-13/intermediate/news-4-ar.mp3",
+   "audio/2026-12-13/intermediate/news-5-ar.mp3"
+  ]
+ }
+}

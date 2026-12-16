@@ -4,10 +4,11 @@ name: News daily lesson (Almodhesh)
 
 on:
   workflow_dispatch:
-  # المرجع التحريري: نشرة «NEWSHOUR: The World Now» (8:00 صباحًا بتوقيت أوتاوا). نبدأ التحضير 9:00 بعد انتهائها ونستهدف النشر قبل 9:30.
-  # UTC فقط، لذا ستة مواعيد وخطوة تحقق تسمح بمجموعة التوقيت الحالي: 9:00 و9:10 و9:20 (الثاني والثالث احتياط آمن:
-  # إن وُجد الدرس تخرج التشغيلة بصمت دون استدعاء أو رصيد؛ وإن فشلت الأولى لعطل مؤقت تعيد المحاولة).
-  # صيفًا (EDT): 13:xx UTC | شتاءً (EST): 14:xx UTC. لا ضمان لدقة جدولة GitHub (قد يتأخر التشغيل عن الموعد).
+  # المرجع التحريري: «NEWSHOUR: The World Now» (8:00 أوتاوا). التحضير يبدأ 9:00 والنشر المستهدف 9:30 (كما هو).
+  # جدولة GitHub قد تتأخر ساعة أو أكثر (قيس 83–108 دقيقة في 14–15 ديسمبر)، لذا نضع مواعيد كثيرة: التشغيلات الاحتياطية تخرج بصمت
+  # خلال ثوانٍ إذا اكتمل درس اليوم (أو لم يحن وقت المحاولة التالية)، وإلا تحاول من جديد. القرار مبني على ساعة أوتاوا الفعلية
+  # (بوابة scripts/reliability.py) لا على ساعة الـcron: لذا تفيد حتى التشغيلات المتأخرة.
+  # صيفًا (EDT): 13:xx UTC | شتاءً (EST): 14:xx UTC.
   schedule:
     - cron: "0 13 * * *"
     - cron: "10 13 * * *"
@@ -15,13 +16,27 @@ on:
     - cron: "0 14 * * *"
     - cron: "10 14 * * *"
     - cron: "20 14 * * *"
+    - cron: "7 14 * * *"
+    - cron: "33 14 * * *"
+    - cron: "47 14 * * *"
+    - cron: "17 15 * * *"
+    - cron: "43 15 * * *"
+    - cron: "17 16 * * *"
+    - cron: "47 16 * * *"
+    - cron: "27 17 * * *"
+    - cron: "17 18 * * *"
+    - cron: "17 20 * * *"
+    - cron: "17 22 * * *"
+    - cron: "17 0 * * *"
 
 permissions:
   contents: write
   issues: write
 
+# مجموعة تزامن خاصة بالدرس وحده (لا يتشاركها الإثراء ولا ElevenLabs الاختياري): لا يُلغى درس منتظر بسبب مهمة إثراء،
+# ولا يُلغى تشغيل جارٍ. تشغيلان للدرس لا يتداخلان أبدًا.
 concurrency:
-  group: elevenlabs
+  group: daily-lesson
   cancel-in-progress: false
 
 env:
@@ -30,38 +45,31 @@ env:
 jobs:
   lesson:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 20
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      redeploy: ${{ steps.gate.outputs.redeploy }}
     steps:
-      - name: Check Ottawa time (scheduled runs only)
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Gate (Ottawa time, attempts, already-published, redeploy)
         id: gate
         env:
           EVENT: ${{ github.event_name }}
-          CRON: ${{ github.event.schedule }}
-        run: |
-          if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          offset=$(TZ="$TIMEZONE" date +%z)
-          if { [ "$offset" = "-0400" ] && [[ "$CRON" == *" 13 * * *" ]]; } || \
-             { [ "$offset" = "-0500" ] && [[ "$CRON" == *" 14 * * *" ]]; }; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"; echo "تخطي: الموعد لا يطابق 9:00 بتوقيت أوتاوا (UTC$offset)."
-          fi
-      - uses: actions/checkout@v4
-        if: steps.gate.outputs.run == 'true'
-        with:
-          ref: ${{ github.event.repository.default_branch }}
+        run: python3 scripts/reliability.py
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
-      - name: Offline tests
+      # الاختبارات معلوماتية هنا: الدمج لا يتم إلا بعد نجاحها، فلا تُعطّل درس اليوم بسبب اختبار عارض.
+      - name: Offline tests (informational)
         if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
         run: |
           pip install -q -r requirements.txt
           python -m unittest discover -s tests
-      - name: Generate lesson and audio
+      - name: Generate lesson and audio (checkpointed, resumable)
         id: gen
         if: steps.gate.outputs.run == 'true'
         env:
@@ -69,6 +77,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_LESSON_VOICE_ID: ${{ vars.ELEVENLABS_LESSON_VOICE_ID }}
           ELEVENLABS_LESSON_MODEL_ID: ${{ vars.ELEVENLABS_LESSON_MODEL_ID }}
+          CHECKPOINT_COMMIT: "1"
         run: python scripts/news_daily.py
       - name: Build site data
         if: ${{ always() && steps.gate.outputs.run == 'true' }}
@@ -79,11 +88,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/ audio/usage.json 2>/dev/null || true
+          git add -A site audio
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git commit -q -m "News lesson $(TZ="$TIMEZONE" date +%F) [skip ci]"
           for i in 1 2 3; do
             if git pull --rebase -q && git push -q; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            git rebase --abort 2>/dev/null || true
             sleep $((i * 5))
           done
           exit 1
@@ -96,8 +106,8 @@ jobs:
         run: |
           export DAY=$(TZ="$TIMEZONE" date +%F)
           python3 scripts/notify_failure.py --resolve
-      # فشل: بلاغ يصلك بالبريد، ويبقى آخر درس صالح منشورًا
-      - name: Open failure issue (email notification)
+      # بلاغ البريد فقط عند استمرار العطل (3 محاولات فاشلة أو تأخر الدرس بعد 11:00): لا بريد لكل محاولة. يبقى آخر درس صالح منشورًا.
+      - name: Open failure issue (email notification, only if the problem persists)
         if: ${{ (failure() || cancelled()) && steps.gate.outputs.run == 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
@@ -105,11 +115,11 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           export DAY=$(TZ="$TIMEZONE" date +%F)
-          python3 scripts/notify_failure.py
+          python3 scripts/notify_failure.py --if-persistent
 
   deploy:
     needs: lesson
-    if: ${{ !cancelled() && needs.lesson.outputs.changed == 'true' }}
+    if: ${{ !cancelled() && (needs.lesson.outputs.changed == 'true' || needs.lesson.outputs.redeploy == 'true') }}
     permissions:
       contents: read
       pages: write

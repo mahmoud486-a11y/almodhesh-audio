@@ -187,7 +187,7 @@ class DailyTests(unittest.TestCase):
         with self.assertRaises(nlz.Stop):
             nd.call_gemini("x", "k", opener, sleep=lambda s: None)
         self.assertTrue(all("generativelanguage.googleapis.com" in u for u in seen))
-        self.assertEqual(len(seen), len(nd.MODELS) * (1 + len(nd.RETRY_WAITS)))  # كل نموذج مجاني يُعاد بتمهّل ثم ينتقل للتالي
+        self.assertEqual(len(seen), len(nd.MODELS))  # 429 = حصة النموذج منتهية: ينتقل للتالي فورًا دون إعادة
         used = []
         def gem(t, k, models=None):
             if "REVIEW TASK" not in t:

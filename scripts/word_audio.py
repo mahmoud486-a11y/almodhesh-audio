@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_site_data as bsd  # noqa: E402
 import daily_lesson as dl  # noqa: E402
 import generate_audio as tts  # noqa: E402
 import multilevel as ml  # noqa: E402
@@ -81,7 +82,7 @@ def personal_lessons() -> list[tuple[str, dict]]:
     rows = []
     for p in sorted(dl.LESSONS_DIR.glob("20??-??-??.json")):
         d = dl.read_json(p, None)
-        if d and p.stem >= start and not d.get("pending_audio"):
+        if d and p.stem >= start and not d.get("pending_audio") and bsd.is_live_key(p.stem, dl.LESSONS_DIR):
             rows.append((p.stem, d))
     return rows
 

@@ -20,7 +20,7 @@ class ExampleTests(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp)
         self.path = self.tmp / "2026-12-08.json"
-        d = json.loads((ROOT / "site" / "lessons" / "2026-12-08.json").read_text(encoding="utf-8"))
+        d = json.loads((ROOT / "tests/fixtures/archive/2026-12-08.json").read_text(encoding="utf-8"))
         for v in (d, d["levels"]["intermediate"]):
             v["words"] = [w[:2] for w in v["words"]]
         self.path.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")

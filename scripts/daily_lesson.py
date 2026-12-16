@@ -502,7 +502,7 @@ def prepare(day: datetime, model: str, budget: int, attempts: int = 3) -> dict |
 
 # ---------------------------------------------------------------- الصوت
 def latest_lesson_path() -> Path:
-    keys = sorted(p for p in LESSONS_DIR.glob("*.json") if build_site_data.KEY_RE.match(p.stem))
+    keys = sorted(p for p in LESSONS_DIR.glob("*.json") if build_site_data.KEY_RE.match(p.stem) and build_site_data.is_live_key(p.stem, LESSONS_DIR))
     return keys[-1]
 
 

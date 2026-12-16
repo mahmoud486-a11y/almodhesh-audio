@@ -1,0 +1,746 @@
+{
+ "key": "2026-12-15",
+ "date": "الثلاثاء، 15 ديسمبر 2026",
+ "archive_date": "15 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "قمة العشرين والأزمة الأوكرانية",
+     "en": "Global leaders discuss Ukraine and artificial intelligence at the G20. Donald Trump wrapped up the G20 summit by accusing Ukraine of holding up peace efforts with Russia. Ukraine remained a main focus despite being excluded from the two-day meeting of global leaders in Miami.",
+     "ar": "قادة العالم يناقشون أوكرانيا والذكاء الاصطناعي في قمة مجموعة العشرين. اختتم دونالد ترامب قمة مجموعة العشرين باتهام أوكرانيا بتعطيل جهود السلام مع روسيا. وظلت أوكرانيا محورا رئيسيا على الرغم من استبعادها من اجتماع قادة العالم الذي استمر يومين في ميامي.",
+     "headline": "Global leaders discuss Ukraine and artificial intelligence at the G20",
+     "headline_ar": "قادة العالم يناقشون أوكرانيا والذكاء الاصطناعي في قمة مجموعة العشرين",
+     "summary": "Donald Trump wrapped up the G20 summit by accusing Ukraine of holding up peace efforts with Russia. Ukraine remained a main focus despite being excluded from the two-day meeting of global leaders in Miami.",
+     "summary_ar": "اختتم دونالد ترامب قمة مجموعة العشرين باتهام أوكرانيا بتعطيل جهود السلام مع روسيا. وظلت أوكرانيا محورا رئيسيا على الرغم من استبعادها من اجتماع قادة العالم الذي استمر يومين في ميامي.",
+     "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2"
+    },
+    {
+     "topic": "تبادل الأسرى والضربات الجوية",
+     "en": "Russia and Ukraine exchange prisoners following deadly air strikes. Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE. Meanwhile, Russian strikes on Kyiv killed at least 12 people and seriously injured 9 others.",
+     "ar": "روسيا وأوكرانيا تتبادلان الأسرى عقب غارات جوية مميتة. أفرجت روسيا وأوكرانيا عن 1000 أسير حرب في بيلاروسيا عقب وساطة من الولايات المتحدة والإمارات. وفي الوقت نفسه، أسفرت الضربات الروسية على كييف عن مقتل 12 شخصا على الأقل وإصابة 9 آخرين بجروح خطيرة.",
+     "headline": "Russia and Ukraine exchange prisoners following deadly air strikes",
+     "headline_ar": "روسيا وأوكرانيا تتبادلان الأسرى عقب غارات جوية مميتة",
+     "summary": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE. Meanwhile, Russian strikes on Kyiv killed at least 12 people and seriously injured 9 others.",
+     "summary_ar": "أفرجت روسيا وأوكرانيا عن 1000 أسير حرب في بيلاروسيا عقب وساطة من الولايات المتحدة والإمارات. وفي الوقت نفسه، أسفرت الضربات الروسية على كييف عن مقتل 12 شخصا على الأقل وإصابة 9 آخرين بجروح خطيرة.",
+     "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war"
+    },
+    {
+     "topic": "التوتر البحري بين إيران وواشنطن",
+     "en": "Tensions rise as Iran attempts to break the US blockade. Iranian security chief Mohsen Rezaei stated that steps to break and neutralise the US blockade are underway. At the same time, both Iran and the US claim control over the strategic Strait of Hormuz.",
+     "ar": "تصاعد التوتر مع محاولة إيران كسر الحصار الأمريكي. صرح المسؤول الأمني الإيراني محسن رضائي بأن الخطوات لكسر الحصار الأمريكي وتحييده جارية. في الوقت نفسه، تدعي كل من إيران والولايات المتحدة السيطرة على مضيق هرمز الاستراتيجي.",
+     "headline": "Tensions rise as Iran attempts to break the US blockade",
+     "headline_ar": "تصاعد التوتر مع محاولة إيران كسر الحصار الأمريكي",
+     "summary": "Iranian security chief Mohsen Rezaei stated that steps to break and neutralise the US blockade are underway. At the same time, both Iran and the US claim control over the strategic Strait of Hormuz.",
+     "summary_ar": "صرح المسؤول الأمني الإيراني محسن رضائي بأن الخطوات لكسر الحصار الأمريكي وتحييده جارية. في الوقت نفسه، تدعي كل من إيران والولايات المتحدة السيطرة على مضيق هرمز الاستراتيجي.",
+     "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+     "video_url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz"
+    },
+    {
+     "topic": "التوتر الحدودي بين السودان وإثيوبيا",
+     "en": "Sudan accuses Ethiopia of supporting rebel forces along the border. Sudan accused Ethiopia of supporting an RSF build-up along its border, raising fears of a wider conflict. Egypt warned that its own security is at stake as border tensions escalate.",
+     "ar": "السودان يتهم إثيوبيا بمساندة قوات متمردة على طول الحدود. اتهم السودان إثيوبيا بدعم حشد قوات الدعم السريع على طول حدودها، مما يثير المخاوف من صراع أوسع. وحذرت مصر من أن أمنها على المحك مع تصاعد التوترات الحدودية.",
+     "headline": "Sudan accuses Ethiopia of supporting rebel forces along the border",
+     "headline_ar": "السودان يتهم إثيوبيا بمساندة قوات متمردة على طول الحدود",
+     "summary": "Sudan accused Ethiopia of supporting an RSF build-up along its border, raising fears of a wider conflict. Egypt warned that its own security is at stake as border tensions escalate.",
+     "summary_ar": "اتهم السودان إثيوبيا بدعم حشد قوات الدعم السريع على طول حدودها، مما يثير المخاوف من صراع أوسع. وحذرت مصر من أن أمنها على المحك مع تصاعد التوترات الحدودية.",
+     "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
+    },
+    {
+     "topic": "تنظيم الذكاء الاصطناعي في أوروبا",
+     "en": "EU proposes rules to restrict artificial intelligence in the workplace. The EU is seeking a ban on using AI to discipline or fire employees. The bloc is also proposing a legal right for workers to disconnect from their jobs.",
+     "ar": "الاتحاد الأوروبي يقترح قواعد لتقييد الذكاء الاصطناعي في مكان العمل. يسعى الاتحاد الأوروبي إلى فرض حظر على استخدام الذكاء الاصطناعي لتأديب الموظفين أو فصلهم. كما يقترح التكتل حقا قانونيا للعمال في الانفصال عن وظائفهم.",
+     "headline": "EU proposes rules to restrict artificial intelligence in the workplace",
+     "headline_ar": "الاتحاد الأوروبي يقترح قواعد لتقييد الذكاء الاصطناعي في مكان العمل",
+     "summary": "The EU is seeking a ban on using AI to discipline or fire employees. The bloc is also proposing a legal right for workers to disconnect from their jobs.",
+     "summary_ar": "يسعى الاتحاد الأوروبي إلى فرض حظر على استخدام الذكاء الاصطناعي لتأديب الموظفين أو فصلهم. كما يقترح التكتل حقا قانونيا للعمال في الانفصال عن وظائفهم.",
+     "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees"
+    }
+   ],
+   "words": [
+    [
+     "leaders",
+     "قادة",
+     "Local community leaders met yesterday to discuss improving public transit options.",
+     "اجتمع قادة المجتمع المحلي يوم أمس لمناقشة تحسين خيارات النقل العام."
+    ],
+    [
+     "peace",
+     "سلام",
+     "Both nations signed a treaty to establish long-lasting peace in the region.",
+     "وقعت كلا الأمتين معاهدة لإرساء سلام طويل الأمد في المنطقة."
+    ],
+    [
+     "excluded",
+     "مستبعد",
+     "Certain expenses were excluded from the final budget report submitted last week.",
+     "تم استبعاد مصاريف معينة من تقرير الميزانية النهائي المقدم الأسبوع الماضي."
+    ],
+    [
+     "exchange",
+     "تبادل",
+     "You can exchange this shirt for a larger size within thirty days.",
+     "يمكنك تبديل قميصك هذا بحجم أكبر في غضون ثلاثين يوما."
+    ],
+    [
+     "released",
+     "أفرج عنهم",
+     "The studio released the new film in theaters last Friday.",
+     "أصدر الاستوديو الفيلم الجديد في دور العرض يوم الجمعة الماضي."
+    ],
+    [
+     "mediation",
+     "وساطة",
+     "The dispute between the two companies was settled through professional mediation.",
+     "تم تسوية الخلاف بين الشركتين من خلال وساطة مهنية."
+    ],
+    [
+     "injured",
+     "مصاب",
+     "Two passengers were injured when the bus stopped suddenly on the highway.",
+     "أصيب راكبان عندما توقفت الحافلة فجأة على الطريق السريع."
+    ],
+    [
+     "blockade",
+     "حصار",
+     "Navy ships enforced a strict blockade along the enemy coastline during the war.",
+     "فرضت السفن الحربية حصارًا صارمًا على طول ساحل العدو أثناء الحرب."
+    ],
+    [
+     "control",
+     "سيطرة",
+     "The new manager took full control of the project operations last Monday.",
+     "تولى المدير الجديد السيطرة الكاملة على عمليات المشروع الاثنين الماضي."
+    ],
+    [
+     "strategic",
+     "استراتيجي",
+     "Opening a branch downtown was a strategic move for the growing business.",
+     "كان افتتاح فرع في وسط المدينة خطوة استراتيجية للشركة المتنامية."
+    ],
+    [
+     "supporting",
+     "مساندة",
+     "Local organizations are supporting families affected by the sudden economic downturn.",
+     "تقوم المنظمات المحلية بمساندة العائلات المتأثرة بالتراجع الاقتصادي المفاجئ."
+    ],
+    [
+     "border",
+     "حدود",
+     "Travelers must present their passports before crossing the international border.",
+     "يجب على المسافرين إبراز جوازات سفرهم قبل عبور الحدود الدولية."
+    ],
+    [
+     "conflict",
+     "صراع",
+     "Diplomats worked through the night to resolve the escalating regional conflict.",
+     "عمل الدبلوماسيون طوال الليل لحل الصراع الإقليمي المتصاعد."
+    ],
+    [
+     "security",
+     "أمن",
+     "The museum installed additional security cameras to protect its valuable collection.",
+     "ثبّت المتحف كاميرات أمنية إضافية لحماية مجموعته القيمة."
+    ],
+    [
+     "rules",
+     "قواعد",
+     "Employees are required to follow all safety rules in the workplace.",
+     "يُطلب من الموظفين اتباع جميع قواعد السلامة في مكان العمل."
+    ],
+    [
+     "restrict",
+     "يقيد",
+     "New city regulations restrict heavy trucks from driving through residential streets.",
+     "تُقيّد اللوائح الجديدة للمدينة الشاحنات الثقيلة من القيادة عبر الشوارع السكنية."
+    ],
+    [
+     "proposing",
+     "يقترح",
+     "The committee is proposing several changes to improve office productivity next year.",
+     "تقترح اللجنة عدة تغييرات لتحسين الإنتاجية المكتبية في العام المقبل."
+    ],
+    [
+     "legal",
+     "قانوني",
+     "You should consult a lawyer to get professional legal advice on this contract.",
+     "ينبغي عليك استشارة محام للحصول على نصيحة قانونية مهنية بشأن هذا العقد."
+    ],
+    [
+     "discipline",
+     "تأديب أو معاقبة",
+     "The manager had to discipline the employee for repeated absences.",
+     "اضطرت الإدارة إلى معاقبة الموظف بسبب غيابه المتكرر."
+    ],
+    [
+     "employees",
+     "موظفون",
+     "The company offers health insurance to all its full-time employees.",
+     "تقدم الشركة تأمينا صحيا لجميع موظفيها بدوام كامل."
+    ]
+   ],
+   "translations": {
+    "1000": "1000",
+    "12": "12",
+    "9": "9",
+    "a": "أداة تنكير",
+    "ai": "الذكاء الاصطناعي",
+    "air": "جوي",
+    "along": "على طول",
+    "also": "أيضا",
+    "an": "أداة تنكير",
+    "and": "و",
+    "accused": "اتهم",
+    "accusing": "اتهام",
+    "accuses": "يتهم",
+    "are": "تكون",
+    "artificial": "اصطناعي",
+    "as": "كما / بينما",
+    "at": "في",
+    "attempts": "محاولات",
+    "ban": "حظر",
+    "being": "كون",
+    "belarus": "بيلاروس",
+    "bloc": "تكتل",
+    "blockade": "حصار",
+    "border": "حدود",
+    "both": "كلا",
+    "break": "كسر",
+    "build-up": "حشد",
+    "by": "بواسطة",
+    "chief": "رئيس",
+    "claim": "يطالب بـ",
+    "conflict": "صراع",
+    "control": "سيطرة",
+    "deadly": "مميت",
+    "discipline": "تأديب",
+    "disconnect": "الانفصال",
+    "discuss": "يناقش",
+    "despite": "رغم",
+    "donald": "دونالد",
+    "efforts": "جهود",
+    "egypt": "مصر",
+    "employees": "موظفون",
+    "escalate": "تتصاعد",
+    "ethiopia": "إثيوبيا",
+    "eu": "الاتحاد الأوروبي",
+    "exchange": "تبادل",
+    "excluded": "مستبعد",
+    "fears": "مخاوف",
+    "fire": "طرد",
+    "focus": "محور",
+    "following": "عقب",
+    "for": "لـ",
+    "forces": "قوات",
+    "from": "من",
+    "g20": "مجموعة العشرين",
+    "global": "عالمي",
+    "holding": "تعطيل",
+    "hormuz": "هرمز",
+    "in": "في",
+    "injured": "مصاب",
+    "intelligence": "ذكاء",
+    "iran": "إيران",
+    "iranian": "إيراني",
+    "is": "يكون",
+    "its": "خاصته",
+    "jobs": "وظائف",
+    "kyiv": "كييف",
+    "leaders": "قادة",
+    "least": "أقل",
+    "legal": "قانوني",
+    "main": "رئيسي",
+    "meaningful": "ذو معنى",
+    "mediation": "وساطة",
+    "meeting": "اجتماع",
+    "meanwhile": "في هذه الأثناء",
+    "miami": "ميامي",
+    "mohsen": "محسن",
+    "neutralise": "تحييد",
+    "of": "من / بـ",
+    "on": "على",
+    "or": "أو",
+    "others": "آخرون",
+    "over": "على",
+    "own": "خاص",
+    "peace": "سلام",
+    "people": "ناس",
+    "proposes": "يقترح",
+    "proposing": "يقترح",
+    "prisoners": "أسرى",
+    "raising": "إثارة",
+    "rebel": "متمرد",
+    "released": "أفرج عن",
+    "remained": "ظل",
+    "restrict": "يقيد",
+    "rezaei": "رضائي",
+    "right": "حق",
+    "rise": "تصاعد",
+    "rsf": "قوات الدعم السريع",
+    "rules": "قواعد",
+    "russia": "روسيا",
+    "russian": "روسي",
+    "same": "نفس",
+    "security": "أمن",
+    "seeking": "يسعى",
+    "seriously": "بشكل خطير",
+    "stake": "محك",
+    "stated": "صرح",
+    "steps": "خطوات",
+    "strait": "مضيق",
+    "strikes": "ضربات",
+    "sudan": "السودان",
+    "summit": "قمة",
+    "supporting": "مساندة",
+    "tensions": "توترات",
+    "that": "أن",
+    "the": "الـ",
+    "time": "وقت",
+    "to": "أن / إلى",
+    "trump": "ترامب",
+    "two-day": "مستمر ليومين",
+    "uae": "الإمارات",
+    "ukraine": "أوكرانيا",
+    "underway": "جارية",
+    "up": "متابعة",
+    "us": "الولايات المتحدة",
+    "using": "استخدام",
+    "war": "حرب",
+    "warned": "حذر",
+    "wider": "أوسع",
+    "with": "مع",
+    "workers": "عمال",
+    "workplace": "مكان العمل",
+    "wrapped": "اختتم"
+   },
+   "exercises": [
+    {
+     "question": "Which countries mediated the prisoner release between Russia and Ukraine?",
+     "question_ar": "ما هي الدول التي توسطت للإفراج عن الأسرى بين روسيا وأوكرانيا؟",
+     "options": [
+      "The US and the UAE",
+      "Egypt and Ethiopia",
+      "Germany and France",
+      "Iran and Turkiye"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What does the EU proposal seek to restrict in the workplace?",
+     "question_ar": "ما الذي يسعى اقتراح الاتحاد الأوروبي للحد منه في مكان العمل؟",
+     "options": [
+      "Overtime hours",
+      "Remote working options",
+      "Use of AI to discipline or fire employees",
+      "Foreign trade agreements"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "What did Donald Trump accuse Ukraine of doing during the G20 summit?",
+     "question_ar": "بم اتهم دونالد ترامب أوكرانيا خلال قمة المجموعة العشرين؟",
+     "options": [
+      "Attacking neighboring countries",
+      "Holding up peace efforts with Russia",
+      "Violating international trade laws",
+      "Refusing to attend the meeting"
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-16T03:20:26Z"
+ },
+ "review": {
+  "corrections": 12,
+  "issues": [
+   "1: Transliterated names and corrected grammar for flow.",
+   "2: Replaced abbreviations with full Arabic names for better news style.",
+   "3: Corrected transliteration and improved phrasing for 'claim control'.",
+   "4: Clarified RSF and improved natural flow.",
+   "5: Improved terminology for 'disconnect' and 'restrict'."
+  ],
+  "status": "done",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "قمة العشرين والأزمة الأوكرانية",
+   "en": "Global leaders discuss Ukraine and artificial intelligence at the G20. Donald Trump wrapped up the G20 summit by accusing Ukraine of holding up peace efforts with Russia. Ukraine remained a main focus despite being excluded from the two-day meeting of global leaders in Miami.",
+   "ar": "قادة العالم يناقشون أوكرانيا والذكاء الاصطناعي في قمة مجموعة العشرين. اختتم دونالد ترامب قمة مجموعة العشرين باتهام أوكرانيا بتعطيل جهود السلام مع روسيا. وظلت أوكرانيا محورا رئيسيا على الرغم من استبعادها من اجتماع قادة العالم الذي استمر يومين في ميامي.",
+   "headline": "Global leaders discuss Ukraine and artificial intelligence at the G20",
+   "headline_ar": "قادة العالم يناقشون أوكرانيا والذكاء الاصطناعي في قمة مجموعة العشرين",
+   "summary": "Donald Trump wrapped up the G20 summit by accusing Ukraine of holding up peace efforts with Russia. Ukraine remained a main focus despite being excluded from the two-day meeting of global leaders in Miami.",
+   "summary_ar": "اختتم دونالد ترامب قمة مجموعة العشرين باتهام أوكرانيا بتعطيل جهود السلام مع روسيا. وظلت أوكرانيا محورا رئيسيا على الرغم من استبعادها من اجتماع قادة العالم الذي استمر يومين في ميامي.",
+   "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2"
+  },
+  {
+   "topic": "تبادل الأسرى والضربات الجوية",
+   "en": "Russia and Ukraine exchange prisoners following deadly air strikes. Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE. Meanwhile, Russian strikes on Kyiv killed at least 12 people and seriously injured 9 others.",
+   "ar": "روسيا وأوكرانيا تتبادلان الأسرى عقب غارات جوية مميتة. أفرجت روسيا وأوكرانيا عن 1000 أسير حرب في بيلاروسيا عقب وساطة من الولايات المتحدة والإمارات. وفي الوقت نفسه، أسفرت الضربات الروسية على كييف عن مقتل 12 شخصا على الأقل وإصابة 9 آخرين بجروح خطيرة.",
+   "headline": "Russia and Ukraine exchange prisoners following deadly air strikes",
+   "headline_ar": "روسيا وأوكرانيا تتبادلان الأسرى عقب غارات جوية مميتة",
+   "summary": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE. Meanwhile, Russian strikes on Kyiv killed at least 12 people and seriously injured 9 others.",
+   "summary_ar": "أفرجت روسيا وأوكرانيا عن 1000 أسير حرب في بيلاروسيا عقب وساطة من الولايات المتحدة والإمارات. وفي الوقت نفسه، أسفرت الضربات الروسية على كييف عن مقتل 12 شخصا على الأقل وإصابة 9 آخرين بجروح خطيرة.",
+   "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war"
+  },
+  {
+   "topic": "التوتر البحري بين إيران وواشنطن",
+   "en": "Tensions rise as Iran attempts to break the US blockade. Iranian security chief Mohsen Rezaei stated that steps to break and neutralise the US blockade are underway. At the same time, both Iran and the US claim control over the strategic Strait of Hormuz.",
+   "ar": "تصاعد التوتر مع محاولة إيران كسر الحصار الأمريكي. صرح المسؤول الأمني الإيراني محسن رضائي بأن الخطوات لكسر الحصار الأمريكي وتحييده جارية. في الوقت نفسه، تدعي كل من إيران والولايات المتحدة السيطرة على مضيق هرمز الاستراتيجي.",
+   "headline": "Tensions rise as Iran attempts to break the US blockade",
+   "headline_ar": "تصاعد التوتر مع محاولة إيران كسر الحصار الأمريكي",
+   "summary": "Iranian security chief Mohsen Rezaei stated that steps to break and neutralise the US blockade are underway. At the same time, both Iran and the US claim control over the strategic Strait of Hormuz.",
+   "summary_ar": "صرح المسؤول الأمني الإيراني محسن رضائي بأن الخطوات لكسر الحصار الأمريكي وتحييده جارية. في الوقت نفسه، تدعي كل من إيران والولايات المتحدة السيطرة على مضيق هرمز الاستراتيجي.",
+   "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+   "video_url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz"
+  },
+  {
+   "topic": "التوتر الحدودي بين السودان وإثيوبيا",
+   "en": "Sudan accuses Ethiopia of supporting rebel forces along the border. Sudan accused Ethiopia of supporting an RSF build-up along its border, raising fears of a wider conflict. Egypt warned that its own security is at stake as border tensions escalate.",
+   "ar": "السودان يتهم إثيوبيا بمساندة قوات متمردة على طول الحدود. اتهم السودان إثيوبيا بدعم حشد قوات الدعم السريع على طول حدودها، مما يثير المخاوف من صراع أوسع. وحذرت مصر من أن أمنها على المحك مع تصاعد التوترات الحدودية.",
+   "headline": "Sudan accuses Ethiopia of supporting rebel forces along the border",
+   "headline_ar": "السودان يتهم إثيوبيا بمساندة قوات متمردة على طول الحدود",
+   "summary": "Sudan accused Ethiopia of supporting an RSF build-up along its border, raising fears of a wider conflict. Egypt warned that its own security is at stake as border tensions escalate.",
+   "summary_ar": "اتهم السودان إثيوبيا بدعم حشد قوات الدعم السريع على طول حدودها، مما يثير المخاوف من صراع أوسع. وحذرت مصر من أن أمنها على المحك مع تصاعد التوترات الحدودية.",
+   "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
+  },
+  {
+   "topic": "تنظيم الذكاء الاصطناعي في أوروبا",
+   "en": "EU proposes rules to restrict artificial intelligence in the workplace. The EU is seeking a ban on using AI to discipline or fire employees. The bloc is also proposing a legal right for workers to disconnect from their jobs.",
+   "ar": "الاتحاد الأوروبي يقترح قواعد لتقييد الذكاء الاصطناعي في مكان العمل. يسعى الاتحاد الأوروبي إلى فرض حظر على استخدام الذكاء الاصطناعي لتأديب الموظفين أو فصلهم. كما يقترح التكتل حقا قانونيا للعمال في الانفصال عن وظائفهم.",
+   "headline": "EU proposes rules to restrict artificial intelligence in the workplace",
+   "headline_ar": "الاتحاد الأوروبي يقترح قواعد لتقييد الذكاء الاصطناعي في مكان العمل",
+   "summary": "The EU is seeking a ban on using AI to discipline or fire employees. The bloc is also proposing a legal right for workers to disconnect from their jobs.",
+   "summary_ar": "يسعى الاتحاد الأوروبي إلى فرض حظر على استخدام الذكاء الاصطناعي لتأديب الموظفين أو فصلهم. كما يقترح التكتل حقا قانونيا للعمال في الانفصال عن وظائفهم.",
+   "source": "الجزيرة الإنجليزية · 15 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees"
+  }
+ ],
+ "words": [
+  [
+   "leaders",
+   "قادة",
+   "Local community leaders met yesterday to discuss improving public transit options.",
+   "اجتمع قادة المجتمع المحلي يوم أمس لمناقشة تحسين خيارات النقل العام."
+  ],
+  [
+   "peace",
+   "سلام",
+   "Both nations signed a treaty to establish long-lasting peace in the region.",
+   "وقعت كلا الأمتين معاهدة لإرساء سلام طويل الأمد في المنطقة."
+  ],
+  [
+   "excluded",
+   "مستبعد",
+   "Certain expenses were excluded from the final budget report submitted last week.",
+   "تم استبعاد مصاريف معينة من تقرير الميزانية النهائي المقدم الأسبوع الماضي."
+  ],
+  [
+   "exchange",
+   "تبادل",
+   "You can exchange this shirt for a larger size within thirty days.",
+   "يمكنك تبديل قميصك هذا بحجم أكبر في غضون ثلاثين يوما."
+  ],
+  [
+   "released",
+   "أفرج عنهم",
+   "The studio released the new film in theaters last Friday.",
+   "أصدر الاستوديو الفيلم الجديد في دور العرض يوم الجمعة الماضي."
+  ],
+  [
+   "mediation",
+   "وساطة",
+   "The dispute between the two companies was settled through professional mediation.",
+   "تم تسوية الخلاف بين الشركتين من خلال وساطة مهنية."
+  ],
+  [
+   "injured",
+   "مصاب",
+   "Two passengers were injured when the bus stopped suddenly on the highway.",
+   "أصيب راكبان عندما توقفت الحافلة فجأة على الطريق السريع."
+  ],
+  [
+   "blockade",
+   "حصار",
+   "Navy ships enforced a strict blockade along the enemy coastline during the war.",
+   "فرضت السفن الحربية حصارًا صارمًا على طول ساحل العدو أثناء الحرب."
+  ],
+  [
+   "control",
+   "سيطرة",
+   "The new manager took full control of the project operations last Monday.",
+   "تولى المدير الجديد السيطرة الكاملة على عمليات المشروع الاثنين الماضي."
+  ],
+  [
+   "strategic",
+   "استراتيجي",
+   "Opening a branch downtown was a strategic move for the growing business.",
+   "كان افتتاح فرع في وسط المدينة خطوة استراتيجية للشركة المتنامية."
+  ],
+  [
+   "supporting",
+   "مساندة",
+   "Local organizations are supporting families affected by the sudden economic downturn.",
+   "تقوم المنظمات المحلية بمساندة العائلات المتأثرة بالتراجع الاقتصادي المفاجئ."
+  ],
+  [
+   "border",
+   "حدود",
+   "Travelers must present their passports before crossing the international border.",
+   "يجب على المسافرين إبراز جوازات سفرهم قبل عبور الحدود الدولية."
+  ],
+  [
+   "conflict",
+   "صراع",
+   "Diplomats worked through the night to resolve the escalating regional conflict.",
+   "عمل الدبلوماسيون طوال الليل لحل الصراع الإقليمي المتصاعد."
+  ],
+  [
+   "security",
+   "أمن",
+   "The museum installed additional security cameras to protect its valuable collection.",
+   "ثبّت المتحف كاميرات أمنية إضافية لحماية مجموعته القيمة."
+  ],
+  [
+   "rules",
+   "قواعد",
+   "Employees are required to follow all safety rules in the workplace.",
+   "يُطلب من الموظفين اتباع جميع قواعد السلامة في مكان العمل."
+  ],
+  [
+   "restrict",
+   "يقيد",
+   "New city regulations restrict heavy trucks from driving through residential streets.",
+   "تُقيّد اللوائح الجديدة للمدينة الشاحنات الثقيلة من القيادة عبر الشوارع السكنية."
+  ],
+  [
+   "proposing",
+   "يقترح",
+   "The committee is proposing several changes to improve office productivity next year.",
+   "تقترح اللجنة عدة تغييرات لتحسين الإنتاجية المكتبية في العام المقبل."
+  ],
+  [
+   "legal",
+   "قانوني",
+   "You should consult a lawyer to get professional legal advice on this contract.",
+   "ينبغي عليك استشارة محام للحصول على نصيحة قانونية مهنية بشأن هذا العقد."
+  ],
+  [
+   "discipline",
+   "تأديب أو معاقبة",
+   "The manager had to discipline the employee for repeated absences.",
+   "اضطرت الإدارة إلى معاقبة الموظف بسبب غيابه المتكرر."
+  ],
+  [
+   "employees",
+   "موظفون",
+   "The company offers health insurance to all its full-time employees.",
+   "تقدم الشركة تأمينا صحيا لجميع موظفيها بدوام كامل."
+  ]
+ ],
+ "translations": {
+  "1000": "1000",
+  "12": "12",
+  "9": "9",
+  "a": "أداة تنكير",
+  "ai": "الذكاء الاصطناعي",
+  "air": "جوي",
+  "along": "على طول",
+  "also": "أيضا",
+  "an": "أداة تنكير",
+  "and": "و",
+  "accused": "اتهم",
+  "accusing": "اتهام",
+  "accuses": "يتهم",
+  "are": "تكون",
+  "artificial": "اصطناعي",
+  "as": "كما / بينما",
+  "at": "في",
+  "attempts": "محاولات",
+  "ban": "حظر",
+  "being": "كون",
+  "belarus": "بيلاروس",
+  "bloc": "تكتل",
+  "blockade": "حصار",
+  "border": "حدود",
+  "both": "كلا",
+  "break": "كسر",
+  "build-up": "حشد",
+  "by": "بواسطة",
+  "chief": "رئيس",
+  "claim": "يطالب بـ",
+  "conflict": "صراع",
+  "control": "سيطرة",
+  "deadly": "مميت",
+  "discipline": "تأديب",
+  "disconnect": "الانفصال",
+  "discuss": "يناقش",
+  "despite": "رغم",
+  "donald": "دونالد",
+  "efforts": "جهود",
+  "egypt": "مصر",
+  "employees": "موظفون",
+  "escalate": "تتصاعد",
+  "ethiopia": "إثيوبيا",
+  "eu": "الاتحاد الأوروبي",
+  "exchange": "تبادل",
+  "excluded": "مستبعد",
+  "fears": "مخاوف",
+  "fire": "طرد",
+  "focus": "محور",
+  "following": "عقب",
+  "for": "لـ",
+  "forces": "قوات",
+  "from": "من",
+  "g20": "مجموعة العشرين",
+  "global": "عالمي",
+  "holding": "تعطيل",
+  "hormuz": "هرمز",
+  "in": "في",
+  "injured": "مصاب",
+  "intelligence": "ذكاء",
+  "iran": "إيران",
+  "iranian": "إيراني",
+  "is": "يكون",
+  "its": "خاصته",
+  "jobs": "وظائف",
+  "kyiv": "كييف",
+  "leaders": "قادة",
+  "least": "أقل",
+  "legal": "قانوني",
+  "main": "رئيسي",
+  "meaningful": "ذو معنى",
+  "mediation": "وساطة",
+  "meeting": "اجتماع",
+  "meanwhile": "في هذه الأثناء",
+  "miami": "ميامي",
+  "mohsen": "محسن",
+  "neutralise": "تحييد",
+  "of": "من / بـ",
+  "on": "على",
+  "or": "أو",
+  "others": "آخرون",
+  "over": "على",
+  "own": "خاص",
+  "peace": "سلام",
+  "people": "ناس",
+  "proposes": "يقترح",
+  "proposing": "يقترح",
+  "prisoners": "أسرى",
+  "raising": "إثارة",
+  "rebel": "متمرد",
+  "released": "أفرج عن",
+  "remained": "ظل",
+  "restrict": "يقيد",
+  "rezaei": "رضائي",
+  "right": "حق",
+  "rise": "تصاعد",
+  "rsf": "قوات الدعم السريع",
+  "rules": "قواعد",
+  "russia": "روسيا",
+  "russian": "روسي",
+  "same": "نفس",
+  "security": "أمن",
+  "seeking": "يسعى",
+  "seriously": "بشكل خطير",
+  "stake": "محك",
+  "stated": "صرح",
+  "steps": "خطوات",
+  "strait": "مضيق",
+  "strikes": "ضربات",
+  "sudan": "السودان",
+  "summit": "قمة",
+  "supporting": "مساندة",
+  "tensions": "توترات",
+  "that": "أن",
+  "the": "الـ",
+  "time": "وقت",
+  "to": "أن / إلى",
+  "trump": "ترامب",
+  "two-day": "مستمر ليومين",
+  "uae": "الإمارات",
+  "ukraine": "أوكرانيا",
+  "underway": "جارية",
+  "up": "متابعة",
+  "us": "الولايات المتحدة",
+  "using": "استخدام",
+  "war": "حرب",
+  "warned": "حذر",
+  "wider": "أوسع",
+  "with": "مع",
+  "workers": "عمال",
+  "workplace": "مكان العمل",
+  "wrapped": "اختتم"
+ },
+ "exercises": [
+  {
+   "question": "Which countries mediated the prisoner release between Russia and Ukraine?",
+   "question_ar": "ما هي الدول التي توسطت للإفراج عن الأسرى بين روسيا وأوكرانيا؟",
+   "options": [
+    "The US and the UAE",
+    "Egypt and Ethiopia",
+    "Germany and France",
+    "Iran and Turkiye"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What does the EU proposal seek to restrict in the workplace?",
+   "question_ar": "ما الذي يسعى اقتراح الاتحاد الأوروبي للحد منه في مكان العمل؟",
+   "options": [
+    "Overtime hours",
+    "Remote working options",
+    "Use of AI to discipline or fire employees",
+    "Foreign trade agreements"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "What did Donald Trump accuse Ukraine of doing during the G20 summit?",
+   "question_ar": "بم اتهم دونالد ترامب أوكرانيا خلال قمة المجموعة العشرين؟",
+   "options": [
+    "Attacking neighboring countries",
+    "Holding up peace efforts with Russia",
+    "Violating international trade laws",
+    "Refusing to attend the meeting"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

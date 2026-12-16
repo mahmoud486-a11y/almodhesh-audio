@@ -5235,5 +5235,11 @@
   "chars": 151,
   "voice_id": "fkqevZRU7Xj52dY1CTkq",
   "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-16/intermediate/news-5-ar.mp3": {
+  "sha256": "9cd4308259f74df5ff4948ea0e265d5875bbe36944ab513997fa9e37fe477968",
+  "chars": 206,
+  "voice_id": "fkqevZRU7Xj52dY1CTkq",
+  "model_id": "eleven_multilingual_v2"
  }
 }

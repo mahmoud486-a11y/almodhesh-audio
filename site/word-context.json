@@ -2017,6 +2017,676 @@
      "a": "وافق مجلس المدينة على تمويل مكتبة عامة جديدة."
     }
    }
+  },
+  "2026-12-16": {
+   "0": {
+    "protesters": {
+     "m": "متظاهرون",
+     "e": "The protesters gathered outside the city hall to voice their concerns.",
+     "a": "تجمع المتظاهرون خارج مبنى البلدية للتعبير عن مخاوفهم."
+    },
+    "storm": {
+     "m": "يقتحم",
+     "e": "Angry crowds tried to storm the building during the protest.",
+     "a": "حاولت الحشود الغاضبة اقتحام المبنى أثناء الاحتجاج."
+    },
+    "state": {
+     "m": "حكومي",
+     "e": "The state government announced new plans for public transportation today.",
+     "a": "أعلنت حكومة الولاية عن خطط جديدة للنقل العام اليوم."
+    },
+    "parliament": {
+     "m": "برلمان",
+     "e": "The parliament will vote on the new tax law tomorrow morning.",
+     "a": "سيصوت البرلمان على قانون الضرائب الجديد صباح الغد."
+    },
+    "building": {
+     "m": "مبنى",
+     "e": "The office building is located right in the center of town.",
+     "a": "يقع مبنى المكاتب مباشرة في وسط المدينة."
+    },
+    "indigenous": {
+     "m": "سكان أصليون",
+     "e": "The indigenous community protects their land and traditional way of life.",
+     "a": "يحمي المجتمع الأصلي أراضيه وأسلوب حياته التقليدي."
+    },
+    "stormed": {
+     "m": "اقتحموا",
+     "e": "The protesters stormed the gates after the meeting was cancelled.",
+     "a": "اقتحم المتظاهرون البوابات بعد إلغاء الاجتماع."
+    },
+    "demand": {
+     "m": "يطالب",
+     "e": "Workers continue to demand better pay and safer working conditions.",
+     "a": "يواصل العمال المطالبة بأجور أفضل وظروف عمل أكثر أماناً."
+    },
+    "land": {
+     "m": "أرض",
+     "e": "They bought a piece of land to build their dream home.",
+     "a": "اشتروا قطعة أرض لبناء منزل أحلامهم."
+    },
+    "jobs": {
+     "m": "وظائف",
+     "e": "The new factory will create many jobs for the local community.",
+     "a": "سيخلق المصنع الجديد العديد من الوظائف للمجتمع المحلي."
+    },
+    "two-hour": {
+     "m": "لمدة ساعتين",
+     "e": "We had a two-hour delay because of the heavy morning traffic.",
+     "a": "واجهنا تأخيراً لمدة ساعتين بسبب حركة المرور الكثيفة صباحاً."
+    },
+    "siege": {
+     "m": "حصار",
+     "e": "The long siege caused a severe shortage of food and water.",
+     "a": "تسبب الحصار الطويل في نقص حاد في الغذاء والماء."
+    },
+    "led": {
+     "m": "أدى إلى",
+     "e": "Poor communication often led to misunderstandings between the two teams.",
+     "a": "غالباً ما أدى ضعف التواصل إلى سوء فهم بين الفريقين."
+    },
+    "violence": {
+     "m": "عنف",
+     "e": "The movie was criticized for showing too much unnecessary violence.",
+     "a": "تعرض الفيلم للانتقاد بسبب إظهار الكثير من العنف غير الضروري."
+    },
+    "between": {
+     "m": "بين",
+     "e": "There is a strong bond between the two brothers and sisters.",
+     "a": "هناك رابطة قوية بين الأخوين والأختين."
+    },
+    "police": {
+     "m": "شرطة",
+     "e": "The police arrived quickly to help the people in the accident.",
+     "a": "وصلت الشرطة بسرعة لمساعدة الأشخاص في الحادث."
+    },
+    "drawing": {
+     "m": "يثير",
+     "e": "The new policy is drawing a lot of attention from the public.",
+     "a": "تثير السياسة الجديدة الكثير من اهتمام الجمهور."
+    },
+    "criticism": {
+     "m": "انتقاد",
+     "e": "The decision faced sharp criticism from many members of the board.",
+     "a": "واجه القرار انتقادات حادة من العديد من أعضاء المجلس."
+    },
+    "opposition": {
+     "m": "معارضة",
+     "e": "The opposition party argued against the proposed changes to the budget.",
+     "a": "جادل حزب المعارضة ضد التغييرات المقترحة على الميزانية."
+    },
+    "groups": {
+     "m": "مجموعات",
+     "e": "Different groups of volunteers worked together to clean the local park.",
+     "a": "عملت مجموعات مختلفة من المتطوعين معاً لتنظيف الحديقة المحلية."
+    }
+   },
+   "1": {
+    "global": {
+     "m": "عالمي",
+     "e": "Climate change is a global issue that affects every single country.",
+     "a": "تغير المناخ قضية عالمية تؤثر على كل بلد."
+    },
+    "leaders": {
+     "m": "قادة",
+     "e": "The leaders of the company met to discuss the future strategy.",
+     "a": "اجتمع قادة الشركة لمناقشة الاستراتيجية المستقبلية."
+    },
+    "gather": {
+     "m": "يجتمع",
+     "e": "Friends usually gather at the cafe to talk on the weekends.",
+     "a": "يجتمع الأصدقاء عادة في المقهى للحديث في عطلات نهاية الأسبوع."
+    },
+    "summit": {
+     "m": "قمة",
+     "e": "The summit brought together experts to solve the energy crisis.",
+     "a": "جمعت القمة خبراء لحل أزمة الطاقة."
+    },
+    "amid": {
+     "m": "وسط",
+     "e": "He remained calm amid the chaos of the busy train station.",
+     "a": "بقي هادئاً وسط فوضى محطة القطار المزدحمة."
+    },
+    "policy": {
+     "m": "سياسة",
+     "e": "The company has a strict policy regarding the use of technology.",
+     "a": "لدى الشركة سياسة صارمة فيما يتعلق باستخدام التكنولوجيا."
+    },
+    "debates": {
+     "m": "نقاشات",
+     "e": "They had long debates about which house they should finally buy.",
+     "a": "خاضوا نقاشات طويلة حول المنزل الذي يجب أن يشتروه أخيراً."
+    },
+    "rejected": {
+     "m": "رفض",
+     "e": "The manager rejected the proposal because it was too expensive.",
+     "a": "رفض المدير الاقتراح لأنه كان مكلفاً للغاية."
+    },
+    "regulation": {
+     "m": "تنظيم",
+     "e": "The government introduced new regulation to improve food safety standards.",
+     "a": "قدمت الحكومة تنظيماً جديداً لتحسين معايير سلامة الغذاء."
+    },
+    "backed": {
+     "m": "دعم",
+     "e": "Many local businesses backed the plan to renovate the city center.",
+     "a": "دعمت العديد من الشركات المحلية خطة تجديد وسط المدينة."
+    },
+    "stance": {
+     "m": "موقف",
+     "e": "She took a firm stance against the unfair treatment of employees.",
+     "a": "اتخذت موقفاً حازماً ضد المعاملة غير العادلة للموظفين."
+    },
+    "photo": {
+     "m": "صورة",
+     "e": "We took a nice photo of the family during the holiday.",
+     "a": "التقطنا صورة جميلة للعائلة خلال العطلة."
+    },
+    "lineup": {
+     "m": "تشكيلة",
+     "e": "The new lineup of products will be available in stores next month.",
+     "a": "ستكون تشكيلة المنتجات الجديدة متاحة في المتاجر الشهر المقبل."
+    },
+    "sparked": {
+     "m": "أثار",
+     "e": "The new law sparked a lot of debate among the citizens.",
+     "a": "أثار القانون الجديد الكثير من النقاش بين المواطنين."
+    },
+    "debate": {
+     "m": "نقاش",
+     "e": "There was a heated debate about the best way to travel.",
+     "a": "كان هناك نقاش حاد حول أفضل طريقة للسفر."
+    },
+    "president": {
+     "m": "رئيس",
+     "e": "The president of the club welcomed all the new members today.",
+     "a": "رحب رئيس النادي بجميع الأعضاء الجدد اليوم."
+    },
+    "took": {
+     "m": "أخذ",
+     "e": "She took the lead in the project and finished it early.",
+     "a": "أخذت زمام المبادرة في المشروع وأنهته مبكراً."
+    },
+    "centre": {
+     "m": "مركز",
+     "e": "The hotel is located in the centre of the shopping district.",
+     "a": "يقع الفندق في مركز منطقة التسوق."
+    },
+    "stage": {
+     "m": "مرحلة",
+     "e": "We are now in the final stage of planning the trip.",
+     "a": "نحن الآن في المرحلة النهائية من التخطيط للرحلة."
+    },
+    "flanked": {
+     "m": "محاط بـ",
+     "e": "The garden was flanked by tall trees on both sides.",
+     "a": "كانت الحديقة محاطة بأشجار طويلة من كلا الجانبين."
+    },
+    "put": {
+     "m": "وضع",
+     "e": "He put the keys on the table before leaving the house.",
+     "a": "وضع المفاتيح على الطاولة قبل مغادرة المنزل."
+    },
+    "back": {
+     "m": "خلف",
+     "e": "The children sat in the back of the car during the trip.",
+     "a": "جلس الأطفال في خلف السيارة أثناء الرحلة."
+    }
+   },
+   "2": {
+    "attacks": {
+     "m": "هجمات",
+     "e": "The city suffered several attacks during the severe winter storm.",
+     "a": "عانت المدينة من عدة هجمات خلال عاصفة الشتاء القوية."
+    },
+    "major": {
+     "m": "رئيسي",
+     "e": "The major goal of this course is to improve your writing.",
+     "a": "الهدف الرئيسي من هذه الدورة هو تحسين كتابتك."
+    },
+    "prisoner": {
+     "m": "سجين",
+     "e": "The prisoner was released after serving his time in the facility.",
+     "a": "أُطلق سراح السجين بعد قضاء مدته في المنشأة."
+    },
+    "exchange": {
+     "m": "تبادل",
+     "e": "They agreed on an exchange of ideas to solve the problem.",
+     "a": "اتفقوا على تبادل الأفكار لحل المشكلة."
+    },
+    "begins": {
+     "m": "يبدأ",
+     "e": "The summer festival begins with a large parade in the street.",
+     "a": "يبدأ مهرجان الصيف بعرض كبير في الشارع."
+    },
+    "hit": {
+     "m": "ضرب",
+     "e": "The heavy rain hit the city for three days straight.",
+     "a": "ضرب المطر الغزير المدينة لمدة ثلاثة أيام متتالية."
+    },
+    "deadly": {
+     "m": "مميت",
+     "e": "The deadly accident caused the road to be closed for hours.",
+     "a": "تسبب الحادث المميت في إغلاق الطريق لساعات."
+    },
+    "even": {
+     "m": "حتى",
+     "e": "Even the best students need to study hard for the exam.",
+     "a": "حتى أفضل الطلاب يحتاجون للدراسة بجد من أجل الامتحان."
+    },
+    "biggest": {
+     "m": "أكبر",
+     "e": "This is the biggest challenge we have faced in many years.",
+     "a": "هذا هو أكبر تحدٍ واجهناه منذ سنوات عديدة."
+    },
+    "swap": {
+     "m": "تبادل",
+     "e": "We made a quick swap of seats so we could sit together.",
+     "a": "قمنا بتبادل سريع للمقاعد حتى نتمكن من الجلوس معاً."
+    },
+    "got": {
+     "m": "بدأ",
+     "e": "The project finally got under way after months of careful planning.",
+     "a": "بدأ المشروع أخيراً بعد أشهر من التخطيط الدقيق."
+    },
+    "way": {
+     "m": "طريق",
+     "e": "There is always a way to fix things if you try hard.",
+     "a": "هناك دائماً طريق لإصلاح الأمور إذا حاولت بجد."
+    },
+    "peace": {
+     "m": "سلام",
+     "e": "Everyone hopes for lasting peace in the region for the future.",
+     "a": "يأمل الجميع في سلام دائم في المنطقة من أجل المستقبل."
+    },
+    "talks": {
+     "m": "محادثات",
+     "e": "The company held talks to discuss a new partnership with them.",
+     "a": "أجرت الشركة محادثات لمناقشة شراكة جديدة معهم."
+    },
+    "remain": {
+     "m": "يبقى",
+     "e": "The weather will remain cold throughout the rest of the week.",
+     "a": "سيبقى الطقس بارداً طوال بقية الأسبوع."
+    },
+    "stalled": {
+     "m": "متوقف",
+     "e": "The project remained stalled because we lacked the necessary funds.",
+     "a": "ظل المشروع متوقفاً لأننا افتقرنا إلى الأموال اللازمة."
+    },
+    "prisoners": {
+     "m": "سجناء",
+     "e": "The prisoners were moved to a different facility early this morning.",
+     "a": "نُقل السجناء إلى منشأة مختلفة في وقت مبكر من هذا الصباح."
+    },
+    "exchanged": {
+     "m": "تم تبادلهم",
+     "e": "The goods were exchanged for cash at the local market yesterday.",
+     "a": "تم تبادل البضائع نقداً في السوق المحلي بالأمس."
+    },
+    "two": {
+     "m": "اثنان",
+     "e": "I have two tickets for the concert this coming Friday night.",
+     "a": "لدي تذكرتان للحفل الموسيقي ليلة الجمعة القادمة."
+    },
+    "days": {
+     "m": "أيام",
+     "e": "We spent two days visiting the museum and the old city.",
+     "a": "قضينا يومين في زيارة المتحف والمدينة القديمة."
+    }
+   },
+   "3": {
+    "trade": {
+     "m": "تجارة",
+     "e": "The trade agreement helped both countries improve their local economies.",
+     "a": "ساعدت الاتفاقية التجارية كلا البلدين على تحسين اقتصادياتهما المحلية."
+    },
+    "deal": {
+     "m": "صفقة",
+     "e": "They signed a deal to buy the house at a lower price.",
+     "a": "وقعوا صفقة لشراء المنزل بسعر أقل."
+    },
+    "between": {
+     "m": "بين",
+     "e": "The distance between the two cities is about five hundred miles.",
+     "a": "المسافة بين المدينتين حوالي خمسمائة ميل."
+    },
+    "affects": {
+     "m": "يؤثر على",
+     "e": "The weather can affect how people feel during the long winter.",
+     "a": "يمكن للطقس أن يؤثر على شعور الناس خلال الشتاء الطويل."
+    },
+    "price": {
+     "m": "سعر",
+     "e": "The price of fresh vegetables has gone up in the market.",
+     "a": "ارتفع سعر الخضروات الطازجة في السوق."
+    },
+    "goods": {
+     "m": "بضائع",
+     "e": "The store sells many different goods from all over the world.",
+     "a": "يبيع المتجر العديد من البضائع المختلفة من جميع أنحاء العالم."
+    },
+    "make": {
+     "m": "يجعل",
+     "e": "The new machine will make the work much easier for everyone.",
+     "a": "ستجعل الآلة الجديدة العمل أسهل بكثير للجميع."
+    },
+    "chocolate": {
+     "m": "شوكولاتة",
+     "e": "She bought a box of chocolate for her friend's birthday party.",
+     "a": "اشترت علبة شوكولاتة لحفلة عيد ميلاد صديقتها."
+    },
+    "diamonds": {
+     "m": "ألماس",
+     "e": "The ring was decorated with a small piece of bright diamond.",
+     "a": "كان الخاتم مزيناً بقطعة صغيرة من الألماس اللامع."
+    },
+    "cheaper": {
+     "m": "أرخص",
+     "e": "It is often cheaper to buy food in large quantities online.",
+     "a": "غالباً ما يكون شراء الطعام بكميات كبيرة عبر الإنترنت أرخص."
+    }
+   },
+   "4": {
+    "challenges": {
+     "m": "تحديات",
+     "e": "Learning a new language comes with many interesting challenges and rewards.",
+     "a": "يأتي تعلم لغة جديدة مع العديد من التحديات والمكافآت المثيرة للاهتمام."
+    },
+    "naval": {
+     "m": "بحري",
+     "e": "The naval base is located near the coast of the country.",
+     "a": "تقع القاعدة البحرية بالقرب من ساحل البلاد."
+    },
+    "blockade": {
+     "m": "حصار",
+     "e": "The blockade prevented ships from entering the port for several days.",
+     "a": "منع الحصار السفن من دخول الميناء لعدة أيام."
+    },
+    "amid": {
+     "m": "وسط",
+     "e": "They kept working amid the noise of the busy construction site.",
+     "a": "استمروا في العمل وسط ضجيج موقع البناء المزدحم."
+    },
+    "growing": {
+     "m": "متزايد",
+     "e": "There is a growing interest in renewable energy among young people.",
+     "a": "هناك اهتمام متزايد بالطاقة المتجددة بين الشباب."
+    },
+    "economic": {
+     "m": "اقتصادي",
+     "e": "The country is facing a difficult economic situation this year.",
+     "a": "تواجه البلاد وضعاً اقتصادياً صعباً هذا العام."
+    },
+    "difficulties": {
+     "m": "صعوبات",
+     "e": "Many families are facing financial difficulties due to rising costs.",
+     "a": "تواجه العديد من العائلات صعوبات مالية بسبب ارتفاع التكاليف."
+    },
+    "stated": {
+     "m": "صرح",
+     "e": "The official stated that the new rules will start next month.",
+     "a": "صرح المسؤول بأن القواعد الجديدة ستبدأ الشهر المقبل."
+    },
+    "begun": {
+     "m": "بدأ",
+     "e": "The team has begun the project to improve the city park.",
+     "a": "بدأ الفريق المشروع لتحسين حديقة المدينة."
+    },
+    "breaking": {
+     "m": "كسر",
+     "e": "They are breaking the old rules to create a better system.",
+     "a": "إنهم يكسرون القواعد القديمة لإنشاء نظام أفضل."
+    },
+    "top": {
+     "m": "كبار",
+     "e": "The top experts in the field will speak at the conference.",
+     "a": "سيتحدث كبار الخبراء في هذا المجال في المؤتمر."
+    },
+    "security": {
+     "m": "أمن",
+     "e": "The security at the airport is very strict for all travelers.",
+     "a": "الأمن في المطار صارم جداً لجميع المسافرين."
+    },
+    "official": {
+     "m": "مسؤول",
+     "e": "The government official answered questions about the new public project.",
+     "a": "أجاب المسؤول الحكومي عن أسئلة حول المشروع العام الجديد."
+    },
+    "said": {
+     "m": "قال",
+     "e": "He said that he would be home by seven this evening.",
+     "a": "قال إنه سيكون في المنزل بحلول السابعة من مساء اليوم."
+    },
+    "armed": {
+     "m": "مسلح",
+     "e": "The armed guards stood at the entrance to protect the building.",
+     "a": "وقف الحراس المسلحون عند المدخل لحماية المبنى."
+    },
+    "forces": {
+     "m": "قوات",
+     "e": "The armed forces were sent to help during the natural disaster.",
+     "a": "تم إرسال القوات المسلحة للمساعدة أثناء الكارثة الطبيعية."
+    },
+    "received": {
+     "m": "تلقى",
+     "e": "She received a letter from her friend who lives abroad today.",
+     "a": "تلقّت رسالة من صديقتها التي تعيش في الخارج اليوم."
+    },
+    "orders": {
+     "m": "أوامر",
+     "e": "The soldiers followed their orders to secure the area quickly.",
+     "a": "اتبع الجنود أوامرهم لتأمين المنطقة بسرعة."
+    },
+    "challenge": {
+     "m": "تحدي",
+     "e": "It is a big challenge to learn how to play piano.",
+     "a": "إنه تحدٍ كبير أن تتعلم كيفية عزف البيانو."
+    },
+    "mounting": {
+     "m": "متزايد",
+     "e": "The mounting pressure made it difficult for him to finish work.",
+     "a": "جعل الضغط المتزايد من الصعب عليه إنهاء العمل."
+    }
+   }
+  },
+  "2026-12-15": {
+   "0": {
+    "global": {
+     "m": "عالمي",
+     "e": "Global communication has become much easier with the modern internet.",
+     "a": "أصبح التواصل العالمي أسهل بكثير مع الإنترنت الحديث."
+    },
+    "leaders": {
+     "m": "قادة",
+     "e": "The leaders of the community organized a meeting to discuss safety.",
+     "a": "نظم قادة المجتمع اجتماعاً لمناقشة السلامة."
+    },
+    "discuss": {
+     "m": "ناقش",
+     "e": "They will discuss the new plans at the meeting tomorrow morning.",
+     "a": "سيناقشون الخطط الجديدة في الاجتماع صباح الغد."
+    },
+    "artificial": {
+     "m": "اصطناعي",
+     "e": "Artificial light can help plants grow even in dark rooms.",
+     "a": "يمكن للضوء الاصطناعي أن يساعد النباتات على النمو حتى في الغرف المظلمة."
+    },
+    "intelligence": {
+     "m": "ذكاء",
+     "e": "The new software uses artificial intelligence to help organize your files.",
+     "a": "يستخدم البرنامج الجديد الذكاء الاصطناعي للمساعدة في تنظيم ملفاتك."
+    },
+    "wrapped": {
+     "m": "أنهى",
+     "e": "The team wrapped up the project before the end of the week.",
+     "a": "أنهى الفريق المشروع قبل نهاية الأسبوع."
+    },
+    "summit": {
+     "m": "قمة",
+     "e": "The summit focused on finding solutions to the global climate crisis.",
+     "a": "ركزت القمة على إيجاد حلول لأزمة المناخ العالمية."
+    },
+    "accusing": {
+     "m": "يتهم",
+     "e": "The police are accusing the man of stealing the expensive watch.",
+     "a": "تتهم الشرطة الرجل بسرقة الساعة باهظة الثمن."
+    },
+    "holding": {
+     "m": "يعيق",
+     "e": "The heavy traffic is holding up the delivery of the goods.",
+     "a": "حركة المرور الكثيفة تعيق تسليم البضائع."
+    },
+    "peace": {
+     "m": "سلام",
+     "e": "They are working hard to build peace between the two groups.",
+     "a": "إنهم يعملون بجد لبناء السلام بين المجموعتين."
+    },
+    "efforts": {
+     "m": "جهود",
+     "e": "The team made great efforts to finish the work on time.",
+     "a": "بذل الفريق جهوداً كبيرة لإنهاء العمل في الوقت المحدد."
+    },
+    "remained": {
+     "m": "ظل",
+     "e": "The price of the product remained the same for many years.",
+     "a": "ظل سعر المنتج كما هو لسنوات عديدة."
+    },
+    "main": {
+     "m": "رئيسي",
+     "e": "The main reason for the delay was the bad weather conditions.",
+     "a": "كان السبب الرئيسي للتأخير هو ظروف الطقس السيئة."
+    },
+    "focus": {
+     "m": "تركيز",
+     "e": "The focus of the class is to learn how to speak.",
+     "a": "ينصب تركيز الفصل على تعلم كيفية التحدث."
+    },
+    "despite": {
+     "m": "على الرغم من",
+     "e": "We went for a walk despite the cold and rainy weather.",
+     "a": "ذهبنا للمشي على الرغم من الطقس البارد والممطر."
+    },
+    "excluded": {
+     "m": "استبعد",
+     "e": "The coach excluded the player from the team for the game.",
+     "a": "استبعد المدرب اللاعب من الفريق للمباراة."
+    },
+    "two-day": {
+     "m": "لمدة يومين",
+     "e": "We had a two-day trip to the mountains last summer season.",
+     "a": "قمنا برحلة لمدة يومين إلى الجبال في موسم الصيف الماضي."
+    },
+    "meeting": {
+     "m": "اجتماع",
+     "e": "The meeting will start at ten in the morning in room.",
+     "a": "سيبدأ الاجتماع في الساعة العاشرة صباحاً في الغرفة."
+    }
+   },
+   "1": {
+    "exchange": {
+     "m": "تبادل",
+     "e": "The exchange of information is important for a successful business partnership.",
+     "a": "تبادل المعلومات مهم لشراكة تجارية ناجحة."
+    },
+    "prisoners": {
+     "m": "سجناء",
+     "e": "The prisoners were allowed to see their families once a month.",
+     "a": "سُمح للسجناء برؤية عائلاتهم مرة واحدة في الشهر."
+    },
+    "following": {
+     "m": "بعد",
+     "e": "Following the storm, the city began to clean the streets today.",
+     "a": "بعد العاصفة، بدأت المدينة في تنظيف الشوارع اليوم."
+    },
+    "deadly": {
+     "m": "مميت",
+     "e": "The deadly virus spread quickly throughout the small town last year.",
+     "a": "انتشر الفيروس المميت بسرعة في جميع أنحاء البلدة الصغيرة العام الماضي."
+    },
+    "air": {
+     "m": "جوي",
+     "e": "The air quality in the city has improved over the years.",
+     "a": "تحسنت جودة الهواء في المدينة على مر السنين."
+    },
+    "strikes": {
+     "m": "ضربات",
+     "e": "The sudden strikes caused a lot of damage to the building.",
+     "a": "تسببت الضربات المفاجئة في الكثير من الضرر للمبنى."
+    },
+    "released": {
+     "m": "أطلق سراح",
+     "e": "They released the new version of the software to the public.",
+     "a": "أطلقوا سراح الإصدار الجديد من البرنامج للجمهور."
+    },
+    "war": {
+     "m": "حرب",
+     "e": "The war caused many people to leave their homes and move.",
+     "a": "تسببت الحرب في مغادرة الكثير من الناس لمنازلهم والانتقال."
+    },
+    "mediation": {
+     "m": "وساطة",
+     "e": "The mediation helped the two sides reach a fair agreement today.",
+     "a": "ساعدت الوساطة الجانبين على التوصل إلى اتفاق عادل اليوم."
+    },
+    "killed": {
+     "m": "قتل",
+     "e": "The accident killed many trees in the park near the house.",
+     "a": "تسبب الحادث في قتل العديد من الأشجار في الحديقة بالقرب من المنزل."
+    },
+    "least": {
+     "m": "على الأقل",
+     "e": "You need at least two hours to finish the long report.",
+     "a": "تحتاج إلى ساعتين على الأقل لإنهاء التقرير الطويل."
+    },
+    "people": {
+     "m": "أشخاص",
+     "e": "Many people enjoy walking in the park during the sunny days.",
+     "a": "يستمتع الكثير من الأشخاص بالمشي في الحديقة خلال الأيام المشمسة."
+    },
+    "seriously": {
+     "m": "بشكل خطير",
+     "e": "The bridge was seriously damaged after the heavy storm last night.",
+     "a": "تضرر الجسر بشكل خطير بعد العاصفة القوية الليلة الماضية."
+    },
+    "injured": {
+     "m": "مصاب",
+     "e": "The injured worker was taken to the hospital for quick treatment.",
+     "a": "نُقل العامل المصاب إلى المستشفى لتلقي العلاج السريع."
+    },
+    "others": {
+     "m": "آخرون",
+     "e": "Some people like tea, while others prefer to drink coffee daily.",
+     "a": "يحب بعض الناس الشاي، بينما يفضل آخرون شرب القهوة يومياً."
+    }
+   },
+   "2": {
+    "tensions": {
+     "m": "توترات",
+     "e": "The tensions between the two neighbors grew after the loud argument.",
+     "a": "تزايدت التوترات بين الجارين بعد الجدال الصاخب."
+    },
+    "rise": {
+     "m": "ارتفاع",
+     "e": "The rise in prices makes it hard to buy fresh food.",
+     "a": "يجعل ارتفاع الأسعار من الصعب شراء طعام طازج."
+    },
+    "attempts": {
+     "m": "محاولات",
+     "e": "His attempts to fix the broken computer were not very successful.",
+     "a": "لم تكن محاولاته لإصلاح الكمبيوتر المعطل ناجحة جداً."
+    },
+    "break": {
+     "m": "كسر",
+     "e": "They tried to break the lock to open the old door.",
+     "a": "حاولوا كسر القفل لفتح الباب القديم."
+    },
+    "blockade": {
+     "m": "حصار",
+     "e": "The blockade made it impossible to get supplies into the city.",
+     "a": "جعل الحصار من المستحيل إدخال الإمدادات إلى المدينة."
+    }
+   }
   }
  }
 }

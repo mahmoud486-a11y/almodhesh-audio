@@ -12,13 +12,15 @@ class ScheduleTests(unittest.TestCase):
 
     def test_nine_am_ottawa_slots_for_both_offsets(self):
         crons = {c["cron"] for c in self.wf[True]["schedule"]}
-        self.assertEqual(crons, {f"{m} {h} * * *" for h in (13, 14) for m in (0, 10, 20)})  # 9:00/9:10/9:20 EDT=13 UTC, EST=14 UTC
+        # 9:00/9:10/9:20 EDT=13 UTC، EST=14 UTC (كما هي)، وتُضاف مواعيد احتياطية متأخرة لأن جدولة GitHub قد تتأخر ساعات
+        self.assertTrue({f"{m} {h} * * *" for h in (13, 14) for m in (0, 10, 20)} <= crons)
         self.assertNotIn("0 7 * * *", crons)
 
-    def test_gate_matches_offset_to_hour(self):
+    def test_gate_decides_by_actual_ottawa_clock_not_cron_hour(self):
+        # البوابة القديمة كانت تُسقط تشغيلات 13:xx المتأخرة وتُبقي المتأخرة جدًا؛ الجديدة تقرأ ساعة أوتاوا الفعلية (scripts/reliability.py)
         text = (ROOT / ".github/workflows/news-daily.yml").read_text(encoding="utf-8")
-        self.assertIn('"$offset" = "-0400" ] && [[ "$CRON" == *" 13 * * *" ]]', text)
-        self.assertIn('"$offset" = "-0500" ] && [[ "$CRON" == *" 14 * * *" ]]', text)
+        self.assertIn("scripts/reliability.py", text)
+        self.assertNotIn('"$CRON" ==', text)
 
 
 class NoFalseClaimsTests(unittest.TestCase):

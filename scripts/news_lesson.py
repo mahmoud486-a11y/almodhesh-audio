@@ -148,7 +148,10 @@ def attach(lesson: dict, manifest: dict) -> bool:
     return complete
 
 
-def generate_audio(path: Path, api_key: str, fetch_subscription=None) -> bool:
+CHECKPOINT_EVERY = 8  # ملفات صوت بين نقطتَي حفظ: أقصى ما يضيع عند انقطاع التشغيلة
+
+
+def generate_audio(path: Path, api_key: str, fetch_subscription=None, checkpoint=None) -> bool:
     """يولّد الأصوات الناقصة فقط ضمن السقف اليومي، بعد الحمايات. يعيد True إن اكتمل الدرس."""
     check_not_expired()
     lesson = dl.read_json(path, None)
@@ -166,14 +169,21 @@ def generate_audio(path: Path, api_key: str, fetch_subscription=None) -> bool:
             raise Stop(f"الصوت المطلوب {total} حرفًا يتجاوز المتاح اليوم ({available} من {DAILY_CAP}).")
         info = fetch_subscription() if fetch_subscription else json.loads(tts.api_request("GET", "/user/subscription", api_key, timeout=30))
         check_subscription(info, total)
+        done = 0
         for rel, text, d, voice in jobs:
-            audio = tts.synthesize(text, api_key, voice, model, "mp3_44100_128")
+            try:
+                audio = tts.synthesize(text, api_key, voice, model, "mp3_44100_128")
+            except RuntimeError as e:   # ElevenLabs غير متاح: ما وُلّد محفوظ، والباقي يُستأنف في المحاولة التالية بلا إعادة صرف
+                raise Stop(f"ElevenLabs غير متاح الآن ({tts.sanitize(str(e))[:160]}): حُفظ ما وُلّد ({done} ملفًا) وسيُستأنف الباقي تلقائيًا.") from None
             (dl.SITE / rel).parent.mkdir(parents=True, exist_ok=True)
             (dl.SITE / rel).write_bytes(audio)
             manifest[rel] = {"sha256": d, "chars": len(text), "voice_id": voice, "model_id": model}
             usage[today] = int(usage.get(today, 0)) + len(text)
             dl.write_json(dl.AUDIO_MANIFEST, manifest)  # حفظ فوري حتى لا يُعاد توليد ما نجح
             tts.save_usage(usage, dl.USAGE_PATH)
+            done += 1
+            if checkpoint and done % CHECKPOINT_EVERY == 0:
+                checkpoint()
         print(f"وُلّد {len(jobs)} تسجيلًا ({total} حرفًا). المستخدم اليوم: {usage[today]} من {DAILY_CAP}.")
     complete = attach(lesson, manifest)
     dl.write_json(path, lesson)

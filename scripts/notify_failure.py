@@ -70,7 +70,15 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--test", action="store_true")
     ap.add_argument("--resolve", action="store_true")
+    ap.add_argument("--if-persistent", action="store_true", help="بلاغ فقط عند استمرار العطل (3 محاولات فاشلة أو تأخر الدرس بعد 11:00)")
     a = ap.parse_args()
+    if a.if_persistent:
+        import reliability as rel
+        import daily_lesson as dl
+        now = dl.now_local()
+        if not rel.issue_needed(now.strftime("%Y-%m-%d"), now, rel.load_state(), rel.lesson_published(now.strftime("%Y-%m-%d"))):
+            print("فشل مؤقت: ستُعاد المحاولة تلقائيًا؛ لا بلاغ بعد.")
+            return 0
     if a.resolve:
         print(resolve(os.environ.get("DAY", ""), os.environ.get("RUN_URL", "")))
         return 0

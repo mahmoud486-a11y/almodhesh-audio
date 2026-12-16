@@ -153,33 +153,40 @@ def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
     return errs, {"corrections": fixed, "issues": issues[:12]}
 
 
-TRANSIENT = {429, 500, 502, 503, 504}  # أعطال مؤقتة في الطبقة المجانية: تُعاد المحاولة بتمهّل قبل الانتقال لنموذج آخر
-RETRY_WAITS = (15, 45, 90)  # ثوانٍ؛ أسوأ انتظار لكل نموذج 150 ث، والمجموع يبقى ضمن مهلة المهمة (25 د)
+TRANSIENT = {500, 502, 503, 504}  # أعطال مؤقتة في الطبقة المجانية: تُعاد المحاولة بتمهّل قصير ثم ننتقل لنموذج آخر
+RETRY_WAITS = (10, 25)   # ثوانٍ؛ المحاولات الطويلة تُوزَّع على تشغيلات لاحقة بدل الانتظار داخل تشغيلة واحدة
+HTTP_TIMEOUT = 100       # ثانية لكل طلب (كان 240: مهلة واحدة تستهلك أربع دقائق)
+TIME_BUDGET = 420        # ميزانية Gemini لكل تشغيلة (ثوانٍ): بعدها نتوقف ونترك المحاولة للتشغيلة التالية (تمنع تشغيلات 19 دقيقة)
 
 
 def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None,
-                sleep=time.sleep, waits=RETRY_WAITS) -> dict:
+                sleep=time.sleep, waits=RETRY_WAITS, deadline: float | None = None, clock=time.monotonic) -> dict:
+    """رد Gemini المجاني. 429 = حصة هذا النموذج منتهية: لا انتظار ولا إعادة على النموذج نفسه (ننتقل للتالي فورًا)؛
+    5xx = إعادة بتمهّل قصير؛ مهلة/استجابة مشوّهة = النموذج التالي؛ وكل ذلك داخل ميزانية زمنية للتشغيلة."""
     body = json.dumps({"contents": [{"parts": [{"text": text}]}],
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3, "maxOutputTokens": 16000}}).encode()
     reasons: list[str] = []
     for model in (models or MODELS):
         for attempt in range(len(waits) + 1):
+            if deadline is not None and clock() >= deadline:
+                reasons.append("انتهت الميزانية الزمنية للتشغيلة")
+                raise nl.Stop(f"تعذّر الحصول على رد من Gemini المجاني ({'; '.join(reasons)[-300:]}). ستُعاد المحاولة تلقائيًا في تشغيلة لاحقة؛ لا بديل مدفوعًا.")
             req = urllib.request.Request(GEMINI_URL.format(model=model), data=body, method="POST",
                                          headers={"x-goog-api-key": api_key, "Content-Type": "application/json"})
             try:
-                data = json.load(opener(req, timeout=240))
+                data = json.load(opener(req, timeout=HTTP_TIMEOUT))
                 return json.loads(data["candidates"][0]["content"]["parts"][0]["text"])
-            except urllib.error.HTTPError as e:  # 404/400: لا فائدة من الإعادة؛ 429/5xx: إعادة بتمهّل
+            except urllib.error.HTTPError as e:  # 404/400: لا فائدة من الإعادة؛ 5xx: إعادة بتمهّل؛ 429: النموذج التالي فورًا
                 reasons.append(f"{model}: HTTP {e.code}")
                 if e.code in TRANSIENT and attempt < len(waits):
                     sleep(waits[attempt])
                     continue
             except (urllib.error.URLError, TimeoutError, OSError) as e:  # مهلة/انقطاع: النموذج التالي
                 reasons.append(f"{model}: {type(e).__name__}")
-            except (KeyError, IndexError, ValueError) as e:
+            except (KeyError, IndexError, ValueError, TypeError) as e:
                 reasons.append(f"{model}: bad response {type(e).__name__}")
             break
-    raise nl.Stop(f"تعذّر الحصول على رد من Gemini المجاني ({'; '.join(reasons)[-300:]}). لا بديل مدفوعًا؛ لن يُنشر درس اليوم.")
+    raise nl.Stop(f"تعذّر الحصول على رد من Gemini المجاني ({'; '.join(reasons)[-300:]}). ستُعاد المحاولة تلقائيًا في تشغيلة لاحقة؛ لا بديل مدفوعًا.")
 
 
 def sentences(text: str) -> int:
@@ -311,7 +318,7 @@ def fetch_subscription(api_key: str) -> dict:
 
 
 def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = None, attempts: int = 5,
-        subscription=None, eleven_key: str | None = None) -> Path:
+        subscription=None, eleven_key: str | None = None, budget_seconds: float = TIME_BUDGET, clock=time.monotonic) -> Path:
     nl.check_not_expired()
     if not api_key:
         raise nl.Stop("مفتاح GEMINI_API_KEY غير مضاف إلى أسرار المستودع (مفتاح مجاني من Google AI Studio بلا فوترة).")
@@ -338,12 +345,17 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
         history: list[str] = []
         # الأفضل أولًا مع إعادة بملاحظات الرفض، ثم النماذج المجانية البديلة (كلها مجانية؛ لا شيء مدفوع)
         sequence = [MODELS[0], MODELS[0], MODELS[0], *MODELS[1:]][:max(attempts, 1)]
+        deadline = clock() + budget_seconds
+        dkw = {"deadline": deadline} if gemini is call_gemini else {}
         for model in sequence:
+            if clock() >= deadline:
+                history.append("انتهت الميزانية الزمنية للتشغيلة")
+                break
             text = prompt(cands, day.strftime("%A %d %B %Y"), budget, original)
             if errs:
                 text += "\n\nYour previous answer was rejected for: " + "; ".join(errs[:12]) + ". Fix these exactly."
             try:
-                data = gemini(text, api_key, models=[model])
+                data = gemini(text, api_key, models=[model], **dkw)
             except nl.Stop as e:  # نموذج غير متاح أو حصة منتهية: جرّب التالي
                 errs = [str(e)]
                 history.append(f"{model}: {e}"[:200])
@@ -355,8 +367,11 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
                 snapshot = copy.deepcopy(data)
                 review = {"status": "skipped"}
                 for rmodel in MODELS:
+                    if clock() >= deadline:      # المراجعة اختيارية: لا تُجهض نشر درس صالح بسبب الوقت
+                        history.append("review skipped: time budget")
+                        break
                     try:
-                        rev = gemini(review_prompt(data, cands), api_key, models=[rmodel])
+                        rev = gemini(review_prompt(data, cands), api_key, models=[rmodel], **dkw)
                     except nl.Stop as e:
                         history.append(f"review {rmodel}: {e}"[:160])
                         continue
@@ -371,26 +386,45 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
                 if errs:
                     continue
                 data["_review"] = review
-                dl.write_json(path, to_lesson(data, cands, day))
+                dl.write_json(path, to_lesson(data, cands, day))   # نقطة حفظ 1: نص الدرس المُتحقَّق منه
                 break
         else:
             raise nl.Stop("لم يجتز درس Gemini التحقق (لا يُنشر شيء لا يسنده المصدر). المحاولات: " + " || ".join(history))
+        if not path.exists():
+            raise nl.Stop("لم يجتز درس Gemini التحقق قبل انتهاء الميزانية الزمنية. المحاولات: " + " || ".join(history))
     return path
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    """المراحل: text (Gemini + تحقق) ← نقطة حفظ ← audio (ElevenLabs، كل بضعة ملفات نقطة حفظ). كل مرحلة قابلة للاستئناف:
+    النص المُتحقَّق منه لا يُعاد توليده، والصوت يُولَّد للناقص فقط (بصمة المحتوى) فلا يتكرر صرف الرصيد."""
+    import reliability as rel
+    argv = argv if argv is not None else sys.argv[1:]
+    stage = argv[argv.index("--stage") + 1] if "--stage" in argv else "all"
+    day = dl.now_local().strftime("%Y-%m-%d")
+    rel.mark_start(day)
+    outcome = "failed"
     try:
         path = run(os.environ.get("GEMINI_API_KEY", "").strip())
-        ok = nl.generate_audio(path, os.environ.get("ELEVENLABS_API_KEY", "").strip())
+        rel.checkpoint(f"News lesson text {day}")                      # نقطة حفظ: النص أصبح محفوظًا
+        if stage == "text":
+            outcome = "text-saved"
+            return 0
+        ok = nl.generate_audio(path, os.environ.get("ELEVENLABS_API_KEY", "").strip(), checkpoint=lambda: rel.checkpoint(f"News lesson audio {day}"))
+        outcome = "published" if ok else "audio-incomplete"
     except nl.Expired as e:
         print(f"::notice title=انتهت المدة::{e}")
         dl.summary(f"⏹ {e}")
+        outcome = "expired"
         return 0
     except nl.Stop as e:
         print(f"::error title=إيقاف آمن::{e}")
         nl.record_stop(str(e))
         dl.summary(f"⛔ {e}")
+        outcome = "stopped"
         return 2
+    finally:
+        rel.mark_end(day, outcome)
     dl.summary("✅ درس اليوم جاهز" if ok else "⚠️ الصوت ناقص؛ لن يُنشر")
     return 0 if ok else 1
 

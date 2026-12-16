@@ -40,7 +40,7 @@ class ExampleQualityTests(unittest.TestCase):
             self.assertEqual(d["words"][0]["example_en"], DATA["words"][0]["example_en"], rev)
 
     def test_todays_lesson_examples_are_valid_and_natural(self):
-        L = json.loads((ROOT / "site/lessons/2026-12-12.json").read_text(encoding="utf-8"))["levels"]["intermediate"]
+        L = json.loads((ROOT / "tests/fixtures/archive/2026-12-12.json").read_text(encoding="utf-8"))["levels"]["intermediate"]
         self.assertEqual(len(L["words"]), 20)
         banned = re.compile(r"\b(game|toy|toys|kids?|children|puppy|dog|cat)\b", re.I)
         for en, ar, ex, ex_ar in L["words"]:

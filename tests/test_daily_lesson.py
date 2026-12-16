@@ -19,7 +19,7 @@ import hermetic  # noqa: E402,F401
 import build_site_data  # noqa: E402
 import daily_lesson as dl  # noqa: E402
 
-REAL_LESSON = json.loads((ROOT / "site/lessons/2026-11-21.json").read_text(encoding="utf-8"))
+REAL_LESSON = json.loads((ROOT / "tests/fixtures/archive/2026-11-21.json").read_text(encoding="utf-8"))
 
 
 def news_items(n=15):
@@ -30,7 +30,7 @@ def news_items(n=15):
             for i in range(1, n + 1)]
 
 
-MENA_LESSON = json.loads((ROOT / "site/lessons/2026-11-24.json").read_text(encoding="utf-8"))
+MENA_LESSON = json.loads((ROOT / "tests/fixtures/archive/2026-11-24.json").read_text(encoding="utf-8"))
 # الخبر الخامس الأصلي عن السنغال (خارج المنطقة)؛ يُستبدل بخبر من المنطقة يحتوي الكلمتين نفسيهما
 MENA_LESSON["stories"][4]["en"] = "A sports court in Morocco will rule on a football case next week."
 MENA_LESSON["translations"].update({"morocco": "المغرب", "case": "قضية", "next": "القادم", "week": "أسبوع"})

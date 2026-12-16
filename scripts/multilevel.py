@@ -837,7 +837,7 @@ def generate_audio(daily_cap: int, audio_levels: list[str], path: Path | None = 
 
 def backfill(daily_cap: int) -> bool:
     """تسجيل ElevenLabs لمرة واحدة للدروس القديمة التي ليس لها تسجيلات (ضمن الحد اليومي)."""
-    paths = sorted((p for p in dl.LESSONS_DIR.glob("*.json") if dl.build_site_data.KEY_RE.match(p.stem)), reverse=True)
+    paths = sorted((p for p in dl.LESSONS_DIR.glob("*.json") if dl.build_site_data.KEY_RE.match(p.stem) and dl.build_site_data.is_live_key(p.stem, dl.LESSONS_DIR)), reverse=True)
     todo = [p for p in paths if not audio_complete(read_json(p, {}))]
     print(f"دروس تحتاج تسجيلات: {', '.join(p.stem for p in todo) or 'لا شيء'}")
     ok = True

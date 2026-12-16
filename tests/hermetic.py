@@ -25,6 +25,10 @@ def freeze_site(site: Path) -> None:
     """يجمّد نسخة مؤقتة من الموقع: يزيل كل ما بعد 26 نوفمبر (دروسًا وصوتًا) ويثبّت درس 26 نوفمبر الأصلي ثم يعيد بناء بيانات الموقع."""
     import build_site_data
     lessons = site / "lessons"
+    # الأرشيف الحقيقي بدأ من 16 ديسمبر؛ الاختبارات تستعيد الدروس القديمة من النسخة الاحتياطية لتبقى بيئتها الثابتة كما كانت
+    for old in (ROOT / "backups" / "pre-2026-12-16" / "lessons").glob("20*.json"):
+        if old.stem <= FROZEN_LAST and not (lessons / old.name).exists():
+            shutil.copy(old, lessons / old.name)
     for path in list(lessons.glob("20*.json")):
         if path.stem > FROZEN_LAST:
             path.unlink()

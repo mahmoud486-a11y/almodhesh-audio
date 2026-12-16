@@ -45,7 +45,7 @@ class TodayLessonTests(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         (self.tmp / "audio").mkdir()
         self.lesson_path = self.tmp / "2026-12-08.json"
-        shutil.copy(ROOT / "site" / "lessons" / "2026-12-08.json", self.lesson_path)
+        shutil.copy(ROOT / "tests/fixtures/archive/2026-12-08.json", self.lesson_path)
         d = json.loads(self.lesson_path.read_text(encoding="utf-8"))  # الدرس الحي صار مكتمل الصوت؛ نعيده إلى حالته قبل التوليد
         d["pending_audio"] = True
         for view in (d, d["levels"]["intermediate"]):

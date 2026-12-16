@@ -16,6 +16,7 @@ SITE = ROOT / "site"
 LESSONS_DIR = SITE / "lessons"
 OUTPUT = SITE / "lessons-data.js"
 BASE_TRANSLATIONS = LESSONS_DIR / "_base-translations.json"
+ARCHIVE_CONFIG = ROOT / "config" / "archive.json"
 KEY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 LEVELS = ["beginner", "intermediate", "advanced"]
 DEFAULT_LEVEL = "intermediate"
@@ -29,11 +30,27 @@ def view(lesson: dict, level: str) -> dict:
     return levels.get(level) or levels[lesson.get("default_level", DEFAULT_LEVEL)]
 
 
+def archive_start() -> str:
+    """أول درس في الأرشيف (إعادة ضبط 16 ديسمبر 2026). فارغ = بلا حد."""
+    try:
+        return str(json.loads(ARCHIVE_CONFIG.read_text(encoding="utf-8")).get("start", ""))
+    except (OSError, ValueError):
+        return ""
+
+
+def is_live_key(key: str, lessons_dir: Path | None = None) -> bool:
+    """يمنع ظهور دروس ما قبل بداية الأرشيف في الموقع الحقيقي (البناء والتوليد والاسترداد)، دون التأثير على أدلة الاختبار المؤقتة."""
+    if lessons_dir is not None and Path(lessons_dir).resolve() != LESSONS_DIR.resolve():
+        return True
+    start = archive_start()
+    return not start or key >= start
+
+
 def load_lessons(lessons_dir: Path | None = None) -> list[dict]:
     lessons_dir = lessons_dir or LESSONS_DIR
     lessons = []
     for path in sorted(lessons_dir.glob("*.json")):
-        if not KEY_RE.match(path.stem):
+        if not KEY_RE.match(path.stem) or not is_live_key(path.stem, lessons_dir):
             continue
         lesson = json.loads(path.read_text(encoding="utf-8"))
         if lesson.get("key") != path.stem:

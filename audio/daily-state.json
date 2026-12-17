@@ -12,9 +12,9 @@
   "outcome": "published"
  },
  "2026-12-17": {
-  "attempts": 1,
-  "last_start": "2026-12-17T14:12:51Z",
-  "last_end": "2026-12-17T14:18:41Z",
+  "attempts": 2,
+  "last_start": "2026-12-17T14:49:34Z",
+  "last_end": "2026-12-17T14:55:40Z",
   "outcome": "stopped"
  }
 }

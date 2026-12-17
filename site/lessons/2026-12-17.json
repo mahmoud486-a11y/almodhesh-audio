@@ -1,0 +1,701 @@
+{
+ "key": "2026-12-17",
+ "date": "الخميس، 17 ديسمبر 2026",
+ "archive_date": "17 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "تكنولوجيا وتنظيم",
+     "en": "EU penalizes TikTok over addictive design features. The EU has issued a fine against TikTok over its addictive features. Officials stated that the decision sends a strong signal to all online platforms.",
+     "ar": "الاتحاد الأوروبي يعاقب تيك توك بسبب مزايا التصميم الإدمانية. فرض الاتحاد الأوروبي غرامة على تيك توك بسبب ميزاته الإدمانية. وذكر مسؤولون أن القرار يبعث برسالة قوية إلى جميع المنصات عبر الإنترنت.",
+     "headline": "EU penalizes TikTok over addictive design features",
+     "headline_ar": "الاتحاد الأوروبي يعاقب تيك توك بسبب مزايا التصميم الإدمانية",
+     "summary": "The EU has issued a fine against TikTok over its addictive features. Officials stated that the decision sends a strong signal to all online platforms.",
+     "summary_ar": "فرض الاتحاد الأوروبي غرامة على تيك توك بسبب ميزاته الإدمانية. وذكر مسؤولون أن القرار يبعث برسالة قوية إلى جميع المنصات عبر الإنترنت.",
+     "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users"
+    },
+    {
+     "topic": "سياسة أمريكية",
+     "en": "US House votes to override veto on Jeffrey Epstein bill. The US House voted to override Trump's veto of a bill seeking to force the release of more records on Jeffrey Epstein. The vote passed by a large majority.",
+     "ar": "مجلس النواب الأمريكي يصوت لتجاوز فيتو مشروع قانون جيفري إبستين. صوت مجلس النواب الأمريكي لصالح تجاوز فيتو ترامب على مشروع قانون يسعى لإجبار السلطات على نشر المزيد من السجلات المتعلقة بجيفري إبستين. وحظي التصويت بأغلبية كبيرة.",
+     "headline": "US House votes to override veto on Jeffrey Epstein bill",
+     "headline_ar": "مجلس النواب الأمريكي يصوت لتجاوز فيتو مشروع قانون جيفري إبستين",
+     "summary": "The US House voted to override Trump's veto of a bill seeking to force the release of more records on Jeffrey Epstein. The vote passed by a large majority.",
+     "summary_ar": "صوت مجلس النواب الأمريكي لصالح تجاوز فيتو ترامب على مشروع قانون يسعى لإجبار السلطات على نشر المزيد من السجلات المتعلقة بجيفري إبستين. وحظي التصويت بأغلبية كبيرة.",
+     "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills"
+    },
+    {
+     "topic": "تحقيقات دولية",
+     "en": "Belgian police probe property linked to DRC President Tshisekedi. Belgian police raided property linked to DRC President Tshisekedi following a complaint over alleged misappropriation of mining revenues. Kinshasa suspended broadcaster TV5Monde for 78 days over its reporting on the investigation.",
+     "ar": "الشرطة البلجيكية تحقق في ممتلكات مرتبطة برئيس جمهورية الكونغو الديمقراطية تشيسيكيدي. حققت الشرطة البلجيكية في ممتلكات مرتبطة برئيس جمهورية الكونغو الديمقراطية تشيسيكيدي إثر شكوى تتعلق باختلاس مزعوم لإيرادات التعدين. وعطلت كينشاسا بث قناة تي في 5 موند الفرنسية لمدة 78 يوماً بسبب تغطيتها للتحقيق.",
+     "headline": "Belgian police probe property linked to DRC President Tshisekedi",
+     "headline_ar": "الشرطة البلجيكية تحقق في ممتلكات مرتبطة برئيس جمهورية الكونغو الديمقراطية تشيسيكيدي",
+     "summary": "Belgian police raided property linked to DRC President Tshisekedi following a complaint over alleged misappropriation of mining revenues. Kinshasa suspended broadcaster TV5Monde for 78 days over its reporting on the investigation.",
+     "summary_ar": "حققت الشرطة البلجيكية في ممتلكات مرتبطة برئيس جمهورية الكونغو الديمقراطية تشيسيكيدي إثر شكوى تتعلق باختلاس مزعوم لإيرادات التعدين. وعطلت كينشاسا بث قناة تي في 5 موند الفرنسية لمدة 78 يوماً بسبب تغطيتها للتحقيق.",
+     "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi"
+    },
+    {
+     "topic": "نزاع دولي",
+     "en": "Russian strikes kill eight in Ukraine as EU responds. Russian forces targeted Kharkiv and Zaporizhia regions in Ukraine, killing eight people including a child. The EU announced new sanctions in response to the attacks.",
+     "ar": "ضربات روسية تقتل ثمانية أشخاص في أوكرانيا والاتحاد الأوروبي يرد. استهدفت القوات الروسية منطقتي خاركيف وزابوريجيا في أوكرانيا، مما أسفر عن مقتل ثمانية أشخاص بينهم طفل. وأعلن الاتحاد الأوروبي فرض عقوبات جديدة رداً على الهجمات.",
+     "headline": "Russian strikes kill eight in Ukraine as EU responds",
+     "headline_ar": "ضربات روسية تقتل ثمانية أشخاص في أوكرانيا والاتحاد الأوروبي يرد",
+     "summary": "Russian forces targeted Kharkiv and Zaporizhia regions in Ukraine, killing eight people including a child. The EU announced new sanctions in response to the attacks.",
+     "summary_ar": "استهدفت القوات الروسية منطقتي خاركيف وزابوريجيا في أوكرانيا، مما أسفر عن مقتل ثمانية أشخاص بينهم طفل. وأعلن الاتحاد الأوروبي فرض عقوبات جديدة رداً على الهجمات.",
+     "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+    },
+    {
+     "topic": "شؤون برلمانية",
+     "en": "Former Kosovo prime minister slaps lawmaker during parliamentary session. Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a parliamentary session. The incident took place inside parliament.",
+     "ar": "رئيس وزراء كوسوفو السابق يصفع نائباً خلال جلسة برلمانية. صفع رئيس وزراء كوسوفو السابق راموش هاراديناي نائباً عن الحزب الحاكم خلال جلسة برلمانية. ووقع الحادث داخل مقر البرلمان.",
+     "headline": "Former Kosovo prime minister slaps lawmaker during parliamentary session",
+     "headline_ar": "رئيس وزراء كوسوفو السابق يصفع نائباً خلال جلسة برلمانية",
+     "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a parliamentary session. The incident took place inside parliament.",
+     "summary_ar": "صفع رئيس وزراء كوسوفو السابق راموش هاراديناي نائباً عن الحزب الحاكم خلال جلسة برلمانية. ووقع الحادث داخل مقر البرلمان.",
+     "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament"
+    }
+   ],
+   "words": [
+    [
+     "addictive",
+     "إدماني",
+     "Many users find the new social media app to be highly addictive.",
+     "يجد العديد من المستخدمين أن تطبيق التواصل الاجتماعي الجديد إدماني للغاية."
+    ],
+    [
+     "decision",
+     "قرار",
+     "She made a quick decision to buy the smaller car.",
+     "اتخذت قراراً سريعاً بشراء السيارة الأصغر."
+    ],
+    [
+     "signal",
+     "إشارة / رسالة",
+     "The green light on the router is a signal that the internet works.",
+     "الضوء الأخضر على جهاز التوجيه إشارة إلى أن الإنترنت يعمل."
+    ],
+    [
+     "override",
+     "تجاوز",
+     "The parliament voted to override the president's veto on the budget bill.",
+     "صوت البرلمان لصالح تجاوز فيتو الرئيس على مشروع قانون الميزانية."
+    ],
+    [
+     "release",
+     "إصدار / نشر",
+     "The company announced the release of its new software update.",
+     "أعلنت الشركة عن إصدار التحديث الجديد لبرامجها."
+    ],
+    [
+     "majority",
+     "أغلبية",
+     "A large majority of the staff agreed to the new schedule.",
+     "وافقت أغلبية كبيرة من الموظفين على الجدول الزمني الجديد."
+    ],
+    [
+     "property",
+     "عقار / ممتلكات",
+     "They bought a small property near the coast last year.",
+     "اشتروا عقاراً صغيراً بالقرب من الساحل في العام الماضي."
+    ],
+    [
+     "complaint",
+     "شكوى",
+     "The hotel received a formal complaint about the noisy air conditioner.",
+     "تلقى الفندق شكوى رسمية بشأن مكيف الهواء المزعج."
+    ],
+    [
+     "alleged",
+     "مزعوم",
+     "The police are looking into the alleged theft at the store.",
+     "تحقق الشرطة في سرقة مزعومة في المتجر."
+    ],
+    [
+     "misappropriation",
+     "اختلاس",
+     "The audit uncovered the misappropriation of company funds.",
+     "كشف التدقيق عن اختلاس أموال الشركة."
+    ],
+    [
+     "investigation",
+     "تحقيق",
+     "Detectives opened an investigation after the valuable painting went missing.",
+     "فتح المحققون تحقيقاً بعد اختفاء اللوحة الثمينة."
+    ],
+    [
+     "forces",
+     "قوات",
+     "Peacekeeping forces arrived in the region to protect civilians.",
+     "وصلت قوات حفظ السلام إلى المنطقة لحماية المدنيين."
+    ],
+    [
+     "targeted",
+     "استهدف",
+     "The new advertising campaign targeted younger consumers.",
+     "استهدفت الحملة الإعلانية الجديدة المستهلكين الأصغر سناً."
+    ],
+    [
+     "sanctions",
+     "عقوبات",
+     "The government imposed economic sanctions against the foreign state.",
+     "فرضت الحكومة عقوبات اقتصادية ضد الدولة الأجنبية."
+    ],
+    [
+     "attacks",
+     "هجمات",
+     "Security teams prepared the city against potential cyber attacks.",
+     "أعدت فرق الأمن المدينة لمواجهة الهجمات الإلكترونية المحتملة."
+    ],
+    [
+     "prime",
+     "رئيسي / ممتاذ",
+     "The apartment is located in a prime area of the city.",
+     "تقع الشقة في منطقة متميزة من المدينة."
+    ],
+    [
+     "lawmaker",
+     "مشرّع / نائب",
+     "The lawmaker proposed a new bill to improve public transportation.",
+     "اقترح المشرع مشروع قانون جديد لتحسين النقل العام."
+    ],
+    [
+     "session",
+     "جلسة",
+     "The morning training session will begin at nine sharp.",
+     "ستبدأ الجلسة التدريبية الصباحية في التاسعة تماماً."
+    ],
+    [
+     "incident",
+     "حادث",
+     "Police responded quickly to the minor traffic incident on the highway.",
+     "استجابت الشرطة بسرعة للحادث المروري البسيط على الطريق السريع."
+    ],
+    [
+     "ruling",
+     "حاكم",
+     "The ruling party introduced a new policy on local taxes.",
+     "طرح الحزب الحاكم سياسة جديدة بشأن الضرائب المحلية."
+    ]
+   ],
+   "translations": {
+    "78": "78",
+    "a": "أ/إحدى",
+    "addictive": "إدماني",
+    "against": "ضد",
+    "all": "جميع",
+    "alleged": "مزعوم",
+    "and": "و",
+    "announced": "أعلن",
+    "as": "بينما/مع",
+    "attacks": "هجمات",
+    "belgian": "بلجيكي",
+    "bill": "مشروع قانون",
+    "broadcaster": "قناة بث",
+    "by": "بواسطة/من قبل",
+    "child": "طفل",
+    "complaint": "شكوى",
+    "days": "أيام",
+    "decision": "قرار",
+    "design": "تصميم",
+    "drc": "جمهورية الكونغو الديمقراطية",
+    "during": "خلال",
+    "eight": "ثمانية",
+    "epstein": "إبستين",
+    "eu": "الاتحاد الأوروبي",
+    "features": "مزايا/خصائص",
+    "fine": "غرامة",
+    "following": "إثر/عقب",
+    "for": "لـ/لمدة",
+    "force": "إجبار/إرغام",
+    "forces": "قوات",
+    "former": "سابق",
+    "haradinaj": "هاراديناي",
+    "has": "قد (فعل مساعد)",
+    "house": "مجلس النواب",
+    "in": "في",
+    "incident": "حادث",
+    "including": "بما في ذلك",
+    "inside": "داخل",
+    "investigation": "تحقيق",
+    "issued": "أصدر",
+    "its": "الخاص به",
+    "jeffrey": "جيفري",
+    "kharkiv": "خاركيف",
+    "kill": "يقتل",
+    "killing": "أسفر عن مقتل",
+    "kinshasa": "كينشاسا",
+    "kosovo": "كوسوفو",
+    "large": "كبير",
+    "lawmaker": "نائب/مشرع",
+    "linked": "مرتبط",
+    "majority": "أغلبية",
+    "mining": "تعدين",
+    "minister": "وزير",
+    "misappropriation": "اختلاس",
+    "more": "المزيد",
+    "new": "جديد",
+    "of": "من",
+    "officials": "مسؤولون",
+    "on": "على/حول",
+    "online": "عبر الإنترنت",
+    "over": "بسبب/حول",
+    "override": "إلغاء/تجاوز",
+    "parliament": "البرلمان",
+    "parliamentary": "برلماني",
+    "party": "حزب",
+    "passed": "مرّ/تم إقراره",
+    "penalizes": "يعاقب",
+    "people": "أشخاص",
+    "place": "مكان",
+    "platforms": "منصات",
+    "police": "شرطة",
+    "president": "رئيس",
+    "prime": "رئيسي/رئيس",
+    "probe": "يفتش/تحقيق",
+    "property": "عقارات/ممتلكات",
+    "raided": "داهم",
+    "ramush": "راموش",
+    "records": "سجلات",
+    "regions": "مناطق",
+    "reporting": "تغطية إعلامية",
+    "response": "رد",
+    "responds": "يرد",
+    "revenues": "إيرادات",
+    "ruling": "حاكم",
+    "russian": "روسي",
+    "sanctions": "عقوبات",
+    "seeking": "يسعى",
+    "sends": "يرسل",
+    "session": "جلسة",
+    "signal": "إشارة/رسالة",
+    "slapped": "صفع",
+    "slaps": "يصفع",
+    "stated": "صرح",
+    "strikes": "ضربات",
+    "strong": "قوي",
+    "suspended": "علّق/أوقف",
+    "targeted": "استهدف",
+    "that": "أن",
+    "the": "الـ",
+    "tiktok": "تيك توك",
+    "to": "إلى",
+    "took": "أخذ/حدث",
+    "trump's": "الخاص بترامب",
+    "tshisekedi": "تشيسيكيدي",
+    "tv5monde": "تي في 5 موند",
+    "ukraine": "أوكرانيا",
+    "us": "الولايات المتحدة",
+    "veto": "فيتو",
+    "vote": "تصويت",
+    "voted": "صوت",
+    "votes": "يصوت",
+    "zaporizhia": "زابوريجيا"
+   },
+   "exercises": [
+    {
+     "question": "Why did the European Union fine TikTok?",
+     "question_ar": "لماذا فرض الاتحاد الأوروبي غرامة على تيك توك؟",
+     "options": [
+      "For failing to pay taxes",
+      "Over its addictive design features",
+      "For spreading false news",
+      "For operating without a license"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What measure did DR Congo take against broadcaster TV5Monde?",
+     "question_ar": "ما الإجراء الذي اتخذته جمهورية الكونغو الديمقراطية ضد قناة تي في 5 موند؟",
+     "options": [
+      "It suspended the broadcaster for 78 days",
+      "It permanently banned the outlet",
+      "It fined the network two billion dollars",
+      "It seized its broadcasting equipment"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What action did former Kosovo Prime Minister Ramush Haradinaj take in parliament?",
+     "question_ar": "ما التصرف الذي قام به رئيس وزراء كوسوفو السابق راموش هاراديناي في البرلمان؟",
+     "options": [
+      "He resigned from his party",
+      "He vetoed a major law",
+      "He slapped a ruling party lawmaker",
+      "He boycotted the voting session"
+     ],
+     "answer": 2
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-17T16:24:44Z"
+ },
+ "review": {
+  "corrections": 7,
+  "issues": [
+   "2: تجاوز is more accurate for overriding a veto than إلغاء.",
+   "3: تحقق في is more accurate for 'probe' than تفتش (raid) in the headline context."
+  ],
+  "status": "done",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "تكنولوجيا وتنظيم",
+   "en": "EU penalizes TikTok over addictive design features. The EU has issued a fine against TikTok over its addictive features. Officials stated that the decision sends a strong signal to all online platforms.",
+   "ar": "الاتحاد الأوروبي يعاقب تيك توك بسبب مزايا التصميم الإدمانية. فرض الاتحاد الأوروبي غرامة على تيك توك بسبب ميزاته الإدمانية. وذكر مسؤولون أن القرار يبعث برسالة قوية إلى جميع المنصات عبر الإنترنت.",
+   "headline": "EU penalizes TikTok over addictive design features",
+   "headline_ar": "الاتحاد الأوروبي يعاقب تيك توك بسبب مزايا التصميم الإدمانية",
+   "summary": "The EU has issued a fine against TikTok over its addictive features. Officials stated that the decision sends a strong signal to all online platforms.",
+   "summary_ar": "فرض الاتحاد الأوروبي غرامة على تيك توك بسبب ميزاته الإدمانية. وذكر مسؤولون أن القرار يبعث برسالة قوية إلى جميع المنصات عبر الإنترنت.",
+   "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users"
+  },
+  {
+   "topic": "سياسة أمريكية",
+   "en": "US House votes to override veto on Jeffrey Epstein bill. The US House voted to override Trump's veto of a bill seeking to force the release of more records on Jeffrey Epstein. The vote passed by a large majority.",
+   "ar": "مجلس النواب الأمريكي يصوت لتجاوز فيتو مشروع قانون جيفري إبستين. صوت مجلس النواب الأمريكي لصالح تجاوز فيتو ترامب على مشروع قانون يسعى لإجبار السلطات على نشر المزيد من السجلات المتعلقة بجيفري إبستين. وحظي التصويت بأغلبية كبيرة.",
+   "headline": "US House votes to override veto on Jeffrey Epstein bill",
+   "headline_ar": "مجلس النواب الأمريكي يصوت لتجاوز فيتو مشروع قانون جيفري إبستين",
+   "summary": "The US House voted to override Trump's veto of a bill seeking to force the release of more records on Jeffrey Epstein. The vote passed by a large majority.",
+   "summary_ar": "صوت مجلس النواب الأمريكي لصالح تجاوز فيتو ترامب على مشروع قانون يسعى لإجبار السلطات على نشر المزيد من السجلات المتعلقة بجيفري إبستين. وحظي التصويت بأغلبية كبيرة.",
+   "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills"
+  },
+  {
+   "topic": "تحقيقات دولية",
+   "en": "Belgian police probe property linked to DRC President Tshisekedi. Belgian police raided property linked to DRC President Tshisekedi following a complaint over alleged misappropriation of mining revenues. Kinshasa suspended broadcaster TV5Monde for 78 days over its reporting on the investigation.",
+   "ar": "الشرطة البلجيكية تحقق في ممتلكات مرتبطة برئيس جمهورية الكونغو الديمقراطية تشيسيكيدي. حققت الشرطة البلجيكية في ممتلكات مرتبطة برئيس جمهورية الكونغو الديمقراطية تشيسيكيدي إثر شكوى تتعلق باختلاس مزعوم لإيرادات التعدين. وعطلت كينشاسا بث قناة تي في 5 موند الفرنسية لمدة 78 يوماً بسبب تغطيتها للتحقيق.",
+   "headline": "Belgian police probe property linked to DRC President Tshisekedi",
+   "headline_ar": "الشرطة البلجيكية تحقق في ممتلكات مرتبطة برئيس جمهورية الكونغو الديمقراطية تشيسيكيدي",
+   "summary": "Belgian police raided property linked to DRC President Tshisekedi following a complaint over alleged misappropriation of mining revenues. Kinshasa suspended broadcaster TV5Monde for 78 days over its reporting on the investigation.",
+   "summary_ar": "حققت الشرطة البلجيكية في ممتلكات مرتبطة برئيس جمهورية الكونغو الديمقراطية تشيسيكيدي إثر شكوى تتعلق باختلاس مزعوم لإيرادات التعدين. وعطلت كينشاسا بث قناة تي في 5 موند الفرنسية لمدة 78 يوماً بسبب تغطيتها للتحقيق.",
+   "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi"
+  },
+  {
+   "topic": "نزاع دولي",
+   "en": "Russian strikes kill eight in Ukraine as EU responds. Russian forces targeted Kharkiv and Zaporizhia regions in Ukraine, killing eight people including a child. The EU announced new sanctions in response to the attacks.",
+   "ar": "ضربات روسية تقتل ثمانية أشخاص في أوكرانيا والاتحاد الأوروبي يرد. استهدفت القوات الروسية منطقتي خاركيف وزابوريجيا في أوكرانيا، مما أسفر عن مقتل ثمانية أشخاص بينهم طفل. وأعلن الاتحاد الأوروبي فرض عقوبات جديدة رداً على الهجمات.",
+   "headline": "Russian strikes kill eight in Ukraine as EU responds",
+   "headline_ar": "ضربات روسية تقتل ثمانية أشخاص في أوكرانيا والاتحاد الأوروبي يرد",
+   "summary": "Russian forces targeted Kharkiv and Zaporizhia regions in Ukraine, killing eight people including a child. The EU announced new sanctions in response to the attacks.",
+   "summary_ar": "استهدفت القوات الروسية منطقتي خاركيف وزابوريجيا في أوكرانيا، مما أسفر عن مقتل ثمانية أشخاص بينهم طفل. وأعلن الاتحاد الأوروبي فرض عقوبات جديدة رداً على الهجمات.",
+   "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+  },
+  {
+   "topic": "شؤون برلمانية",
+   "en": "Former Kosovo prime minister slaps lawmaker during parliamentary session. Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a parliamentary session. The incident took place inside parliament.",
+   "ar": "رئيس وزراء كوسوفو السابق يصفع نائباً خلال جلسة برلمانية. صفع رئيس وزراء كوسوفو السابق راموش هاراديناي نائباً عن الحزب الحاكم خلال جلسة برلمانية. ووقع الحادث داخل مقر البرلمان.",
+   "headline": "Former Kosovo prime minister slaps lawmaker during parliamentary session",
+   "headline_ar": "رئيس وزراء كوسوفو السابق يصفع نائباً خلال جلسة برلمانية",
+   "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a parliamentary session. The incident took place inside parliament.",
+   "summary_ar": "صفع رئيس وزراء كوسوفو السابق راموش هاراديناي نائباً عن الحزب الحاكم خلال جلسة برلمانية. ووقع الحادث داخل مقر البرلمان.",
+   "source": "الجزيرة الإنجليزية · 17 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament"
+  }
+ ],
+ "words": [
+  [
+   "addictive",
+   "إدماني",
+   "Many users find the new social media app to be highly addictive.",
+   "يجد العديد من المستخدمين أن تطبيق التواصل الاجتماعي الجديد إدماني للغاية."
+  ],
+  [
+   "decision",
+   "قرار",
+   "She made a quick decision to buy the smaller car.",
+   "اتخذت قراراً سريعاً بشراء السيارة الأصغر."
+  ],
+  [
+   "signal",
+   "إشارة / رسالة",
+   "The green light on the router is a signal that the internet works.",
+   "الضوء الأخضر على جهاز التوجيه إشارة إلى أن الإنترنت يعمل."
+  ],
+  [
+   "override",
+   "تجاوز",
+   "The parliament voted to override the president's veto on the budget bill.",
+   "صوت البرلمان لصالح تجاوز فيتو الرئيس على مشروع قانون الميزانية."
+  ],
+  [
+   "release",
+   "إصدار / نشر",
+   "The company announced the release of its new software update.",
+   "أعلنت الشركة عن إصدار التحديث الجديد لبرامجها."
+  ],
+  [
+   "majority",
+   "أغلبية",
+   "A large majority of the staff agreed to the new schedule.",
+   "وافقت أغلبية كبيرة من الموظفين على الجدول الزمني الجديد."
+  ],
+  [
+   "property",
+   "عقار / ممتلكات",
+   "They bought a small property near the coast last year.",
+   "اشتروا عقاراً صغيراً بالقرب من الساحل في العام الماضي."
+  ],
+  [
+   "complaint",
+   "شكوى",
+   "The hotel received a formal complaint about the noisy air conditioner.",
+   "تلقى الفندق شكوى رسمية بشأن مكيف الهواء المزعج."
+  ],
+  [
+   "alleged",
+   "مزعوم",
+   "The police are looking into the alleged theft at the store.",
+   "تحقق الشرطة في سرقة مزعومة في المتجر."
+  ],
+  [
+   "misappropriation",
+   "اختلاس",
+   "The audit uncovered the misappropriation of company funds.",
+   "كشف التدقيق عن اختلاس أموال الشركة."
+  ],
+  [
+   "investigation",
+   "تحقيق",
+   "Detectives opened an investigation after the valuable painting went missing.",
+   "فتح المحققون تحقيقاً بعد اختفاء اللوحة الثمينة."
+  ],
+  [
+   "forces",
+   "قوات",
+   "Peacekeeping forces arrived in the region to protect civilians.",
+   "وصلت قوات حفظ السلام إلى المنطقة لحماية المدنيين."
+  ],
+  [
+   "targeted",
+   "استهدف",
+   "The new advertising campaign targeted younger consumers.",
+   "استهدفت الحملة الإعلانية الجديدة المستهلكين الأصغر سناً."
+  ],
+  [
+   "sanctions",
+   "عقوبات",
+   "The government imposed economic sanctions against the foreign state.",
+   "فرضت الحكومة عقوبات اقتصادية ضد الدولة الأجنبية."
+  ],
+  [
+   "attacks",
+   "هجمات",
+   "Security teams prepared the city against potential cyber attacks.",
+   "أعدت فرق الأمن المدينة لمواجهة الهجمات الإلكترونية المحتملة."
+  ],
+  [
+   "prime",
+   "رئيسي / ممتاذ",
+   "The apartment is located in a prime area of the city.",
+   "تقع الشقة في منطقة متميزة من المدينة."
+  ],
+  [
+   "lawmaker",
+   "مشرّع / نائب",
+   "The lawmaker proposed a new bill to improve public transportation.",
+   "اقترح المشرع مشروع قانون جديد لتحسين النقل العام."
+  ],
+  [
+   "session",
+   "جلسة",
+   "The morning training session will begin at nine sharp.",
+   "ستبدأ الجلسة التدريبية الصباحية في التاسعة تماماً."
+  ],
+  [
+   "incident",
+   "حادث",
+   "Police responded quickly to the minor traffic incident on the highway.",
+   "استجابت الشرطة بسرعة للحادث المروري البسيط على الطريق السريع."
+  ],
+  [
+   "ruling",
+   "حاكم",
+   "The ruling party introduced a new policy on local taxes.",
+   "طرح الحزب الحاكم سياسة جديدة بشأن الضرائب المحلية."
+  ]
+ ],
+ "translations": {
+  "78": "78",
+  "a": "أ/إحدى",
+  "addictive": "إدماني",
+  "against": "ضد",
+  "all": "جميع",
+  "alleged": "مزعوم",
+  "and": "و",
+  "announced": "أعلن",
+  "as": "بينما/مع",
+  "attacks": "هجمات",
+  "belgian": "بلجيكي",
+  "bill": "مشروع قانون",
+  "broadcaster": "قناة بث",
+  "by": "بواسطة/من قبل",
+  "child": "طفل",
+  "complaint": "شكوى",
+  "days": "أيام",
+  "decision": "قرار",
+  "design": "تصميم",
+  "drc": "جمهورية الكونغو الديمقراطية",
+  "during": "خلال",
+  "eight": "ثمانية",
+  "epstein": "إبستين",
+  "eu": "الاتحاد الأوروبي",
+  "features": "مزايا/خصائص",
+  "fine": "غرامة",
+  "following": "إثر/عقب",
+  "for": "لـ/لمدة",
+  "force": "إجبار/إرغام",
+  "forces": "قوات",
+  "former": "سابق",
+  "haradinaj": "هاراديناي",
+  "has": "قد (فعل مساعد)",
+  "house": "مجلس النواب",
+  "in": "في",
+  "incident": "حادث",
+  "including": "بما في ذلك",
+  "inside": "داخل",
+  "investigation": "تحقيق",
+  "issued": "أصدر",
+  "its": "الخاص به",
+  "jeffrey": "جيفري",
+  "kharkiv": "خاركيف",
+  "kill": "يقتل",
+  "killing": "أسفر عن مقتل",
+  "kinshasa": "كينشاسا",
+  "kosovo": "كوسوفو",
+  "large": "كبير",
+  "lawmaker": "نائب/مشرع",
+  "linked": "مرتبط",
+  "majority": "أغلبية",
+  "mining": "تعدين",
+  "minister": "وزير",
+  "misappropriation": "اختلاس",
+  "more": "المزيد",
+  "new": "جديد",
+  "of": "من",
+  "officials": "مسؤولون",
+  "on": "على/حول",
+  "online": "عبر الإنترنت",
+  "over": "بسبب/حول",
+  "override": "إلغاء/تجاوز",
+  "parliament": "البرلمان",
+  "parliamentary": "برلماني",
+  "party": "حزب",
+  "passed": "مرّ/تم إقراره",
+  "penalizes": "يعاقب",
+  "people": "أشخاص",
+  "place": "مكان",
+  "platforms": "منصات",
+  "police": "شرطة",
+  "president": "رئيس",
+  "prime": "رئيسي/رئيس",
+  "probe": "يفتش/تحقيق",
+  "property": "عقارات/ممتلكات",
+  "raided": "داهم",
+  "ramush": "راموش",
+  "records": "سجلات",
+  "regions": "مناطق",
+  "reporting": "تغطية إعلامية",
+  "response": "رد",
+  "responds": "يرد",
+  "revenues": "إيرادات",
+  "ruling": "حاكم",
+  "russian": "روسي",
+  "sanctions": "عقوبات",
+  "seeking": "يسعى",
+  "sends": "يرسل",
+  "session": "جلسة",
+  "signal": "إشارة/رسالة",
+  "slapped": "صفع",
+  "slaps": "يصفع",
+  "stated": "صرح",
+  "strikes": "ضربات",
+  "strong": "قوي",
+  "suspended": "علّق/أوقف",
+  "targeted": "استهدف",
+  "that": "أن",
+  "the": "الـ",
+  "tiktok": "تيك توك",
+  "to": "إلى",
+  "took": "أخذ/حدث",
+  "trump's": "الخاص بترامب",
+  "tshisekedi": "تشيسيكيدي",
+  "tv5monde": "تي في 5 موند",
+  "ukraine": "أوكرانيا",
+  "us": "الولايات المتحدة",
+  "veto": "فيتو",
+  "vote": "تصويت",
+  "voted": "صوت",
+  "votes": "يصوت",
+  "zaporizhia": "زابوريجيا"
+ },
+ "exercises": [
+  {
+   "question": "Why did the European Union fine TikTok?",
+   "question_ar": "لماذا فرض الاتحاد الأوروبي غرامة على تيك توك؟",
+   "options": [
+    "For failing to pay taxes",
+    "Over its addictive design features",
+    "For spreading false news",
+    "For operating without a license"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What measure did DR Congo take against broadcaster TV5Monde?",
+   "question_ar": "ما الإجراء الذي اتخذته جمهورية الكونغو الديمقراطية ضد قناة تي في 5 موند؟",
+   "options": [
+    "It suspended the broadcaster for 78 days",
+    "It permanently banned the outlet",
+    "It fined the network two billion dollars",
+    "It seized its broadcasting equipment"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What action did former Kosovo Prime Minister Ramush Haradinaj take in parliament?",
+   "question_ar": "ما التصرف الذي قام به رئيس وزراء كوسوفو السابق راموش هاراديناي في البرلمان؟",
+   "options": [
+    "He resigned from his party",
+    "He vetoed a major law",
+    "He slapped a ruling party lawmaker",
+    "He boycotted the voting session"
+   ],
+   "answer": 2
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

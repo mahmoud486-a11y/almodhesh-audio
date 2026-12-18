@@ -342,9 +342,42 @@
     }
    ],
    "audio": {
-    "stories": null,
-    "words": null,
-    "stories_ar": null
+    "stories": [
+     "audio/2026-12-18/intermediate/news-1.mp3",
+     "audio/2026-12-18/intermediate/news-2.mp3",
+     "audio/2026-12-18/intermediate/news-3.mp3",
+     "audio/2026-12-18/intermediate/news-4.mp3",
+     "audio/2026-12-18/intermediate/news-5.mp3"
+    ],
+    "words": [
+     "audio/2026-12-18/intermediate/words/word-01.mp3",
+     "audio/2026-11-30/intermediate/words/word-09.mp3",
+     "audio/2026-12-18/intermediate/words/word-03.mp3",
+     "audio/2026-12-18/intermediate/words/word-04.mp3",
+     "audio/2026-12-18/intermediate/words/word-05.mp3",
+     "audio/2026-12-18/intermediate/words/word-06.mp3",
+     "audio/2026-12-09/intermediate/words/word-09.mp3",
+     "audio/2026-12-18/intermediate/words/word-08.mp3",
+     "audio/2026-12-18/intermediate/words/word-09.mp3",
+     "audio/2026-11-25/words/word-06.mp3",
+     "audio/2026-12-18/intermediate/words/word-11.mp3",
+     "audio/2026-12-18/intermediate/words/word-12.mp3",
+     "audio/2026-12-18/intermediate/words/word-13.mp3",
+     "audio/2026-11-30/intermediate/words/word-16.mp3",
+     "audio/2026-12-18/intermediate/words/word-15.mp3",
+     "audio/2026-12-18/intermediate/words/word-16.mp3",
+     "audio/2026-12-16/intermediate/words/word-18.mp3",
+     "audio/2026-12-18/intermediate/words/word-18.mp3",
+     "audio/2026-12-18/intermediate/words/word-19.mp3",
+     "audio/2026-12-10/intermediate/words/word-19.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-18/intermediate/news-1-ar.mp3",
+     "audio/2026-12-18/intermediate/news-2-ar.mp3",
+     "audio/2026-12-18/intermediate/news-3-ar.mp3",
+     "audio/2026-12-18/intermediate/news-4-ar.mp3",
+     "audio/2026-12-18/intermediate/news-5-ar.mp3"
+    ]
    },
    "generated_by": "gemini-free"
   }
@@ -364,7 +397,6 @@
   "status": "done",
   "model": "gemini-3.5-flash"
  },
- "pending_audio": true,
  "stories": [
   {
    "topic": "أزمة إنسانية في غزة",
@@ -701,8 +733,41 @@
   }
  ],
  "audio": {
-  "stories": null,
-  "words": null,
-  "stories_ar": null
+  "stories": [
+   "audio/2026-12-18/intermediate/news-1.mp3",
+   "audio/2026-12-18/intermediate/news-2.mp3",
+   "audio/2026-12-18/intermediate/news-3.mp3",
+   "audio/2026-12-18/intermediate/news-4.mp3",
+   "audio/2026-12-18/intermediate/news-5.mp3"
+  ],
+  "words": [
+   "audio/2026-12-18/intermediate/words/word-01.mp3",
+   "audio/2026-11-30/intermediate/words/word-09.mp3",
+   "audio/2026-12-18/intermediate/words/word-03.mp3",
+   "audio/2026-12-18/intermediate/words/word-04.mp3",
+   "audio/2026-12-18/intermediate/words/word-05.mp3",
+   "audio/2026-12-18/intermediate/words/word-06.mp3",
+   "audio/2026-12-09/intermediate/words/word-09.mp3",
+   "audio/2026-12-18/intermediate/words/word-08.mp3",
+   "audio/2026-12-18/intermediate/words/word-09.mp3",
+   "audio/2026-11-25/words/word-06.mp3",
+   "audio/2026-12-18/intermediate/words/word-11.mp3",
+   "audio/2026-12-18/intermediate/words/word-12.mp3",
+   "audio/2026-12-18/intermediate/words/word-13.mp3",
+   "audio/2026-11-30/intermediate/words/word-16.mp3",
+   "audio/2026-12-18/intermediate/words/word-15.mp3",
+   "audio/2026-12-18/intermediate/words/word-16.mp3",
+   "audio/2026-12-16/intermediate/words/word-18.mp3",
+   "audio/2026-12-18/intermediate/words/word-18.mp3",
+   "audio/2026-12-18/intermediate/words/word-19.mp3",
+   "audio/2026-12-10/intermediate/words/word-19.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-12-18/intermediate/news-1-ar.mp3",
+   "audio/2026-12-18/intermediate/news-2-ar.mp3",
+   "audio/2026-12-18/intermediate/news-3-ar.mp3",
+   "audio/2026-12-18/intermediate/news-4-ar.mp3",
+   "audio/2026-12-18/intermediate/news-5-ar.mp3"
+  ]
  }
 }

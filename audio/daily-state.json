@@ -16,5 +16,11 @@
   "last_start": "2026-12-17T16:21:48Z",
   "last_end": "2026-12-17T16:25:19Z",
   "outcome": "published"
+ },
+ "2026-12-18": {
+  "attempts": 1,
+  "last_start": "2026-12-18T14:08:15Z",
+  "last_end": "2026-12-18T14:13:48Z",
+  "outcome": "failed"
  }
 }

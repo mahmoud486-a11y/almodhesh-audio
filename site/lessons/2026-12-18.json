@@ -1,0 +1,708 @@
+{
+ "key": "2026-12-18",
+ "date": "الجمعة، 18 ديسمبر 2026",
+ "archive_date": "18 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "أزمة إنسانية في غزة",
+     "en": "Infant dies from extreme cold in Gaza amid blockade. A one-month-old baby girl has died from extreme cold in Gaza after six days in intensive care. Rajaa Abu Hatab is the third child to die from cold temperatures in Gaza this winter.",
+     "ar": "وفاة طفلة رضيعة بسبب البرد الشديد في غزة وسط الحصار. توفيت طفلة رضيعة تبلغ من العمر شهراً واحداً بسبب البرد الشديد في غزة بعد ستة أيام في العناية المركزة. وتعد رجاء أبو حطب ثالث طفل يموت بسبب درجات الحرارة المنخفضة في غزة هذا الشتاء.",
+     "headline": "Infant dies from extreme cold in Gaza amid blockade",
+     "headline_ar": "وفاة طفلة رضيعة بسبب البرد الشديد في غزة وسط الحصار",
+     "summary": "A one-month-old baby girl has died from extreme cold in Gaza after six days in intensive care. Rajaa Abu Hatab is the third child to die from cold temperatures in Gaza this winter.",
+     "summary_ar": "توفيت طفلة رضيعة تبلغ من العمر شهراً واحداً بسبب البرد الشديد في غزة بعد ستة أيام في العناية المركزة. وتعد رجاء أبو حطب ثالث طفل يموت بسبب درجات الحرارة المنخفضة في غزة هذا الشتاء.",
+     "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies"
+    },
+    {
+     "topic": "الحرب الروسية الأوكرانية",
+     "en": "Ukraine strikes bridge connecting Russia to Crimea. Ukraine has struck the Kerch Bridge connecting Russia with Crimea. Russia claimed its air defences intercepted 341 Ukrainian drones overnight.",
+     "ar": "أوكرانيا تضرب جسراً يربط روسيا بالقرم. ضربت أوكرانيا جسر كيرتش الذي يربط روسيا بالقرم. وذكرت روسيا أن دفاعاتها الجوية اعترضت 341 طائرة مسيرة أوكرانية خلال الليل.",
+     "headline": "Ukraine strikes bridge connecting Russia to Crimea",
+     "headline_ar": "أوكرانيا تضرب جسراً يربط روسيا بالقرم",
+     "summary": "Ukraine has struck the Kerch Bridge connecting Russia with Crimea. Russia claimed its air defences intercepted 341 Ukrainian drones overnight.",
+     "summary_ar": "ضربت أوكرانيا جسر كيرتش الذي يربط روسيا بالقرم. وذكرت روسيا أن دفاعاتها الجوية اعترضت 341 طائرة مسيرة أوكرانية خلال الليل.",
+     "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+    },
+    {
+     "topic": "الأمن في العراق",
+     "en": "Iraqi forces take control of Kataib Hezbollah stronghold. Iraqi forces have taken control of a former Kataib Hezbollah stronghold. PM Ali al-Zaidi cracked down on the group to assert government control.",
+     "ar": "القوات العراقية تسيطر على معقل لكتائب حزب الله. سيطر القوات العراقية على معقل سابق لكتائب حزب الله. وشنت الحكومة برئاسة رئيس الوزراء علي الزيدي حملة ضد المجموعة لفرض سيطرة الحكومة.",
+     "headline": "Iraqi forces take control of Kataib Hezbollah stronghold",
+     "headline_ar": "القوات العراقية تسيطر على معقل لكتائب حزب الله",
+     "summary": "Iraqi forces have taken control of a former Kataib Hezbollah stronghold. PM Ali al-Zaidi cracked down on the group to assert government control.",
+     "summary_ar": "سيطر القوات العراقية على معقل سابق لكتائب حزب الله. وشنت الحكومة برئاسة رئيس الوزراء علي الزيدي حملة ضد المجموعة لفرض سيطرة الحكومة.",
+     "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold"
+    },
+    {
+     "topic": "كارثة منجم في الهند",
+     "en": "Death toll rises following coal mine explosion in India. The death toll has reached 42 following a coal mine blast in eastern India. Families of missing miners gathered behind a security barricade as rescue efforts continue.",
+     "ar": "ارتفاع عدد الوفيات عقب انفجار منجم الفحم في الهند. ارتفع عدد الوفيات إلى 42 عقب انفجار في منجم للفحم في شرق الهند. وتجمعت عائلات عمال المناجم المفقودين خلف حاجز أمني مع استمرار جهود الإنقاذ.",
+     "headline": "Death toll rises following coal mine explosion in India",
+     "headline_ar": "ارتفاع عدد الوفيات عقب انفجار منجم الفحم في الهند",
+     "summary": "The death toll has reached 42 following a coal mine blast in eastern India. Families of missing miners gathered behind a security barricade as rescue efforts continue.",
+     "summary_ar": "ارتفع عدد الوفيات إلى 42 عقب انفجار في منجم للفحم في شرق الهند. وتجمعت عائلات عمال المناجم المفقودين خلف حاجز أمني مع استمرار جهود الإنقاذ.",
+     "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs"
+    },
+    {
+     "topic": "التوترات البحرية في الشرق الأوسط",
+     "en": "Iran demands compensation and warns against US naval blockade. Tehran demands compensation from five Arab countries over the Iran war. Iran also warned it will act against any country supporting a US naval blockade of its ports.",
+     "ar": "إيران تطالب بتعويضات وتُحذر من الحصار البحري الأمريكي. تطالب طهران بتعويضات من خمس دول عربية بسبب حرب إيران. كما حذرت إيران من أنها ستتخذ إجراءات ضد أي دولة تدعم الحصار البحري الأمريكي لموانئها.",
+     "headline": "Iran demands compensation and warns against US naval blockade",
+     "headline_ar": "إيران تطالب بتعويضات وتُحذر من الحصار البحري الأمريكي",
+     "summary": "Tehran demands compensation from five Arab countries over the Iran war. Iran also warned it will act against any country supporting a US naval blockade of its ports.",
+     "summary_ar": "تطالب طهران بتعويضات من خمس دول عربية بسبب حرب إيران. كما حذرت إيران من أنها ستتخذ إجراءات ضد أي دولة تدعم الحصار البحري الأمريكي لموانئها.",
+     "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war"
+    }
+   ],
+   "words": [
+    [
+     "infant",
+     "طفل رضيع",
+     "The young infant slept peacefully in her crib all night.",
+     "نامت الرضيعة الصغيرة بسلام في مهدها طوال الليل."
+    ],
+    [
+     "blockade",
+     "حصار",
+     "The military blockade stopped all cargo ships from entering the port.",
+     "أوقف الحصار العسكري جميع سفن البضائع من دخول الميناء."
+    ],
+    [
+     "intensive",
+     "مكثف / مركز",
+     "He needed intensive medical treatment after the serious accident.",
+     "كان بحاجة إلى علاج طبي مكثف بعد الحادث الجسيم."
+    ],
+    [
+     "temperatures",
+     "درجات الحرارة",
+     "Freezing temperatures are expected throughout the region this weekend.",
+     "من المتوقع أن تسود درجات حرارة متجمدة في جميع أنحاء المنطقة خلال عطلة نهاية الأسبوع."
+    ],
+    [
+     "connecting",
+     "يربط / يوصل",
+     "A new bridge connecting the two islands will open next month.",
+     "سيُفتتح جسر جديد يربط بين الجزيرتين الشهر المقبل."
+    ],
+    [
+     "intercepted",
+     "اعترض / أوقف",
+     "Security forces intercepted a suspicious package at the international airport.",
+     "اعترضت قوات الأمن طرداً مشبوهاً في المطار الدولي."
+    ],
+    [
+     "overnight",
+     "خلال الليل",
+     "Heavy rain created dangerous driving conditions overnight.",
+     "أدت الأمطار الغزيرة إلى ظروف قيادة خطيرة خلال الليل."
+    ],
+    [
+     "stronghold",
+     "معقل / حصن",
+     "Troops advanced quickly to capture the enemy's main stronghold.",
+     "تقدمت القوات بسرعة للسيطرة على المعقل الرئيسي للعدو."
+    ],
+    [
+     "assert",
+     "يفرض / يؤكد",
+     "The manager tried to assert her authority during the tense meeting.",
+     "حاولت المديرة فرض سلطتها خلال الاجتماع المتوتر."
+    ],
+    [
+     "government",
+     "حكومة",
+     "The new government promised to reduce taxes and create more jobs.",
+     "وعدت الحكومة الجديدة بتخفيض الضرائب وخلق المزيد من الوظائف."
+    ],
+    [
+     "explosion",
+     "انفجار",
+     "A sudden gas explosion damaged several buildings in the city center.",
+     "أدى انفجار غازي مفاجئ إلى إلحاق أضرار بعدة مبانٍ في وسط المدينة."
+    ],
+    [
+     "barricade",
+     "حاجز أمني",
+     "Police set up a barricade to keep protesters away from the building.",
+     "أقامت الشرطة حاجزا لإبعاد المحتجين عن المبنى."
+    ],
+    [
+     "rescue",
+     "إنقاذ",
+     "Emergency teams launched a major rescue operation after the building collapsed.",
+     "أطلقت فرق الطوارئ عملية إنقاذ كبرى بعد انهيار المبنى."
+    ],
+    [
+     "efforts",
+     "جهود",
+     "Rescue efforts continued through the night despite the harsh weather.",
+     "استمرت جهود الإنقاذ طوال الليل على الرغم من الطقس القاسي."
+    ],
+    [
+     "demands",
+     "يطالب",
+     "The public demands clear answers from local leaders about the project.",
+     "يطالب الجمهور بإجابات واضحة من القادة المحليين حول المشروع."
+    ],
+    [
+     "compensation",
+     "تعويضات",
+     "The company agreed to pay compensation to workers affected by the layoff.",
+     "وافقت الشركة على دفع تعويضات للعمال المتأثرين بالتسريح."
+    ],
+    [
+     "naval",
+     "بحري",
+     "The country expanded its naval fleet to protect coastal waters.",
+     "وسعت الدولة أسطولها البحري لحماية المياه الساحلية."
+    ],
+    [
+     "ports",
+     "موانئ",
+     "Heavy storms forced authorities to close all major commercial ports.",
+     "أجبرت العواصف الشديدة السلطات على إغلاق جميع الموانئ التجارية الرئيسية."
+    ],
+    [
+     "gathered",
+     "تجمّع / احتشد",
+     "A large crowd gathered outside the courthouse to hear the verdict.",
+     "احتشد جمع كبير خارج المحكمة لسماع الحكم."
+    ],
+    [
+     "security",
+     "أمني / أمن",
+     "The airport has increased security checks for all international passengers.",
+     "زاد المطار من الفحوصات الأمنية لجميع الركاب الدوليين."
+    ]
+   ],
+   "translations": {
+    "341": "341",
+    "42": "42",
+    "a": "حرف تنكير",
+    "abu": "أبو",
+    "act": "يتخذ إجراء",
+    "after": "بعد",
+    "against": "ضد",
+    "air": "جوية",
+    "al-zaidi": "الزيدي",
+    "ali": "علي",
+    "also": "أيضاً",
+    "amid": "وسط",
+    "and": "و",
+    "any": "أي",
+    "arab": "عربية",
+    "as": "بينما / مع",
+    "assert": "فرض / تأكيد",
+    "baby": "رضيعة / طفل",
+    "barricade": "حاجز",
+    "behind": "خلف",
+    "blast": "انفجار",
+    "blockade": "حصار",
+    "bridge": "جسر",
+    "care": "رعاية",
+    "child": "طفل",
+    "claimed": "ادعت",
+    "coal": "فحم",
+    "cold": "برد",
+    "compensation": "تعويضات",
+    "connecting": "يربط",
+    "continue": "تستمر",
+    "control": "سيطرة",
+    "countries": "دول",
+    "country": "دولة",
+    "crimea": "القرم",
+    "cracked": "شن حملة",
+    "days": "أيام",
+    "death": "وفاة / موت",
+    "defences": "دفاعات",
+    "demands": "تطالب",
+    "die": "يموت",
+    "died": "توفيت",
+    "dies": "تتوفى",
+    "down": "حملة / أسفل",
+    "drones": "طائرات مسيرة",
+    "eastern": "شرقي",
+    "efforts": "جهود",
+    "explosion": "انفجار",
+    "extreme": "شديد",
+    "families": "عائلات",
+    "five": "خمس",
+    "following": "عقب / بعد",
+    "forces": "قوات",
+    "former": "سابق",
+    "from": "من",
+    "gaza": "غزة",
+    "gathered": "احتشدت / تجمعت",
+    "girl": "فتاة / طفلة",
+    "government": "حكومة",
+    "group": "مجموعة",
+    "has": "فعل مساعد",
+    "hatab": "حطب",
+    "have": "فعل مساعد",
+    "hezbollah": "حزب الله",
+    "in": "في",
+    "india": "الهند",
+    "infant": "طفلة رضيعة",
+    "intensive": "مركز / مكثف",
+    "intercepted": "اعترضت",
+    "iran": "إيران",
+    "iraqi": "عراقية",
+    "is": "تعد / تكون",
+    "it": "هي / إنها",
+    "its": "خاصتها",
+    "kataib": "كتائب",
+    "kerch": "كيرتش",
+    "mine": "منجم",
+    "miners": "عمال مناجم",
+    "missing": "مفقودين",
+    "naval": "بحري",
+    "of": "من / على",
+    "on": "على",
+    "one-month-old": "بعمر شهر واحد",
+    "over": "بسبب / على",
+    "overnight": "خلال الليل",
+    "pm": "رئيس الوزراء",
+    "ports": "موانئ",
+    "rajaa": "رجاء",
+    "reached": "وصلت",
+    "rescue": "إنقاذ",
+    "rises": "يرتفع",
+    "russia": "روسيا",
+    "security": "أمني",
+    "six": "ستة",
+    "strikes": "تضرب",
+    "stronghold": "معقل",
+    "struck": "ضربت",
+    "supporting": "تدعم",
+    "take": "تسيطر",
+    "taken": "سيطرت",
+    "tehran": "طهران",
+    "temperatures": "درجات الحرارة",
+    "the": "الـ",
+    "third": "الثالثة",
+    "this": "هذا",
+    "to": "إلى / أن",
+    "toll": "عدد الوفيات",
+    "ukraine": "أوكرانيا",
+    "ukrainian": "أوكرانية",
+    "us": "الأمريكي",
+    "war": "حرب",
+    "warned": "حذرت",
+    "warns": "تحذر",
+    "winter": "الشتاء",
+    "with": "مع",
+    "will": "سوف"
+   },
+   "exercises": [
+    {
+     "question": "Why did Rajaa Abu Hatab die in Gaza?",
+     "question_ar": "لماذا توفيت رجاء أبو حطب في غزة؟",
+     "options": [
+      "From severe head injuries",
+      "From extreme cold weather",
+      "From a sudden mine explosion",
+      "From lack of fresh water"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What target did Ukraine strike connecting Russia to Crimea?",
+     "question_ar": "ما الهدف الذي ضربته أوكرانيا ويربط روسيا بالقرم؟",
+     "options": [
+      "The Kerch Bridge",
+      "A naval port",
+      "An air defense system",
+      "A military stronghold"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "How many people have died following the coal mine explosion in eastern India?",
+     "question_ar": "كم عدد الأشخاص الذين توفوا عقب انفجار منجم الفحم في شرق الهند؟",
+     "options": [
+      "Six people",
+      "341 people",
+      "42 people",
+      "Five people"
+     ],
+     "answer": 2
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-18T15:06:18Z"
+ },
+ "review": {
+  "corrections": 4,
+  "issues": [],
+  "status": "done",
+  "model": "gemini-3.5-flash"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "أزمة إنسانية في غزة",
+   "en": "Infant dies from extreme cold in Gaza amid blockade. A one-month-old baby girl has died from extreme cold in Gaza after six days in intensive care. Rajaa Abu Hatab is the third child to die from cold temperatures in Gaza this winter.",
+   "ar": "وفاة طفلة رضيعة بسبب البرد الشديد في غزة وسط الحصار. توفيت طفلة رضيعة تبلغ من العمر شهراً واحداً بسبب البرد الشديد في غزة بعد ستة أيام في العناية المركزة. وتعد رجاء أبو حطب ثالث طفل يموت بسبب درجات الحرارة المنخفضة في غزة هذا الشتاء.",
+   "headline": "Infant dies from extreme cold in Gaza amid blockade",
+   "headline_ar": "وفاة طفلة رضيعة بسبب البرد الشديد في غزة وسط الحصار",
+   "summary": "A one-month-old baby girl has died from extreme cold in Gaza after six days in intensive care. Rajaa Abu Hatab is the third child to die from cold temperatures in Gaza this winter.",
+   "summary_ar": "توفيت طفلة رضيعة تبلغ من العمر شهراً واحداً بسبب البرد الشديد في غزة بعد ستة أيام في العناية المركزة. وتعد رجاء أبو حطب ثالث طفل يموت بسبب درجات الحرارة المنخفضة في غزة هذا الشتاء.",
+   "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies"
+  },
+  {
+   "topic": "الحرب الروسية الأوكرانية",
+   "en": "Ukraine strikes bridge connecting Russia to Crimea. Ukraine has struck the Kerch Bridge connecting Russia with Crimea. Russia claimed its air defences intercepted 341 Ukrainian drones overnight.",
+   "ar": "أوكرانيا تضرب جسراً يربط روسيا بالقرم. ضربت أوكرانيا جسر كيرتش الذي يربط روسيا بالقرم. وذكرت روسيا أن دفاعاتها الجوية اعترضت 341 طائرة مسيرة أوكرانية خلال الليل.",
+   "headline": "Ukraine strikes bridge connecting Russia to Crimea",
+   "headline_ar": "أوكرانيا تضرب جسراً يربط روسيا بالقرم",
+   "summary": "Ukraine has struck the Kerch Bridge connecting Russia with Crimea. Russia claimed its air defences intercepted 341 Ukrainian drones overnight.",
+   "summary_ar": "ضربت أوكرانيا جسر كيرتش الذي يربط روسيا بالقرم. وذكرت روسيا أن دفاعاتها الجوية اعترضت 341 طائرة مسيرة أوكرانية خلال الليل.",
+   "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+  },
+  {
+   "topic": "الأمن في العراق",
+   "en": "Iraqi forces take control of Kataib Hezbollah stronghold. Iraqi forces have taken control of a former Kataib Hezbollah stronghold. PM Ali al-Zaidi cracked down on the group to assert government control.",
+   "ar": "القوات العراقية تسيطر على معقل لكتائب حزب الله. سيطر القوات العراقية على معقل سابق لكتائب حزب الله. وشنت الحكومة برئاسة رئيس الوزراء علي الزيدي حملة ضد المجموعة لفرض سيطرة الحكومة.",
+   "headline": "Iraqi forces take control of Kataib Hezbollah stronghold",
+   "headline_ar": "القوات العراقية تسيطر على معقل لكتائب حزب الله",
+   "summary": "Iraqi forces have taken control of a former Kataib Hezbollah stronghold. PM Ali al-Zaidi cracked down on the group to assert government control.",
+   "summary_ar": "سيطر القوات العراقية على معقل سابق لكتائب حزب الله. وشنت الحكومة برئاسة رئيس الوزراء علي الزيدي حملة ضد المجموعة لفرض سيطرة الحكومة.",
+   "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold"
+  },
+  {
+   "topic": "كارثة منجم في الهند",
+   "en": "Death toll rises following coal mine explosion in India. The death toll has reached 42 following a coal mine blast in eastern India. Families of missing miners gathered behind a security barricade as rescue efforts continue.",
+   "ar": "ارتفاع عدد الوفيات عقب انفجار منجم الفحم في الهند. ارتفع عدد الوفيات إلى 42 عقب انفجار في منجم للفحم في شرق الهند. وتجمعت عائلات عمال المناجم المفقودين خلف حاجز أمني مع استمرار جهود الإنقاذ.",
+   "headline": "Death toll rises following coal mine explosion in India",
+   "headline_ar": "ارتفاع عدد الوفيات عقب انفجار منجم الفحم في الهند",
+   "summary": "The death toll has reached 42 following a coal mine blast in eastern India. Families of missing miners gathered behind a security barricade as rescue efforts continue.",
+   "summary_ar": "ارتفع عدد الوفيات إلى 42 عقب انفجار في منجم للفحم في شرق الهند. وتجمعت عائلات عمال المناجم المفقودين خلف حاجز أمني مع استمرار جهود الإنقاذ.",
+   "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs"
+  },
+  {
+   "topic": "التوترات البحرية في الشرق الأوسط",
+   "en": "Iran demands compensation and warns against US naval blockade. Tehran demands compensation from five Arab countries over the Iran war. Iran also warned it will act against any country supporting a US naval blockade of its ports.",
+   "ar": "إيران تطالب بتعويضات وتُحذر من الحصار البحري الأمريكي. تطالب طهران بتعويضات من خمس دول عربية بسبب حرب إيران. كما حذرت إيران من أنها ستتخذ إجراءات ضد أي دولة تدعم الحصار البحري الأمريكي لموانئها.",
+   "headline": "Iran demands compensation and warns against US naval blockade",
+   "headline_ar": "إيران تطالب بتعويضات وتُحذر من الحصار البحري الأمريكي",
+   "summary": "Tehran demands compensation from five Arab countries over the Iran war. Iran also warned it will act against any country supporting a US naval blockade of its ports.",
+   "summary_ar": "تطالب طهران بتعويضات من خمس دول عربية بسبب حرب إيران. كما حذرت إيران من أنها ستتخذ إجراءات ضد أي دولة تدعم الحصار البحري الأمريكي لموانئها.",
+   "source": "الجزيرة الإنجليزية · 18 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war"
+  }
+ ],
+ "words": [
+  [
+   "infant",
+   "طفل رضيع",
+   "The young infant slept peacefully in her crib all night.",
+   "نامت الرضيعة الصغيرة بسلام في مهدها طوال الليل."
+  ],
+  [
+   "blockade",
+   "حصار",
+   "The military blockade stopped all cargo ships from entering the port.",
+   "أوقف الحصار العسكري جميع سفن البضائع من دخول الميناء."
+  ],
+  [
+   "intensive",
+   "مكثف / مركز",
+   "He needed intensive medical treatment after the serious accident.",
+   "كان بحاجة إلى علاج طبي مكثف بعد الحادث الجسيم."
+  ],
+  [
+   "temperatures",
+   "درجات الحرارة",
+   "Freezing temperatures are expected throughout the region this weekend.",
+   "من المتوقع أن تسود درجات حرارة متجمدة في جميع أنحاء المنطقة خلال عطلة نهاية الأسبوع."
+  ],
+  [
+   "connecting",
+   "يربط / يوصل",
+   "A new bridge connecting the two islands will open next month.",
+   "سيُفتتح جسر جديد يربط بين الجزيرتين الشهر المقبل."
+  ],
+  [
+   "intercepted",
+   "اعترض / أوقف",
+   "Security forces intercepted a suspicious package at the international airport.",
+   "اعترضت قوات الأمن طرداً مشبوهاً في المطار الدولي."
+  ],
+  [
+   "overnight",
+   "خلال الليل",
+   "Heavy rain created dangerous driving conditions overnight.",
+   "أدت الأمطار الغزيرة إلى ظروف قيادة خطيرة خلال الليل."
+  ],
+  [
+   "stronghold",
+   "معقل / حصن",
+   "Troops advanced quickly to capture the enemy's main stronghold.",
+   "تقدمت القوات بسرعة للسيطرة على المعقل الرئيسي للعدو."
+  ],
+  [
+   "assert",
+   "يفرض / يؤكد",
+   "The manager tried to assert her authority during the tense meeting.",
+   "حاولت المديرة فرض سلطتها خلال الاجتماع المتوتر."
+  ],
+  [
+   "government",
+   "حكومة",
+   "The new government promised to reduce taxes and create more jobs.",
+   "وعدت الحكومة الجديدة بتخفيض الضرائب وخلق المزيد من الوظائف."
+  ],
+  [
+   "explosion",
+   "انفجار",
+   "A sudden gas explosion damaged several buildings in the city center.",
+   "أدى انفجار غازي مفاجئ إلى إلحاق أضرار بعدة مبانٍ في وسط المدينة."
+  ],
+  [
+   "barricade",
+   "حاجز أمني",
+   "Police set up a barricade to keep protesters away from the building.",
+   "أقامت الشرطة حاجزا لإبعاد المحتجين عن المبنى."
+  ],
+  [
+   "rescue",
+   "إنقاذ",
+   "Emergency teams launched a major rescue operation after the building collapsed.",
+   "أطلقت فرق الطوارئ عملية إنقاذ كبرى بعد انهيار المبنى."
+  ],
+  [
+   "efforts",
+   "جهود",
+   "Rescue efforts continued through the night despite the harsh weather.",
+   "استمرت جهود الإنقاذ طوال الليل على الرغم من الطقس القاسي."
+  ],
+  [
+   "demands",
+   "يطالب",
+   "The public demands clear answers from local leaders about the project.",
+   "يطالب الجمهور بإجابات واضحة من القادة المحليين حول المشروع."
+  ],
+  [
+   "compensation",
+   "تعويضات",
+   "The company agreed to pay compensation to workers affected by the layoff.",
+   "وافقت الشركة على دفع تعويضات للعمال المتأثرين بالتسريح."
+  ],
+  [
+   "naval",
+   "بحري",
+   "The country expanded its naval fleet to protect coastal waters.",
+   "وسعت الدولة أسطولها البحري لحماية المياه الساحلية."
+  ],
+  [
+   "ports",
+   "موانئ",
+   "Heavy storms forced authorities to close all major commercial ports.",
+   "أجبرت العواصف الشديدة السلطات على إغلاق جميع الموانئ التجارية الرئيسية."
+  ],
+  [
+   "gathered",
+   "تجمّع / احتشد",
+   "A large crowd gathered outside the courthouse to hear the verdict.",
+   "احتشد جمع كبير خارج المحكمة لسماع الحكم."
+  ],
+  [
+   "security",
+   "أمني / أمن",
+   "The airport has increased security checks for all international passengers.",
+   "زاد المطار من الفحوصات الأمنية لجميع الركاب الدوليين."
+  ]
+ ],
+ "translations": {
+  "341": "341",
+  "42": "42",
+  "a": "حرف تنكير",
+  "abu": "أبو",
+  "act": "يتخذ إجراء",
+  "after": "بعد",
+  "against": "ضد",
+  "air": "جوية",
+  "al-zaidi": "الزيدي",
+  "ali": "علي",
+  "also": "أيضاً",
+  "amid": "وسط",
+  "and": "و",
+  "any": "أي",
+  "arab": "عربية",
+  "as": "بينما / مع",
+  "assert": "فرض / تأكيد",
+  "baby": "رضيعة / طفل",
+  "barricade": "حاجز",
+  "behind": "خلف",
+  "blast": "انفجار",
+  "blockade": "حصار",
+  "bridge": "جسر",
+  "care": "رعاية",
+  "child": "طفل",
+  "claimed": "ادعت",
+  "coal": "فحم",
+  "cold": "برد",
+  "compensation": "تعويضات",
+  "connecting": "يربط",
+  "continue": "تستمر",
+  "control": "سيطرة",
+  "countries": "دول",
+  "country": "دولة",
+  "crimea": "القرم",
+  "cracked": "شن حملة",
+  "days": "أيام",
+  "death": "وفاة / موت",
+  "defences": "دفاعات",
+  "demands": "تطالب",
+  "die": "يموت",
+  "died": "توفيت",
+  "dies": "تتوفى",
+  "down": "حملة / أسفل",
+  "drones": "طائرات مسيرة",
+  "eastern": "شرقي",
+  "efforts": "جهود",
+  "explosion": "انفجار",
+  "extreme": "شديد",
+  "families": "عائلات",
+  "five": "خمس",
+  "following": "عقب / بعد",
+  "forces": "قوات",
+  "former": "سابق",
+  "from": "من",
+  "gaza": "غزة",
+  "gathered": "احتشدت / تجمعت",
+  "girl": "فتاة / طفلة",
+  "government": "حكومة",
+  "group": "مجموعة",
+  "has": "فعل مساعد",
+  "hatab": "حطب",
+  "have": "فعل مساعد",
+  "hezbollah": "حزب الله",
+  "in": "في",
+  "india": "الهند",
+  "infant": "طفلة رضيعة",
+  "intensive": "مركز / مكثف",
+  "intercepted": "اعترضت",
+  "iran": "إيران",
+  "iraqi": "عراقية",
+  "is": "تعد / تكون",
+  "it": "هي / إنها",
+  "its": "خاصتها",
+  "kataib": "كتائب",
+  "kerch": "كيرتش",
+  "mine": "منجم",
+  "miners": "عمال مناجم",
+  "missing": "مفقودين",
+  "naval": "بحري",
+  "of": "من / على",
+  "on": "على",
+  "one-month-old": "بعمر شهر واحد",
+  "over": "بسبب / على",
+  "overnight": "خلال الليل",
+  "pm": "رئيس الوزراء",
+  "ports": "موانئ",
+  "rajaa": "رجاء",
+  "reached": "وصلت",
+  "rescue": "إنقاذ",
+  "rises": "يرتفع",
+  "russia": "روسيا",
+  "security": "أمني",
+  "six": "ستة",
+  "strikes": "تضرب",
+  "stronghold": "معقل",
+  "struck": "ضربت",
+  "supporting": "تدعم",
+  "take": "تسيطر",
+  "taken": "سيطرت",
+  "tehran": "طهران",
+  "temperatures": "درجات الحرارة",
+  "the": "الـ",
+  "third": "الثالثة",
+  "this": "هذا",
+  "to": "إلى / أن",
+  "toll": "عدد الوفيات",
+  "ukraine": "أوكرانيا",
+  "ukrainian": "أوكرانية",
+  "us": "الأمريكي",
+  "war": "حرب",
+  "warned": "حذرت",
+  "warns": "تحذر",
+  "winter": "الشتاء",
+  "with": "مع",
+  "will": "سوف"
+ },
+ "exercises": [
+  {
+   "question": "Why did Rajaa Abu Hatab die in Gaza?",
+   "question_ar": "لماذا توفيت رجاء أبو حطب في غزة؟",
+   "options": [
+    "From severe head injuries",
+    "From extreme cold weather",
+    "From a sudden mine explosion",
+    "From lack of fresh water"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What target did Ukraine strike connecting Russia to Crimea?",
+   "question_ar": "ما الهدف الذي ضربته أوكرانيا ويربط روسيا بالقرم؟",
+   "options": [
+    "The Kerch Bridge",
+    "A naval port",
+    "An air defense system",
+    "A military stronghold"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "How many people have died following the coal mine explosion in eastern India?",
+   "question_ar": "كم عدد الأشخاص الذين توفوا عقب انفجار منجم الفحم في شرق الهند؟",
+   "options": [
+    "Six people",
+    "341 people",
+    "42 people",
+    "Five people"
+   ],
+   "answer": 2
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

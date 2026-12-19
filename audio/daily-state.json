@@ -24,9 +24,9 @@
   "outcome": "published"
  },
  "2026-12-19": {
-  "attempts": 1,
-  "last_start": "2026-12-19T14:16:53Z",
-  "last_end": "2026-12-19T14:22:13Z",
+  "attempts": 2,
+  "last_start": "2026-12-19T14:52:56Z",
+  "last_end": "2026-12-19T14:58:53Z",
   "outcome": "stopped"
  }
 }

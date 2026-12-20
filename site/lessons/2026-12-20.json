@@ -1,0 +1,586 @@
+{
+ "key": "2026-12-20",
+ "date": "الأحد، 20 ديسمبر 2026",
+ "archive_date": "20 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "الهجرة",
+     "en": "US border czar promises more ICE arrests next year. Tom Homan, the US border security chief, said the ICE‑led immigration crackdown will be intensified in the new year. He pledged to increase the number of arrests.",
+     "ar": "المسؤول الأعلى للحدود الأمريكية يَعِد بزيادة اعتقالات إدارة الهجرة العام القادم. قال توم هومان، المسؤول الأعلى لأمن الحدود الأمريكية، إن حملة إدارة الهجرة والجمارك (ICE) للحد من الهجرة ستُكثَّف في العام الجديد. وتعهد بزيادة عدد الاعتقالات.",
+     "headline": "US border czar promises more ICE arrests next year",
+     "headline_ar": "المسؤول الأعلى للحدود الأمريكية يَعِد بزيادة اعتقالات إدارة الهجرة العام القادم",
+     "summary": "Tom Homan, the US border security chief, said the ICE‑led immigration crackdown will be intensified in the new year. He pledged to increase the number of arrests.",
+     "summary_ar": "قال توم هومان، المسؤول الأعلى لأمن الحدود الأمريكية، إن حملة إدارة الهجرة والجمارك (ICE) للحد من الهجرة ستُكثَّف في العام الجديد. وتعهد بزيادة عدد الاعتقالات.",
+     "source": "الجزيرة الإنجليزية · 20 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year"
+    },
+    {
+     "topic": "حرب",
+     "en": "Russian strikes kill four in Zaporizhzhia. Russian attacks killed four people in Zaporizhzhia. Zelenskyy said Russia struck targets in seven regions overnight, including a railway in the southern city of Nikopol, and Ukraine attacked the Crimea bridge again.",
+     "ar": "الضربات الروسية تقتل أربعة في زابوريزهيا. قتلت الهجمات الروسية أربعة أشخاص في زابوريزهيا. وقال زيلينسكي إن روسيا قصفت أهدافاً في سبع مناطق خلال الليل، بما في ذلك سكة حديد في مدينة نيكوبول الجنوبية، بينما هاجمت أوكرانيا جسر القرم مجدداً.",
+     "headline": "Russian strikes kill four in Zaporizhzhia",
+     "headline_ar": "الضربات الروسية تقتل أربعة في زابوريزهيا",
+     "summary": "Russian attacks killed four people in Zaporizhzhia. Zelenskyy said Russia struck targets in seven regions overnight, including a railway in the southern city of Nikopol, and Ukraine attacked the Crimea bridge again.",
+     "summary_ar": "قتلت الهجمات الروسية أربعة أشخاص في زابوريزهيا. وقال زيلينسكي إن روسيا قصفت أهدافاً في سبع مناطق خلال الليل، بما في ذلك سكة حديد في مدينة نيكوبول الجنوبية، بينما هاجمت أوكرانيا جسر القرم مجدداً.",
+     "source": "الجزيرة الإنجليزية · 20 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+    },
+    {
+     "topic": "صراع",
+     "en": "Houthi drone strikes Jeddah gas facility. A Houthi drone hit the Khazeen gas company facility in Jeddah. The attack came hours after the Houthis warned they would target Saudi Red Sea ports.",
+     "ar": "طائرة مسيرة للحوثيين تضرب مرفقاً للغاز في جدة. أصابت طائرة مسيرة تابعة للحوثيين مرفق شركة خزين للغاز في جدة. وجاء الهجوم بعد ساعات من تحذير الحوثيين بأنهم سيستهدفون الموانئ السعودية على البحر الأحمر.",
+     "headline": "Houthi drone strikes Jeddah gas facility",
+     "headline_ar": "طائرة مسيرة للحوثيين تضرب مرفقاً للغاز في جدة",
+     "summary": "A Houthi drone hit the Khazeen gas company facility in Jeddah. The attack came hours after the Houthis warned they would target Saudi Red Sea ports.",
+     "summary_ar": "أصابت طائرة مسيرة تابعة للحوثيين مرفق شركة خزين للغاز في جدة. وجاء الهجوم بعد ساعات من تحذير الحوثيين بأنهم سيستهدفون الموانئ السعودية على البحر الأحمر.",
+     "source": "الجزيرة الإنجليزية · 20 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+    }
+   ],
+   "words": [
+    [
+     "border",
+     "الحدود",
+     "The new policy will affect the border crossing procedures.",
+     "ستؤثر السياسة الجديدة على إجراءات عبور الحدود."
+    ],
+    [
+     "czar",
+     "المسؤول الأعلى",
+     "The government appointed a security czar to oversee national digital infrastructure.",
+     "عينت الحكومة مسؤولاً أعلى للأمن للإشراف على البنية التحتية الرقمية الوطنية."
+    ],
+    [
+     "arrests",
+     "الاعتقالات",
+     "Police made several arrests after the protest turned violent.",
+     "قامت الشرطة بالعديد من الاعتقالات بعد أن تحولت الاحتجاجات إلى عنف."
+    ],
+    [
+     "security",
+     "الأمن",
+     "Company security was tightened after the data breach.",
+     "تم تشديد الأمن في الشركة بعد اختراق البيانات."
+    ],
+    [
+     "chief",
+     "الرئيس",
+     "The chief announced a new training program for staff.",
+     "أعلن الرئيس عن برنامج تدريب جديد للموظفين."
+    ],
+    [
+     "intensified",
+     "تصاعدت",
+     "The rain intensified throughout the night, causing flooding.",
+     "تصاعدت الأمطار طوال الليل، مما تسبب في الفيضانات."
+    ],
+    [
+     "pledged",
+     "تعهد",
+     "The mayor pledged to improve public transportation within a year.",
+     "تعهد العمدة بتحسين وسائل النقل العامة خلال عام."
+    ],
+    [
+     "increase",
+     "زيادة",
+     "The company plans to increase its workforce by ten percent.",
+     "تخطط الشركة لزيادة قوتها العاملة بنسبة عشرة بالمائة."
+    ],
+    [
+     "strikes",
+     "ضربات",
+     "The union announced that labor strikes will begin early next week.",
+     "أعلنت النقابة أن الضربات العمالية ستبدأ في وقت مبكر من الأسبوع المقبل."
+    ],
+    [
+     "kill",
+     "قتل",
+     "The virus can kill vulnerable patients if left untreated.",
+     "يمكن للفيروس أن يقتل المرضى الضعفاء إذا تُرك دون علاج."
+    ],
+    [
+     "railway",
+     "سكة حديد",
+     "The railway line was closed for maintenance after the accident.",
+     "أُغلقت سكة الحديد للصيانة بعد الحادث."
+    ],
+    [
+     "city",
+     "المدينة",
+     "Tourists flock to the city during the summer festivals.",
+     "يتدفق السياح إلى المدينة خلال مهرجانات الصيف."
+    ],
+    [
+     "bridge",
+     "جسر",
+     "Engineers inspected the bridge for structural damage after the storm.",
+     "فحص المهندسون الجسر للتحقق من الأضرار الهيكلية بعد العاصفة."
+    ],
+    [
+     "drone",
+     "طائرة بدون طيار",
+     "The farmer used a drone to monitor crop health from the sky.",
+     "استخدم المزارع طائرة بدون طيار لمراقبة صحة المحاصيل من السماء."
+    ],
+    [
+     "facility",
+     "المرفق",
+     "The new research facility opened its doors to scientists worldwide.",
+     "فتح المرفق البحثي الجديد أبوابه للعلماء من جميع أنحاء العالم."
+    ],
+    [
+     "warned",
+     "حذر",
+     "The health agency warned citizens about the rising flu cases.",
+     "حذرت وكالة الصحة المواطنين من ارتفاع حالات الإنفلونزا."
+    ],
+    [
+     "target",
+     "استهداف",
+     "The marketing campaign aims to target younger audiences.",
+     "تهدف حملة التسويق إلى استهداف الجمهور الأصغر سنًا."
+    ],
+    [
+     "ports",
+     "الموانئ",
+     "Customs officials increased inspections at the major ports.",
+     "زاد مسؤولو الجمارك من عمليات التفتيش في الموانئ الرئيسية."
+    ],
+    [
+     "red",
+     "الأحمر",
+     "She wore a red coat to stand out in the crowd.",
+     "ارتدت معطفًا أحمر لتبرز بين الحشد."
+    ],
+    [
+     "sea",
+     "البحر",
+     "The ferry set sail across the sea at dawn.",
+     "انطلقت العبّارة عبر البحر عند الفجر."
+    ]
+   ],
+   "translations": {
+    "a": "أداة نكرة",
+    "after": "بعد",
+    "again": "مرة أخرى",
+    "and": "و",
+    "arrests": "اعتقالات",
+    "attack": "هجوم",
+    "attacked": "تم هجومه",
+    "attacks": "هجمات",
+    "be": "يكون",
+    "border": "حدود",
+    "bridge": "جسر",
+    "came": "وصل",
+    "chief": "رئيس",
+    "city": "مدينة",
+    "company": "شركة",
+    "crackdown": "قمع",
+    "crimea": "القرم",
+    "czar": "وزير خاص",
+    "drone": "طائرة بدون طيار",
+    "facility": "منشأة",
+    "four": "أربعة",
+    "gas": "غاز",
+    "he": "هو",
+    "hit": "ضرب",
+    "homan": "هومَن",
+    "hours": "ساعات",
+    "houthi": "حوثي",
+    "houthis": "حوثيون",
+    "ice": "إيس",
+    "ice‑led": "بقيادة إيس",
+    "immigration": "هجرة",
+    "in": "في",
+    "including": "بما في ذلك",
+    "increase": "زيادة",
+    "intensified": "مكثف",
+    "jeddah": "جدة",
+    "khazeen": "خزين",
+    "kill": "يقتل",
+    "killed": "قُتل",
+    "more": "أكثر",
+    "new": "جديد",
+    "next": "التالي",
+    "nikopol": "نيكوبول",
+    "number": "عدد",
+    "of": "من",
+    "overnight": "طوال الليل",
+    "people": "أشخاص",
+    "pledged": "تعهد",
+    "ports": "موانئ",
+    "promises": "وعود",
+    "railway": "سكة حديد",
+    "red": "أحمر",
+    "regions": "مناطق",
+    "russia": "روسيا",
+    "russian": "روسي",
+    "said": "قال",
+    "saudi": "سعودي",
+    "sea": "بحر",
+    "security": "أمن",
+    "seven": "سبعة",
+    "southern": "جنوبى",
+    "strikes": "ضربات",
+    "struck": "ضرب",
+    "target": "هدف",
+    "targets": "أهداف",
+    "the": "ال",
+    "they": "هم",
+    "to": "إلى",
+    "tom": "توم",
+    "ukraine": "أوكرانيا",
+    "us": "الولايات المتحدة",
+    "warned": "حذر",
+    "will": "سوف",
+    "would": "سيفعل",
+    "year": "سنة",
+    "zaporizhzhia": "زابوريزهيا",
+    "zelenskyy": "زيلينسكي"
+   },
+   "exercises": [
+    {
+     "question": "What did Tom Homan pledge to do in the new year regarding ICE arrests?",
+     "question_ar": "ماذا تعهد توم هومان أن يفعل في العام الجديد بخصوص اعتقالات ICE؟",
+     "options": [
+      "Reduce the number of arrests",
+      "Maintain the current arrest rate",
+      "Increase the number of arrests",
+      "Transfer responsibilities to another agency"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Which city experienced a railway strike as part of the Russian attacks mentioned?",
+     "question_ar": "أي مدينة شهدت هجومًا على سكة حديد كجزء من الهجمات الروسية المذكورة؟",
+     "options": [
+      "Kyiv",
+      "Zaporizhzhia",
+      "Nikopol",
+      "Lviv"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "What type of facility did the Houthi drone hit in Jeddah?",
+     "question_ar": "ما نوع المنشأة التي استهدفها طائرة بدون طيار الحوثيين في جدة؟",
+     "options": [
+      "Oil refinery",
+      "Gas company facility",
+      "Port terminal",
+      "Military base"
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-20T14:19:04Z"
+ },
+ "review": {
+  "corrections": 8,
+  "issues": [
+   "1: Corrected 'زعيم' to 'المسؤول الأعلى' to match the term 'czar' and clarified ICE.",
+   "2: Improved flow and grammatical accuracy of the summary.",
+   "3: Improved headline structure and verb choice in summary."
+  ],
+  "status": "done",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "الهجرة",
+   "en": "US border czar promises more ICE arrests next year. Tom Homan, the US border security chief, said the ICE‑led immigration crackdown will be intensified in the new year. He pledged to increase the number of arrests.",
+   "ar": "المسؤول الأعلى للحدود الأمريكية يَعِد بزيادة اعتقالات إدارة الهجرة العام القادم. قال توم هومان، المسؤول الأعلى لأمن الحدود الأمريكية، إن حملة إدارة الهجرة والجمارك (ICE) للحد من الهجرة ستُكثَّف في العام الجديد. وتعهد بزيادة عدد الاعتقالات.",
+   "headline": "US border czar promises more ICE arrests next year",
+   "headline_ar": "المسؤول الأعلى للحدود الأمريكية يَعِد بزيادة اعتقالات إدارة الهجرة العام القادم",
+   "summary": "Tom Homan, the US border security chief, said the ICE‑led immigration crackdown will be intensified in the new year. He pledged to increase the number of arrests.",
+   "summary_ar": "قال توم هومان، المسؤول الأعلى لأمن الحدود الأمريكية، إن حملة إدارة الهجرة والجمارك (ICE) للحد من الهجرة ستُكثَّف في العام الجديد. وتعهد بزيادة عدد الاعتقالات.",
+   "source": "الجزيرة الإنجليزية · 20 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year"
+  },
+  {
+   "topic": "حرب",
+   "en": "Russian strikes kill four in Zaporizhzhia. Russian attacks killed four people in Zaporizhzhia. Zelenskyy said Russia struck targets in seven regions overnight, including a railway in the southern city of Nikopol, and Ukraine attacked the Crimea bridge again.",
+   "ar": "الضربات الروسية تقتل أربعة في زابوريزهيا. قتلت الهجمات الروسية أربعة أشخاص في زابوريزهيا. وقال زيلينسكي إن روسيا قصفت أهدافاً في سبع مناطق خلال الليل، بما في ذلك سكة حديد في مدينة نيكوبول الجنوبية، بينما هاجمت أوكرانيا جسر القرم مجدداً.",
+   "headline": "Russian strikes kill four in Zaporizhzhia",
+   "headline_ar": "الضربات الروسية تقتل أربعة في زابوريزهيا",
+   "summary": "Russian attacks killed four people in Zaporizhzhia. Zelenskyy said Russia struck targets in seven regions overnight, including a railway in the southern city of Nikopol, and Ukraine attacked the Crimea bridge again.",
+   "summary_ar": "قتلت الهجمات الروسية أربعة أشخاص في زابوريزهيا. وقال زيلينسكي إن روسيا قصفت أهدافاً في سبع مناطق خلال الليل، بما في ذلك سكة حديد في مدينة نيكوبول الجنوبية، بينما هاجمت أوكرانيا جسر القرم مجدداً.",
+   "source": "الجزيرة الإنجليزية · 20 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+  },
+  {
+   "topic": "صراع",
+   "en": "Houthi drone strikes Jeddah gas facility. A Houthi drone hit the Khazeen gas company facility in Jeddah. The attack came hours after the Houthis warned they would target Saudi Red Sea ports.",
+   "ar": "طائرة مسيرة للحوثيين تضرب مرفقاً للغاز في جدة. أصابت طائرة مسيرة تابعة للحوثيين مرفق شركة خزين للغاز في جدة. وجاء الهجوم بعد ساعات من تحذير الحوثيين بأنهم سيستهدفون الموانئ السعودية على البحر الأحمر.",
+   "headline": "Houthi drone strikes Jeddah gas facility",
+   "headline_ar": "طائرة مسيرة للحوثيين تضرب مرفقاً للغاز في جدة",
+   "summary": "A Houthi drone hit the Khazeen gas company facility in Jeddah. The attack came hours after the Houthis warned they would target Saudi Red Sea ports.",
+   "summary_ar": "أصابت طائرة مسيرة تابعة للحوثيين مرفق شركة خزين للغاز في جدة. وجاء الهجوم بعد ساعات من تحذير الحوثيين بأنهم سيستهدفون الموانئ السعودية على البحر الأحمر.",
+   "source": "الجزيرة الإنجليزية · 20 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+  }
+ ],
+ "words": [
+  [
+   "border",
+   "الحدود",
+   "The new policy will affect the border crossing procedures.",
+   "ستؤثر السياسة الجديدة على إجراءات عبور الحدود."
+  ],
+  [
+   "czar",
+   "المسؤول الأعلى",
+   "The government appointed a security czar to oversee national digital infrastructure.",
+   "عينت الحكومة مسؤولاً أعلى للأمن للإشراف على البنية التحتية الرقمية الوطنية."
+  ],
+  [
+   "arrests",
+   "الاعتقالات",
+   "Police made several arrests after the protest turned violent.",
+   "قامت الشرطة بالعديد من الاعتقالات بعد أن تحولت الاحتجاجات إلى عنف."
+  ],
+  [
+   "security",
+   "الأمن",
+   "Company security was tightened after the data breach.",
+   "تم تشديد الأمن في الشركة بعد اختراق البيانات."
+  ],
+  [
+   "chief",
+   "الرئيس",
+   "The chief announced a new training program for staff.",
+   "أعلن الرئيس عن برنامج تدريب جديد للموظفين."
+  ],
+  [
+   "intensified",
+   "تصاعدت",
+   "The rain intensified throughout the night, causing flooding.",
+   "تصاعدت الأمطار طوال الليل، مما تسبب في الفيضانات."
+  ],
+  [
+   "pledged",
+   "تعهد",
+   "The mayor pledged to improve public transportation within a year.",
+   "تعهد العمدة بتحسين وسائل النقل العامة خلال عام."
+  ],
+  [
+   "increase",
+   "زيادة",
+   "The company plans to increase its workforce by ten percent.",
+   "تخطط الشركة لزيادة قوتها العاملة بنسبة عشرة بالمائة."
+  ],
+  [
+   "strikes",
+   "ضربات",
+   "The union announced that labor strikes will begin early next week.",
+   "أعلنت النقابة أن الضربات العمالية ستبدأ في وقت مبكر من الأسبوع المقبل."
+  ],
+  [
+   "kill",
+   "قتل",
+   "The virus can kill vulnerable patients if left untreated.",
+   "يمكن للفيروس أن يقتل المرضى الضعفاء إذا تُرك دون علاج."
+  ],
+  [
+   "railway",
+   "سكة حديد",
+   "The railway line was closed for maintenance after the accident.",
+   "أُغلقت سكة الحديد للصيانة بعد الحادث."
+  ],
+  [
+   "city",
+   "المدينة",
+   "Tourists flock to the city during the summer festivals.",
+   "يتدفق السياح إلى المدينة خلال مهرجانات الصيف."
+  ],
+  [
+   "bridge",
+   "جسر",
+   "Engineers inspected the bridge for structural damage after the storm.",
+   "فحص المهندسون الجسر للتحقق من الأضرار الهيكلية بعد العاصفة."
+  ],
+  [
+   "drone",
+   "طائرة بدون طيار",
+   "The farmer used a drone to monitor crop health from the sky.",
+   "استخدم المزارع طائرة بدون طيار لمراقبة صحة المحاصيل من السماء."
+  ],
+  [
+   "facility",
+   "المرفق",
+   "The new research facility opened its doors to scientists worldwide.",
+   "فتح المرفق البحثي الجديد أبوابه للعلماء من جميع أنحاء العالم."
+  ],
+  [
+   "warned",
+   "حذر",
+   "The health agency warned citizens about the rising flu cases.",
+   "حذرت وكالة الصحة المواطنين من ارتفاع حالات الإنفلونزا."
+  ],
+  [
+   "target",
+   "استهداف",
+   "The marketing campaign aims to target younger audiences.",
+   "تهدف حملة التسويق إلى استهداف الجمهور الأصغر سنًا."
+  ],
+  [
+   "ports",
+   "الموانئ",
+   "Customs officials increased inspections at the major ports.",
+   "زاد مسؤولو الجمارك من عمليات التفتيش في الموانئ الرئيسية."
+  ],
+  [
+   "red",
+   "الأحمر",
+   "She wore a red coat to stand out in the crowd.",
+   "ارتدت معطفًا أحمر لتبرز بين الحشد."
+  ],
+  [
+   "sea",
+   "البحر",
+   "The ferry set sail across the sea at dawn.",
+   "انطلقت العبّارة عبر البحر عند الفجر."
+  ]
+ ],
+ "translations": {
+  "a": "أداة نكرة",
+  "after": "بعد",
+  "again": "مرة أخرى",
+  "and": "و",
+  "arrests": "اعتقالات",
+  "attack": "هجوم",
+  "attacked": "تم هجومه",
+  "attacks": "هجمات",
+  "be": "يكون",
+  "border": "حدود",
+  "bridge": "جسر",
+  "came": "وصل",
+  "chief": "رئيس",
+  "city": "مدينة",
+  "company": "شركة",
+  "crackdown": "قمع",
+  "crimea": "القرم",
+  "czar": "وزير خاص",
+  "drone": "طائرة بدون طيار",
+  "facility": "منشأة",
+  "four": "أربعة",
+  "gas": "غاز",
+  "he": "هو",
+  "hit": "ضرب",
+  "homan": "هومَن",
+  "hours": "ساعات",
+  "houthi": "حوثي",
+  "houthis": "حوثيون",
+  "ice": "إيس",
+  "ice‑led": "بقيادة إيس",
+  "immigration": "هجرة",
+  "in": "في",
+  "including": "بما في ذلك",
+  "increase": "زيادة",
+  "intensified": "مكثف",
+  "jeddah": "جدة",
+  "khazeen": "خزين",
+  "kill": "يقتل",
+  "killed": "قُتل",
+  "more": "أكثر",
+  "new": "جديد",
+  "next": "التالي",
+  "nikopol": "نيكوبول",
+  "number": "عدد",
+  "of": "من",
+  "overnight": "طوال الليل",
+  "people": "أشخاص",
+  "pledged": "تعهد",
+  "ports": "موانئ",
+  "promises": "وعود",
+  "railway": "سكة حديد",
+  "red": "أحمر",
+  "regions": "مناطق",
+  "russia": "روسيا",
+  "russian": "روسي",
+  "said": "قال",
+  "saudi": "سعودي",
+  "sea": "بحر",
+  "security": "أمن",
+  "seven": "سبعة",
+  "southern": "جنوبى",
+  "strikes": "ضربات",
+  "struck": "ضرب",
+  "target": "هدف",
+  "targets": "أهداف",
+  "the": "ال",
+  "they": "هم",
+  "to": "إلى",
+  "tom": "توم",
+  "ukraine": "أوكرانيا",
+  "us": "الولايات المتحدة",
+  "warned": "حذر",
+  "will": "سوف",
+  "would": "سيفعل",
+  "year": "سنة",
+  "zaporizhzhia": "زابوريزهيا",
+  "zelenskyy": "زيلينسكي"
+ },
+ "exercises": [
+  {
+   "question": "What did Tom Homan pledge to do in the new year regarding ICE arrests?",
+   "question_ar": "ماذا تعهد توم هومان أن يفعل في العام الجديد بخصوص اعتقالات ICE؟",
+   "options": [
+    "Reduce the number of arrests",
+    "Maintain the current arrest rate",
+    "Increase the number of arrests",
+    "Transfer responsibilities to another agency"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Which city experienced a railway strike as part of the Russian attacks mentioned?",
+   "question_ar": "أي مدينة شهدت هجومًا على سكة حديد كجزء من الهجمات الروسية المذكورة؟",
+   "options": [
+    "Kyiv",
+    "Zaporizhzhia",
+    "Nikopol",
+    "Lviv"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "What type of facility did the Houthi drone hit in Jeddah?",
+   "question_ar": "ما نوع المنشأة التي استهدفها طائرة بدون طيار الحوثيين في جدة؟",
+   "options": [
+    "Oil refinery",
+    "Gas company facility",
+    "Port terminal",
+    "Military base"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

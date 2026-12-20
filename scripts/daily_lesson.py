@@ -459,7 +459,7 @@ def record_ai_usage(day: str, usage: dict, attempt: int) -> float:
 
 
 def known_translations() -> dict:
-    lessons = build_site_data.load_lessons(LESSONS_DIR)
+    lessons = build_site_data.load_lessons(LESSONS_DIR, allow_empty=True)
     return build_site_data.merged_translations(lessons, LESSONS_DIR / "_base-translations.json")
 
 

@@ -367,7 +367,7 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
         gkey = groq_key if groq_key is not None else os.environ.get("GROQ_API_KEY", "").strip()
         chain = lp.Chain(gemini, api_key, groq=groq or (lp.call_groq if gkey else None), groq_key=gkey, deadline=deadline, clock=clock, pass_deadline=real)
         try:
-            dictionary = bsd.merged_translations(bsd.load_lessons(dl.LESSONS_DIR))
+            dictionary = bsd.merged_translations(bsd.load_lessons(dl.LESSONS_DIR, allow_empty=True))
         except ValueError:
             dictionary = {}
         try:

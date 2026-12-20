@@ -2687,6 +2687,678 @@
      "a": "جعل الحصار من المستحيل إدخال الإمدادات إلى المدينة."
     }
    }
+  },
+  "2026-12-19": {
+   "0": {
+    "protests": {
+     "m": "مظاهرات",
+     "e": "Thousands of people joined peaceful protests in front of city hall.",
+     "a": "انضم آلاف الأشخاص إلى مظاهرات سلمية أمام مبنى البلدية."
+    },
+    "military": {
+     "m": "عسكرية",
+     "e": "The country spends a large part of its budget on military forces.",
+     "a": "تنفق البلاد جزءًا كبيرًا من ميزانيتها على القوات العسكرية."
+    },
+    "operations": {
+     "m": "عمليات",
+     "e": "The army launched several security operations in the border area.",
+     "a": "شن الجيش عدة عمليات أمنية في المنطقة الحدودية."
+    },
+    "occur": {
+     "m": "تحدث",
+     "e": "Power outages often occur during severe thunderstorm warnings in summer.",
+     "a": "غالبًا ما تحدث انقطاعات التيار الكهربائي أثناء تحذيرات العواصف الرعدية الشديدة في الصيف."
+    },
+    "across": {
+     "m": "في جميع أنحاء",
+     "e": "Heavy rain caused unexpected flooding across the entire city.",
+     "a": "تسببت الأمطار الغزيرة في فيضانات غير متوقعة في جميع أنحاء المدينة."
+    },
+    "people": {
+     "m": "أشخاص",
+     "e": "Many people prefer to commute to work by public transportation.",
+     "a": "يفضل العديد من الناس التنقل إلى العمل بواسطة وسائل النقل العام."
+    },
+    "joined": {
+     "m": "انضموا إلى",
+     "e": "She joined a local community organization to help clean neighborhood parks.",
+     "a": "انضمت إلى منظمة مجتمعية محلية للمساعدة في تنظيف حدائق الحي."
+    },
+    "against": {
+     "m": "ضد",
+     "e": "They decided to speak out against the new company policy.",
+     "a": "قرروا التحدث ضد سياسة الشركة الجديدة."
+    },
+    "government": {
+     "m": "الحكومة",
+     "e": "The local government announced plans to build a new public library.",
+     "a": "أعلنت الحكومة المحلية عن خطط لبناء مكتبة عامة جديدة."
+    },
+    "started": {
+     "m": "بدأت",
+     "e": "The police department started an investigation into the sudden fire.",
+     "a": "بدأت إدارة الشرطة تحقيقًا في الحريق المفاجئ."
+    },
+    "operation": {
+     "m": "عملية",
+     "e": "The police carried out a major operation to catch smuggling rings.",
+     "a": "نفذت الشرطة عملية كبيرة للقبض على عصابات التهريب."
+    },
+    "closed": {
+     "m": "أغلقت",
+     "e": "The police closed the main road due to a traffic accident.",
+     "a": "أغلقت الشرطة الطريق الرئيسي بسبب حادث مروري."
+    },
+    "checkpoints": {
+     "m": "نقاط تفتيش",
+     "e": "Drivers must show their passports at security checkpoints along the border.",
+     "a": "يجب على السائقين إبراز جوازات سفرهم عند نقاط التفتيش الأمنية على طول الحدود."
+    }
+   },
+   "1": {
+    "rise": {
+     "m": "ترتفع",
+     "e": "Tensions usually rise when negotiations fail between the two sides.",
+     "a": "ترتفع التوترات عادة عندما تفشل المفاوضات بين الطرفين."
+    },
+    "warns": {
+     "m": "تحذر",
+     "e": "The weather channel warns residents about an approaching heavy snowstorm.",
+     "a": "تحذر قناة الأرصاد الجوية السكان من عاصفة ثلجية كثيفة قادمة."
+    },
+    "military": {
+     "m": "عسكرية",
+     "e": "He decided to join the military after graduating from college.",
+     "a": "قرر الانضمام إلى الجيش بعد تخرجه من الكلية."
+    },
+    "actions": {
+     "m": "أفعال / إجراءات",
+     "e": "Violent actions will only lead to further escalation in the conflict.",
+     "a": "لن تؤدي الأفعال العنيفة إلا إلى مزيد من التصعيد في الصراع."
+    },
+    "warned": {
+     "m": "حذرت",
+     "e": "Officials warned drivers to avoid downtown streets during peak hours.",
+     "a": "حذر المسؤولون السائقين من تجنب شوارع وسط المدينة خلال ساعات الذروة."
+    },
+    "greater": {
+     "m": "أكبر",
+     "e": "The new project brings greater business opportunities to the region.",
+     "a": "يجلب المشروع الجديد فرصًا تجارية أكبر للمنطقة."
+    },
+    "risks": {
+     "m": "مخاطر",
+     "e": "Drivers should be aware of the safety risks on icy roads.",
+     "a": "يجب على السائقين أن يكونوا على دراية بمخاطر السلامة على الطرق الجليدية."
+    },
+    "fighting": {
+     "m": "القتال",
+     "e": "The temporary cease-fire stopped the heavy fighting in the region.",
+     "a": "أوقف وقف إطلاق النار المؤقت القتال العنيف في المنطقة."
+    },
+    "resumes": {
+     "m": "تستأنف",
+     "e": "Train service usually resumes normal operations after clear weather returns.",
+     "a": "تستأنف خدمة القطارات عادة عملياتها الطبيعية بعد عودة الطقس الصافي."
+    },
+    "pilot": {
+     "m": "طيار",
+     "e": "The experienced airline pilot landed the commercial plane safely in storm.",
+     "a": "هبط طيار الخطوط الجوية ذو الخبرة بالطائرة التجارية بسلام أثناء العاصفة."
+    },
+    "named": {
+     "m": "يدعى",
+     "e": "A new manager named Sarah took charge of the sales department.",
+     "a": "تولت مديرة جديدة تدعى سارة مسؤولية قسم المبيعات."
+    },
+    "quit": {
+     "m": "استقال من",
+     "e": "He quit his job to spend more quality time with family.",
+     "a": "استقال من عمله لقضاء المزيد من الوقت الممتع مع عائلته."
+    },
+    "position": {
+     "m": "منصب / وظيفة",
+     "e": "She applied for a higher position within the marketing department.",
+     "a": "تقدمت بطلب للحصول على منصب أعلى داخل قسم التسويق."
+    },
+    "due": {
+     "m": "بسبب",
+     "e": "The outdoor concert was postponed due to heavy rain.",
+     "a": "تم تأجيل الحفل الموسيقي في الهواء الطلق بسبب الأمطار الغزيرة."
+    },
+    "war": {
+     "m": "حرب",
+     "e": "The economic war damaged international trade between the two countries.",
+     "a": "أضرت الحرب الاقتصادية بالتجارة الدولية بين البلدين."
+    }
+   },
+   "2": {
+    "clashes": {
+     "m": "اشتباكات",
+     "e": "Violent clashes erupted between rival groups near the central square.",
+     "a": "اندلعت اشتباكات عنيفة بين مجموعات متنافسة بالقرب من الساحة المركزية."
+    },
+    "result": {
+     "m": "تؤدي إلى",
+     "e": "Poor communication can result in serious misunderstandings at work.",
+     "a": "يمكن أن يؤدي التواصل السيئ إلى سوء فهم خطير في العمل."
+    },
+    "several": {
+     "m": "عدة",
+     "e": "Several flight delays were reported due to bad weather conditions.",
+     "a": "تم الإبلاغ عن تأخير عدة رحلات جوية بسبب سوء الأحوال الجوية."
+    },
+    "deaths": {
+     "m": "وفيات",
+     "e": "Extreme heat waves cause hundreds of deaths worldwide each summer.",
+     "a": "تسبب موجات الحر الشديدة مئات الوفيات حول العالم كل صيف."
+    },
+    "injuries": {
+     "m": "إصابات",
+     "e": "Two passengers suffered minor injuries in the highway car accident.",
+     "a": "أصيب راكبان بإصابات طفيفة في حادث السيارة على الطريق السريع."
+    },
+    "security": {
+     "m": "الأمن",
+     "e": "The hospital increased security measures to protect patients and medical staff.",
+     "a": "زادت المستشفى من إجراءات الأمن لحماية المرضى والكادر الطبي."
+    },
+    "forces": {
+     "m": "قوات",
+     "e": "Armed forces were deployed to maintain peace during the public crisis.",
+     "a": "تم نشر القوات المسلحة للحفاظ على السلام خلال الأزمة العامة."
+    },
+    "opened": {
+     "m": "فتحت",
+     "e": "Security guards opened fire when suspects breached the main entrance gate.",
+     "a": "فتح حراس الأمن النار عندما اخترق المشتبه بهم بوابة المدخل الرئيسية."
+    },
+    "fire": {
+     "m": "النار",
+     "e": "Police officers were instructed not to return fire in crowds.",
+     "a": "صدرت تعليمات لضباط الشرطة بعدم الرد على إطلاق النار وسط الحشود."
+    },
+    "protesters": {
+     "m": "متظاهرون",
+     "e": "Protesters gathered outside city hall to demand lower public transit fees.",
+     "a": "تجمع المتظاهرون خارج مبنى البلدية للمطالبة بخفض رسوم النقل العام."
+    },
+    "supporting": {
+     "m": "مؤيدين لـ",
+     "e": "Many citizens showed their passion by supporting the newly proposed law.",
+     "a": "أظهر العديد من المواطنين شغفهم بدعم القانون المقترح حديثًا."
+    },
+    "left": {
+     "m": "خلفت",
+     "e": "The severe storm left hundreds of families without electrical power overnight.",
+     "a": "خلفت العاصفة الشديدة مئات العائلات بدون طاقة كهربائية طوال الليل."
+    },
+    "least": {
+     "m": "على الأقل",
+     "e": "You should sleep at least seven hours every night for good health.",
+     "a": "يجب أن تنام سبع ساعات على الأقل كل ليلة للحصول على صحة جيدة."
+    },
+    "five": {
+     "m": "خمسة",
+     "e": "The meeting was scheduled to last for five consecutive hours.",
+     "a": "كان من المقرر أن يستمر الاجتماع لمدة خمس ساعات متتالية."
+    },
+    "people": {
+     "m": "أشخاص",
+     "e": "Emergency workers rescued several people stranded inside the flooded building.",
+     "a": "أنقذ عمال الطوارئ عدة أشخاص كانوا عالقين داخل المبنى المغمور بالمياه."
+    },
+    "dead": {
+     "m": "قتلى",
+     "e": "Rescuers found three people dead under the collapsed concrete wall.",
+     "a": "عثر المنقذون على ثلاثة أشخاص قتلى تحت الجدار الخرساني المنهار."
+    },
+    "injured": {
+     "m": "مصابين",
+     "e": "Paramedics treated twenty injured passengers after the bus overturned.",
+     "a": "عالج المسعفون عشرين راكبًا مصابًا بعد أن انقلبت الحافلة."
+    }
+   },
+   "3": {
+    "leader": {
+     "m": "زعيم / قائد",
+     "e": "The political leader addressed the public about economic reform plans.",
+     "a": "ألقى القائد السياسي كلمة أمام الجمهور حول خطط الإصلاح الاقتصادي."
+    },
+    "warns": {
+     "m": "يحذر",
+     "e": "The doctor warns against eating too much processed sugar every day.",
+     "a": "يحذر الطبيب من تناول الكثير من السكر المصنع يوميًا."
+    },
+    "conflict": {
+     "m": "صراع / نزاع",
+     "e": "Diplomatic talks aimed to resolve the ongoing border conflict peacefully.",
+     "a": "هدفت المحادثات الدبلوماسية إلى حل النزاع الحدودي المستمر بشكل سلمي."
+    },
+    "attacks": {
+     "m": "يهاجم",
+     "e": "The military spokesman claimed the army never attacks civilian infrastructure.",
+     "a": "ادعى المتحدث العسكري أن الجيش لا يهاجم أبدًا البنية التحتية المدنية."
+    },
+    "says": {
+     "m": "يقول",
+     "e": "The manager says that all employees must attend tomorrow's workshop.",
+     "a": "يقول المدير إن جميع الموظفين يجب أن يحضروا ورشة عمل الغد."
+    },
+    "there": {
+     "m": "هناك",
+     "e": "There are many reasons why young people move to big cities.",
+     "a": "هناك العديد من الأسباب التي تجعل الشباب ينتقلون إلى المدن الكبرى."
+    },
+    "anyone": {
+     "m": "أي شخص",
+     "e": "You should not share your private account password with anyone online.",
+     "a": "لا ينبغي لك مشاركة كلمة مرور حسابك الخاص مع أي شخص عبر الإنترنت."
+    },
+    "states": {
+     "m": "يصرّح / ينص",
+     "e": "The legal document states that all contracts must be signed in person.",
+     "a": "تنص الوثيقة القانونية على أنه يجب توقيع جميع العقود شخصيًا."
+    },
+    "seek": {
+     "m": "يسعى إلى",
+     "e": "Friendly nations usually seek peaceful diplomatic solutions to international disputes.",
+     "a": "تسعى الدول الصديقة عادة إلى حلول دبلوماسية سلمية للنزاعات الدولية."
+    },
+    "war": {
+     "m": "حرب",
+     "e": "Both sides worked hard to prevent a full-scale regional war.",
+     "a": "عمل كلا الجانبين بجد لمنع نشوب حرب إقليمية شاملة."
+    },
+    "defend": {
+     "m": "يدافع عن",
+     "e": "Country representatives affirmed their legal right to defend their sovereignty.",
+     "a": "أكد ممثلو الدول حقهم القانوني في الدفاع عن سيادتهم."
+    },
+    "itself": {
+     "m": "نفسها",
+     "e": "The system is automated and can repair itself after power glitches.",
+     "a": "النظام آلي ويمكنه إصلاح نفسه بعد الأخطاء الكهربائية."
+    }
+   },
+   "4": {
+    "news": {
+     "m": "أخبار",
+     "e": "I always read the local news to stay informed about community events.",
+     "a": "أقرأ دائمًا الأخبار المحلية للبقاء على اطلاع بالأحداث المجتمعية."
+    },
+    "involving": {
+     "m": "تتضمن",
+     "e": "The police started a complex case involving financial fraud at work.",
+     "a": "بدأت الشرطة قضية معقدة تتضمن احتيالًا ماليًا في العمل."
+    },
+    "military": {
+     "m": "عسكرية",
+     "e": "The country established a new military base near the eastern border.",
+     "a": "أنشأت البلاد قاعدة عسكرية جديدة بالقرب من الحدود الشرقية."
+    },
+    "operations": {
+     "m": "عمليات",
+     "e": "The hospital performs emergency surgical operations around the clock.",
+     "a": "تجري المستشفى عمليات جراحية طارئة على مدار الساعة."
+    },
+    "proposed": {
+     "m": "مقترحة",
+     "e": "The city council reviewed the proposed budget for public transport improvement.",
+     "a": "راجع مجلس المدينة الميزانية المقترحة لتحسين النقل العام."
+    },
+    "aircraft": {
+     "m": "طائرات",
+     "e": "The company builds advanced military aircraft for national defense forces.",
+     "a": "تصنع الشركة طائرات عسكرية متقدمة لقوات الدفاع الوطني."
+    },
+    "sale": {
+     "m": "صفقة بيع",
+     "e": "The real estate agency completed the sale of the commercial building.",
+     "a": "أتمت الوكالة العقارية بيع المبنى التجاري."
+    },
+    "faces": {
+     "m": "يواجه",
+     "e": "The new business faces tough competition from established global companies.",
+     "a": "يواجه العمل الجديد منافسة قوية من شركات عالمية راسخة."
+    },
+    "political": {
+     "m": "سياسية",
+     "e": "The candidates held a lively political debate before the annual election.",
+     "a": "عقد المرشحون مناظرة سياسية حيوية قبل الانتخابات السنوية."
+    },
+    "challenges": {
+     "m": "تحديات",
+     "e": "The company overcame major economic challenges through strategic planning and innovation.",
+     "a": "تغلبت الشركة على تحديات اقتصادية رئيسية من خلال التخطيط الاستراتيجي والابتكار."
+    },
+    "three": {
+     "m": "ثلاثة",
+     "e": "Three firefighters entered the burning structure to search for missing residents.",
+     "a": "دخل ثلاثة من رجال الإطفاء المبنى المحترق للبحث عن السكان المفقودين."
+    },
+    "survivors": {
+     "m": "ناجون",
+     "e": "Emergency crews searched for plane crash survivors in the thick forest.",
+     "a": "بحثت طواقم الطوارئ عن ناجين من حادث تحطم الطائرة في الغابة الكثيفة."
+    },
+    "rescued": {
+     "m": "أُنقِذوا",
+     "e": "Coast guard officers rescued four sailors from the sinking fishing boat.",
+     "a": "أنقذ ضباط خفر السواحل أربعة بحارة من قارب الصيد الغارق."
+    },
+    "strike": {
+     "m": "ضربة",
+     "e": "The air strike targeted enemy ammunition depots deep behind front lines.",
+     "a": "تستهدف الغارة الجوية مستودعات ذخير الأعداء خلف خطوط المواجهة."
+    }
+   }
+  },
+  "2026-12-18": {
+   "0": {
+    "dies": {
+     "m": "تموت",
+     "e": "Plant foliage often dies off during the harsh winter weather.",
+     "a": "غالبًا ما تموت أوراق النباتات خلال طقس الشتاء القاسي."
+    },
+    "extreme": {
+     "m": "شديد / قارس",
+     "e": "Hikers should prepare for extreme temperatures in high mountain regions.",
+     "a": "يجب على المتنزهين الاستعداد لدرجات الحرارة الشديدة في المناطق الجبلية العالية."
+    },
+    "cold": {
+     "m": "برد",
+     "e": "Many elderly people struggle with severe winter cold inside old houses.",
+     "a": "يعاني العديد من كبار السن من البرد الشديد في الشتاء داخل المنازل القديمة."
+    },
+    "amid": {
+     "m": "وسط / في ظل",
+     "e": "Protests erupted across the city amid rising food and energy costs.",
+     "a": "اندلعت الاحتجاجات في جميع أنحاء المدينة وسط ارتفاع تكاليف الغذاء والطاقة."
+    },
+    "blockade": {
+     "m": "حصار",
+     "e": "The military fleet imposed a strict naval blockade around the port.",
+     "a": "فرض الأسطول العسكري حصارًا بحريًا صارمًا حول الميناء."
+    },
+    "one-month-old": {
+     "m": "عمره شهر واحد",
+     "e": "The doctor checked the health of the one-month-old baby girl carefully.",
+     "a": "فحص الطبيب صحة الطفلة التي تبلغ من العمر شهرًا واحدًا بعناية."
+    },
+    "baby": {
+     "m": "رضيع",
+     "e": "The young couple bought a safe crib for their newborn baby.",
+     "a": "اشترى الزوجان الشابان مهداً آمناً لرضيعهما الجديد."
+    },
+    "girl": {
+     "m": "طفلة",
+     "e": "The young girl loves to play piano after finishing her homework.",
+     "a": "تحب الطفلة الصغيرة عزف البيانو بعد الانتهاء من واجباتها المدرسية."
+    },
+    "died": {
+     "m": "توفيت",
+     "e": "The patient died peacefully in the hospital surrounded by loving family.",
+     "a": "توفي المريض بسلام في المستشفى محاطًا بعائلته المحبة."
+    },
+    "six": {
+     "m": "ستة",
+     "e": "The conference will take place over six consecutive business days.",
+     "a": "ستعقد المؤتمر على مدار ستة أيام عمل متتالية."
+    },
+    "days": {
+     "m": "أيام",
+     "e": "We spent five quiet days relaxing on a sunny tropical beach.",
+     "a": "قضينا خمسة أيام هادئة في الاسترخاء على شاطئ استوائي مشمس."
+    },
+    "intensive": {
+     "m": "مكثفة",
+     "e": "The patient was immediately transferred to the intensive care unit.",
+     "a": "تم نقل المريض على الفور إلى وحدة العناية المكثفة."
+    },
+    "care": {
+     "m": "رعاية",
+     "e": "Newborn infants require constant daily care and full parental attention.",
+     "a": "يتطلب الأطفال حديثو الولادة رعاية يومية مستمرة واهتماماً كاملاً من الوالدين."
+    },
+    "third": {
+     "m": "الثالث",
+     "e": "This is the third time our flight has been delayed today.",
+     "a": "هذه هي المرة الثالثة التي يتم فيها تأخير رحلتنا اليوم."
+    },
+    "child": {
+     "m": "طفل",
+     "e": "Every young child needs a safe environment to learn and grow.",
+     "a": "يحتاج كل طفل صغير إلى بيئة آمنة للتعلم والنمو."
+    },
+    "die": {
+     "m": "يموت",
+     "e": "Without enough water, garden flowers will quickly wilt and die.",
+     "a": "بدون كمية كافية من الماء، ستذبل زهور الحديقة وتموت بسرعة."
+    },
+    "temperatures": {
+     "m": "درجات الحرارة",
+     "e": "Extreme winter temperatures caused water pipes to freeze and burst open.",
+     "a": "تسببت درجات الحرارة الشديدة في الشتاء في تجمد أنابيب المياه وانفجارها."
+    },
+    "winter": {
+     "m": "الشتاء",
+     "e": "Many people enjoy skiing on snowy slopes during the winter season.",
+     "a": "يستمتع العديد من الناس بالتزلج على المنحدرات الثلجية خلال فصل الشتاء."
+    }
+   },
+   "1": {
+    "strikes": {
+     "m": "يضرب",
+     "e": "The army strikes strategic military targets to weaken enemy defense lines.",
+     "a": "يضرب الجيش أهدافًا عسكرية استراتيجية لإضعاف خطوط دفاع العدو."
+    },
+    "bridge": {
+     "m": "جسر",
+     "e": "Engineers built a wide steel bridge connecting the two main islands.",
+     "a": "بنى المهندسون جسرًا فولاذيًا عريضًا يربط بين الجزيرتين الرئيسيتين."
+    },
+    "connecting": {
+     "m": "يربط بين",
+     "e": "The highway connecting the two towns was closed for emergency repairs.",
+     "a": "تم إغلاق الطريق السريع الذي يربط بين المدينتين لإجراء إصلاحات طارئة."
+    },
+    "struck": {
+     "m": "ضربت",
+     "e": "A lightning bolt struck the tall transformer tower during the storm.",
+     "a": "ضربت صاعقة برقية برج المحول العالي أثناء العاصفة."
+    },
+    "claimed": {
+     "m": "ادعت",
+     "e": "The government claimed that the new tax cut boosted the economy.",
+     "a": "ادعت الحكومة أن الخفض الضريبي الجديد أنعش الاقتصاد."
+    },
+    "air": {
+     "m": "جوي",
+     "e": "Modern warships are equipped with missile systems for air defense.",
+     "a": "تم تجهيز السفن الحربية الحديثة بأنظمة صاروخية للدفاع الجوي."
+    },
+    "defences": {
+     "m": "دفاعات",
+     "e": "The general reinforced the border defences against potential sudden invasions.",
+     "a": "عزز الجنرال الدفاعات الحدودية ضد الغزوات المفاجئة المحتملة."
+    },
+    "intercepted": {
+     "m": "اعترضت",
+     "e": "Air defense systems intercepted three ballistic missiles high above the city.",
+     "a": "اعترضت أنظمة الدفاع الجوي ثلاثة صواريخ باليستية عالياً فوق المدينة."
+    },
+    "drones": {
+     "m": "طائرات مسيرة",
+     "e": "Military forces used surveillance drones to monitor remote border regions accurately.",
+     "a": "استخدمت القوات العسكرية طائرات مسيرة للمراقبة لرصد المناطق الحدودية النائية بدقة."
+    },
+    "overnight": {
+     "m": "خلال الليل",
+     "e": "Heavy snow fell overnight, creating dangerous road conditions for commuters.",
+     "a": "تساقطت ثلوج كثيفة خلال الليل، مما خلق ظروف طريق خطيرة للمتنقلين."
+    }
+   },
+   "2": {
+    "forces": {
+     "m": "قوات",
+     "e": "Security forces maintained order during the peaceful political rally on Sunday.",
+     "a": "حافظت القوات الأمنية على النظام خلال التجمع السياسي السلمي يوم الأحد."
+    },
+    "take": {
+     "m": "يسيطرون على",
+     "e": "Security officers plan to take control of the abandoned warehouse facility.",
+     "a": "يخطط ضباط الأمن للسيطرة على منشأة المستودع المهجورة."
+    },
+    "control": {
+     "m": "سيطرة",
+     "e": "The driver lost control of the vehicle on the slippery road.",
+     "a": "فقد السائق السيطرة على المركبة على الطريق الزلق."
+    },
+    "stronghold": {
+     "m": "معقل",
+     "e": "Rebel forces captured the fortified military stronghold after days of fighting.",
+     "a": "استولت القوات المتمردة على المعقل العسكري الحصين بعد أيام من القتال."
+    },
+    "taken": {
+     "m": "فرضت السيطرة",
+     "e": "The police department has taken control of the crime scene area.",
+     "a": "فرضت إدارة الشرطة سيطرتها على منطقة موقع الجريمة."
+    },
+    "former": {
+     "m": "سابق",
+     "e": "The former mayor attended the opening ceremony of the new hospital.",
+     "a": "حضر عمدة المدينة السابق حفل افتتاح المستشفى الجديد."
+    },
+    "al-zaidi": {
+     "m": "الزيدي",
+     "e": "PM Ali al-Zaidi met with regional leaders to discuss economic growth.",
+     "a": "التقى رئيس الوزراء علي الزيدي بقادة إقليميين لمناقشة النمو الاقتصادي."
+    },
+    "cracked": {
+     "m": "ضيق الخناق (ضمن cracked down)",
+     "e": "The government cracked down on tax evasion across all major industries.",
+     "a": "ضيقت الحكومة الخناق على التهرب الضريبي في جميع الصناعات الرئيسية."
+    },
+    "down": {
+     "m": "الخناق (ضمن cracked down)",
+     "e": "Police cracked down on illegal street racing throughout the entire city.",
+     "a": "ضيقت الشرطة الخناق على سباقات الشوارع غير القانونية في جميع أنحاء المدينة."
+    },
+    "group": {
+     "m": "مجموعة",
+     "e": "A small group of volunteers collected clothes for needy local families.",
+     "a": "جمعت مجموعة صغيرة من المتطوعين الملابس للعائلات المحلية المحتاجة."
+    },
+    "assert": {
+     "m": "يفرض / يؤكد",
+     "e": "The government sent troops to assert state authority over border zones.",
+     "a": "أرسلت الحكومة قوات لفرض سلطة الدولة على المناطق الحدودية."
+    },
+    "government": {
+     "m": "الحكومة",
+     "e": "The central government launched a national public healthcare program this year.",
+     "a": "أطلقت الحكومة المركزية برنامجًا وطنيًا للرعاية الصحية العامة هذا العام."
+    }
+   },
+   "3": {
+    "death": {
+     "m": "وفاة",
+     "e": "The official report listed the primary cause of death as heart failure.",
+     "a": "أدرج التقرير الرسمي السبب الرئيسي للوفاة على أنه توقف القلب."
+    },
+    "toll": {
+     "m": "حصيلة",
+     "e": "Officials fear the death toll might rise after the severe earthquake.",
+     "a": "يخشى المسؤولون من أن حصيلة الوفيات قد ترتفع بعد الزلزال الشديد."
+    },
+    "rises": {
+     "m": "ترتفع",
+     "e": "The death toll usually rises after major natural disasters strike cities.",
+     "a": "ترتفع حصيلة الوفيات عادة بعد أن تضرب الكوارث الطبيعية الكبرى المدن."
+    },
+    "following": {
+     "m": "إثر / عقب",
+     "e": "The street was closed following a collision between two delivery trucks.",
+     "a": "أُغلق الطريق إثر اصطدام بين شاحنتي توصيل."
+    },
+    "coal": {
+     "m": "فحم",
+     "e": "The power plant burns tons of coal daily to generate electricity.",
+     "a": "تحرق محطة الكهرباء أطنانًا من الفحم يوميًا لتوليد الكهرباء."
+    },
+    "mine": {
+     "m": "منجم",
+     "e": "Emergency crews rushed to the underground gold mine after the collapse.",
+     "a": "هرعت طواقم الطوارئ إلى منجم الذهب تحت الأرض بعد الانهيار."
+    },
+    "explosion": {
+     "m": "انفجار",
+     "e": "A violent gas explosion damaged several nearby shops on Main Street.",
+     "a": "ألحق انفجار غازي عنيف الأضرار بعدة متاجر مجاورة في الشارع الرئيسي."
+    },
+    "reached": {
+     "m": "بلت",
+     "e": "The total temperature reached record highs during the summer heatwave.",
+     "a": "بلغت درجة الحرارة الإجمالية مستويات قياسية خلال موجة الحر الصيفية."
+    },
+    "blast": {
+     "m": "انفجار",
+     "e": "The loud blast woke up residents living near the construction site.",
+     "a": "أوقظ الانفجار المدوّي السكان المقيمين بالقرب من موقع البناء."
+    },
+    "eastern": {
+     "m": "شرقي",
+     "e": "They visited several ancient historical cities located in eastern Europe.",
+     "a": "زاروا عدة مدن تاريخية قديمة تقع في شرق أوروبا."
+    },
+    "missing": {
+     "m": "مفقودون",
+     "e": "Search teams continue looking for the missing hikers in the mountains.",
+     "a": "تواصل فرق البحث البحث عن المتنزهين المفقودين في الجبال."
+    },
+    "miners": {
+     "m": "عمال مناجم",
+     "e": "Trapped miners waited patiently for emergency rescue workers to dig through.",
+     "a": "انتظر عمال المناجم المحاصرون بصبر حتى يحفر عمال الإنقاذ."
+    },
+    "gathered": {
+     "m": "تجمعوا",
+     "e": "Relatives gathered outside the hospital emergency room to hear health updates.",
+     "a": "تجمع الأقارب خارج غرفة الطوارئ بالمستشفى لسماع التحديثات الصحية."
+    },
+    "behind": {
+     "m": "خلف",
+     "e": "The audience stood behind the safety barrier during the fireworks show.",
+     "a": "وقف الجمهور خلف الحاجز الأمني أثناء عرض الألعاب النارية."
+    },
+    "security": {
+     "m": "أمنية / الأمن",
+     "e": "The security guard checked employee identification cards at the main gate.",
+     "a": "فحص حارس الأمن بطاقات تعريف الموظفين عند البوابة الرئيسية."
+    },
+    "barricade": {
+     "m": "حاجز أمني",
+     "e": "Police erected a metal barricade to control crowds during the parade.",
+     "a": "أقامت الشرطة حاجزًا معدنيًا للسيطرة على الحشود أثناء المسيرة."
+    },
+    "rescue": {
+     "m": "إنقاذ",
+     "e": "Firefighters conducted a dangerous rescue operation to save trapped victims.",
+     "a": "أجرى رجال الإطفاء عملية إنقاذ خطيرة لإبعاد الضحايا المحاصرين."
+    },
+    "efforts": {
+     "m": "جهود",
+     "e": "Volunteers focused their efforts on distributing clean water after the storm.",
+     "a": "ركز المتطوعون جهودهم على توزيع المياه النظيفة بعد العاصفة."
+    },
+    "continue": {
+     "m": "تستمر",
+     "e": "Heavy rescue efforts continue despite the extreme cold weather conditions outside.",
+     "a": "تستمر جهود الإنقاذ المكثفة على الرغم من ظروف الطقس القارس في الخارج."
+    }
+   }
   }
  }
 }

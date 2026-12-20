@@ -1,0 +1,705 @@
+{
+ "key": "2026-12-19",
+ "date": "السبت، 19 ديسمبر 2026",
+ "archive_date": "19 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "أخبار",
+     "en": "Protests and military operations occur across Israel and West Bank. Thousands of people joined protests against the government in Israel. Meanwhile, Israel started a military operation and closed checkpoints in the West Bank.",
+     "ar": "احتجاجات وعمليات عسكرية في إسرائيل والضفة الغربية. شارك آلاف الأشخاص في احتجاجات ضد الحكومة في إسرائيل. وفي الوقت نفسه، بدأت إسرائيل عملية عسكرية وأغلقت نقاط تفتيش في الضفة الغربية.",
+     "headline": "Protests and military operations occur across Israel and West Bank",
+     "headline_ar": "احتجاجات وعمليات عسكرية في إسرائيل والضفة الغربية",
+     "summary": "Thousands of people joined protests against the government in Israel. Meanwhile, Israel started a military operation and closed checkpoints in the West Bank.",
+     "summary_ar": "شارك آلاف الأشخاص في احتجاجات ضد الحكومة في إسرائيل. وفي الوقت نفسه، بدأت إسرائيل عملية عسكرية وأغلقت نقاط تفتيش في الضفة الغربية.",
+     "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel"
+    },
+    {
+     "topic": "أخبار دولية",
+     "en": "Tensions rise as Iran warns the US over military actions. Tehran warned the US of greater risks if fighting resumes. Meanwhile, a US Airforce pilot named Alejandro Muniz quit his position due to the war on Iran.",
+     "ar": "تصاعد التوترات مع تحذير إيران للولايات المتحدة بشأن العمليات العسكرية. حذرت طهران الولايات المتحدة من مخاطر أكبر في حال استئناف القتال. في غضون ذلك، استقال طيار في القوات الجوية الأمريكية يدعى أليخاندرو مونيز من منصبه بسبب الحرب على إيران.",
+     "headline": "Tensions rise as Iran warns the US over military actions",
+     "headline_ar": "تصاعد التوترات مع تحذير إيران للولايات المتحدة بشأن العمليات العسكرية",
+     "summary": "Tehran warned the US of greater risks if fighting resumes. Meanwhile, a US Airforce pilot named Alejandro Muniz quit his position due to the war on Iran.",
+     "summary_ar": "حذرت طهران الولايات المتحدة من مخاطر أكبر في حال استئناف القتال. في غضون ذلك، استقال طيار في القوات الجوية الأمريكية يدعى أليخاندرو مونيز من منصبه بسبب الحرب على إيران.",
+     "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military"
+    },
+    {
+     "topic": "بنغلاديش",
+     "en": "Clashes in Bangladesh result in several deaths and injuries. Security forces in Bangladesh opened fire on protesters supporting Sheikh Hasina. The clashes left at least five people dead and over 60 injured.",
+     "ar": "اشتباكات في بنغلاديش تسفر عن وفيات وإصابات. فتحت قوات الأمن في بنغلاديش النار على محتجين مؤيدين للشيخة حسينة. وأسفرت الاشتباكات عن مقتل خمسة أشخاص على الأقل وإصابة أكثر من 60 آخرين.",
+     "headline": "Clashes in Bangladesh result in several deaths and injuries",
+     "headline_ar": "اشتباكات في بنغلاديش تسفر عن وفيات وإصابات",
+     "summary": "Security forces in Bangladesh opened fire on protesters supporting Sheikh Hasina. The clashes left at least five people dead and over 60 injured.",
+     "summary_ar": "فتحت قوات الأمن في بنغلاديش النار على محتجين مؤيدين للشيخة حسينة. وأسفرت الاشتباكات عن مقتل خمسة أشخاص على الأقل وإصابة أكثر من 60 آخرين.",
+     "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests"
+    },
+    {
+     "topic": "كوبا",
+     "en": "Cuban leader warns of conflict if the US attacks. Miguel Diaz-Canel says that there will be ‘Hell on Earth’ if anyone attacks Cuba. He states that Havana does not seek war with the US but will defend itself.",
+     "ar": "الزعيم الكوبي يحذر من صراع في حال تعرضت بلاده لهجوم أمريكي. يقول ميغيل دياز كانيل إنه سيكون هناك «جحيم على الأرض» إذا هاجم أي شخص كوبا. ويؤكد أن هافانا لا تسعى للحرب مع الولايات المتحدة لكنها ستدافع عن نفسها.",
+     "headline": "Cuban leader warns of conflict if the US attacks",
+     "headline_ar": "الزعيم الكوبي يحذر من صراع في حال تعرضت بلاده لهجوم أمريكي",
+     "summary": "Miguel Diaz-Canel says that there will be ‘Hell on Earth’ if anyone attacks Cuba. He states that Havana does not seek war with the US but will defend itself.",
+     "summary_ar": "يقول ميغيل دياز كانيل إنه سيكون هناك «جحيم على الأرض» إذا هاجم أي شخص كوبا. ويؤكد أن هافانا لا تسعى للحرب مع الولايات المتحدة لكنها ستدافع عن نفسها.",
+     "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades"
+    },
+    {
+     "topic": "أخبار عسكرية",
+     "en": "Recent news involving US military operations. A proposed US military aircraft sale to Libya faces political challenges. Meanwhile, three survivors were rescued after a US military strike in the Pacific.",
+     "ar": "أخبار حديثة تتعلق بعمليات عسكرية أمريكية. تواجه صفقة مقترحة لبيع طائرات عسكرية أمريكية إلى ليبيا تحديات سياسية. وفي الوقت نفسه، تم إنقاذ ثلاثة ناجين بعد ضربة عسكرية أمريكية في المحيط الهادئ.",
+     "headline": "Recent news involving US military operations",
+     "headline_ar": "أخبار حديثة تتعلق بعمليات عسكرية أمريكية",
+     "summary": "A proposed US military aircraft sale to Libya faces political challenges. Meanwhile, three survivors were rescued after a US military strike in the Pacific.",
+     "summary_ar": "تواجه صفقة مقترحة لبيع طائرات عسكرية أمريكية إلى ليبيا تحديات سياسية. وفي الوقت نفسه، تم إنقاذ ثلاثة ناجين بعد ضربة عسكرية أمريكية في المحيط الهادئ.",
+     "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces"
+    }
+   ],
+   "words": [
+    [
+     "protests",
+     "احتجاجات",
+     "The workers held protests to demand better pay and working conditions.",
+     "نظم العمال احتجاجات للمطالبة بأجور وظروف عمل أفضل."
+    ],
+    [
+     "military",
+     "عسكري",
+     "The government increased military spending to strengthen national security.",
+     "زادت الحكومة الإنفاق العسكري لتعزيز الأمن القومي."
+    ],
+    [
+     "operations",
+     "عمليات",
+     "The company is expanding its operations into new international markets.",
+     "توسع الشركة عملياتها في أسواق دولية جديدة."
+    ],
+    [
+     "checkpoints",
+     "نقاط تفتيش",
+     "Police set up checkpoints along the highway to monitor traffic safety.",
+     "أقامت الشرطة نقاط تفتيش على طول الطريق السريع لمراقبة سلامة المرور."
+    ],
+    [
+     "tensions",
+     "توترات",
+     "Rising tensions between the two departments made the office environment difficult.",
+     "جعلت التوترات المتزايدة بين القسمين بيئة العمل صعبة."
+    ],
+    [
+     "warns",
+     "يحذر",
+     "The weather report warns of heavy rain throughout the entire weekend.",
+     "يحذر تقرير الطقس من هطول أمطار غزيرة طوال عطلة نهاية الأسبوع."
+    ],
+    [
+     "risks",
+     "مخاطر",
+     "Investors should carefully evaluate the financial risks before starting a business.",
+     "يجب على المستثمرين تقييم المخاطر المالية بعناية قبل بدء عمل تجاري."
+    ],
+    [
+     "clashes",
+     "اشتباكات",
+     "Violent clashes broke out between rival groups in the city center.",
+     "اندلعت اشتباكات عنيفة بين مجموعات متنافسة في وسط المدينة."
+    ],
+    [
+     "deaths",
+     "وفيات",
+     "The health department reported a significant decrease in annual deaths.",
+     "أبلغت وزارة الصحة عن انخفاض كبير في الوفيات السنوية."
+    ],
+    [
+     "injuries",
+     "إصابات",
+     "He suffered minor injuries after falling during his morning exercise.",
+     "أصيب بجروح طفيفة بعد سقوطه أثناء ممارسة تمارينه الصباحية."
+    ],
+    [
+     "security",
+     "أمن",
+     "The building has strict security measures to protect all the employees.",
+     "يحتوي المبنى على إجراءات أمنية صارمة لحماية جميع الموظفين."
+    ],
+    [
+     "conflict",
+     "صراع",
+     "They tried to resolve the conflict through peaceful and open discussion.",
+     "حاولوا حل الصراع من خلال نقاش سلمي ومفتوح."
+    ],
+    [
+     "defend",
+     "يدافع",
+     "It is important to defend your ideas during a professional presentation.",
+     "من المهم أن تدافع عن أفكارك أثناء عرض تقديمي مهني."
+    ],
+    [
+     "proposed",
+     "مقترح",
+     "The committee reviewed the proposed changes to the company policy.",
+     "راجعت اللجنة التغييرات المقترحة على سياسة الشركة."
+    ],
+    [
+     "challenges",
+     "تحديات",
+     "Learning a new language presents many challenges for adult students.",
+     "يمثل تعلم لغة جديدة العديد من التحديات للطلاب البالغين."
+    ],
+    [
+     "survivors",
+     "ناجون",
+     "The rescue team searched for survivors after the natural disaster occurred.",
+     "بحث فريق الإنقاذ عن ناجين بعد وقوع الكارثة الطبيعية."
+    ],
+    [
+     "rescued",
+     "تم إنقاذهم",
+     "The firefighters rescued the family from the burning apartment building.",
+     "أنقذ رجال الإطفاء العائلة من مبنى الشقق المحترق."
+    ],
+    [
+     "strike",
+     "ضربة",
+     "The sudden strike caused significant damage to the infrastructure nearby.",
+     "تسببت الضربة المفاجئة في أضرار جسيمة للبنية التحتية المجاورة."
+    ],
+    [
+     "fighting",
+     "قتال",
+     "The intense fighting forced many residents to leave their homes immediately.",
+     "أجبر القتال العنيف العديد من السكان على مغادرة منازلهم على الفور."
+    ],
+    [
+     "political",
+     "سياسي",
+     "The candidate discussed his political views during the televised debate.",
+     "ناقش المرشح آراءه السياسية خلال المناظرة المتلفزة."
+    ]
+   ],
+   "translations": {
+    "a": "أداة تنكير",
+    "across": "عبر",
+    "actions": "أعمال",
+    "after": "بعد",
+    "against": "ضد",
+    "aircraft": "طائرة",
+    "airforce": "سلاح الجو",
+    "alejandro": "أليخاندرو",
+    "and": "و",
+    "anyone": "أي شخص",
+    "as": "بينما",
+    "at": "في",
+    "attacks": "هجمات",
+    "bangladesh": "بنغلاديش",
+    "bank": "ضفة",
+    "be": "يكون",
+    "but": "لكن",
+    "challenges": "تحديات",
+    "checkpoints": "نقاط تفتيش",
+    "clashes": "اشتباكات",
+    "closed": "أغلق",
+    "conflict": "نزاع",
+    "cuba": "كوبا",
+    "cuban": "كوبي",
+    "dead": "ميت",
+    "deaths": "وفيات",
+    "defend": "يدافع",
+    "diaz-canel": "دياز كانيل",
+    "does": "يفعل",
+    "due": "بسبب",
+    "earth": "أرض",
+    "faces": "يواجه",
+    "fighting": "قتال",
+    "fire": "نار",
+    "five": "خمسة",
+    "forces": "قوات",
+    "government": "حكومة",
+    "greater": "أكبر",
+    "hasina": "حسينة",
+    "havana": "هافانا",
+    "he": "هو",
+    "hell": "جحيم",
+    "his": "خاصته",
+    "if": "إذا",
+    "in": "في",
+    "injured": "مصاب",
+    "injuries": "إصابات",
+    "involving": "تتضمن",
+    "iran": "إيران",
+    "israel": "إسرائيل",
+    "itself": "نفسها",
+    "joined": "انضم",
+    "leader": "زعيم",
+    "least": "على الأقل",
+    "left": "تركت",
+    "libya": "ليبيا",
+    "meanwhile": "في غضون ذلك",
+    "miguel": "ميغيل",
+    "military": "عسكري",
+    "muniz": "مونيز",
+    "named": "يدعى",
+    "news": "أخبار",
+    "not": "ليس",
+    "occur": "تحدث",
+    "of": "من",
+    "on": "على",
+    "opened": "فتحت",
+    "operation": "عملية",
+    "operations": "عمليات",
+    "over": "بشأن",
+    "pacific": "المحيط الهادئ",
+    "people": "أشخاص",
+    "pilot": "طيار",
+    "political": "سياسي",
+    "position": "منصب",
+    "proposed": "مقترح",
+    "protesters": "متظاهرون",
+    "protests": "احتجاجات",
+    "quit": "استقال",
+    "recent": "حديثة",
+    "rescued": "تم إنقاذهم",
+    "result": "نتج",
+    "resumes": "تستأنف",
+    "rise": "تصاعد",
+    "risks": "مخاطر",
+    "sale": "بيع",
+    "says": "يقول",
+    "security": "أمن",
+    "seek": "تسعى",
+    "several": "عدة",
+    "sheikh": "شيخ",
+    "started": "بدأ",
+    "states": "يصرح",
+    "strike": "ضربة",
+    "supporting": "داعم",
+    "survivors": "ناجون",
+    "tehran": "طهران",
+    "tensions": "توترات",
+    "that": "أن",
+    "the": "ال",
+    "there": "هناك",
+    "thousands": "آلاف",
+    "three": "ثلاثة",
+    "to": "إلى",
+    "us": "الولايات المتحدة",
+    "war": "حرب",
+    "warned": "حذر",
+    "warns": "يحذر",
+    "were": "كانوا",
+    "west": "غرب",
+    "will": "سوف",
+    "with": "مع"
+   },
+   "exercises": [
+    {
+     "question": "What action did Israel take in the West Bank while protests occurred?",
+     "question_ar": "ما هو الإجراء الذي اتخذته إسرائيل في الضفة الغربية أثناء حدوث الاحتجاجات؟",
+     "options": [
+      "It opened all borders for trade",
+      "It started a military operation and closed checkpoints",
+      "It signed a peace treaty with protesters",
+      "It withdrew all military forces"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What was the result of the clashes in Bangladesh?",
+     "question_ar": "ما هي نتيجة الاشتباكات في بنغلاديش؟",
+     "options": [
+      "No injuries were reported",
+      "The government resigned immediately",
+      "At least five people died and over 60 were injured",
+      "The protesters successfully took over the government"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Why did US Airforce pilot Alejandro Muniz quit his position?",
+     "question_ar": "لماذا استقال طيار القوات الجوية الأمريكية أليخاندرو مونيز من منصبه؟",
+     "options": [
+      "Due to the war on Iran",
+      "To join the protests in Israel",
+      "Because of a proposed aircraft sale to Libya",
+      "He was rescued after a strike in the Pacific"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-20T03:18:30Z"
+ },
+ "review": {
+  "corrections": 4,
+  "issues": [
+   "3: Transliterated Sheikh Hasina to Arabic script.",
+   "4: Transliterated name to Arabic script."
+  ],
+  "status": "done",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "أخبار",
+   "en": "Protests and military operations occur across Israel and West Bank. Thousands of people joined protests against the government in Israel. Meanwhile, Israel started a military operation and closed checkpoints in the West Bank.",
+   "ar": "احتجاجات وعمليات عسكرية في إسرائيل والضفة الغربية. شارك آلاف الأشخاص في احتجاجات ضد الحكومة في إسرائيل. وفي الوقت نفسه، بدأت إسرائيل عملية عسكرية وأغلقت نقاط تفتيش في الضفة الغربية.",
+   "headline": "Protests and military operations occur across Israel and West Bank",
+   "headline_ar": "احتجاجات وعمليات عسكرية في إسرائيل والضفة الغربية",
+   "summary": "Thousands of people joined protests against the government in Israel. Meanwhile, Israel started a military operation and closed checkpoints in the West Bank.",
+   "summary_ar": "شارك آلاف الأشخاص في احتجاجات ضد الحكومة في إسرائيل. وفي الوقت نفسه، بدأت إسرائيل عملية عسكرية وأغلقت نقاط تفتيش في الضفة الغربية.",
+   "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel"
+  },
+  {
+   "topic": "أخبار دولية",
+   "en": "Tensions rise as Iran warns the US over military actions. Tehran warned the US of greater risks if fighting resumes. Meanwhile, a US Airforce pilot named Alejandro Muniz quit his position due to the war on Iran.",
+   "ar": "تصاعد التوترات مع تحذير إيران للولايات المتحدة بشأن العمليات العسكرية. حذرت طهران الولايات المتحدة من مخاطر أكبر في حال استئناف القتال. في غضون ذلك، استقال طيار في القوات الجوية الأمريكية يدعى أليخاندرو مونيز من منصبه بسبب الحرب على إيران.",
+   "headline": "Tensions rise as Iran warns the US over military actions",
+   "headline_ar": "تصاعد التوترات مع تحذير إيران للولايات المتحدة بشأن العمليات العسكرية",
+   "summary": "Tehran warned the US of greater risks if fighting resumes. Meanwhile, a US Airforce pilot named Alejandro Muniz quit his position due to the war on Iran.",
+   "summary_ar": "حذرت طهران الولايات المتحدة من مخاطر أكبر في حال استئناف القتال. في غضون ذلك، استقال طيار في القوات الجوية الأمريكية يدعى أليخاندرو مونيز من منصبه بسبب الحرب على إيران.",
+   "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military"
+  },
+  {
+   "topic": "بنغلاديش",
+   "en": "Clashes in Bangladesh result in several deaths and injuries. Security forces in Bangladesh opened fire on protesters supporting Sheikh Hasina. The clashes left at least five people dead and over 60 injured.",
+   "ar": "اشتباكات في بنغلاديش تسفر عن وفيات وإصابات. فتحت قوات الأمن في بنغلاديش النار على محتجين مؤيدين للشيخة حسينة. وأسفرت الاشتباكات عن مقتل خمسة أشخاص على الأقل وإصابة أكثر من 60 آخرين.",
+   "headline": "Clashes in Bangladesh result in several deaths and injuries",
+   "headline_ar": "اشتباكات في بنغلاديش تسفر عن وفيات وإصابات",
+   "summary": "Security forces in Bangladesh opened fire on protesters supporting Sheikh Hasina. The clashes left at least five people dead and over 60 injured.",
+   "summary_ar": "فتحت قوات الأمن في بنغلاديش النار على محتجين مؤيدين للشيخة حسينة. وأسفرت الاشتباكات عن مقتل خمسة أشخاص على الأقل وإصابة أكثر من 60 آخرين.",
+   "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests"
+  },
+  {
+   "topic": "كوبا",
+   "en": "Cuban leader warns of conflict if the US attacks. Miguel Diaz-Canel says that there will be ‘Hell on Earth’ if anyone attacks Cuba. He states that Havana does not seek war with the US but will defend itself.",
+   "ar": "الزعيم الكوبي يحذر من صراع في حال تعرضت بلاده لهجوم أمريكي. يقول ميغيل دياز كانيل إنه سيكون هناك «جحيم على الأرض» إذا هاجم أي شخص كوبا. ويؤكد أن هافانا لا تسعى للحرب مع الولايات المتحدة لكنها ستدافع عن نفسها.",
+   "headline": "Cuban leader warns of conflict if the US attacks",
+   "headline_ar": "الزعيم الكوبي يحذر من صراع في حال تعرضت بلاده لهجوم أمريكي",
+   "summary": "Miguel Diaz-Canel says that there will be ‘Hell on Earth’ if anyone attacks Cuba. He states that Havana does not seek war with the US but will defend itself.",
+   "summary_ar": "يقول ميغيل دياز كانيل إنه سيكون هناك «جحيم على الأرض» إذا هاجم أي شخص كوبا. ويؤكد أن هافانا لا تسعى للحرب مع الولايات المتحدة لكنها ستدافع عن نفسها.",
+   "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades"
+  },
+  {
+   "topic": "أخبار عسكرية",
+   "en": "Recent news involving US military operations. A proposed US military aircraft sale to Libya faces political challenges. Meanwhile, three survivors were rescued after a US military strike in the Pacific.",
+   "ar": "أخبار حديثة تتعلق بعمليات عسكرية أمريكية. تواجه صفقة مقترحة لبيع طائرات عسكرية أمريكية إلى ليبيا تحديات سياسية. وفي الوقت نفسه، تم إنقاذ ثلاثة ناجين بعد ضربة عسكرية أمريكية في المحيط الهادئ.",
+   "headline": "Recent news involving US military operations",
+   "headline_ar": "أخبار حديثة تتعلق بعمليات عسكرية أمريكية",
+   "summary": "A proposed US military aircraft sale to Libya faces political challenges. Meanwhile, three survivors were rescued after a US military strike in the Pacific.",
+   "summary_ar": "تواجه صفقة مقترحة لبيع طائرات عسكرية أمريكية إلى ليبيا تحديات سياسية. وفي الوقت نفسه، تم إنقاذ ثلاثة ناجين بعد ضربة عسكرية أمريكية في المحيط الهادئ.",
+   "source": "الجزيرة الإنجليزية · 19 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces"
+  }
+ ],
+ "words": [
+  [
+   "protests",
+   "احتجاجات",
+   "The workers held protests to demand better pay and working conditions.",
+   "نظم العمال احتجاجات للمطالبة بأجور وظروف عمل أفضل."
+  ],
+  [
+   "military",
+   "عسكري",
+   "The government increased military spending to strengthen national security.",
+   "زادت الحكومة الإنفاق العسكري لتعزيز الأمن القومي."
+  ],
+  [
+   "operations",
+   "عمليات",
+   "The company is expanding its operations into new international markets.",
+   "توسع الشركة عملياتها في أسواق دولية جديدة."
+  ],
+  [
+   "checkpoints",
+   "نقاط تفتيش",
+   "Police set up checkpoints along the highway to monitor traffic safety.",
+   "أقامت الشرطة نقاط تفتيش على طول الطريق السريع لمراقبة سلامة المرور."
+  ],
+  [
+   "tensions",
+   "توترات",
+   "Rising tensions between the two departments made the office environment difficult.",
+   "جعلت التوترات المتزايدة بين القسمين بيئة العمل صعبة."
+  ],
+  [
+   "warns",
+   "يحذر",
+   "The weather report warns of heavy rain throughout the entire weekend.",
+   "يحذر تقرير الطقس من هطول أمطار غزيرة طوال عطلة نهاية الأسبوع."
+  ],
+  [
+   "risks",
+   "مخاطر",
+   "Investors should carefully evaluate the financial risks before starting a business.",
+   "يجب على المستثمرين تقييم المخاطر المالية بعناية قبل بدء عمل تجاري."
+  ],
+  [
+   "clashes",
+   "اشتباكات",
+   "Violent clashes broke out between rival groups in the city center.",
+   "اندلعت اشتباكات عنيفة بين مجموعات متنافسة في وسط المدينة."
+  ],
+  [
+   "deaths",
+   "وفيات",
+   "The health department reported a significant decrease in annual deaths.",
+   "أبلغت وزارة الصحة عن انخفاض كبير في الوفيات السنوية."
+  ],
+  [
+   "injuries",
+   "إصابات",
+   "He suffered minor injuries after falling during his morning exercise.",
+   "أصيب بجروح طفيفة بعد سقوطه أثناء ممارسة تمارينه الصباحية."
+  ],
+  [
+   "security",
+   "أمن",
+   "The building has strict security measures to protect all the employees.",
+   "يحتوي المبنى على إجراءات أمنية صارمة لحماية جميع الموظفين."
+  ],
+  [
+   "conflict",
+   "صراع",
+   "They tried to resolve the conflict through peaceful and open discussion.",
+   "حاولوا حل الصراع من خلال نقاش سلمي ومفتوح."
+  ],
+  [
+   "defend",
+   "يدافع",
+   "It is important to defend your ideas during a professional presentation.",
+   "من المهم أن تدافع عن أفكارك أثناء عرض تقديمي مهني."
+  ],
+  [
+   "proposed",
+   "مقترح",
+   "The committee reviewed the proposed changes to the company policy.",
+   "راجعت اللجنة التغييرات المقترحة على سياسة الشركة."
+  ],
+  [
+   "challenges",
+   "تحديات",
+   "Learning a new language presents many challenges for adult students.",
+   "يمثل تعلم لغة جديدة العديد من التحديات للطلاب البالغين."
+  ],
+  [
+   "survivors",
+   "ناجون",
+   "The rescue team searched for survivors after the natural disaster occurred.",
+   "بحث فريق الإنقاذ عن ناجين بعد وقوع الكارثة الطبيعية."
+  ],
+  [
+   "rescued",
+   "تم إنقاذهم",
+   "The firefighters rescued the family from the burning apartment building.",
+   "أنقذ رجال الإطفاء العائلة من مبنى الشقق المحترق."
+  ],
+  [
+   "strike",
+   "ضربة",
+   "The sudden strike caused significant damage to the infrastructure nearby.",
+   "تسببت الضربة المفاجئة في أضرار جسيمة للبنية التحتية المجاورة."
+  ],
+  [
+   "fighting",
+   "قتال",
+   "The intense fighting forced many residents to leave their homes immediately.",
+   "أجبر القتال العنيف العديد من السكان على مغادرة منازلهم على الفور."
+  ],
+  [
+   "political",
+   "سياسي",
+   "The candidate discussed his political views during the televised debate.",
+   "ناقش المرشح آراءه السياسية خلال المناظرة المتلفزة."
+  ]
+ ],
+ "translations": {
+  "a": "أداة تنكير",
+  "across": "عبر",
+  "actions": "أعمال",
+  "after": "بعد",
+  "against": "ضد",
+  "aircraft": "طائرة",
+  "airforce": "سلاح الجو",
+  "alejandro": "أليخاندرو",
+  "and": "و",
+  "anyone": "أي شخص",
+  "as": "بينما",
+  "at": "في",
+  "attacks": "هجمات",
+  "bangladesh": "بنغلاديش",
+  "bank": "ضفة",
+  "be": "يكون",
+  "but": "لكن",
+  "challenges": "تحديات",
+  "checkpoints": "نقاط تفتيش",
+  "clashes": "اشتباكات",
+  "closed": "أغلق",
+  "conflict": "نزاع",
+  "cuba": "كوبا",
+  "cuban": "كوبي",
+  "dead": "ميت",
+  "deaths": "وفيات",
+  "defend": "يدافع",
+  "diaz-canel": "دياز كانيل",
+  "does": "يفعل",
+  "due": "بسبب",
+  "earth": "أرض",
+  "faces": "يواجه",
+  "fighting": "قتال",
+  "fire": "نار",
+  "five": "خمسة",
+  "forces": "قوات",
+  "government": "حكومة",
+  "greater": "أكبر",
+  "hasina": "حسينة",
+  "havana": "هافانا",
+  "he": "هو",
+  "hell": "جحيم",
+  "his": "خاصته",
+  "if": "إذا",
+  "in": "في",
+  "injured": "مصاب",
+  "injuries": "إصابات",
+  "involving": "تتضمن",
+  "iran": "إيران",
+  "israel": "إسرائيل",
+  "itself": "نفسها",
+  "joined": "انضم",
+  "leader": "زعيم",
+  "least": "على الأقل",
+  "left": "تركت",
+  "libya": "ليبيا",
+  "meanwhile": "في غضون ذلك",
+  "miguel": "ميغيل",
+  "military": "عسكري",
+  "muniz": "مونيز",
+  "named": "يدعى",
+  "news": "أخبار",
+  "not": "ليس",
+  "occur": "تحدث",
+  "of": "من",
+  "on": "على",
+  "opened": "فتحت",
+  "operation": "عملية",
+  "operations": "عمليات",
+  "over": "بشأن",
+  "pacific": "المحيط الهادئ",
+  "people": "أشخاص",
+  "pilot": "طيار",
+  "political": "سياسي",
+  "position": "منصب",
+  "proposed": "مقترح",
+  "protesters": "متظاهرون",
+  "protests": "احتجاجات",
+  "quit": "استقال",
+  "recent": "حديثة",
+  "rescued": "تم إنقاذهم",
+  "result": "نتج",
+  "resumes": "تستأنف",
+  "rise": "تصاعد",
+  "risks": "مخاطر",
+  "sale": "بيع",
+  "says": "يقول",
+  "security": "أمن",
+  "seek": "تسعى",
+  "several": "عدة",
+  "sheikh": "شيخ",
+  "started": "بدأ",
+  "states": "يصرح",
+  "strike": "ضربة",
+  "supporting": "داعم",
+  "survivors": "ناجون",
+  "tehran": "طهران",
+  "tensions": "توترات",
+  "that": "أن",
+  "the": "ال",
+  "there": "هناك",
+  "thousands": "آلاف",
+  "three": "ثلاثة",
+  "to": "إلى",
+  "us": "الولايات المتحدة",
+  "war": "حرب",
+  "warned": "حذر",
+  "warns": "يحذر",
+  "were": "كانوا",
+  "west": "غرب",
+  "will": "سوف",
+  "with": "مع"
+ },
+ "exercises": [
+  {
+   "question": "What action did Israel take in the West Bank while protests occurred?",
+   "question_ar": "ما هو الإجراء الذي اتخذته إسرائيل في الضفة الغربية أثناء حدوث الاحتجاجات؟",
+   "options": [
+    "It opened all borders for trade",
+    "It started a military operation and closed checkpoints",
+    "It signed a peace treaty with protesters",
+    "It withdrew all military forces"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What was the result of the clashes in Bangladesh?",
+   "question_ar": "ما هي نتيجة الاشتباكات في بنغلاديش؟",
+   "options": [
+    "No injuries were reported",
+    "The government resigned immediately",
+    "At least five people died and over 60 were injured",
+    "The protesters successfully took over the government"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Why did US Airforce pilot Alejandro Muniz quit his position?",
+   "question_ar": "لماذا استقال طيار القوات الجوية الأمريكية أليخاندرو مونيز من منصبه؟",
+   "options": [
+    "Due to the war on Iran",
+    "To join the protests in Israel",
+    "Because of a proposed aircraft sale to Libya",
+    "He was rescued after a strike in the Pacific"
+   ],
+   "answer": 0
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

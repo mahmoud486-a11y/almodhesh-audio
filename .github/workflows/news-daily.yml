@@ -8,6 +8,9 @@ on:
   # جدولة GitHub قد تتأخر ساعة أو أكثر (قيس 83–108 دقيقة في 14–15 ديسمبر)، لذا نضع مواعيد كثيرة: التشغيلات الاحتياطية تخرج بصمت
   # خلال ثوانٍ إذا اكتمل درس اليوم (أو لم يحن وقت المحاولة التالية)، وإلا تحاول من جديد. القرار مبني على ساعة أوتاوا الفعلية
   # (بوابة scripts/reliability.py) لا على ساعة الـcron: لذا تفيد حتى التشغيلات المتأخرة.
+  # سياسة الإشعارات الهادئة: محاولة لم تكتمل تنتهي التشغيلة «ناجحة تقنيًا» (continue-on-error) فلا يصل بريد فشل GitHub؛
+  # الحقيقة تبقى ظاهرة: تحذير في سجل التشغيلة وملخصها، وaudio/daily-state.json. بريد واحد فقط يوميًا إن لم يُنشر الدرس
+  # بحلول 11:00 مساءً أوتاوا، وبريد فوري لخطر مالي/أمني حقيقي فقط.
   # صيفًا (EDT): 13:xx UTC | شتاءً (EST): 14:xx UTC.
   schedule:
     - cron: "0 13 * * *"
@@ -28,6 +31,9 @@ on:
     - cron: "17 20 * * *"
     - cron: "17 22 * * *"
     - cron: "17 0 * * *"
+    # البلاغ اليومي الوحيد (11:00 مساءً أوتاوا): 03:17 UTC صيفًا و04:17 شتاءً؛ السكربت يتحقق من الساعة الفعلية ويتجاهل الأخرى.
+    - cron: "17 3 * * *"
+    - cron: "17 4 * * *"
 
 permissions:
   contents: write
@@ -72,19 +78,33 @@ jobs:
       - name: Generate lesson and audio (checkpointed, resumable)
         id: gen
         if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
         env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_LESSON_VOICE_ID: ${{ vars.ELEVENLABS_LESSON_VOICE_ID }}
           ELEVENLABS_LESSON_MODEL_ID: ${{ vars.ELEVENLABS_LESSON_MODEL_ID }}
           CHECKPOINT_COMMIT: "1"
         run: python scripts/news_daily.py
+      - name: Record attempt outcome (visible, but no failure email)
+        if: ${{ always() && steps.gate.outputs.run == 'true' }}
+        run: |
+          if [ "${{ steps.gen.outcome }}" = "success" ]; then
+            echo "✅ المحاولة اكتملت." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning title=محاولة لم تكتمل (تُعاد تلقائيًا؛ لا بريد)::السبب في خطوة التوليد وفي audio/daily-state.json"
+            echo "⛔ المحاولة لم تكتمل. ستُعاد تلقائيًا ضمن حدود اليوم. لا بريد إلا عند 11:00 مساءً إن بقي الدرس غير منشور." >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Build site data
         if: ${{ always() && steps.gate.outputs.run == 'true' }}
+        continue-on-error: true
         run: python scripts/build_site_data.py --apply
       - name: Commit
         id: commit
         if: ${{ always() && steps.gate.outputs.run == 'true' }}
+        continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -98,7 +118,8 @@ jobs:
           done
           exit 1
       - name: Close failure issue after success
-        if: ${{ success() && steps.gate.outputs.run == 'true' }}
+        if: ${{ steps.gen.outcome == 'success' && steps.gate.outputs.run == 'true' }}
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
@@ -106,16 +127,23 @@ jobs:
         run: |
           export DAY=$(TZ="$TIMEZONE" date +%F)
           python3 scripts/notify_failure.py --resolve
-      # بلاغ البريد فقط عند استمرار العطل (3 محاولات فاشلة أو تأخر الدرس بعد 11:00): لا بريد لكل محاولة. يبقى آخر درس صالح منشورًا.
-      - name: Open failure issue (email notification, only if the problem persists)
-        if: ${{ (failure() || cancelled()) && steps.gate.outputs.run == 'true' }}
+      # فحص أمني مجاني: مفتاح ظاهر في المستودع العام = بلاغ فوري واحد.
+      - name: Security scan (immediate alert only on a real exposed key)
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/security_scan.py
+      # البلاغ اليومي الوحيد: 11:00 مساءً أوتاوا إن لم يُنشر درس اليوم (مرة واحدة، بلا تكرار). غير ذلك يخرج بصمت.
+      - name: Daily alert (only at 11 PM Ottawa, only if today's lesson is unpublished)
+        if: ${{ always() }}
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          export DAY=$(TZ="$TIMEZONE" date +%F)
-          python3 scripts/notify_failure.py --if-persistent
+        run: python3 scripts/notify_failure.py --daily-alert
 
   deploy:
     needs: lesson

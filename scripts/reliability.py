@@ -24,8 +24,7 @@ MAX_ATTEMPTS = 8          # محاولات توليد الدرس في اليوم
 COOLDOWN_MIN = 20         # أقل فاصل بين نهاية محاولة وبداية التي تليها
 START_HOUR = 9            # لا محاولة مجدولة قبل 9:00 بتوقيت أوتاوا
 LAST_HOUR = 23            # آخر وقت للمحاولات المجدولة (ينتهي اليوم عند منتصف الليل)
-ISSUE_AFTER_ATTEMPTS = 3  # لا بلاغ بريد قبل 3 محاولات فاشلة أو تأخر الدرس عن 11:00
-ISSUE_AFTER_HOUR = 11
+ALERT_HOUR = 23           # سياسة الهدوء: بلاغ واحد فقط في اليوم، عند الساعة 11:00 مساءً بتوقيت أوتاوا، إن بقي درس اليوم غير منشور
 STATE_REL = "audio/daily-state.json"
 PAGES_LATEST = "https://mahmoud486-a11y.github.io/almodhesh-audio/latest.json"
 
@@ -123,12 +122,21 @@ def deployed_latest(opener=urllib.request.urlopen, url: str = PAGES_LATEST) -> s
         return None
 
 
-def issue_needed(day: str, now_local: datetime, state: dict, published: bool) -> bool:
-    """بلاغ البريد يُفتح فقط عند استمرار العطل: 3 محاولات فاشلة، أو لم يُنشر الدرس بعد 11:00."""
-    if published:
-        return False
-    attempts = int(day_state(state, day).get("attempts", 0))
-    return attempts >= ISSUE_AFTER_ATTEMPTS or now_local.hour >= ISSUE_AFTER_HOUR
+def alert_day(now_local: datetime) -> str | None:
+    """اليوم المطلوب فحصه للبلاغ اليومي الوحيد: 11 مساءً لليوم نفسه، أو بعد منتصف الليل (تأخر جدولة GitHub) لليوم السابق. وإلا لا شيء."""
+    if now_local.hour == ALERT_HOUR:
+        return now_local.strftime("%Y-%m-%d")
+    if now_local.hour == 0:
+        return (now_local - timedelta(days=1)).strftime("%Y-%m-%d")
+    return None
+
+
+def alert_needed(day: str, published: bool, deployed_date: str | None) -> bool:
+    """لا بلاغ إلا إذا لم يُنشر درس اليوم فعلًا: غير مكتمل محليًا، أو منشور في المستودع لكن الموقع الحي ما زال على يوم آخر.
+    (تعذّر قراءة الموقع الحي = مجهول: لا بلاغ كاذب.)"""
+    if not published:
+        return True
+    return deployed_date is not None and deployed_date != day
 
 
 def commit_push(message: str, paths: list[str], run=subprocess.run, retries: int = 3, sleep=None) -> bool:

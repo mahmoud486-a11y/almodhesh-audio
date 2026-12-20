@@ -17,9 +17,10 @@ START = "2026-12-16"
 class ArchiveResetTests(unittest.TestCase):
     def test_only_first_day_lesson_in_site(self):
         keys = sorted(p.stem for p in (ROOT / "site/lessons").glob("20*.json"))
-        self.assertEqual(keys, [START])
-        self.assertEqual(json.loads((ROOT / "site/latest.json").read_text())["lesson"], START)
-        self.assertEqual([l["key"] for l in bsd.load_lessons()], [START])
+        self.assertEqual(keys[0], START)                      # أول درس في الأرشيف
+        self.assertTrue(all(k >= START for k in keys))        # لا شيء قبله، ويُضاف بعده الجديد فقط
+        self.assertTrue(all(l["key"] >= START for l in bsd.load_lessons()))
+        self.assertEqual(json.loads((ROOT / "site/latest.json").read_text())["lesson"], keys[-1])
 
     def test_config_start(self):
         self.assertEqual(json.loads((ROOT / "config/archive.json").read_text())["start"], START)
@@ -30,7 +31,7 @@ class ArchiveResetTests(unittest.TestCase):
         shutil.copy(ROOT / "backups/pre-2026-12-16/lessons/2026-12-10.json", ghost)
         try:
             self.assertFalse(bsd.is_live_key("2026-12-10", bsd.LESSONS_DIR))
-            self.assertEqual([l["key"] for l in bsd.load_lessons()], [START])
+            self.assertNotIn("2026-12-10", [l["key"] for l in bsd.load_lessons()])
         finally:
             ghost.unlink()
 

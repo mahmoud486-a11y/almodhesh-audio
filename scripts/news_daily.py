@@ -417,8 +417,16 @@ def main(argv: list[str] | None = None) -> int:
         dl.summary(f"⏹ {e}")
         outcome = "expired"
         return 0
+    except nl.Critical as e:  # خطر مالي حقيقي: بلاغ فوري وحيد (لا يتكرر)
+        import notify_failure as nf
+        nf.alert_critical("financial", str(e))
+        print(f"::error title=خطر مالي::{e}")
+        nl.record_stop(str(e))
+        dl.summary(f"🚨 {e}")
+        outcome = "stopped-critical"
+        return 2
     except nl.Stop as e:
-        print(f"::error title=إيقاف آمن::{e}")
+        print(f"::warning title=محاولة لم تكتمل (ستُعاد تلقائيًا)::{e}"[:900])
         nl.record_stop(str(e))
         dl.summary(f"⛔ {e}")
         outcome = "stopped"

@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: word-examples
@@ -18,6 +19,7 @@ concurrency:
 
 jobs:
   examples:
+    continue-on-error: true  # إثراء اختياري: فشله لا يُرسل بريدًا (يبقى في السجل)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:

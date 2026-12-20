@@ -24,8 +24,10 @@ import news_daily as nd  # noqa: E402
 
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODELS = [m for m in os.environ.get("GROQ_MODELS", "openai/gpt-oss-120b,qwen/qwen3.8-27b").split(",") if m.strip()]
-GROQ_DAILY_MAX = 60       # سقف ذاتي لطلبات Groq في اليوم (الحد المجاني أعلى بكثير): لا استنزاف ولا مفاجآت
-GROQ_PACE = 6             # ثوانٍ بين طلبات Groq (حد الرموز في الدقيقة مجانًا منخفض)
+GROQ_DAILY_MAX = 80       # سقف ذاتي لطلبات Groq في اليوم (الحد المجاني المقاس فعليًا: 100 طلب/يوم و8000 رمز/دقيقة)
+GROQ_PACE = 3             # ثوانٍ بين طلبات Groq؛ والتهدئة الفعلية تتبع ترويسات الرموز المتبقية
+GROQ_MAX_TOKENS = {"select": 500, "story": 1400, "words": 3200, "glossary": 2200, "exercises": 1600}
+GROQ_RETRY_WAIT_MAX = 70  # 429 بسبب حد الدقيقة (ينتهي خلال ثوانٍ): انتظار واحد ثم إعادة واحدة؛ 429 اليومي (ساعات) = توقف فورًا
 GLOSSARY_CHUNK = 45
 DRAFT_KEEP_DAYS = 3
 
@@ -73,6 +75,22 @@ def groq_count(day: str) -> None:
     dl.write_json(groq_usage_path(), u)
 
 
+def _secs(v) -> float:
+    """"1h55m12s" / "52.095s" / "18" → ثوانٍ (غير مفهوم = 0)."""
+    try:
+        m = re.fullmatch(r"(?:(\d+)h)?(?:(\d+)m)?(?:([\d.]+)s?)?", str(v).strip())
+        return int(m.group(1) or 0) * 3600 + int(m.group(2) or 0) * 60 + float(m.group(3) or 0) if m else 0.0
+    except (ValueError, AttributeError):
+        return 0.0
+
+
+def _hdr(h, name):
+    try:
+        return h.get(name) if h is not None else None
+    except Exception:
+        return None
+
+
 def call_groq(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None, deadline: float | None = None,
               clock=time.monotonic, day: str | None = None, sleep=time.sleep, pace: float = GROQ_PACE, timeout: int = 60) -> dict:
     """طلب واحد إلى Groq (الطبقة المجانية). 429/أي خطأ = Stop فورًا بلا إعادة (الانتقال للمزوّد التالي). لا معاملات مدفوعة. لا يطبع المفتاح."""
@@ -84,24 +102,47 @@ def call_groq(text: str, api_key: str, opener=urllib.request.urlopen, models: li
     if deadline is not None and clock() >= deadline:
         raise nl.Stop("Groq: انتهت الميزانية الزمنية للتشغيلة")
     model = (models or GROQ_MODELS)[0]
-    body = json.dumps({"model": model, "messages": [{"role": "system", "content": "You are a careful bilingual (English/Arabic) news editor. Reply with valid JSON only."},
-                                                    {"role": "user", "content": text}],
-                       "response_format": {"type": "json_object"}, "temperature": 0.2, "max_completion_tokens": 3500}).encode()
+    m = re.search(r"\[\[PART:(\w+)", text)
+    payload = {"model": model, "messages": [{"role": "system", "content": "You are a careful bilingual (English/Arabic) news editor. Reply with valid JSON only."},
+                                            {"role": "user", "content": text}],
+               "response_format": {"type": "json_object"}, "temperature": 0.2,
+               "max_completion_tokens": GROQ_MAX_TOKENS.get(m.group(1) if m else "", 3000)}
+    if "gpt-oss" in model:
+        payload["reasoning_effort"] = "low"      # أقل رموز استدلال = أقل استهلاكًا لحد الرموز المجاني
+    body = json.dumps(payload).encode()
     req = urllib.request.Request(GROQ_URL, data=body, method="POST",
                                  headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json", "User-Agent": "almodhesh-personal-learning/1.0"})
-    groq_count(day)
-    if pace:
-        sleep(pace)
-    try:
-        data = json.load(opener(req, timeout=timeout))
-        content = re.sub(r"<think>.*?</think>", "", data["choices"][0]["message"]["content"], flags=re.S).strip()  # نماذج الاستدلال قد تُلحق تفكيرها
-        return json.loads(content)
-    except urllib.error.HTTPError as e:
-        raise nl.Stop(f"Groq {model}: HTTP {e.code}") from None
-    except (urllib.error.URLError, TimeoutError, OSError) as e:
-        raise nl.Stop(f"Groq {model}: {type(e).__name__}") from None
-    except (KeyError, IndexError, ValueError, TypeError) as e:
-        raise nl.Stop(f"Groq {model}: bad response {type(e).__name__}") from None
+    for attempt in (1, 2):
+        groq_count(day)
+        if pace:
+            sleep(pace)
+        try:
+            resp = opener(req, timeout=timeout)
+            h = getattr(resp, "headers", None)
+            data = json.load(resp)
+            content = re.sub(r"<think>.*?</think>", "", data["choices"][0]["message"]["content"], flags=re.S).strip()  # نماذج الاستدلال قد تُلحق تفكيرها
+            out = json.loads(content)
+            left, reset = _hdr(h, "x-ratelimit-remaining-tokens"), _secs(_hdr(h, "x-ratelimit-reset-tokens"))
+            if left is not None and str(left).isdigit() and int(left) < 4000 and 0 < reset <= GROQ_RETRY_WAIT_MAX:
+                sleep(reset + 1)                  # نترك نافذة الدقيقة تتجدد قبل الطلب التالي بدل أن نصطدم بـ429
+            return out
+        except urllib.error.HTTPError as e:
+            wait = _secs(_hdr(getattr(e, "headers", None), "retry-after"))
+            if e.code == 429 and attempt == 1 and 0 < wait <= GROQ_RETRY_WAIT_MAX and groq_calls_today(day) < GROQ_DAILY_MAX \
+                    and not (deadline is not None and clock() + wait >= deadline):
+                sleep(wait + 1)
+                continue
+            detail = ""
+            try:
+                detail = json.loads(e.read() or b"{}").get("error", {}).get("message", "")[:160]
+            except Exception:
+                pass
+            raise nl.Stop(f"Groq {model}: HTTP {e.code} {detail}".strip()) from None
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            raise nl.Stop(f"Groq {model}: {type(e).__name__}") from None
+        except (KeyError, IndexError, ValueError, TypeError) as e:
+            raise nl.Stop(f"Groq {model}: bad response {type(e).__name__}") from None
+    raise nl.Stop(f"Groq {model}: rate limited")
 
 
 # ---------------------------------------------------------------- سلسلة المزوّدين
@@ -114,7 +155,7 @@ class Chain:
         self.deadline, self.clock, self.pass_deadline = deadline, clock, pass_deadline
         gm = list(models or nd.MODELS)
         self.sequence = [("gemini", gm[0])] + ([("groq", m) for m in (groq_models or GROQ_MODELS)[:2]] if (groq and groq_key) else []) \
-            + [("gemini", gm[0])] + [("gemini", m) for m in gm[1:]]
+            + [("gemini", gm[0])] + ([("groq", (groq_models or GROQ_MODELS)[0])] if (groq and groq_key) else []) + [("gemini", m) for m in gm[1:]]
         self.failures: dict[tuple[str, str], int] = {}
         self.history: list[str] = []
 

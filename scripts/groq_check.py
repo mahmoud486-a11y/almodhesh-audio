@@ -53,7 +53,7 @@ def pick(ids: list[str]) -> list[str]:
         for m in ok:
             if pref in m and m not in ranked:
                 ranked.append(m)
-    return ranked[:4]
+    return ranked[:2]
 
 
 class Meter:
@@ -114,7 +114,7 @@ def main() -> int:
     say(f"✔ المفتاح يعمل. النماذج النشطة ({len(ids)}): " + ", ".join(ids))
     tmp = Path(tempfile.mkdtemp())
     dl.ROOT = tmp  # كل ما يُكتب (المسودات، سجل الاستخدام) في مجلد مؤقت
-    lp.GROQ_DAILY_MAX = 200
+    lp.GROQ_DAILY_MAX = 70
     dictionary = {}
     try:
         dictionary = bsd.merged_translations(bsd.load_lessons(Path("site/lessons")))

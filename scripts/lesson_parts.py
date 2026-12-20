@@ -94,7 +94,8 @@ def call_groq(text: str, api_key: str, opener=urllib.request.urlopen, models: li
         sleep(pace)
     try:
         data = json.load(opener(req, timeout=timeout))
-        return json.loads(data["choices"][0]["message"]["content"])
+        content = re.sub(r"<think>.*?</think>", "", data["choices"][0]["message"]["content"], flags=re.S).strip()  # نماذج الاستدلال قد تُلحق تفكيرها
+        return json.loads(content)
     except urllib.error.HTTPError as e:
         raise nl.Stop(f"Groq {model}: HTTP {e.code}") from None
     except (urllib.error.URLError, TimeoutError, OSError) as e:

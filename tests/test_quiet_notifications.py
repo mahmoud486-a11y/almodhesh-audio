@@ -42,18 +42,34 @@ class FakeGh:
 
 
 class DailyWorkflowIsQuiet(unittest.TestCase):
-    def test_generation_failure_does_not_fail_the_run(self):
+    def test_failed_generation_is_reported_truthfully_never_masked(self):
         steps = {s.get("name"): s for s in Y("news-daily.yml")["jobs"]["lesson"]["steps"]}
         gen = steps["Generate lesson and audio (checkpointed, resumable)"]
-        self.assertTrue(gen["continue-on-error"])
+        self.assertNotIn("continue-on-error", gen)            # الفشل الحقيقي يبقى فشلًا في سجل GitHub
+        for n, st in steps.items():
+            if n and not n.startswith("Offline tests"):
+                self.assertNotIn("continue-on-error", st, n)
+        # لكن الخطوات اللاحقة (حفظ الأجزاء المكتملة، البلاغ اليومي، الفحص الأمني) تعمل حتى بعد الفشل
         for n in ("Build site data", "Commit"):
-            self.assertTrue(steps[n]["continue-on-error"], n)
+            self.assertIn("always()", steps[n]["if"], n)
 
-    def test_failure_stays_visible_not_hidden(self):
+    def test_no_job_or_workflow_masks_failures(self):
+        for f in ("news-daily.yml", "word-audio.yml", "word-context.yml", "word-examples.yml", "deploy-pages.yml"):
+            for jname, job in Y(f)["jobs"].items():
+                self.assertNotIn("continue-on-error", job, f"{f}:{jname}")
+
+    def test_failed_attempt_is_documented_in_summary(self):
         s = W("news-daily.yml")
-        self.assertIn("::warning title=محاولة لم تكتمل", s)
+        self.assertIn("حالة التشغيلة صادقة", s)
         self.assertIn("steps.gen.outcome", s)
-        self.assertIn("audio/daily-state.json", s)
+        self.assertIn("audio/drafts", s)
+
+    def test_groq_key_only_via_secret_and_only_in_generation_step(self):
+        s = W("news-daily.yml")
+        self.assertEqual(s.count("secrets.GROQ_API_KEY"), 1)
+        self.assertIn("${{ secrets.GROQ_API_KEY }}", s)
+        for f in ("word-audio.yml", "word-context.yml", "word-examples.yml", "deploy-pages.yml"):
+            self.assertNotIn("GROQ", W(f))
 
     def test_no_per_failure_issue_and_success_only_closes_on_real_success(self):
         s = W("news-daily.yml")
@@ -78,9 +94,7 @@ class DailyWorkflowIsQuiet(unittest.TestCase):
 
 
 class OptionalWorkflowsAreQuiet(unittest.TestCase):
-    def test_optional_jobs_never_fail_the_run_and_wait_for_the_lesson(self):
-        for f, job in (("word-audio.yml", "words"), ("word-context.yml", "context"), ("word-examples.yml", "examples")):
-            self.assertTrue(Y(f)["jobs"][job]["continue-on-error"], f)
+    def test_optional_jobs_wait_for_the_lesson(self):
         for f in ("word-audio.yml", "word-context.yml"):
             steps = Y(f)["jobs"]["words" if "audio" in f else "context"]["steps"]
             gate = next(s for s in steps if s.get("id") == "ready")
@@ -93,10 +107,6 @@ class OptionalWorkflowsAreQuiet(unittest.TestCase):
         names = [s.get("name") for s in steps]
         self.assertLess(names.index("Offline tests"), names.index("Generate word recordings (guarded)"))
         self.assertNotIn("continue-on-error", steps[names.index("Offline tests")])   # الاختبار الفاشل يمنع التوليد المدفوع
-
-    def test_deploy_failures_are_silent_but_retried(self):
-        d = Y("deploy-pages.yml")["jobs"]
-        self.assertTrue(d["build"]["continue-on-error"] and d["deploy"]["continue-on-error"])
 
     def test_gate_only_after_lesson_published(self):
         with tempfile.TemporaryDirectory() as t:

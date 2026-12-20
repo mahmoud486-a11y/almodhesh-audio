@@ -21,6 +21,7 @@ from html import unescape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_site_data as bsd  # noqa: E402
 import daily_lesson as dl  # noqa: E402
 import news_lesson as nl  # noqa: E402
 
@@ -156,7 +157,7 @@ def apply_review(data: dict, rev: dict) -> tuple[list[str], dict]:
 TRANSIENT = {500, 502, 503, 504}  # أعطال مؤقتة في الطبقة المجانية: تُعاد المحاولة بتمهّل قصير ثم ننتقل لنموذج آخر
 RETRY_WAITS = (10, 25)   # ثوانٍ؛ المحاولات الطويلة تُوزَّع على تشغيلات لاحقة بدل الانتظار داخل تشغيلة واحدة
 HTTP_TIMEOUT = 100       # ثانية لكل طلب (كان 240: مهلة واحدة تستهلك أربع دقائق)
-TIME_BUDGET = 420        # ميزانية Gemini لكل تشغيلة (ثوانٍ): بعدها نتوقف ونترك المحاولة للتشغيلة التالية (تمنع تشغيلات 19 دقيقة)
+TIME_BUDGET = 540        # ميزانية Gemini لكل تشغيلة (ثوانٍ): بعدها نتوقف ونترك المحاولة للتشغيلة التالية (تمنع تشغيلات 19 دقيقة)
 
 
 def call_gemini(text: str, api_key: str, opener=urllib.request.urlopen, models: list[str] | None = None,
@@ -201,6 +202,48 @@ def example_errors(w: dict) -> list[str]:
     return [] if dl.ARABIC.search(ar) else [f"word '{w.get('en')}': example needs an Arabic translation"]
 
 
+def story_errors(n: int, s: dict, by_id: dict, feed_text: str, original_headlines: bool) -> tuple[list[str], tuple[str, str] | None]:
+    """فحص قصة واحدة (نفس قواعد validate بالضبط): يعيد (الأخطاء، (نص الإنجليزية، نص العربية)) والنص None إن كانت المصادر غير صالحة."""
+    errs: list[str] = []
+    ids = s.get("news_ids") or []
+    srcs = [by_id.get(i) for i in ids]
+    if not ids or len(ids) > 3 or not all(srcs):
+        errs.append(f"story {n}: invalid news_ids")
+        return errs, None
+    head, summ = s.get("headline", "").strip(), s.get("summary", "").strip()
+    if original_headlines:
+        if head != srcs[0]["title"]:
+            errs.append(f"story {n}: headline must be the exact RSS title")
+    else:
+        norm = lambda t: re.sub(r"\W+", " ", t).strip().lower()  # noqa: E731
+        if not 2 <= len(head.split()) <= 14 or norm(head) in {norm(c["title"]) for c in srcs}:
+            errs.append(f"story {n}: write your own short headline (not the RSS title)")
+        if sum(w[:1].isupper() for w in head.split()) > max(2, len(head.split()) // 2):
+            errs.append(f"story {n}: headline must be in sentence case (not Title Case)")
+    if not summ or not 1 <= sentences(summ) <= 2:
+        errs.append(f"story {n}: summary must be 1-2 sentences")
+    en = spoken(head or "x", summ or "x")
+    if not MIN_EN <= len(en) <= MAX_EN or dl.ARABIC.search(en):
+        errs.append(f"story {n}: English length/script invalid")
+    if not dl.ARABIC.search(s.get("headline_ar", "")) or not dl.ARABIC.search(s.get("summary_ar", "")) or not s.get("topic_ar", "").strip():
+        errs.append(f"story {n}: Arabic missing")
+    source = " ".join(f'{c["title"]} {c["desc"]}' for c in srcs)
+    low, flat = source.lower(), source.replace(",", "")
+    body = summ if original_headlines else f"{head}. {summ}"  # العنوان الأصلي مصدر بنفسه
+    for num in NUMBERS.findall(body):
+        k = num.rstrip(".,").replace(",", "")
+        if k and k not in flat:
+            errs.append(f"story {n}: number '{num}' not in source")
+    for m in CAPITALS.finditer(body):
+        cap = re.sub(r"['’]s$", "", m.group())
+        initial = m.start() == 0 or re.search(r"[.!?]\s+$", body[:m.start()])  # أول كلمة في الجملة تُكتب بحرف كبير دائمًا
+        if initial or cap.lower() in low or cap.lower().rstrip("s") in feed_text or cap.lower() in ALLOWED_TITLES:
+            continue
+        errs.append(f"story {n}: name '{cap}' not in the feed text")
+    return errs, (en, spoken_ar(s.get("headline_ar", ""), s.get("summary_ar", "")))
+
+
+
 def validate(data: dict, cands: list[dict], budget: int | None = None, original_headlines: bool = False, count: int | None = None) -> list[str]:
     count = count or story_count()
     errs = []
@@ -215,42 +258,10 @@ def validate(data: dict, cands: list[dict], budget: int | None = None, original_
         errs.append("stories must come from different candidates (no id repeated)")
     texts = []
     for n, s in enumerate(stories, 1):
-        ids = s.get("news_ids") or []
-        srcs = [by_id.get(i) for i in ids]
-        if not ids or len(ids) > 3 or not all(srcs):
-            errs.append(f"story {n}: invalid news_ids")
-            continue
-        head, summ = s.get("headline", "").strip(), s.get("summary", "").strip()
-        if original_headlines:
-            if head != srcs[0]["title"]:
-                errs.append(f"story {n}: headline must be the exact RSS title")
-        else:
-            norm = lambda t: re.sub(r"\W+", " ", t).strip().lower()  # noqa: E731
-            if not 2 <= len(head.split()) <= 14 or norm(head) in {norm(c["title"]) for c in srcs}:
-                errs.append(f"story {n}: write your own short headline (not the RSS title)")
-            if sum(w[:1].isupper() for w in head.split()) > max(2, len(head.split()) // 2):
-                errs.append(f"story {n}: headline must be in sentence case (not Title Case)")
-        if not summ or not 1 <= sentences(summ) <= 2:
-            errs.append(f"story {n}: summary must be 1-2 sentences")
-        en = spoken(head or "x", summ or "x")
-        if not MIN_EN <= len(en) <= MAX_EN or dl.ARABIC.search(en):
-            errs.append(f"story {n}: English length/script invalid")
-        if not dl.ARABIC.search(s.get("headline_ar", "")) or not dl.ARABIC.search(s.get("summary_ar", "")) or not s.get("topic_ar", "").strip():
-            errs.append(f"story {n}: Arabic missing")
-        source = " ".join(f'{c["title"]} {c["desc"]}' for c in srcs)
-        low, flat = source.lower(), source.replace(",", "")
-        body = summ if original_headlines else f"{head}. {summ}"  # العنوان الأصلي مصدر بنفسه
-        for num in NUMBERS.findall(body):
-            k = num.rstrip(".,").replace(",", "")
-            if k and k not in flat:
-                errs.append(f"story {n}: number '{num}' not in source")
-        for m in CAPITALS.finditer(body):
-            cap = re.sub(r"['’]s$", "", m.group())
-            initial = m.start() == 0 or re.search(r"[.!?]\s+$", body[:m.start()])  # أول كلمة في الجملة تُكتب بحرف كبير دائمًا
-            if initial or cap.lower() in low or cap.lower().rstrip("s") in feed_text or cap.lower() in ALLOWED_TITLES:
-                continue
-            errs.append(f"story {n}: name '{cap}' not in the feed text")
-        texts.append((en, spoken_ar(s.get("headline_ar", ""), s.get("summary_ar", ""))))
+        e, pair = story_errors(n, s, by_id, feed_text, original_headlines)
+        errs += e
+        if pair:
+            texts.append(pair)
     toks = {t for en, _ in texts for t in dl.tokens(en)}
     words = data.get("words") or []
     lowered = [w.get("en", "").strip().lower() for w in words]
@@ -318,7 +329,8 @@ def fetch_subscription(api_key: str) -> dict:
 
 
 def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = None, attempts: int = 5,
-        subscription=None, eleven_key: str | None = None, budget_seconds: float = TIME_BUDGET, clock=time.monotonic) -> Path:
+        subscription=None, eleven_key: str | None = None, budget_seconds: float = TIME_BUDGET, clock=time.monotonic,
+        groq=None, groq_key: str | None = None) -> Path:
     nl.check_not_expired()
     if not api_key:
         raise nl.Stop("مفتاح GEMINI_API_KEY غير مضاف إلى أسرار المستودع (مفتاح مجاني من Google AI Studio بلا فوترة).")
@@ -337,61 +349,57 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
         budget = min(nl.allowance(info), nl.DAILY_CAP)
         if budget < MIN_BUDGET:
             raise nl.Stop(f"الحصة اليومية الديناميكية ({budget}) أقل من الحد الأدنى للدرس ({MIN_BUDGET}).")
-        cands = candidates(rss())
-        if len(cands) < 12:
-            raise nl.Stop(f"عدد أخبار RSS الصالحة قليل ({len(cands)}).")
-        original = bool(cfg["original_headlines"])
-        errs: list[str] = []
-        history: list[str] = []
-        # الأفضل أولًا مع إعادة بملاحظات الرفض، ثم النماذج المجانية البديلة (كلها مجانية؛ لا شيء مدفوع)
-        sequence = [MODELS[0], MODELS[0], MODELS[0], *MODELS[1:]][:max(attempts, 1)]
-        deadline = clock() + budget_seconds
-        dkw = {"deadline": deadline} if gemini is call_gemini else {}
-        for model in sequence:
-            if clock() >= deadline:
-                history.append("انتهت الميزانية الزمنية للتشغيلة")
-                break
-            text = prompt(cands, day.strftime("%A %d %B %Y"), budget, original)
-            if errs:
-                text += "\n\nYour previous answer was rejected for: " + "; ".join(errs[:12]) + ". Fix these exactly."
-            try:
-                data = gemini(text, api_key, models=[model], **dkw)
-            except nl.Stop as e:  # نموذج غير متاح أو حصة منتهية: جرّب التالي
-                errs = [str(e)]
-                history.append(f"{model}: {e}"[:200])
-                continue
-            errs = validate(data, cands, budget, original)
-            history.append(f"{model}: " + "; ".join(errs)[:260])
-            if not errs:
-                # مراجعة جودة الترجمة العربية والدقة الدلالية بـGemini المجاني (طلب واحد؛ إن تعذّرت يُنشر الدرس ويُسجَّل أنها لم تتم)
-                snapshot = copy.deepcopy(data)
-                review = {"status": "skipped"}
-                for rmodel in MODELS:
-                    if clock() >= deadline:      # المراجعة اختيارية: لا تُجهض نشر درس صالح بسبب الوقت
-                        history.append("review skipped: time budget")
-                        break
-                    try:
-                        rev = gemini(review_prompt(data, cands), api_key, models=[rmodel], **dkw)
-                    except nl.Stop as e:
-                        history.append(f"review {rmodel}: {e}"[:160])
-                        continue
-                    sem, review = apply_review(data, rev)
-                    review.update({"status": "done", "model": rmodel})
-                    if sem:
-                        errs = sem
-                        history.append(f"review {rmodel}: " + "; ".join(sem)[:260])
-                    elif validate(data, cands, budget, original):  # التصحيح كسر قيدًا (مثل الميزانية): نتجاهله
-                        data, review = snapshot, {"status": "done", "model": rmodel, "corrections": 0, "issues": ["corrections discarded"]}
-                    break
-                if errs:
-                    continue
-                data["_review"] = review
-                dl.write_json(path, to_lesson(data, cands, day))   # نقطة حفظ 1: نص الدرس المُتحقَّق منه
-                break
+        import lesson_parts as lp
+        day_s = day.strftime("%Y-%m-%d")
+        draft = lp.load_draft(day_s)
+        lp.prune_drafts(day_s)
+        if draft.get("cands"):          # استئناف: نفس لقطة الأخبار التي بُنيت عليها الأجزاء المحفوظة (ثبات المعرّفات، ولا حاجة لـRSS)
+            cands = draft["cands"]
         else:
-            raise nl.Stop("لم يجتز درس Gemini التحقق (لا يُنشر شيء لا يسنده المصدر). المحاولات: " + " || ".join(history))
-        if not path.exists():
-            raise nl.Stop("لم يجتز درس Gemini التحقق قبل انتهاء الميزانية الزمنية. المحاولات: " + " || ".join(history))
+            cands = candidates(rss())
+            if len(cands) < 12:
+                raise nl.Stop(f"عدد أخبار RSS الصالحة قليل ({len(cands)}).")
+            draft["cands"] = cands
+            lp.save_draft(draft)
+        original = bool(cfg["original_headlines"])
+        deadline = clock() + budget_seconds
+        real = gemini is call_gemini
+        gkey = groq_key if groq_key is not None else os.environ.get("GROQ_API_KEY", "").strip()
+        chain = lp.Chain(gemini, api_key, groq=groq or (lp.call_groq if gkey else None), groq_key=gkey, deadline=deadline, clock=clock, pass_deadline=real)
+        try:
+            dictionary = bsd.merged_translations(bsd.load_lessons(dl.LESSONS_DIR))
+        except ValueError:
+            dictionary = {}
+        try:
+            data = lp.build_parts(draft, chain, cands, day.strftime("%A %d %B %Y"), story_count(), original, budget, dictionary)
+        except nl.Stop as e:
+            raise nl.Stop(f"{e} (الأجزاء المكتملة محفوظة وستُستأنف تلقائيًا)") from None
+        errs = validate(data, cands, budget, original)
+        if errs:                         # الفحص الكامل النهائي (بلا تخفيف): تُحذف الأجزاء المتهمة فقط
+            lp.invalidate(draft, errs)
+            raise nl.Stop("لم يجتز الدرس المجمَّع التحقق النهائي: " + "; ".join(errs)[:400] + " (تُعاد الأجزاء المتهمة فقط)")
+        # مراجعة جودة الترجمة العربية والدقة الدلالية بـGemini المجاني (اختيارية: إن تعذّرت يُنشر الدرس ويُسجَّل ذلك)
+        snapshot = copy.deepcopy(data)
+        review, history = {"status": "skipped"}, list(chain.history)
+        for rmodel in MODELS:
+            if clock() >= deadline:
+                history.append("review skipped: time budget")
+                break
+            try:
+                rev = gemini(review_prompt(data, cands), api_key, models=[rmodel], **({"deadline": deadline} if real else {}))
+            except nl.Stop as e:
+                history.append(f"review {rmodel}: {e}"[:160])
+                continue
+            sem, review = apply_review(data, rev)
+            review.update({"status": "done", "model": rmodel})
+            if sem:
+                lp.invalidate(draft, sem)
+                raise nl.Stop("المراجعة وجدت ادعاءً غير مسنود: " + "; ".join(sem)[:300] + " (يُعاد الخبر المتهم فقط)")
+            if validate(data, cands, budget, original):  # التصحيح كسر قيدًا (مثل الميزانية): نتجاهله
+                data, review = snapshot, {"status": "done", "model": rmodel, "corrections": 0, "issues": ["corrections discarded"]}
+            break
+        data["_review"] = review
+        dl.write_json(path, to_lesson(data, cands, day))   # نقطة حفظ 1: نص الدرس المُتحقَّق منه
     return path
 
 

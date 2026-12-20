@@ -23,7 +23,7 @@ import news_lesson as nl  # noqa: E402
 import news_daily as nd  # noqa: E402
 
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODELS = [m for m in os.environ.get("GROQ_MODELS", "openai/gpt-oss-120b,qwen/qwen3.8-27b").split(",") if m.strip()]
+GROQ_MODELS = [m for m in os.environ.get("GROQ_MODELS", "openai/gpt-oss-120b").split(",") if m.strip()]
 GROQ_DAILY_MAX = 80       # سقف ذاتي لطلبات Groq في اليوم (الحد المجاني المقاس فعليًا: 100 طلب/يوم و8000 رمز/دقيقة)
 GROQ_PACE = 3             # ثوانٍ بين طلبات Groq؛ والتهدئة الفعلية تتبع ترويسات الرموز المتبقية
 GROQ_MAX_TOKENS = {"select": 500, "story": 1400, "words": 3200, "glossary": 2200, "exercises": 1600}

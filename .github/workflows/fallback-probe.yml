@@ -1,0 +1,26 @@
+name: Fallback feasibility probe (temporary)
+on:
+  push:
+    branches: [test/fallback-probe]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ["qwen2.5:7b-instruct", "gemma3:4b"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install local open-weight runtime (no key, no account)
+        run: |
+          nproc; free -g | head -2
+          curl -fsSL https://ollama.com/install.sh | sh
+          (ollama serve >/tmp/ollama.log 2>&1 &) ; sleep 8
+          time ollama pull "${{ matrix.model }}"
+      - name: Probe
+        run: python3 .github/tools/fallback_probe.py "${{ matrix.model }}"

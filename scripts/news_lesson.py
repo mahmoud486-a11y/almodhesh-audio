@@ -39,6 +39,10 @@ class Stop(Exception):
     """سبب إيقاف مقصود (حماية مالية أو غيرها)؛ لا يُعاد المحاولة ويصلك بلاغ."""
 
 
+class Critical(Stop):
+    """خطر مالي أو أمني حقيقي (الدفع الزائد/الزيادة التلقائية غير معطّلين، أو سرّ مكشوف): الوحيد الذي يصل بريدًا فورًا."""
+
+
 class Expired(Stop):
     """انتهت الأشهر الستة: إيقاف طبيعي مقصود لا بلاغ فشل فيه."""
 
@@ -91,9 +95,9 @@ def allowance(info: dict, now_ts: float | None = None, cfg: dict | None = None) 
 def check_subscription(info: dict, needed: int, now_ts: float | None = None) -> int:
     """يتأكد أن أي استهلاك زائد لا يمكن أن يُحاسَب (الحقل يجب أن يكون موجودًا ويساوي 0) وأن الحصة الديناميكية تكفي."""
     if info.get("max_credit_limit_extension") != 0:
-        raise Stop("لم يُؤكَّد تعطيل الدفع حسب الاستخدام في ElevenLabs (max_credit_limit_extension ليس 0): لا توليد.")
+        raise Critical("لم يُؤكَّد تعطيل الدفع حسب الاستخدام في ElevenLabs (max_credit_limit_extension ليس 0): لا توليد.")
     if info.get("can_extend_character_limit") is True:
-        raise Stop("ElevenLabs يسمح بتجاوز الحد (can_extend_character_limit): لا توليد.")
+        raise Critical("ElevenLabs يسمح بتجاوز الحد (can_extend_character_limit): لا توليد.")
     remaining = int(info["character_limit"]) - int(info["character_count"])
     if remaining < needed:
         raise Stop(f"رصيد ElevenLabs غير كافٍ (المتبقي {remaining}، المطلوب {needed}).")

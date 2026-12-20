@@ -200,7 +200,7 @@ def fetch_subscription(api_key: str) -> dict:
 def safeguards(info: dict, needed: int) -> None:
     """الدفع الزائد والزيادة التلقائية معطّلان، والرصيد والحصة يكفيان، ويبقى لدرس الغد حصته. وإلا Stop."""
     if info.get("allowed_to_extend_character_limit") is True:
-        raise nl.Stop("ElevenLabs يسمح بزيادة الحد تلقائيًا (allowed_to_extend_character_limit): لا توليد للكلمات.")
+        raise nl.Critical("ElevenLabs يسمح بزيادة الحد تلقائيًا (allowed_to_extend_character_limit): لا توليد للكلمات.")
     nl.check_subscription(info, needed)
     after = {**info, "character_count": int(info["character_count"]) + needed}
     if nl.allowance(after) < MIN_LESSON_RESERVE:
@@ -282,6 +282,12 @@ def main(argv: list[str]) -> int:
         res = run(os.environ.get("ELEVENLABS_API_KEY", "").strip(), dry_run=dry)
     except nl.Expired as e:
         print(f"::notice title=انتهت المدة::{e}")
+        return 0
+    except nl.Critical as e:  # خطر مالي حقيقي: بلاغ فوري وحيد (لا يتكرر)
+        import notify_failure as nf
+        nf.alert_critical("financial", str(e))
+        print(f"::error title=خطر مالي::{e}")
+        dl.summary(f"🚨 كلمات: {e}")
         return 0
     except nl.Stop as e:  # إيقاف آمن لخطوة اختيارية: لا يفشل التشغيل ولا يُفتح بلاغ
         print(f"::notice title=كلمات: إيقاف آمن::{e}")

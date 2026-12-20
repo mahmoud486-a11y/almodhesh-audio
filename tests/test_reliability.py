@@ -92,12 +92,15 @@ class GateTests(unittest.TestCase):
             self.assertEqual(d["attempts"], 2)
             self.assertEqual(rel.load_state(p)["2026-12-15"]["outcome"], "running")
 
-    def test_issue_only_when_problem_persists(self):
-        st = {"2026-12-15": {"attempts": 1}}
-        self.assertFalse(rel.issue_needed("2026-12-15", local(9, 50), st, False))
-        self.assertTrue(rel.issue_needed("2026-12-15", local(11, 5), st, False))
-        self.assertTrue(rel.issue_needed("2026-12-15", local(9, 50), {"2026-12-15": {"attempts": 3}}, False))
-        self.assertFalse(rel.issue_needed("2026-12-15", local(15), {"2026-12-15": {"attempts": 5}}, True))
+    def test_single_daily_alert_policy(self):
+        self.assertEqual(rel.alert_day(local(23, 17)), "2026-12-15")
+        self.assertEqual(rel.alert_day(local(0, 10, day=16)), "2026-12-15")   # جدولة متأخرة بعد منتصف الليل: لليوم السابق
+        for h in range(1, 23):
+            self.assertIsNone(rel.alert_day(local(h)))                       # لا بلاغ خلال النهار مهما كثرت الإخفاقات
+        self.assertTrue(rel.alert_needed("2026-12-15", False, None))
+        self.assertFalse(rel.alert_needed("2026-12-15", True, "2026-12-15"))
+        self.assertFalse(rel.alert_needed("2026-12-15", True, None))           # تعذّر قراءة الموقع: لا بلاغ كاذب
+        self.assertTrue(rel.alert_needed("2026-12-15", True, "2026-12-14"))    # منشور في المستودع لكن الموقع الحي قديم
 
 
 class GeminiFailureTests(unittest.TestCase):
@@ -361,7 +364,7 @@ class WorkflowArchitectureTests(unittest.TestCase):
         self.assertIn('CHECKPOINT_COMMIT: "1"', self.daily)
         self.assertIn("git add -A site audio", self.daily)
         self.assertIn("needs.lesson.outputs.redeploy == 'true'", self.daily)
-        self.assertIn("--if-persistent", self.daily)
+        self.assertIn("--daily-alert", self.daily)
 
     def test_secrets_only_in_actions_and_no_paid_services(self):
         for y in (self.daily, self.audio, self.context):

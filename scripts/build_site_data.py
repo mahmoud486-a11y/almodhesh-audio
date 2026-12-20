@@ -46,7 +46,7 @@ def is_live_key(key: str, lessons_dir: Path | None = None) -> bool:
     return not start or key >= start
 
 
-def load_lessons(lessons_dir: Path | None = None) -> list[dict]:
+def load_lessons(lessons_dir: Path | None = None, allow_empty: bool = False) -> list[dict]:
     lessons_dir = lessons_dir or LESSONS_DIR
     lessons = []
     for path in sorted(lessons_dir.glob("*.json")):
@@ -59,7 +59,7 @@ def load_lessons(lessons_dir: Path | None = None) -> list[dict]:
             continue  # درس لم تكتمل تسجيلاته بعد: لا يُنشر، ويبقى آخر درس مكتمل
         lessons.append(lesson)
     lessons.sort(key=lambda l: l["key"], reverse=True)  # الأحدث أولًا
-    if not lessons:
+    if not lessons and not allow_empty:
         raise ValueError("لا توجد دروس")
     return lessons
 
@@ -114,12 +114,29 @@ def render(lessons: list[dict], translations: dict, level: str = DEFAULT_LEVEL, 
     )
 
 
+def render_empty(translations: dict, level_file: bool = False) -> str:
+    """أرشيف بلا أي درس بعد (بعد إعادة الضبط وقبل أول درس جديد): بيانات فارغة سليمة؛ empty.js يعرض رسالة هادئة بدل صفحة مكسورة."""
+    return (
+        "// ملف مُولَّد تلقائيًا: لا دروس بعد في الأرشيف الحالي.\n"
+        'const lessonDate="";\nconst lessons={};\nconst stories=[];\nconst words=[];\n'
+        f"const automaticTranslations={js(translations)};\n"
+        "const lessonAudio={};\nconst lessonWordAudio={};\nconst archive=[];\nconst emptyArchive=true;\n"
+        + ("const lessonArabicAudio={};\n" if level_file else "")
+    )
+
+
 def build(lessons_dir: Path | None = None, output: Path | None = None) -> str:
     """يكتب lessons-data-<level>.js لكل مستوى، و lessons-data.js (المتوسط) للتوافق مع النسخ المحفوظة."""
     lessons_dir = lessons_dir or LESSONS_DIR
     output = output or OUTPUT
-    lessons = load_lessons(lessons_dir)
+    lessons = load_lessons(lessons_dir, allow_empty=True)
     translations = merged_translations(lessons, lessons_dir / "_base-translations.json")
+    if not lessons:
+        for level in LEVELS:
+            output.with_name(f"lessons-data-{level}.js").write_text(render_empty(translations, True), encoding="utf-8")
+        output.write_text(render_empty(translations), encoding="utf-8")
+        output.with_name("latest.json").write_text(json.dumps({"lesson": ""}) + "\n", encoding="utf-8")
+        return ""
     for level in LEVELS:
         output.with_name(f"lessons-data-{level}.js").write_text(render(lessons, translations, level, True), encoding="utf-8")
     output.write_text(render(lessons, translations, DEFAULT_LEVEL), encoding="utf-8")

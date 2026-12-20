@@ -90,7 +90,9 @@ def personal_lessons() -> list[tuple[str, dict]]:
 def seed_index(manifest: dict) -> dict[str, str]:
     """تسجيلات موجودة فعلًا في أي درس (حتى الأرشيف) ← تُعاد دون استهلاك. المفتاح: الكلمة بأحرف صغيرة."""
     index: dict[str, str] = {}
-    for p in sorted(dl.LESSONS_DIR.glob("20??-??-??.json")):
+    # دروس أُزيلت من الموقع بإعادة الضبط تبقى في backups/: تسجيلاتها الموجودة ما زالت تُعاد استعمالها (لا صرف مكرر)
+    archived = sorted((dl.ROOT / "backups").glob("*/lessons/20??-??-??.json")) if (dl.ROOT / "backups").exists() else []
+    for p in sorted(dl.LESSONS_DIR.glob("20??-??-??.json")) + archived:
         d = dl.read_json(p, None) or {}
         v = view_of(d)
         for w, rel in zip(v.get("words") or [], (v.get("audio") or {}).get("words") or []):

@@ -384,7 +384,7 @@ def polish_arabic(text: str) -> str:
 def known_without(key: str) -> dict:
     """الترجمات المعروضة فعلًا من دروس أخرى (الأقدم يغلب، كما في build_site_data) دون هذا الدرس."""
     try:
-        lessons = [l for l in dl.build_site_data.load_lessons(dl.LESSONS_DIR) if l["key"] != key]
+        lessons = [l for l in dl.build_site_data.load_lessons(dl.LESSONS_DIR, allow_empty=True) if l["key"] != key]
     except ValueError:  # لا دروس منشورة بعد
         lessons = []
     return dl.build_site_data.merged_translations(lessons, dl.LESSONS_DIR / "_base-translations.json")

@@ -150,6 +150,38 @@ class PartsTests(unittest.TestCase):
         self.assertEqual(n["c"], 1)
         self.assertNotIn(SECRET, str(cm.exception))
 
+    def test_groq_minute_limit_waits_once_then_succeeds_but_daily_limit_stops(self):
+        calls, waits = [], []
+        def opener(req, timeout):
+            calls.append(1)
+            if len(calls) == 1:
+                raise urllib.error.HTTPError(req.full_url, 429, "tpm", {"retry-after": "12"}, None)
+            return io.BytesIO(json.dumps({"choices": [{"message": {"content": json.dumps({"ok": 1})}}]}).encode())
+        self.assertEqual(lp.call_groq("hi", SECRET, opener, models=["m"], day="2026-12-09", sleep=waits.append, pace=0), {"ok": 1})
+        self.assertEqual((len(calls), 13 in waits), (2, True))
+        calls.clear()
+        def daily(req, timeout):
+            calls.append(1)
+            raise urllib.error.HTTPError(req.full_url, 429, "rpd", {"retry-after": "6000"}, None)
+        with self.assertRaises(nlz.Stop):
+            lp.call_groq("hi", SECRET, daily, models=["m"], day="2026-12-09", sleep=lambda s: None, pace=0)
+        self.assertEqual(len(calls), 1)            # حد اليوم: لا انتظار ولا إعادة
+        calls.clear()
+        def always(req, timeout):
+            calls.append(1)
+            raise urllib.error.HTTPError(req.full_url, 429, "tpm", {"retry-after": "5"}, None)
+        with self.assertRaises(nlz.Stop):
+            lp.call_groq("hi", SECRET, always, models=["m"], day="2026-12-09", sleep=lambda s: None, pace=0)
+        self.assertEqual(len(calls), 2)            # إعادة واحدة فقط
+
+    def test_groq_gpt_oss_uses_low_reasoning_and_part_token_cap(self):
+        seen = {}
+        def opener(req, timeout):
+            seen.update(json.loads(req.data))
+            return io.BytesIO(json.dumps({"choices": [{"message": {"content": "<think>x</think>{\"ok\": 1}"}}]}).encode())
+        self.assertEqual(lp.call_groq("[[PART:story:1]] x", SECRET, opener, models=["openai/gpt-oss-120b"], day="2026-12-09", sleep=lambda s: None, pace=0), {"ok": 1})
+        self.assertEqual((seen["reasoning_effort"], seen["max_completion_tokens"]), ("low", lp.GROQ_MAX_TOKENS["story"]))
+
     def test_groq_daily_self_cap(self):
         lp.save_json_path = None
         (self.tmp / "groq.json").write_text(json.dumps({"2026-12-09": lp.GROQ_DAILY_MAX}), encoding="utf-8")

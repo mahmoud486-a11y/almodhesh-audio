@@ -136,10 +136,10 @@ def main() -> int:
         say("ترويسات الحدود (آخر طلب):", json.dumps(meter.headers))
         say("سجل السلسلة:", " || ".join(chain.history[-8:])[:700])
         if data:
-            for s in data["stories"][:5]:
+            for s in data["stories"][:3]:
                 say("  EN:", s["headline"], "|", s["summary"])
                 say("  AR:", s["headline_ar"], "|", s["summary_ar"])
-            for w in data["words"][:5]:
+            for w in data["words"][:3]:
                 say("  WORD:", w["en"], "=", w["ar"], "|", w["example_en"], "|", w["example_ar"])
     good = [m for m, r in results.items() if r["ok"]]
     say("\n===== الخلاصة =====")
@@ -153,10 +153,9 @@ def main() -> int:
 
     # --- التحويل التلقائي: Gemini يفشل بأشكال مختلفة، وGroq يكمل الجزء
     say("\n===== اختبار التحويل التلقائي (جزء واحد لكل حالة) =====")
-    sel = [[1], [2], [3], [4], [5]]
     by_id = {c["id"]: c for c in cands}
     ids1 = [c["id"] for c in cands[:1]]
-    cap = max(200, int((budget - 450) / 5))
+    cap = max(200, int((budget - 450) / nd.story_count()))
     cases = {"429": dead("HTTP 429"), "503": dead("HTTP 503"), "timeout": dead("TimeoutError"),
              "invalid": lambda text, key, **kw: {"stories": []}}
     for name, g in cases.items():

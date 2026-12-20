@@ -343,16 +343,16 @@ class DailyTests(unittest.TestCase):
             nd.call_gemini("x", "k", opener, models=["m1"], sleep=lambda s: None)
         self.assertGreaterEqual(str(cm.exception).count("HTTP 503"), 2)
 
-    def test_story_count_is_configured_to_five(self):
-        self.assertEqual(nlz.settings()["stories"], 5)
-        q = mock.patch.object(nd, "story_count", nlz.settings().get("stories") and (lambda: 5))
+    def test_story_count_is_configured_to_three(self):
+        self.assertEqual(nlz.settings()["stories"], 3)
+        q = mock.patch.object(nd, "story_count", lambda: 3)
         with q:
-            self.assertEqual(nd.story_count(), 5)
-            self.assertIn("FIVE different", nd.prompt(self.cands, "x", 4000, False))
+            self.assertEqual(nd.story_count(), 3)
+            self.assertIn("THREE most significant global news events", nd.prompt(self.cands, "x", 4000, False))
             ans = good_answer(self.cands)
-            ans5 = {**ans, "stories": ans["stories"][:5]}
+            ans5 = {**ans, "stories": ans["stories"][:3]}
             self.assertEqual(nd.validate(ans5, self.cands, 5000), [])
-            self.assertTrue(any("need 5 stories" in e for e in nd.validate(ans, self.cands, 5000)))
+            self.assertTrue(any("need 3 stories" in e for e in nd.validate(ans, self.cands, 5000)))
 
     def test_possessive_names_are_not_false_positives(self):
         ok = copy.deepcopy(good_answer(self.cands))

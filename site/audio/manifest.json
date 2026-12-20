@@ -7110,5 +7110,194 @@
   "chars": 199,
   "voice_id": "fkqevZRU7Xj52dY1CTkq",
   "model_id": "eleven_multilingual_v2"
+ },
+ "audio/words/promises.mp3": {
+  "sha256": "579c6d2d9b57270aaec7dddd3ace4d314496661bcef4ec0bb82802b8d04a01a2",
+  "chars": 8,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "promises"
+ },
+ "audio/words/next.mp3": {
+  "sha256": "013bd4982a1ac18b1d41febe18cdbb84faf5c452c6f98d325c2c8b2c7b7ac3f1",
+  "chars": 4,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "next"
+ },
+ "audio/words/immigration.mp3": {
+  "sha256": "4e2e49f99bc95ce34f1dc33a2b484f02ed6762440d502d23a52236c239af99b2",
+  "chars": 11,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "immigration"
+ },
+ "audio/words/crackdown.mp3": {
+  "sha256": "493422ab07ade8fe7a913146031d10495238cb7d291c3b1e5bd435581052f794",
+  "chars": 9,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "crackdown"
+ },
+ "audio/words/number.mp3": {
+  "sha256": "2b30a185a16c52cf3e18b13bc6c24d69f1a9c1a9debb73f5a1119591749d2dfe",
+  "chars": 6,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "number"
+ },
+ "audio/words/seven.mp3": {
+  "sha256": "5136b631751897aae1dd61547e997548286b67b262bf0ab4ac6ba549bd47b52f",
+  "chars": 5,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "seven"
+ },
+ "audio/words/southern.mp3": {
+  "sha256": "456a728fd93b28225487a6d3d5e3ad631fbf39adea48366cc0c3e7c93f99115d",
+  "chars": 8,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "southern"
+ },
+ "audio/words/attacked.mp3": {
+  "sha256": "01fd0126573952d7de9c72af8185bd8ac3533370bf3fba5ce227cc72de40ad3c",
+  "chars": 8,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "attacked"
+ },
+ "audio/words/gas.mp3": {
+  "sha256": "bc47a29a605ce43bc351651de4bdc875a2bf15e40433c7f85566d96dabb8d6c2",
+  "chars": 3,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "gas"
+ },
+ "audio/words/company.mp3": {
+  "sha256": "fd175ac7ac4a8ccfd3ea9c3ebaf7e860805e63b7f1be792cf7060d5ab056b030",
+  "chars": 7,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "company"
+ },
+ "audio/words/came.mp3": {
+  "sha256": "05029a29a868fe9be7dc7811784a09d1930a9ab03d6c670d586cdd8ee91b8bc8",
+  "chars": 4,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "came"
+ },
+ "audio/words/hours.mp3": {
+  "sha256": "e93e5ebe646af2a79219414642e2144daed07f565fbe8a0275c44955c1ed810d",
+  "chars": 5,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "hours"
+ },
+ "audio/words/ice.mp3": {
+  "sha256": "53241b9874c2f547b1a573c0cb655edc2798ef58b3ac558e81eb367f746a1197",
+  "chars": 3,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "ICE"
+ },
+ "audio/words/tom.mp3": {
+  "sha256": "ca9415ea35a24e1eae34b8b3c84f97f858bf0fd4b9b13a7700a36d9517a10610",
+  "chars": 3,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "Tom"
+ },
+ "audio/words/homan.mp3": {
+  "sha256": "a29f19948ae246d513feb0c11d52b9da5f9c8e0e472d2ce3c6c4b1cbe8755a2a",
+  "chars": 5,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "Homan"
+ },
+ "audio/words/zaporizhzhia.mp3": {
+  "sha256": "134cadaa9b7ea82a345daf94dfdeddc997f0be43c4b0f2b6ef69e9c069e935b1",
+  "chars": 12,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "Zaporizhzhia"
+ },
+ "audio/words/nikopol.mp3": {
+  "sha256": "296c8b486397a01ac7afbd6e9c24ca6abe67a71e5fa950cae64b876d3b2223aa",
+  "chars": 7,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "Nikopol"
+ },
+ "audio/words/crimea.mp3": {
+  "sha256": "d9d9954d33eb91f86f7ef2ddfbf5c0201afdd967b6576807c72c86332aeef06a",
+  "chars": 6,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "Crimea"
+ },
+ "audio/words/jeddah.mp3": {
+  "sha256": "fe0dff738e78bc8793b31782b2ed6a6ffc8c6bb359916f07939d765033692cb6",
+  "chars": 6,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "Jeddah"
+ },
+ "audio/words/khazeen.mp3": {
+  "sha256": "d7c77ac3049e318aa34d797dd72b961078809bda826fe2cbd6488cdd4900814a",
+  "chars": 7,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "Khazeen"
+ },
+ "audio/words/saudi.mp3": {
+  "sha256": "d69619fd1da9538a4c286728b0aa4452106d7abcd30fda0a19dda32e27b4ca45",
+  "chars": 5,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "Saudi"
+ },
+ "audio/words/more.mp3": {
+  "sha256": "d1986cbe5c19bd1bdcd1970aeb6f08ac0ec0775eccaea897031ba0eadbfb9da4",
+  "chars": 4,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "more"
+ },
+ "audio/words/will.mp3": {
+  "sha256": "cf4fac7c707ba2292f3f9b790ba75a243984f7b307e6acc5a3de56084df0c071",
+  "chars": 4,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "will"
+ },
+ "audio/words/be.mp3": {
+  "sha256": "3268446cbdad1b5389e30ffbdbb369248da7fe52bc2f2b3ddb1bd37e065013a3",
+  "chars": 2,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "be"
+ },
+ "audio/words/he.mp3": {
+  "sha256": "0f7c0238e8879cf5836a84b56322bfa6ef2cf0aba2c5a3b1128694b5cd7925dd",
+  "chars": 2,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "He"
+ },
+ "audio/words/they.mp3": {
+  "sha256": "7eb1d173924354577b3bebc722a9bd05f056ec5b2b98143f9f24c5dccdd4fec1",
+  "chars": 4,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "they"
+ },
+ "audio/words/would.mp3": {
+  "sha256": "a257e0822791215098d0895a696dbcb259b725d12fb1695a987cc4febdf04982",
+  "chars": 5,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2",
+  "text": "would"
  }
 }

@@ -3359,6 +3359,419 @@
      "a": "تستمر جهود الإنقاذ المكثفة على الرغم من ظروف الطقس القارس في الخارج."
     }
    }
+  },
+  "2026-12-20": {
+   "0": {
+    "border": {
+     "m": "حدود",
+     "e": "The government is tightening security along the national border.",
+     "a": "تعمل الحكومة على تشديد الأمن على طول الحدود الوطنية."
+    },
+    "czar": {
+     "m": "مسؤول كبير",
+     "e": "The new health czar will oversee all national hospital policies.",
+     "a": "سيشرف مسؤول الصحة الجديد على جميع سياسات المستشفيات الوطنية."
+    },
+    "promises": {
+     "m": "يعد",
+     "e": "The company promises to improve its customer service next month.",
+     "a": "تعد الشركة بتحسين خدمة العملاء لديها في الشهر المقبل."
+    },
+    "arrests": {
+     "m": "اعتقالات",
+     "e": "Police made several arrests after the protest in the city center.",
+     "a": "أجرت الشرطة عدة اعتقالات بعد الاحتجاج في وسط المدينة."
+    },
+    "next": {
+     "m": "القادم",
+     "e": "We are planning a long vacation for the next summer.",
+     "a": "نحن نخطط لقضاء إجازة طويلة في الصيف القادم."
+    },
+    "year": {
+     "m": "عام",
+     "e": "She has worked at this office for over a year.",
+     "a": "لقد عملت في هذا المكتب لأكثر من عام."
+    },
+    "security": {
+     "m": "أمن",
+     "e": "The building has tight security to protect all the employees.",
+     "a": "يتمتع المبنى بأمن مشدد لحماية جميع الموظفين."
+    },
+    "chief": {
+     "m": "رئيس",
+     "e": "The chief of the department will meet with the team today.",
+     "a": "سيلتقي رئيس القسم بالفريق اليوم."
+    },
+    "said": {
+     "m": "قال",
+     "e": "He said that the meeting would start at ten o'clock.",
+     "a": "قال إن الاجتماع سيبدأ في الساعة العاشرة."
+    },
+    "immigration": {
+     "m": "هجرة",
+     "e": "The new immigration law will change how people apply for visas.",
+     "a": "سيغير قانون الهجرة الجديد كيفية تقدم الناس بطلب للحصول على تأشيرات."
+    },
+    "crackdown": {
+     "m": "حملة قمع",
+     "e": "The police started a crackdown on illegal parking in the city.",
+     "a": "بدأت الشرطة حملة قمع ضد وقوف السيارات غير القانوني في المدينة."
+    },
+    "intensified": {
+     "m": "مكثف",
+     "e": "The training program was intensified to prepare us for the exam.",
+     "a": "تم تكثيف برنامج التدريب لإعدادنا للامتحان."
+    },
+    "pledged": {
+     "m": "تعهد",
+     "e": "The manager pledged to support the team during the difficult project.",
+     "a": "تعهد المدير بدعم الفريق خلال المشروع الصعب."
+    },
+    "increase": {
+     "m": "زيادة",
+     "e": "We expect a significant increase in sales during the holiday season.",
+     "a": "نتوقع زيادة كبيرة في المبيعات خلال موسم العطلات."
+    },
+    "number": {
+     "m": "عدد",
+     "e": "The total number of students in the class is twenty.",
+     "a": "العدد الإجمالي للطلاب في الفصل هو عشرون."
+    },
+    "tom": {
+     "m": "توم",
+     "e": "Tom is a very kind person who helps his neighbors often.",
+     "a": "توم شخص طيب جداً يساعد جيرانه كثيراً."
+    },
+    "homan": {
+     "m": "هومان",
+     "e": "Mr. Homan is the manager of the local construction company.",
+     "a": "السيد هومان هو مدير شركة البناء المحلية."
+    },
+    "more": {
+     "m": "أكثر",
+     "e": "We need more time to finish this difficult work project.",
+     "a": "نحتاج إلى المزيد من الوقت لإنهاء مشروع العمل الصعب هذا."
+    },
+    "the": {
+     "m": "ال",
+     "e": "The book on the table belongs to my best friend.",
+     "a": "الكتاب الموجود على الطاولة يخص صديقي المفضل."
+    },
+    "will": {
+     "m": "سوف",
+     "e": "I will call you later when I get home from work.",
+     "a": "سأتصل بك لاحقاً عندما أصل إلى المنزل من العمل."
+    },
+    "be": {
+     "m": "يكون",
+     "e": "It will be a great day to go to the beach.",
+     "a": "سيكون يوماً رائعاً للذهاب إلى الشاطئ."
+    },
+    "in": {
+     "m": "في",
+     "e": "The keys are in my pocket, let me check again.",
+     "a": "المفاتيح في جيبي، دعني أتحقق مرة أخرى."
+    },
+    "new": {
+     "m": "جديد",
+     "e": "He bought a new car to drive to his office.",
+     "a": "اشترى سيارة جديدة ليقودها إلى مكتبه."
+    },
+    "he": {
+     "m": "هو",
+     "e": "He is a very talented musician who plays the piano well.",
+     "a": "هو موسيقي موهوب جداً يعزف على البيانو بشكل جيد."
+    },
+    "to": {
+     "m": "إلى",
+     "e": "I am going to the store to buy some fresh bread.",
+     "a": "أنا ذاهب إلى المتجر لشراء بعض الخبز الطازج."
+    },
+    "of": {
+     "m": "من",
+     "e": "One of my friends is coming to visit me tomorrow.",
+     "a": "أحد أصدقائي قادم لزيارتي غداً."
+    }
+   },
+   "1": {
+    "strikes": {
+     "m": "ضربات",
+     "e": "The sudden strikes caused significant damage to the old bridge.",
+     "a": "تسببت الضربات المفاجئة في أضرار جسيمة للجسر القديم."
+    },
+    "kill": {
+     "m": "يقتل",
+     "e": "Careless driving can kill people on the busy highway.",
+     "a": "يمكن للقيادة المتهورة أن تقتل الناس على الطريق السريع المزدحم."
+    },
+    "four": {
+     "m": "أربعة",
+     "e": "There are four chairs around the table in the dining room.",
+     "a": "هناك أربعة كراسي حول الطاولة في غرفة الطعام."
+    },
+    "attacks": {
+     "m": "هجمات",
+     "e": "Cyber attacks are becoming a major threat to modern banking systems.",
+     "a": "أصبحت الهجمات الإلكترونية تهديداً كبيراً لأنظمة الخدمات المصرفية الحديثة."
+    },
+    "killed": {
+     "m": "قتل",
+     "e": "A fire killed many trees in the forest last summer.",
+     "a": "قتل حريق العديد من الأشجار في الغابة الصيف الماضي."
+    },
+    "people": {
+     "m": "أشخاص",
+     "e": "Many people enjoy walking in the park on sunny days.",
+     "a": "يستمتع الكثير من الأشخاص بالمشي في الحديقة في الأيام المشمسة."
+    },
+    "said": {
+     "m": "قال",
+     "e": "She said that she would arrive at the airport by noon.",
+     "a": "قالت إنها ستصل إلى المطار بحلول الظهر."
+    },
+    "struck": {
+     "m": "ضرب",
+     "e": "The storm struck the coast with very strong winds last night.",
+     "a": "ضربت العاصفة الساحل برياح قوية جداً الليلة الماضية."
+    },
+    "seven": {
+     "m": "سبعة",
+     "e": "The store is open seven days a week for our customers.",
+     "a": "المتجر مفتوح سبعة أيام في الأسبوع لعملائنا."
+    },
+    "regions": {
+     "m": "مناطق",
+     "e": "Different regions of the country have very unique weather patterns.",
+     "a": "تتمتع مناطق مختلفة من البلاد بأنماط طقس فريدة جداً."
+    },
+    "overnight": {
+     "m": "طوال الليل",
+     "e": "The heavy rain continued overnight and flooded the local streets.",
+     "a": "استمر المطر الغزير طوال الليل وأغرق الشوارع المحلية."
+    },
+    "including": {
+     "m": "بما في ذلك",
+     "e": "The price includes everything, including taxes and service fees.",
+     "a": "السعر يشمل كل شيء، بما في ذلك الضرائب ورسوم الخدمة."
+    },
+    "railway": {
+     "m": "سكة حديدية",
+     "e": "The railway connects the small town to the major city center.",
+     "a": "تربط السكة الحديدية البلدة الصغيرة بمركز المدينة الرئيسي."
+    },
+    "southern": {
+     "m": "جنوبي",
+     "e": "They moved to a house in the southern part of town.",
+     "a": "انتقلوا إلى منزل في الجزء الجنوبي من المدينة."
+    },
+    "city": {
+     "m": "مدينة",
+     "e": "This city is famous for its beautiful parks and museums.",
+     "a": "تشتهر هذه المدينة بحدائقها ومتاحفها الجميلة."
+    },
+    "attacked": {
+     "m": "هاجم",
+     "e": "The dog attacked the stranger when he entered the garden.",
+     "a": "هاجم الكلب الغريب عندما دخل الحديقة."
+    },
+    "bridge": {
+     "m": "جسر",
+     "e": "We crossed the bridge to reach the other side of town.",
+     "a": "عبرنا الجسر للوصول إلى الجانب الآخر من المدينة."
+    },
+    "again": {
+     "m": "مرة أخرى",
+     "e": "Please explain the instructions to me again, I forgot them.",
+     "a": "من فضلك اشرح لي التعليمات مرة أخرى، لقد نسيتها."
+    },
+    "russian": {
+     "m": "روسي",
+     "e": "He is a Russian student studying at the university here.",
+     "a": "إنه طالب روسي يدرس في الجامعة هنا."
+    },
+    "zaporizhzhia": {
+     "m": "زابوروجيا",
+     "e": "Zaporizhzhia is a city located in the eastern part of the country.",
+     "a": "زابوروجيا هي مدينة تقع في الجزء الشرقي من البلاد."
+    },
+    "zelenskyy": {
+     "m": "زيلينسكي",
+     "e": "Zelenskyy gave a speech about the importance of international cooperation.",
+     "a": "ألقى زيلينسكي خطاباً حول أهمية التعاون الدولي."
+    },
+    "russia": {
+     "m": "روسيا",
+     "e": "Russia is a very large country with many different climates.",
+     "a": "روسيا بلد كبير جداً ذو مناخات متنوعة كثيرة."
+    },
+    "nikopol": {
+     "m": "نيكوبول",
+     "e": "Nikopol is a small city near the river bank.",
+     "a": "نيكوبول مدينة صغيرة بالقرب من ضفة النهر."
+    },
+    "ukraine": {
+     "m": "أوكرانيا",
+     "e": "Ukraine has many beautiful fields and historical cities to visit.",
+     "a": "أوكرانيا لديها العديد من الحقول الجميلة والمدن التاريخية التي يمكن زيارتها."
+    },
+    "crimea": {
+     "m": "القرم",
+     "e": "The Crimea region is known for its beautiful coastal views.",
+     "a": "تشتهر منطقة القرم بمناظرها الساحلية الجميلة."
+    },
+    "in": {
+     "m": "في",
+     "e": "The meeting is in the conference room on the second floor.",
+     "a": "الاجتماع في قاعة المؤتمرات في الطابق الثاني."
+    },
+    "a": {
+     "m": "أداة تعريف",
+     "e": "I saw a bird flying over the trees in the park.",
+     "a": "رأيت طائراً يطير فوق الأشجار في الحديقة."
+    },
+    "the": {
+     "m": "ال",
+     "e": "The weather is very nice for a walk outside today.",
+     "a": "الطقس جميل جداً للمشي في الخارج اليوم."
+    },
+    "of": {
+     "m": "من",
+     "e": "Most of the students passed the exam with high grades.",
+     "a": "اجتاز معظم الطلاب الامتحان بدرجات عالية."
+    },
+    "and": {
+     "m": "و",
+     "e": "I like to drink coffee and read the news every morning.",
+     "a": "أحب شرب القهوة وقراءة الأخبار كل صباح."
+    }
+   },
+   "2": {
+    "drone": {
+     "m": "طائرة بدون طيار",
+     "e": "The photographer used a drone to take pictures of the landscape.",
+     "a": "استخدم المصور طائرة بدون طيار لالتقاط صور للمناظر الطبيعية."
+    },
+    "strikes": {
+     "m": "ضربات",
+     "e": "The sudden strikes caused the power to go out everywhere.",
+     "a": "تسببت الضربات المفاجئة في انقطاع التيار الكهربائي في كل مكان."
+    },
+    "gas": {
+     "m": "غاز",
+     "e": "We use natural gas to heat our home during the winter.",
+     "a": "نستخدم الغاز الطبيعي لتدفئة منزلنا خلال فصل الشتاء."
+    },
+    "facility": {
+     "m": "منشأة",
+     "e": "The new research facility will open to the public next week.",
+     "a": "سيتم افتتاح منشأة الأبحاث الجديدة للجمهور في الأسبوع المقبل."
+    },
+    "hit": {
+     "m": "أصاب",
+     "e": "The ball hit the window and broke the glass into pieces.",
+     "a": "أصابت الكرة النافذة وكسرت الزجاج إلى قطع."
+    },
+    "company": {
+     "m": "شركة",
+     "e": "She works for a large company that makes computer software.",
+     "a": "تعمل في شركة كبيرة تصنع برامج الكمبيوتر."
+    },
+    "attack": {
+     "m": "هجوم",
+     "e": "The sudden attack left everyone in the office feeling very shocked.",
+     "a": "ترك الهجوم المفاجئ الجميع في المكتب يشعرون بصدمة كبيرة."
+    },
+    "came": {
+     "m": "جاء",
+     "e": "The news came as a complete surprise to all of us.",
+     "a": "جاء الخبر كمفاجأة كاملة لنا جميعاً."
+    },
+    "hours": {
+     "m": "ساعات",
+     "e": "It takes several hours to drive across the entire state.",
+     "a": "يستغرق الأمر عدة ساعات للقيادة عبر الولاية بأكملها."
+    },
+    "warned": {
+     "m": "حذر",
+     "e": "The weather report warned us about the storm coming tomorrow.",
+     "a": "حذرنا تقرير الطقس من العاصفة القادمة غداً."
+    },
+    "target": {
+     "m": "استهداف",
+     "e": "The marketing team plans to target younger customers this year.",
+     "a": "يخطط فريق التسويق لاستهداف العملاء الأصغر سناً هذا العام."
+    },
+    "ports": {
+     "m": "موانئ",
+     "e": "Ships arrive at the busy ports to unload their heavy cargo.",
+     "a": "تصل السفن إلى الموانئ المزدحمة لتفريغ حمولتها الثقيلة."
+    },
+    "houthi": {
+     "m": "حوثي",
+     "e": "The Houthi group operates in several areas of the region.",
+     "a": "تعمل جماعة الحوثي في عدة مناطق من الإقليم."
+    },
+    "jeddah": {
+     "m": "جدة",
+     "e": "Jeddah is a major city located on the coast.",
+     "a": "جدة مدينة رئيسية تقع على الساحل."
+    },
+    "khazeen": {
+     "m": "خازين",
+     "e": "Khazeen is the name of the local gas storage facility.",
+     "a": "خازين هو اسم منشأة تخزين الغاز المحلية."
+    },
+    "houthis": {
+     "m": "الحوثيون",
+     "e": "The Houthis have been active in the region for many years.",
+     "a": "كان الحوثيون نشطين في المنطقة لسنوات عديدة."
+    },
+    "saudi": {
+     "m": "سعودي",
+     "e": "The Saudi company is investing in new energy projects abroad.",
+     "a": "تستثمر الشركة السعودية في مشاريع طاقة جديدة في الخارج."
+    },
+    "red": {
+     "m": "أحمر",
+     "e": "She wore a bright red coat to the party last night.",
+     "a": "ارتدت معطفاً أحمر زاهياً إلى الحفلة الليلة الماضية."
+    },
+    "sea": {
+     "m": "بحر",
+     "e": "The sea was very calm during our boat trip today.",
+     "a": "كان البحر هادئاً جداً خلال رحلتنا بالقارب اليوم."
+    },
+    "a": {
+     "m": "أداة تعريف",
+     "e": "A car stopped in front of the house to drop someone.",
+     "a": "توقفت سيارة أمام المنزل لإنزال شخص ما."
+    },
+    "the": {
+     "m": "ال",
+     "e": "The sun is shining brightly in the sky this afternoon.",
+     "a": "الشمس مشرقة بوضوح في السماء بعد ظهر هذا اليوم."
+    },
+    "in": {
+     "m": "في",
+     "e": "We found the missing documents in the office drawer yesterday.",
+     "a": "وجدنا الوثائق المفقودة في درج المكتب بالأمس."
+    },
+    "after": {
+     "m": "بعد",
+     "e": "We will have dinner after we finish our work today.",
+     "a": "سنتناول العشاء بعد أن ننتهي من عملنا اليوم."
+    },
+    "they": {
+     "m": "هم",
+     "e": "They are planning to travel to Europe for their vacation.",
+     "a": "يخططون للسفر إلى أوروبا لقضاء إجازتهم."
+    },
+    "would": {
+     "m": "سوف",
+     "e": "I would like to order a cup of tea, please.",
+     "a": "أود طلب كوب من الشاي، من فضلك."
+    }
+   }
   }
  }
 }

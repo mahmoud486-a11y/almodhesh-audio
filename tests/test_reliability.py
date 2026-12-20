@@ -176,13 +176,17 @@ class PipelineFailureTests(unittest.TestCase):
         q = mock.patch.object(nd, "story_count", lambda: 6)
         q.start()
         self.addCleanup(q.stop)
+        import lesson_parts as lp
+        for patch in (mock.patch.object(lp, "drafts_dir", lambda: self.tmp / "drafts"), mock.patch.object(lp, "groq_usage_path", lambda: self.tmp / "groq-usage.json")):
+            patch.start()
+            self.addCleanup(patch.stop)
         self.old = self.tmp / "lessons" / "2026-12-13.json"
         self.old.write_text(json.dumps({"key": "2026-12-13", "levels": {"intermediate": {}}}), encoding="utf-8")
         self.before = self.old.read_bytes()
         self.cands = nd.candidates(tnd.fake_rss())
 
     def run_daily(self, gem, now=datetime(2026, 12, 15, 10), **kw):
-        return nd.run("k", rss=tnd.fake_rss, gemini=gem, now=now, subscription=lambda: tnd.GOOD_SUB, eleven_key="e", **kw)
+        return nd.run("k", rss=tnd.fake_rss, gemini=tnd.parts(gem), now=now, subscription=lambda: tnd.GOOD_SUB, eleven_key="e", **kw)
 
     def assert_untouched(self):
         self.assertEqual(self.old.read_bytes(), self.before)
@@ -247,8 +251,12 @@ class AudioResumeTests(unittest.TestCase):
         q = mock.patch.object(nd, "story_count", lambda: 6)
         q.start()
         self.addCleanup(q.stop)
+        import lesson_parts as _lp
+        for _p in (mock.patch.object(_lp, "drafts_dir", lambda: self.tmp / "drafts"), mock.patch.object(_lp, "groq_usage_path", lambda: self.tmp / "groq-usage.json")):
+            _p.start()
+            self.addCleanup(_p.stop)
         cands = nd.candidates(tnd.fake_rss())
-        self.path = nd.run("k", rss=tnd.fake_rss, gemini=lambda t, k, **kw: tnd.good_answer(cands), now=datetime(2026, 12, 15, 10),
+        self.path = nd.run("k", rss=tnd.fake_rss, gemini=tnd.parts(lambda t, k, **kw: tnd.good_answer(cands)), now=datetime(2026, 12, 15, 10),
                            subscription=lambda: tnd.GOOD_SUB, eleven_key="e")
         self.sub = lambda: tnd.GOOD_SUB
         r = mock.patch.object(nl.tts, "local_date", lambda tz: "2026-12-15")

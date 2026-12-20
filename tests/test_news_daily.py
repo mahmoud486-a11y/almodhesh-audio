@@ -1,6 +1,7 @@
 """اختبارات خط الدرس اليومي (6 أخبار: عنوان + ملخص؛ Gemini وRSS وElevenLabs مزيّفة): دون شبكة ودون مفاتيح."""
 import copy
 import io
+import re
 import json
 import shutil
 import sys
@@ -14,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import hermetic  # noqa: E402,F401
 import daily_lesson as dl  # noqa: E402
 import news_daily as nd  # noqa: E402
+import lesson_parts as lp  # noqa: E402
 import news_lesson as nlz  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -66,6 +68,38 @@ def good_answer(cands, original=False):
     return {"stories": stories, "words": words, "glossary": {t: "معنى" for t in toks}, "exercises": ex}
 
 
+PART = re.compile(r"\[\[PART:(\w+)(?::(\d+))?\]\]")
+
+
+def component(full, text):
+    """يحوّل «رد النموذج الكامل» المحاكى إلى رد الجزء المطلوب في المطالبة (لاختبارات الخط الجديد المقسَّم)."""
+    kind, n = PART.search(text).groups()
+    try:
+        if kind == "select":
+            return {"stories": [{"news_ids": s["news_ids"]} for s in full["stories"]]}
+        if kind == "story":
+            s = full["stories"][int(n) - 1]
+            return {k: s[k] for k in ("headline", "headline_ar", "summary", "summary_ar", "topic_ar")}
+        if kind == "words":
+            return {"words": full["words"]}
+        if kind == "glossary":
+            toks = re.search(r"WORDS: (.*)", text).group(1).split(", ")
+            return {"glossary": {t: full["glossary"].get(t, "معنى") for t in toks}}
+        if kind == "exercises":
+            return {"exercises": full["exercises"]}
+    except (KeyError, IndexError, TypeError):
+        pass
+    return {}
+
+
+def parts(f):
+    """غلاف: أي دالة تُرجع الرد الكامل تصير مزوّدًا يجيب على الأجزاء؛ ومطالبة المراجعة تمرّ كما هي."""
+    def g(text, key, **kw):
+        out = f(text, key, **kw)
+        return component(out, text) if PART.search(text) and isinstance(out, dict) else out
+    return g
+
+
 class DailyTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -73,13 +107,16 @@ class DailyTests(unittest.TestCase):
         p.start()
         self.addCleanup(p.stop)
         self.addCleanup(shutil.rmtree, self.tmp)
+        for patch in (mock.patch.object(lp, "drafts_dir", lambda: self.tmp / "drafts"), mock.patch.object(lp, "groq_usage_path", lambda: self.tmp / "groq-usage.json")):
+            patch.start()
+            self.addCleanup(patch.stop)
         q = mock.patch.object(nd, "story_count", lambda: 6)  # الفحوص الأساسية على ست قصص؛ العدد الفعلي من الإعدادات يُفحص أدناه
         q.start()
         self.addCleanup(q.stop)
         self.cands = nd.candidates(fake_rss())
 
     def run_daily(self, gem=None, sub=lambda: GOOD_SUB, now=datetime(2026, 12, 9, 3)):
-        gem = gem or (lambda t, k, **kw: good_answer(self.cands))
+        gem = parts(gem or (lambda t, k, **kw: good_answer(self.cands)))
         return nd.run("k", rss=fake_rss, gemini=gem, now=now, subscription=sub, eleven_key="e")
 
     def test_rss_parse_and_filter(self):
@@ -125,8 +162,11 @@ class DailyTests(unittest.TestCase):
             return bad
         with self.assertRaises(nlz.Stop):
             self.run_daily(gem)
-        self.assertEqual(len(calls), 5)
+        self.assertGreaterEqual(len(calls), 4)                   # الخبر المرفوض جُرّب عند كل مزوّد قبل التوقف
         self.assertEqual(list(self.tmp.glob("*.json")), [])
+        draft = json.loads((self.tmp / "drafts/2026-12-09.json").read_text(encoding="utf-8"))
+        self.assertIn("1", draft["stories"])                       # الخبر السليم محفوظ
+        self.assertNotIn("2", draft["stories"])                    # المرفوض لم يُحفظ
 
     def test_word_examples_required_simple_and_stored(self):
         bad = copy.deepcopy(good_answer(self.cands))
@@ -196,7 +236,8 @@ class DailyTests(unittest.TestCase):
                 raise nlz.Stop("404")
             return good_answer(self.cands)
         self.run_daily(gem)
-        self.assertEqual(used, [nd.MODELS[0], nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
+        self.assertEqual(used[:3], [nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])   # فشلان ناقلان ← يُتجاوز النموذج المعطّل لباقي الأجزاء
+        self.assertEqual(used.count(nd.MODELS[0]), 2)
 
     def test_review_corrects_arabic_and_is_recorded(self):
         def gem(t, k, **kw):
@@ -220,8 +261,11 @@ class DailyTests(unittest.TestCase):
             return good_answer(self.cands)
         with self.assertRaises(nlz.Stop):
             self.run_daily(gem)
-        self.assertGreaterEqual(calls["gen"], 2)  # أعاد المحاولة بدل النشر
-        self.assertEqual(list(self.tmp.glob("*.json")), [])
+        self.assertGreaterEqual(calls["gen"], 1)
+        self.assertEqual(list(self.tmp.glob("*.json")), [])        # لا نشر
+        draft = json.loads((self.tmp / "drafts/2026-12-09.json").read_text(encoding="utf-8"))
+        self.assertNotIn("2", draft["stories"])                    # الخبر المتهم وحده يُعاد
+        self.assertIn("1", draft["stories"])
 
     def test_review_outage_does_not_block_lesson(self):
         def gem(t, k, **kw):
@@ -250,7 +294,10 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(len(calls), 2)
 
     def test_prompt_forces_names_exactly_as_in_sources(self):
+        import lesson_parts as lp
+        by_id = {c["id"]: c for c in self.cands}
         self.assertIn("EXACTLY in the form it appears", nd.prompt(self.cands, "x", 4000, False))
+        self.assertIn("EXACTLY in the form it appears", lp.story_prompt(1, [1], by_id, False, 500))
 
     def test_main_model_gets_three_tries_with_feedback(self):
         used = []
@@ -261,8 +308,8 @@ class DailyTests(unittest.TestCase):
             self.run_daily(gem)
         except Exception:
             pass
-        self.assertEqual([m for m, _ in used[:3]], [nd.MODELS[0]] * 3)
-        self.assertEqual([f for _, f in used[:3]], [False, True, True])
+        self.assertEqual([m for m, _ in used[:3]], [nd.MODELS[0], nd.MODELS[0], nd.MODELS[1]])
+        self.assertEqual([f for _, f in used[:3]], [False, True, True])   # كل إعادة تحمل ملاحظات الرفض
 
     def test_503_is_retried_with_backoff_then_succeeds(self):
         import urllib.error

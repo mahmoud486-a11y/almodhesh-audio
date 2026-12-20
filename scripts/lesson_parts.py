@@ -205,7 +205,7 @@ def select_prompt(cands: list[dict], today: str, count: int) -> str:
 CANDIDATES (title — one-sentence description; this is ALL the information you have):
 {rows}
 
-Choose {n} different major international stories most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
+Choose the {n} most significant global news events of the day: major international developments with substantial global impact, most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
 Selection signals (you only see the RSS, so never claim a story was shown on any TV programme): prefer stories that have a [video] item, or several candidates about the same event; apply no category or region quotas.
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one). No id may appear twice.
 Return JSON only: {{"stories":[{{"news_ids":[int]}}x{count}]}}"""

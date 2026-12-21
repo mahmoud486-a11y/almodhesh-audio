@@ -1,0 +1,566 @@
+{
+ "key": "2026-12-21",
+ "date": "الاثنين، 21 ديسمبر 2026",
+ "archive_date": "21 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "توتر",
+     "en": "Killing of Pakistani man by India border forces raises tensions. Indian border forces killed a Pakistani man, deepening diplomatic tensions between the nuclear-armed neighbours. The hostility has also spilled into cricket grounds and OTT platforms.",
+     "ar": "مقتل رجل باكستاني على يد قوات الحدود الهندية يرفع التوترات. قوات الحدود الهندية قتلت رجلًا باكستانيًا، مما عمق التوترات الدبلوماسية بين الجارتين المسلحتين نووياً. كما امتدت العدائية إلى ملاعب الكريكيت ومنصات البث الرقمي.",
+     "headline": "Killing of Pakistani man by India border forces raises tensions",
+     "headline_ar": "مقتل رجل باكستاني على يد قوات الحدود الهندية يرفع التوترات",
+     "summary": "Indian border forces killed a Pakistani man, deepening diplomatic tensions between the nuclear-armed neighbours. The hostility has also spilled into cricket grounds and OTT platforms.",
+     "summary_ar": "قوات الحدود الهندية قتلت رجلًا باكستانيًا، مما عمق التوترات الدبلوماسية بين الجارتين المسلحتين نووياً. كما امتدت العدائية إلى ملاعب الكريكيت ومنصات البث الرقمي.",
+     "source": "الجزيرة الإنجليزية · 21 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions"
+    },
+    {
+     "topic": "حرب",
+     "en": "Ukraine attacks Kerch bridge again. Ukraine has launched another strike on the Kerch bridge that links Crimea to Russia across the Kerch Strait. The bridge connects the Sea of Azov with the Black Sea.",
+     "ar": "أوكرانيا تهاجم جسر كيرتش مرة أخرى. أطلقت أوكرانيا هجوماً آخر على جسر كيرتش الذي يربط شبه جزيرة القرم بروسيا عبر مضيق كيرتش. يربط الجسر بحر آزوف بالبحر الأسود.",
+     "headline": "Ukraine attacks Kerch bridge again",
+     "headline_ar": "أوكرانيا تهاجم جسر كيرتش مرة أخرى",
+     "summary": "Ukraine has launched another strike on the Kerch bridge that links Crimea to Russia across the Kerch Strait. The bridge connects the Sea of Azov with the Black Sea.",
+     "summary_ar": "أطلقت أوكرانيا هجوماً آخر على جسر كيرتش الذي يربط شبه جزيرة القرم بروسيا عبر مضيق كيرتش. يربط الجسر بحر آزوف بالبحر الأسود.",
+     "source": "الجزيرة الإنجليزية · 21 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again"
+    },
+    {
+     "topic": "كوريا الشمالية",
+     "en": "North Korea’s nuclear tests and missile range visualized. North Korea has carried out six nuclear tests and is estimated to have about 60 warheads. Its missiles can reach the US.",
+     "ar": "تصور تجارب كوريا الشمالية النووية ومدى صواريخها. أجرت كوريا الشمالية ست تجارب نووية ويُقدر أن لديها نحو 60 رأساً حربياً. صواريخها قادرة على الوصول إلى الولايات المتحدة.",
+     "headline": "North Korea’s nuclear tests and missile range visualized",
+     "headline_ar": "تصور تجارب كوريا الشمالية النووية ومدى صواريخها",
+     "summary": "North Korea has carried out six nuclear tests and is estimated to have about 60 warheads. Its missiles can reach the US.",
+     "summary_ar": "أجرت كوريا الشمالية ست تجارب نووية ويُقدر أن لديها نحو 60 رأساً حربياً. صواريخها قادرة على الوصول إلى الولايات المتحدة.",
+     "source": "الجزيرة الإنجليزية · 21 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised"
+    }
+   ],
+   "words": [
+    [
+     "killing",
+     "القتل",
+     "The killing of the suspect sparked a citywide protest.",
+     "أثار قتل المشتبه به احتجاجًا في جميع أنحاء المدينة."
+    ],
+    [
+     "pakistani",
+     "باكستاني",
+     "A Pakistani journalist reported from the conflict zone.",
+     "أبلغ صحفي باكستاني من منطقة الصراع."
+    ],
+    [
+     "border",
+     "الحدود",
+     "The border was closed due to the severe snowstorm.",
+     "أُغلقت الحدود بسبب عاصفة الثلج الشديدة."
+    ],
+    [
+     "forces",
+     "القوات",
+     "The rescue forces arrived just before sunrise.",
+     "وصلت قوات الإنقاذ قبل شروق الشمس بقليل."
+    ],
+    [
+     "tensions",
+     "التوترات",
+     "Economic tensions have risen between the two countries.",
+     "تصاعدت التوترات الاقتصادية بين البلدين."
+    ],
+    [
+     "diplomatic",
+     "دبلوماسي",
+     "Diplomatic talks are scheduled for next week.",
+     "من المقرر عقد محادثات دبلوماسية الأسبوع المقبل."
+    ],
+    [
+     "hostility",
+     "العدائية",
+     "The hostility in the meeting was evident from the start.",
+     "كانت العدائية في الاجتماع واضحة منذ البداية."
+    ],
+    [
+     "cricket",
+     "الكريكيت",
+     "Cricket matches attract millions of viewers worldwide.",
+     "تجذب مباريات الكريكيت ملايين المشاهدين حول العالم."
+    ],
+    [
+     "platforms",
+     "المنصات",
+     "Social media platforms have updated their privacy policies.",
+     "قامت منصات التواصل الاجتماعي بتحديث سياسات الخصوصية الخاصة بها."
+    ],
+    [
+     "ukraine",
+     "أوكرانيا",
+     "Ukraine announced new economic reforms yesterday.",
+     "أعلنت أوكرانيا عن إصلاحات اقتصادية جديدة أمس."
+    ],
+    [
+     "attacks",
+     "الهجمات",
+     "The attacks on the convoy were coordinated and swift.",
+     "كانت الهجمات على القافلة منسقة وسريعة."
+    ],
+    [
+     "bridge",
+     "الجسر",
+     "The old bridge was closed for repairs after the flood.",
+     "أُغلق الجسر القديم لإجراء إصلاحات بعد الفيضانات."
+    ],
+    [
+     "launched",
+     "أطلق",
+     "The company launched a new smartphone model last month.",
+     "أطلقت الشركة نموذج هاتف ذكي جديد الشهر الماضي."
+    ],
+    [
+     "strike",
+     "ضربة",
+     "The workers organized a strike to demand higher wages.",
+     "نظم العمال إضرابًا للمطالبة بأجور أعلى."
+    ],
+    [
+     "links",
+     "يربط",
+     "The highway links the capital with the coastal cities.",
+     "الطريق السريع يربط العاصمة بالمدن الساحلية."
+    ],
+    [
+     "crimea",
+     "القرم",
+     "Crimea has become a focal point in regional politics.",
+     "أصبح القرم نقطة محورية في السياسة الإقليمية."
+    ],
+    [
+     "russia",
+     "روسيا",
+     "Russia signed a trade agreement with several Asian nations.",
+     "وقعت روسيا اتفاقية تجارية مع عدة دول آسيوية."
+    ],
+    [
+     "missile",
+     "صاروخ",
+     "The missile was detected by the early warning system.",
+     "تم اكتشاف الصاروخ بواسطة نظام الإنذار المبكر."
+    ],
+    [
+     "nuclear",
+     "نووي",
+     "Nuclear energy provides a significant portion of the country's power.",
+     "توفر الطاقة النووية جزءًا كبيرًا من طاقة البلاد."
+    ],
+    [
+     "warheads",
+     "رؤوس حربية",
+     "The international treaty limits the number of nuclear warheads each nation can possess.",
+     "يحد المعاهدة الدولية من عدد الرؤوس الحربية النووية التي يمكن لكل دولة امتلاكها."
+    ]
+   ],
+   "translations": {
+    "a": "أداة نكرة",
+    "about": "حول",
+    "across": "عبر",
+    "again": "مرة أخرى",
+    "also": "أيضًا",
+    "and": "و",
+    "another": "آخر",
+    "attacks": "هجمات",
+    "azov": "أزوف (بحر)",
+    "between": "بين",
+    "black": "أسود",
+    "border": "حدود",
+    "bridge": "جسر",
+    "by": "بواسطة",
+    "can": "يمكن",
+    "carried": "نُقل",
+    "connects": "يربط",
+    "cricket": "كريكيت",
+    "crimea": "قرم",
+    "deepening": "تعمق",
+    "diplomatic": "دبلوماسي",
+    "estimated": "مُقدّر",
+    "forces": "قوات",
+    "grounds": "ملاعب",
+    "has": "لديه",
+    "have": "لديهم",
+    "hostility": "عدائية",
+    "india": "الهند",
+    "indian": "هندي",
+    "into": "إلى",
+    "is": "يكون",
+    "its": "خاصته",
+    "kerch": "كيرتش",
+    "killed": "قُتل",
+    "killing": "قتل",
+    "korea": "كوريا",
+    "korea’s": "كوريا",
+    "launched": "أُطلقت",
+    "links": "يربط",
+    "man": "رجل",
+    "missile": "صاروخ",
+    "missiles": "صواريخ",
+    "neighbours": "جيران",
+    "north": "شمال",
+    "nuclear": "نووي",
+    "nuclear-armed": "مسلح نووياً",
+    "of": "من",
+    "on": "على",
+    "out": "خارج",
+    "pakistani": "باكستاني",
+    "platforms": "منصات",
+    "raises": "يرفع",
+    "range": "مدى",
+    "reach": "يصل إلى",
+    "russia": "روسيا",
+    "sea": "بحر",
+    "six": "ستة",
+    "spilled": "تسرب",
+    "strait": "مضيق",
+    "strike": "ضربة",
+    "tensions": "توترات",
+    "tests": "اختبارات",
+    "that": "ذلك",
+    "the": "الـ",
+    "to": "إلى",
+    "ukraine": "أوكرانيا",
+    "us": "الولايات المتحدة",
+    "visualized": "مُصوَّر",
+    "warheads": "رؤوس حربية",
+    "with": "مع"
+   },
+   "exercises": [
+    {
+     "question": "What consequence did the killing of a Pakistani man by Indian border forces have?",
+     "question_ar": "ما هو العاقبة التي نتجت عن مقتل رجل باكستاني على يد قوات الحدود الهندية؟",
+     "options": [
+      "It eased diplomatic tensions",
+      "It deepened diplomatic tensions",
+      "It led to a trade agreement",
+      "It caused a sports boycott"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What does the Kerch bridge connect?",
+     "question_ar": "ما الذي يربط جسر كيرتش؟",
+     "options": [
+      "The Black Sea and the Caspian Sea",
+      "The Sea of Azov and the Black Sea",
+      "The Baltic Sea and the Black Sea",
+      "The Mediterranean Sea and the Black Sea"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "According to the text, how many nuclear warheads is North Korea estimated to have?",
+     "question_ar": "حسب النص، كم عدد رؤوس الحروب النووية التي يُقدَّر أن تمتلكها كوريا الشمالية؟",
+     "options": [
+      "About 30",
+      "About 45",
+      "About 60",
+      "About 75"
+     ],
+     "answer": 2
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-21T14:07:53Z"
+ },
+ "review": {
+  "corrections": 4,
+  "issues": [],
+  "status": "done",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "توتر",
+   "en": "Killing of Pakistani man by India border forces raises tensions. Indian border forces killed a Pakistani man, deepening diplomatic tensions between the nuclear-armed neighbours. The hostility has also spilled into cricket grounds and OTT platforms.",
+   "ar": "مقتل رجل باكستاني على يد قوات الحدود الهندية يرفع التوترات. قوات الحدود الهندية قتلت رجلًا باكستانيًا، مما عمق التوترات الدبلوماسية بين الجارتين المسلحتين نووياً. كما امتدت العدائية إلى ملاعب الكريكيت ومنصات البث الرقمي.",
+   "headline": "Killing of Pakistani man by India border forces raises tensions",
+   "headline_ar": "مقتل رجل باكستاني على يد قوات الحدود الهندية يرفع التوترات",
+   "summary": "Indian border forces killed a Pakistani man, deepening diplomatic tensions between the nuclear-armed neighbours. The hostility has also spilled into cricket grounds and OTT platforms.",
+   "summary_ar": "قوات الحدود الهندية قتلت رجلًا باكستانيًا، مما عمق التوترات الدبلوماسية بين الجارتين المسلحتين نووياً. كما امتدت العدائية إلى ملاعب الكريكيت ومنصات البث الرقمي.",
+   "source": "الجزيرة الإنجليزية · 21 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions"
+  },
+  {
+   "topic": "حرب",
+   "en": "Ukraine attacks Kerch bridge again. Ukraine has launched another strike on the Kerch bridge that links Crimea to Russia across the Kerch Strait. The bridge connects the Sea of Azov with the Black Sea.",
+   "ar": "أوكرانيا تهاجم جسر كيرتش مرة أخرى. أطلقت أوكرانيا هجوماً آخر على جسر كيرتش الذي يربط شبه جزيرة القرم بروسيا عبر مضيق كيرتش. يربط الجسر بحر آزوف بالبحر الأسود.",
+   "headline": "Ukraine attacks Kerch bridge again",
+   "headline_ar": "أوكرانيا تهاجم جسر كيرتش مرة أخرى",
+   "summary": "Ukraine has launched another strike on the Kerch bridge that links Crimea to Russia across the Kerch Strait. The bridge connects the Sea of Azov with the Black Sea.",
+   "summary_ar": "أطلقت أوكرانيا هجوماً آخر على جسر كيرتش الذي يربط شبه جزيرة القرم بروسيا عبر مضيق كيرتش. يربط الجسر بحر آزوف بالبحر الأسود.",
+   "source": "الجزيرة الإنجليزية · 21 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again"
+  },
+  {
+   "topic": "كوريا الشمالية",
+   "en": "North Korea’s nuclear tests and missile range visualized. North Korea has carried out six nuclear tests and is estimated to have about 60 warheads. Its missiles can reach the US.",
+   "ar": "تصور تجارب كوريا الشمالية النووية ومدى صواريخها. أجرت كوريا الشمالية ست تجارب نووية ويُقدر أن لديها نحو 60 رأساً حربياً. صواريخها قادرة على الوصول إلى الولايات المتحدة.",
+   "headline": "North Korea’s nuclear tests and missile range visualized",
+   "headline_ar": "تصور تجارب كوريا الشمالية النووية ومدى صواريخها",
+   "summary": "North Korea has carried out six nuclear tests and is estimated to have about 60 warheads. Its missiles can reach the US.",
+   "summary_ar": "أجرت كوريا الشمالية ست تجارب نووية ويُقدر أن لديها نحو 60 رأساً حربياً. صواريخها قادرة على الوصول إلى الولايات المتحدة.",
+   "source": "الجزيرة الإنجليزية · 21 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised"
+  }
+ ],
+ "words": [
+  [
+   "killing",
+   "القتل",
+   "The killing of the suspect sparked a citywide protest.",
+   "أثار قتل المشتبه به احتجاجًا في جميع أنحاء المدينة."
+  ],
+  [
+   "pakistani",
+   "باكستاني",
+   "A Pakistani journalist reported from the conflict zone.",
+   "أبلغ صحفي باكستاني من منطقة الصراع."
+  ],
+  [
+   "border",
+   "الحدود",
+   "The border was closed due to the severe snowstorm.",
+   "أُغلقت الحدود بسبب عاصفة الثلج الشديدة."
+  ],
+  [
+   "forces",
+   "القوات",
+   "The rescue forces arrived just before sunrise.",
+   "وصلت قوات الإنقاذ قبل شروق الشمس بقليل."
+  ],
+  [
+   "tensions",
+   "التوترات",
+   "Economic tensions have risen between the two countries.",
+   "تصاعدت التوترات الاقتصادية بين البلدين."
+  ],
+  [
+   "diplomatic",
+   "دبلوماسي",
+   "Diplomatic talks are scheduled for next week.",
+   "من المقرر عقد محادثات دبلوماسية الأسبوع المقبل."
+  ],
+  [
+   "hostility",
+   "العدائية",
+   "The hostility in the meeting was evident from the start.",
+   "كانت العدائية في الاجتماع واضحة منذ البداية."
+  ],
+  [
+   "cricket",
+   "الكريكيت",
+   "Cricket matches attract millions of viewers worldwide.",
+   "تجذب مباريات الكريكيت ملايين المشاهدين حول العالم."
+  ],
+  [
+   "platforms",
+   "المنصات",
+   "Social media platforms have updated their privacy policies.",
+   "قامت منصات التواصل الاجتماعي بتحديث سياسات الخصوصية الخاصة بها."
+  ],
+  [
+   "ukraine",
+   "أوكرانيا",
+   "Ukraine announced new economic reforms yesterday.",
+   "أعلنت أوكرانيا عن إصلاحات اقتصادية جديدة أمس."
+  ],
+  [
+   "attacks",
+   "الهجمات",
+   "The attacks on the convoy were coordinated and swift.",
+   "كانت الهجمات على القافلة منسقة وسريعة."
+  ],
+  [
+   "bridge",
+   "الجسر",
+   "The old bridge was closed for repairs after the flood.",
+   "أُغلق الجسر القديم لإجراء إصلاحات بعد الفيضانات."
+  ],
+  [
+   "launched",
+   "أطلق",
+   "The company launched a new smartphone model last month.",
+   "أطلقت الشركة نموذج هاتف ذكي جديد الشهر الماضي."
+  ],
+  [
+   "strike",
+   "ضربة",
+   "The workers organized a strike to demand higher wages.",
+   "نظم العمال إضرابًا للمطالبة بأجور أعلى."
+  ],
+  [
+   "links",
+   "يربط",
+   "The highway links the capital with the coastal cities.",
+   "الطريق السريع يربط العاصمة بالمدن الساحلية."
+  ],
+  [
+   "crimea",
+   "القرم",
+   "Crimea has become a focal point in regional politics.",
+   "أصبح القرم نقطة محورية في السياسة الإقليمية."
+  ],
+  [
+   "russia",
+   "روسيا",
+   "Russia signed a trade agreement with several Asian nations.",
+   "وقعت روسيا اتفاقية تجارية مع عدة دول آسيوية."
+  ],
+  [
+   "missile",
+   "صاروخ",
+   "The missile was detected by the early warning system.",
+   "تم اكتشاف الصاروخ بواسطة نظام الإنذار المبكر."
+  ],
+  [
+   "nuclear",
+   "نووي",
+   "Nuclear energy provides a significant portion of the country's power.",
+   "توفر الطاقة النووية جزءًا كبيرًا من طاقة البلاد."
+  ],
+  [
+   "warheads",
+   "رؤوس حربية",
+   "The international treaty limits the number of nuclear warheads each nation can possess.",
+   "يحد المعاهدة الدولية من عدد الرؤوس الحربية النووية التي يمكن لكل دولة امتلاكها."
+  ]
+ ],
+ "translations": {
+  "a": "أداة نكرة",
+  "about": "حول",
+  "across": "عبر",
+  "again": "مرة أخرى",
+  "also": "أيضًا",
+  "and": "و",
+  "another": "آخر",
+  "attacks": "هجمات",
+  "azov": "أزوف (بحر)",
+  "between": "بين",
+  "black": "أسود",
+  "border": "حدود",
+  "bridge": "جسر",
+  "by": "بواسطة",
+  "can": "يمكن",
+  "carried": "نُقل",
+  "connects": "يربط",
+  "cricket": "كريكيت",
+  "crimea": "قرم",
+  "deepening": "تعمق",
+  "diplomatic": "دبلوماسي",
+  "estimated": "مُقدّر",
+  "forces": "قوات",
+  "grounds": "ملاعب",
+  "has": "لديه",
+  "have": "لديهم",
+  "hostility": "عدائية",
+  "india": "الهند",
+  "indian": "هندي",
+  "into": "إلى",
+  "is": "يكون",
+  "its": "خاصته",
+  "kerch": "كيرتش",
+  "killed": "قُتل",
+  "killing": "قتل",
+  "korea": "كوريا",
+  "korea’s": "كوريا",
+  "launched": "أُطلقت",
+  "links": "يربط",
+  "man": "رجل",
+  "missile": "صاروخ",
+  "missiles": "صواريخ",
+  "neighbours": "جيران",
+  "north": "شمال",
+  "nuclear": "نووي",
+  "nuclear-armed": "مسلح نووياً",
+  "of": "من",
+  "on": "على",
+  "out": "خارج",
+  "pakistani": "باكستاني",
+  "platforms": "منصات",
+  "raises": "يرفع",
+  "range": "مدى",
+  "reach": "يصل إلى",
+  "russia": "روسيا",
+  "sea": "بحر",
+  "six": "ستة",
+  "spilled": "تسرب",
+  "strait": "مضيق",
+  "strike": "ضربة",
+  "tensions": "توترات",
+  "tests": "اختبارات",
+  "that": "ذلك",
+  "the": "الـ",
+  "to": "إلى",
+  "ukraine": "أوكرانيا",
+  "us": "الولايات المتحدة",
+  "visualized": "مُصوَّر",
+  "warheads": "رؤوس حربية",
+  "with": "مع"
+ },
+ "exercises": [
+  {
+   "question": "What consequence did the killing of a Pakistani man by Indian border forces have?",
+   "question_ar": "ما هو العاقبة التي نتجت عن مقتل رجل باكستاني على يد قوات الحدود الهندية؟",
+   "options": [
+    "It eased diplomatic tensions",
+    "It deepened diplomatic tensions",
+    "It led to a trade agreement",
+    "It caused a sports boycott"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What does the Kerch bridge connect?",
+   "question_ar": "ما الذي يربط جسر كيرتش؟",
+   "options": [
+    "The Black Sea and the Caspian Sea",
+    "The Sea of Azov and the Black Sea",
+    "The Baltic Sea and the Black Sea",
+    "The Mediterranean Sea and the Black Sea"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "According to the text, how many nuclear warheads is North Korea estimated to have?",
+   "question_ar": "حسب النص، كم عدد رؤوس الحروب النووية التي يُقدَّر أن تمتلكها كوريا الشمالية؟",
+   "options": [
+    "About 30",
+    "About 45",
+    "About 60",
+    "About 75"
+   ],
+   "answer": 2
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

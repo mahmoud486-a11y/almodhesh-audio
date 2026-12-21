@@ -1,0 +1,453 @@
+{
+ "day": "2026-12-21",
+ "version": 1,
+ "cands": [
+  {
+   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "desc": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
+   "pub": "Mon, 21 Dec 2026 13:40:58 +0000",
+   "category": "News",
+   "video": false,
+   "id": 1
+  },
+  {
+   "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+   "desc": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed",
+   "pub": "Mon, 21 Dec 2026 13:24:24 +0000",
+   "category": "News",
+   "video": false,
+   "id": 2
+  },
+  {
+   "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+   "desc": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida",
+   "pub": "Mon, 21 Dec 2026 13:13:56 +0000",
+   "category": "News",
+   "video": false,
+   "id": 3
+  },
+  {
+   "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+   "desc": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp",
+   "pub": "Mon, 21 Dec 2026 12:13:02 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 4
+  },
+  {
+   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+   "desc": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised",
+   "pub": "Mon, 21 Dec 2026 12:12:28 +0000",
+   "category": "News",
+   "video": false,
+   "id": 5
+  },
+  {
+   "title": "French FM enters Gaza, calls on Israel to lift blockade",
+   "desc": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
+   "pub": "Mon, 21 Dec 2026 12:12:28 +0000",
+   "category": "News",
+   "video": false,
+   "id": 6
+  },
+  {
+   "title": "Manchester United fans watch their team sink to 90-year low",
+   "desc": "Defeat against Arsenal means United will be bottom of the Premier League on Christmas Day.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low",
+   "pub": "Mon, 21 Dec 2026 11:43:14 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 7
+  },
+  {
+   "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+   "desc": "Demonstrators condemn new Victoria government's plan to dump groundbreaking treaty 12 months after signing.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty",
+   "pub": "Mon, 21 Dec 2026 11:34:23 +0000",
+   "category": "News",
+   "video": false,
+   "id": 8
+  },
+  {
+   "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+   "desc": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power",
+   "pub": "Mon, 21 Dec 2026 11:25:43 +0000",
+   "category": "News",
+   "video": false,
+   "id": 9
+  },
+  {
+   "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+   "desc": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon",
+   "pub": "Mon, 21 Dec 2026 10:51:04 +0000",
+   "category": "News",
+   "video": false,
+   "id": 10
+  },
+  {
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "desc": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+   "pub": "Mon, 21 Dec 2026 10:43:05 +0000",
+   "category": "News",
+   "video": false,
+   "id": 11
+  },
+  {
+   "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+   "desc": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network",
+   "pub": "Mon, 21 Dec 2026 10:35:35 +0000",
+   "category": "News",
+   "video": false,
+   "id": 12
+  },
+  {
+   "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+   "desc": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12",
+   "pub": "Mon, 21 Dec 2026 10:11:01 +0000",
+   "category": "News",
+   "video": false,
+   "id": 13
+  },
+  {
+   "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
+   "desc": "Egypt Culture Ministry says 'the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts.'",
+   "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72",
+   "pub": "Mon, 21 Dec 2026 10:09:12 +0000",
+   "category": "News",
+   "video": false,
+   "id": 14
+  },
+  {
+   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+   "desc": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know",
+   "pub": "Mon, 21 Dec 2026 09:47:43 +0000",
+   "category": "News",
+   "video": false,
+   "id": 15
+  },
+  {
+   "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
+   "desc": "Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel's new leaders offer little hope.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival",
+   "pub": "Mon, 21 Dec 2026 09:02:05 +0000",
+   "category": "News",
+   "video": false,
+   "id": 16
+  },
+  {
+   "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+   "desc": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+   "pub": "Mon, 21 Dec 2026 08:37:50 +0000",
+   "category": "News",
+   "video": false,
+   "id": 17
+  },
+  {
+   "title": "Probe into Beirut blast arrests former military officials",
+   "desc": "Judge leading investigation into 2020 port explosion orders several former senior military officials detained.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+   "pub": "Mon, 21 Dec 2026 08:28:59 +0000",
+   "category": "News",
+   "video": false,
+   "id": 18
+  },
+  {
+   "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+   "desc": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike",
+   "pub": "Mon, 21 Dec 2026 08:24:17 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 19
+  }
+ ],
+ "selection": [
+  [
+   1
+  ],
+  [
+   11
+  ],
+  [
+   5
+  ]
+ ],
+ "stories": {
+  "1": {
+   "headline": "Killing of Pakistani man by India border forces raises tensions",
+   "headline_ar": "مقتل رجل باكستاني على يد قوات الحدود الهندية يرفع التوترات",
+   "summary": "Indian border forces killed a Pakistani man, deepening diplomatic tensions between the nuclear-armed neighbours. The hostility has also spilled into cricket grounds and OTT platforms.",
+   "summary_ar": "قوات الحدود الهندية قتلت رجلًا باكستانيًا، مما عمق التوترات الدبلوماسية بين الجارتين النوويتين. كما امتدت العدائية إلى ملاعب الكريكيت ومنصات البث الرقمي.",
+   "topic_ar": "توتر",
+   "news_ids": [
+    1
+   ]
+  },
+  "2": {
+   "headline": "Ukraine attacks Kerch bridge again",
+   "headline_ar": "أوكرانيا تهاجم جسر كيرتش مرة أخرى",
+   "summary": "Ukraine has launched another strike on the Kerch bridge that links Crimea to Russia across the Kerch Strait. The bridge connects the Sea of Azov with the Black Sea.",
+   "summary_ar": "أطلقت أوكرانيا هجوماً آخر على جسر كيرتش الذي يربط القرم بروسيا عبر مضيق كيرتش. يربط الجسر بحر آزوف بالبحر الأسود.",
+   "topic_ar": "حرب",
+   "news_ids": [
+    11
+   ]
+  },
+  "3": {
+   "headline": "North Korea’s nuclear tests and missile range visualized",
+   "headline_ar": "تصور تجارب كوريا الشمالية النووية ومدى صواريخها",
+   "summary": "North Korea has carried out six nuclear tests and is estimated to have about 60 warheads. Its missiles can reach the US.",
+   "summary_ar": "قامت كوريا الشمالية بإجراء ست تجارب نووية وتُقدَّر لديها نحو ٦٠ رأساً حربية. صواريخها قادرة على الوصول إلى الولايات المتحدة.",
+   "topic_ar": "كوريا الشمالية",
+   "news_ids": [
+    5
+   ]
+  }
+ },
+ "words": [
+  {
+   "en": "killing",
+   "ar": "القتل",
+   "example_en": "The killing of the suspect sparked a citywide protest.",
+   "example_ar": "أثار قتل المشتبه به احتجاجًا في جميع أنحاء المدينة."
+  },
+  {
+   "en": "pakistani",
+   "ar": "باكستاني",
+   "example_en": "A Pakistani journalist reported from the conflict zone.",
+   "example_ar": "أبلغ صحفي باكستاني من منطقة الصراع."
+  },
+  {
+   "en": "border",
+   "ar": "الحدود",
+   "example_en": "The border was closed due to the severe snowstorm.",
+   "example_ar": "أُغلقت الحدود بسبب عاصفة الثلج الشديدة."
+  },
+  {
+   "en": "forces",
+   "ar": "القوات",
+   "example_en": "The rescue forces arrived just before sunrise.",
+   "example_ar": "وصلت قوات الإنقاذ قبل شروق الشمس بقليل."
+  },
+  {
+   "en": "tensions",
+   "ar": "التوترات",
+   "example_en": "Economic tensions have risen between the two countries.",
+   "example_ar": "تصاعدت التوترات الاقتصادية بين البلدين."
+  },
+  {
+   "en": "diplomatic",
+   "ar": "دبلوماسي",
+   "example_en": "Diplomatic talks are scheduled for next week.",
+   "example_ar": "من المقرر عقد محادثات دبلوماسية الأسبوع المقبل."
+  },
+  {
+   "en": "hostility",
+   "ar": "العدائية",
+   "example_en": "The hostility in the meeting was evident from the start.",
+   "example_ar": "كانت العدائية في الاجتماع واضحة منذ البداية."
+  },
+  {
+   "en": "cricket",
+   "ar": "الكريكيت",
+   "example_en": "Cricket matches attract millions of viewers worldwide.",
+   "example_ar": "تجذب مباريات الكريكيت ملايين المشاهدين حول العالم."
+  },
+  {
+   "en": "platforms",
+   "ar": "المنصات",
+   "example_en": "Social media platforms have updated their privacy policies.",
+   "example_ar": "قامت منصات التواصل الاجتماعي بتحديث سياسات الخصوصية الخاصة بها."
+  },
+  {
+   "en": "ukraine",
+   "ar": "أوكرانيا",
+   "example_en": "Ukraine announced new economic reforms yesterday.",
+   "example_ar": "أعلنت أوكرانيا عن إصلاحات اقتصادية جديدة أمس."
+  },
+  {
+   "en": "attacks",
+   "ar": "الهجمات",
+   "example_en": "The attacks on the convoy were coordinated and swift.",
+   "example_ar": "كانت الهجمات على القافلة منسقة وسريعة."
+  },
+  {
+   "en": "bridge",
+   "ar": "الجسر",
+   "example_en": "The old bridge was closed for repairs after the flood.",
+   "example_ar": "أُغلق الجسر القديم لإجراء إصلاحات بعد الفيضانات."
+  },
+  {
+   "en": "launched",
+   "ar": "أطلق",
+   "example_en": "The company launched a new smartphone model last month.",
+   "example_ar": "أطلقت الشركة نموذج هاتف ذكي جديد الشهر الماضي."
+  },
+  {
+   "en": "strike",
+   "ar": "ضربة",
+   "example_en": "The workers organized a strike to demand higher wages.",
+   "example_ar": "نظم العمال إضرابًا للمطالبة بأجور أعلى."
+  },
+  {
+   "en": "links",
+   "ar": "يربط",
+   "example_en": "The highway links the capital with the coastal cities.",
+   "example_ar": "الطريق السريع يربط العاصمة بالمدن الساحلية."
+  },
+  {
+   "en": "crimea",
+   "ar": "القرم",
+   "example_en": "Crimea has become a focal point in regional politics.",
+   "example_ar": "أصبح القرم نقطة محورية في السياسة الإقليمية."
+  },
+  {
+   "en": "russia",
+   "ar": "روسيا",
+   "example_en": "Russia signed a trade agreement with several Asian nations.",
+   "example_ar": "وقعت روسيا اتفاقية تجارية مع عدة دول آسيوية."
+  },
+  {
+   "en": "missile",
+   "ar": "صاروخ",
+   "example_en": "The missile was detected by the early warning system.",
+   "example_ar": "تم اكتشاف الصاروخ بواسطة نظام الإنذار المبكر."
+  },
+  {
+   "en": "nuclear",
+   "ar": "نووي",
+   "example_en": "Nuclear energy provides a significant portion of the country's power.",
+   "example_ar": "توفر الطاقة النووية جزءًا كبيرًا من طاقة البلاد."
+  },
+  {
+   "en": "warheads",
+   "ar": "رؤوس حربية",
+   "example_en": "The treaty limits the number of warheads each nation can possess.",
+   "example_ar": "يحد الاتفاقية عدد الرؤوس الحربية التي يمكن لكل دولة امتلاكها."
+  }
+ ],
+ "glossary": {
+  "0": {
+   "a": "أداة نكرة",
+   "about": "حول",
+   "across": "عبر",
+   "again": "مرة أخرى",
+   "also": "أيضًا",
+   "and": "و",
+   "another": "آخر",
+   "attacks": "هجمات",
+   "azov": "أزوف (بحر)",
+   "between": "بين",
+   "black": "أسود",
+   "border": "حدود",
+   "bridge": "جسر",
+   "by": "بواسطة",
+   "can": "يمكن",
+   "carried": "نُقل",
+   "connects": "يربط",
+   "cricket": "كريكيت",
+   "crimea": "قرم",
+   "deepening": "تعمق",
+   "diplomatic": "دبلوماسي",
+   "estimated": "مُقدّر",
+   "forces": "قوات",
+   "grounds": "ملاعب",
+   "has": "لديه",
+   "have": "لديهم",
+   "hostility": "عدائية",
+   "india": "الهند",
+   "indian": "هندي",
+   "into": "إلى",
+   "is": "يكون",
+   "its": "خاصته",
+   "kerch": "كيرتش",
+   "killed": "قُتل",
+   "killing": "قتل",
+   "korea": "كوريا",
+   "korea’s": "كوريا",
+   "launched": "أُطلقت",
+   "links": "يربط",
+   "man": "رجل",
+   "missile": "صاروخ",
+   "missiles": "صواريخ",
+   "neighbours": "جيران",
+   "north": "شمال",
+   "nuclear": "نووي"
+  },
+  "1": {
+   "nuclear-armed": "مسلح نووياً",
+   "of": "من",
+   "on": "على",
+   "out": "خارج",
+   "pakistani": "باكستاني",
+   "platforms": "منصات",
+   "raises": "يرفع",
+   "range": "مدى",
+   "reach": "يصل إلى",
+   "russia": "روسيا",
+   "sea": "بحر",
+   "six": "ستة",
+   "spilled": "تسرب",
+   "strait": "مضيق",
+   "strike": "ضربة",
+   "tensions": "توترات",
+   "tests": "اختبارات",
+   "that": "ذلك",
+   "the": "الـ",
+   "to": "إلى",
+   "ukraine": "أوكرانيا",
+   "us": "الولايات المتحدة",
+   "visualized": "مُصوَّر",
+   "warheads": "رؤوس حربية",
+   "with": "مع"
+  }
+ },
+ "exercises": [
+  {
+   "question": "What consequence did the killing of a Pakistani man by Indian border forces have?",
+   "question_ar": "ما هو العاقبة التي نتجت عن مقتل رجل باكستاني على يد قوات الحدود الهندية؟",
+   "options": [
+    "It eased diplomatic tensions",
+    "It deepened diplomatic tensions",
+    "It led to a trade agreement",
+    "It caused a sports boycott"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What does the Kerch bridge connect?",
+   "question_ar": "ما الذي يربط جسر كيرتش؟",
+   "options": [
+    "The Black Sea and the Caspian Sea",
+    "The Sea of Azov and the Black Sea",
+    "The Baltic Sea and the Black Sea",
+    "The Mediterranean Sea and the Black Sea"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "According to the text, how many nuclear warheads is North Korea estimated to have?",
+   "question_ar": "حسب النص، كم عدد رؤوس الحروب النووية التي يُقدَّر أن تمتلكها كوريا الشمالية؟",
+   "options": [
+    "About 30",
+    "About 45",
+    "About 60",
+    "About 75"
+   ],
+   "answer": 2
+  }
+ ]
+}

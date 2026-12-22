@@ -1,0 +1,489 @@
+{
+ "day": "2026-12-22",
+ "version": 1,
+ "cands": [
+  {
+   "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+   "desc": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs",
+   "pub": "Tue, 22 Dec 2026 13:31:45 +0000",
+   "category": "News",
+   "video": false,
+   "id": 1
+  },
+  {
+   "title": "China warns the US over threats to Cuba. What can it do?",
+   "desc": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do",
+   "pub": "Tue, 22 Dec 2026 13:05:01 +0000",
+   "category": "News",
+   "video": false,
+   "id": 2
+  },
+  {
+   "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+   "desc": "Israel's new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
+   "pub": "Tue, 22 Dec 2026 13:00:55 +0000",
+   "category": "News Analysis",
+   "video": false,
+   "id": 3
+  },
+  {
+   "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+   "desc": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+   "pub": "Tue, 22 Dec 2026 12:58:29 +0000",
+   "category": "News",
+   "video": false,
+   "id": 4
+  },
+  {
+   "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+   "desc": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island",
+   "pub": "Tue, 22 Dec 2026 12:15:54 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 5
+  },
+  {
+   "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+   "desc": "Residents fear mass displacement as soldiers seize homes.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids",
+   "pub": "Tue, 22 Dec 2026 12:12:37 +0000",
+   "category": "News",
+   "video": false,
+   "id": 6
+  },
+  {
+   "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+   "desc": "The bodies of three Iranian nationals killed in a drone strike in southern Iraq have arrived in Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran",
+   "pub": "Tue, 22 Dec 2026 12:12:33 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 7
+  },
+  {
+   "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+   "desc": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests",
+   "pub": "Tue, 22 Dec 2026 11:52:13 +0000",
+   "category": "News",
+   "video": false,
+   "id": 8
+  },
+  {
+   "title": "China decries US disruption of its Latin America ties after visas revoked",
+   "desc": "US imposed visa restrictions on nine individuals across Latin America, alleging ties to Chinese influence campaigns.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked",
+   "pub": "Tue, 22 Dec 2026 11:45:55 +0000",
+   "category": "News",
+   "video": false,
+   "id": 9
+  },
+  {
+   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+   "desc": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+   "pub": "Tue, 22 Dec 2026 10:54:11 +0000",
+   "category": "News",
+   "video": false,
+   "id": 10
+  },
+  {
+   "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+   "desc": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china",
+   "pub": "Tue, 22 Dec 2026 10:24:45 +0000",
+   "category": "News Analysis",
+   "video": false,
+   "id": 11
+  },
+  {
+   "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+   "desc": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes",
+   "pub": "Tue, 22 Dec 2026 10:18:30 +0000",
+   "category": "News",
+   "video": false,
+   "id": 12
+  },
+  {
+   "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+   "desc": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack",
+   "pub": "Tue, 22 Dec 2026 09:51:07 +0000",
+   "category": "News",
+   "video": false,
+   "id": 13
+  },
+  {
+   "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+   "desc": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us",
+   "pub": "Tue, 22 Dec 2026 09:26:52 +0000",
+   "category": "News",
+   "video": false,
+   "id": 14
+  },
+  {
+   "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+   "desc": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
+   "pub": "Tue, 22 Dec 2026 09:25:20 +0000",
+   "category": "News",
+   "video": false,
+   "id": 15
+  },
+  {
+   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+   "desc": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+   "pub": "Tue, 22 Dec 2026 09:07:35 +0000",
+   "category": "News",
+   "video": false,
+   "id": 16
+  },
+  {
+   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+   "desc": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+   "pub": "Tue, 22 Dec 2026 08:14:20 +0000",
+   "category": "News",
+   "video": false,
+   "id": 17
+  },
+  {
+   "title": "MERS cases confirmed in China: Here’s what you need to know",
+   "desc": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
+   "pub": "Tue, 22 Dec 2026 07:55:59 +0000",
+   "category": "News",
+   "video": false,
+   "id": 18
+  },
+  {
+   "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+   "desc": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+   "pub": "Tue, 22 Dec 2026 07:43:20 +0000",
+   "category": "News",
+   "video": false,
+   "id": 19
+  }
+ ],
+ "selection": [
+  [
+   1,
+   3,
+   6
+  ],
+  [
+   10,
+   7
+  ],
+  [
+   9,
+   2
+  ]
+ ],
+ "stories": {
+  "1": {
+   "headline": "French foreign minister’s Gaza visit faces criticism",
+   "headline_ar": "زيارة وزير الخارجية الفرنسي إلى غزة تواجه انتقادات",
+   "summary": "French foreign minister’s visit to Gaza is being scrutinized, with critics saying it aims to whitewash the image of Israel’s new government as attacks continue. Israeli forces have besieged Balata camp and arrested dozens in West Bank raids, raising fears of mass displacement.",
+   "summary_ar": "زيارة وزير الخارجية الفرنسي إلى غزة تخضع للتدقيق، حيث يقول النقاد إن الهدف هو تبييض صورة الحكومة الإسرائيلية الجديدة بينما تستمر الهجمات. في الوقت نفسه، حاصرت القوات الإسرائيلية مخيم بلاطة واعتقلت العشرات في مداهمات بالضفة الغربية، ما أثار مخاوف من تشريد جماعي.",
+   "topic_ar": "سياسة",
+   "news_ids": [
+    1,
+    3,
+    6
+   ]
+  },
+  "2": {
+   "headline": "Iran accuses US of strike that killed three Iranians",
+   "headline_ar": "إيران تتهم الولايات المتحدة بالضربة التي أودت بحياة ثلاثة إيرانيين",
+   "summary": "Iran blames the US for an attack on a vehicle in Dhi Qar, Iraq that killed three Iranians and an Iraqi. The bodies of the three Iranians have been returned to Iran.",
+   "summary_ar": "اتهمت إيران الولايات المتحدة بهجوم على مركبة في ذي قار بالعراق أسفر عن مقتل ثلاثة إيرانيين وعراقي واحد. وصلت جثث الثلاثة إيرانيين إلى إيران.",
+   "topic_ar": "سياسة",
+   "news_ids": [
+    10,
+    7
+   ]
+  },
+  "3": {
+   "headline": "China criticises US visa bans and warns over Cuba",
+   "headline_ar": "الصين تنتقد قيود التأشيرات الأمريكية وتحذر بشأن كوبا",
+   "summary": "The US imposed visa restrictions on nine individuals in Latin America, saying they are linked to Chinese influence campaigns. China responded by condemning the US actions and warned it could affect its support for Cuba amid a US fuel blockade.",
+   "summary_ar": "فرضت الولايات المتحدة قيود تأشيرة على تسعة أفراد في أمريكا اللاتينية، مدعيةً ارتباطهم بحملات تأثير صينية. ردت الصين بإدانة الإجراءات الأمريكية وحذرت من أن ذلك قد يؤثر على دعمها لكوبا في ظل حصار الوقود الأمريكي.",
+   "topic_ar": "سياسة",
+   "news_ids": [
+    9,
+    2
+   ]
+  }
+ },
+ "words": [
+  {
+   "en": "foreign",
+   "ar": "أجنبي",
+   "example_en": "The foreign policy was debated in parliament yesterday.",
+   "example_ar": "تم مناقشة السياسة الأجنبية في البرلمان أمس."
+  },
+  {
+   "en": "minister’s",
+   "ar": "الوزير",
+   "example_en": "The minister’s speech addressed the economic crisis.",
+   "example_ar": "تناولت كلمة الوزير الأزمة الاقتصادية."
+  },
+  {
+   "en": "gaza",
+   "ar": "غزة",
+   "example_en": "Humanitarian aid was delivered to Gaza after the storm.",
+   "example_ar": "تم توصيل المساعدات الإنسانية إلى غزة بعد العاصفة."
+  },
+  {
+   "en": "visit",
+   "ar": "زيارة",
+   "example_en": "The delegation will visit the new research center next week.",
+   "example_ar": "ستقوم الوفدة بزيارة المركز البحثي الجديد الأسبوع المقبل."
+  },
+  {
+   "en": "criticism",
+   "ar": "انتقاد",
+   "example_en": "The policy faced harsh criticism from opposition parties.",
+   "example_ar": "واجهت السياسة انتقادًا شديدًا من الأحزاب المعارضة."
+  },
+  {
+   "en": "scrutinized",
+   "ar": "تم فحصه بدقة",
+   "example_en": "The contract was scrutinized by the legal team before signing.",
+   "example_ar": "تم فحص العقد بدقة من قبل الفريق القانوني قبل التوقيع."
+  },
+  {
+   "en": "critics",
+   "ar": "النقاد",
+   "example_en": "Critics argue that the plan will increase taxes.",
+   "example_ar": "يجادل النقاد أن الخطة ستزيد الضرائب."
+  },
+  {
+   "en": "whitewash",
+   "ar": "تجميل الصورة",
+   "example_en": "The report tried to whitewash the company's environmental record.",
+   "example_ar": "حاول التقرير تجميل سجل الشركة البيئي."
+  },
+  {
+   "en": "image",
+   "ar": "صورة",
+   "example_en": "The campaign aims to improve the country's image abroad.",
+   "example_ar": "تهدف الحملة إلى تحسين صورة البلاد في الخارج."
+  },
+  {
+   "en": "government",
+   "ar": "حكومة",
+   "example_en": "The government announced new measures to boost tourism.",
+   "example_ar": "أعلنت الحكومة عن إجراءات جديدة لتعزيز السياحة."
+  },
+  {
+   "en": "attacks",
+   "ar": "هجمات",
+   "example_en": "Recent attacks have raised concerns about regional stability.",
+   "example_ar": "أثارت الهجمات الأخيرة مخاوف بشأن استقرار المنطقة."
+  },
+  {
+   "en": "israeli",
+   "ar": "إسرائيلي",
+   "example_en": "Israeli officials met with foreign diplomats yesterday.",
+   "example_ar": "التقى المسؤولون الإسرائيليون بالدبلوماسيين الأجانب أمس."
+  },
+  {
+   "en": "forces",
+   "ar": "قوات",
+   "example_en": "The forces were deployed to secure the border area.",
+   "example_ar": "تم نشر القوات لتأمين منطقة الحدود."
+  },
+  {
+   "en": "besieged",
+   "ar": "محاصرة",
+   "example_en": "The city remained besieged for weeks before relief arrived.",
+   "example_ar": "ظلت المدينة محاصرة لأسابيع قبل وصول الإغاثة."
+  },
+  {
+   "en": "camp",
+   "ar": "مخيم",
+   "example_en": "Refugees set up a temporary camp near the highway.",
+   "example_ar": "أنشأ اللاجئون مخيمًا مؤقتًا قرب الطريق السريع."
+  },
+  {
+   "en": "arrested",
+   "ar": "تم اعتقاله",
+   "example_en": "Several protesters were arrested during the demonstration.",
+   "example_ar": "تم اعتقال عدة متظاهرين أثناء المظاهرة."
+  },
+  {
+   "en": "dozens",
+   "ar": "عشرات",
+   "example_en": "Dozens of volunteers helped clean up the park.",
+   "example_ar": "ساعدت عشرات المتطوعين في تنظيف الحديقة."
+  },
+  {
+   "en": "raids",
+   "ar": "غارات",
+   "example_en": "Police conducted raids on illegal gambling dens last night.",
+   "example_ar": "نفذت الشرطة غارات على بيوت القمار غير القانونية الليلة الماضية."
+  },
+  {
+   "en": "fears",
+   "ar": "مخاوف",
+   "example_en": "Economic fears grew after the market crash.",
+   "example_ar": "زادت المخاوف الاقتصادية بعد انهيار السوق."
+  },
+  {
+   "en": "displacement",
+   "ar": "نزوح",
+   "example_en": "The conflict caused massive displacement of civilians.",
+   "example_ar": "تسبب الصراع في نزوح جماعي للمدنيين."
+  }
+ ],
+ "glossary": {
+  "0": {
+   "a": "أداة نكرة",
+   "accuses": "يتهم",
+   "actions": "إجراءات",
+   "affect": "يؤثر على",
+   "aims": "يهدف إلى",
+   "america": "أمريكا",
+   "amid": "وسط",
+   "an": "أداة نكرة",
+   "and": "و",
+   "are": "يكونون",
+   "arrested": "تم اعتقالهم",
+   "as": "كما",
+   "attack": "هجوم",
+   "attacks": "هجمات",
+   "balata": "بلاتا (مخيم فلسطيني)",
+   "bank": "بنك",
+   "bans": "حظر",
+   "been": "كان",
+   "being": "يكون",
+   "besieged": "محاصر",
+   "blames": "يلوم",
+   "blockade": "حصار",
+   "bodies": "جثث",
+   "by": "بواسطة",
+   "camp": "مخيم",
+   "campaigns": "حملات",
+   "china": "الصين",
+   "chinese": "صيني",
+   "condemning": "إدانة",
+   "continue": "يستمر",
+   "could": "يمكن أن",
+   "criticises": "ينتقد",
+   "criticism": "انتقاد",
+   "critics": "نقّاد",
+   "cuba": "كوبا",
+   "dhi": "ذي (اسم منطقة)",
+   "displacement": "تهجير",
+   "dozens": "عشرات",
+   "faces": "يواجه",
+   "fears": "مخاوف",
+   "for": "لـ",
+   "forces": "قوات",
+   "foreign": "أجنبي",
+   "french": "فرنسي",
+   "fuel": "وقود"
+  },
+  "1": {
+   "gaza": "غزة",
+   "government": "حكومة",
+   "have": "لدى/يمتلك",
+   "image": "صورة/سمعة",
+   "imposed": "فرض",
+   "in": "في",
+   "individuals": "أفراد",
+   "influence": "تأثير",
+   "iran": "إيران",
+   "iranians": "إيرانيون",
+   "iraq": "العراق",
+   "iraqi": "عراقي",
+   "is": "يكون",
+   "israeli": "إسرائيلي",
+   "israel’s": "إسرائيل",
+   "it": "هو/ذلك",
+   "its": "خاصته",
+   "killed": "قُتل",
+   "latin": "لاتينية",
+   "linked": "مرتبط",
+   "mass": "جماعي",
+   "minister’s": "الوزير",
+   "new": "جديد",
+   "nine": "تسعة",
+   "of": "من",
+   "on": "على",
+   "over": "حول",
+   "qar": "قَر",
+   "raids": "غارات",
+   "raising": "يثير",
+   "responded": "ردّ",
+   "restrictions": "قيود",
+   "returned": "عاد",
+   "saying": "قائلًا",
+   "scrutinized": "مُفَحَّص",
+   "strike": "ضربة",
+   "support": "دعم",
+   "that": "أن",
+   "the": "الـ",
+   "they": "هم",
+   "three": "ثلاثة",
+   "to": "إلى",
+   "us": "نحن/الولايات المتحدة",
+   "vehicle": "مركبة",
+   "visa": "تأشيرة"
+  },
+  "2": {
+   "visit": "زيارة",
+   "warned": "حذر",
+   "warns": "يحذر",
+   "west": "غرب",
+   "whitewash": "تجميل الصورة",
+   "with": "مع"
+  }
+ },
+ "exercises": [
+  {
+   "question": "What is the main criticism of the French foreign minister’s visit to Gaza?",
+   "question_ar": "ما هو الانتقاد الرئيسي لزيارة وزير الخارجية الفرنسي إلى غزة؟",
+   "options": [
+    "It aims to strengthen Israel’s military",
+    "It seeks to whitewash Israel’s new government image",
+    "It supports Palestinian armed groups",
+    "It promotes French tourism"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "According to the report, who does Iran blame for the strike that killed three Iranians in Iraq?",
+   "question_ar": "وفقًا للتقرير، من تلوم إيران على الضربة التي قتلت ثلاثة إيرانيين في العراق؟",
+   "options": [
+    "Iranian militia",
+    "US",
+    "Russian forces",
+    "Syrian government"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What did China warn could be affected by the US visa restrictions?",
+   "question_ar": "ماذا حذرت الصين من أنه قد يتأثر بسبب قيود التأشيرات الأمريكية؟",
+   "options": [
+    "China’s trade with Europe",
+    "US support for Cuba",
+    "Chinese tourism to the US",
+    "US military aid to Taiwan"
+   ],
+   "answer": 1
+  }
+ ]
+}

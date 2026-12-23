@@ -278,9 +278,38 @@
     }
    ],
    "audio": {
-    "stories": null,
-    "words": null,
-    "stories_ar": null
+    "stories": [
+     "audio/2026-12-23/intermediate/news-1.mp3",
+     "audio/2026-12-23/intermediate/news-2.mp3",
+     "audio/2026-12-23/intermediate/news-3.mp3"
+    ],
+    "words": [
+     "audio/2026-12-23/intermediate/words/word-01.mp3",
+     "audio/2026-12-23/intermediate/words/word-02.mp3",
+     "audio/2026-12-23/intermediate/words/word-03.mp3",
+     "audio/2026-12-23/intermediate/words/word-04.mp3",
+     "audio/2026-12-23/intermediate/words/word-05.mp3",
+     "audio/2026-12-23/intermediate/words/word-06.mp3",
+     "audio/2026-12-23/intermediate/words/word-07.mp3",
+     "audio/2026-12-12/intermediate/words/word-10.mp3",
+     "audio/2026-12-23/intermediate/words/word-09.mp3",
+     "audio/2026-12-23/intermediate/words/word-10.mp3",
+     "audio/2026-12-23/intermediate/words/word-11.mp3",
+     "audio/2026-12-12/intermediate/words/word-04.mp3",
+     "audio/2026-12-23/intermediate/words/word-13.mp3",
+     "audio/2026-12-23/intermediate/words/word-14.mp3",
+     "audio/2026-12-23/intermediate/words/word-15.mp3",
+     "audio/2026-12-23/intermediate/words/word-16.mp3",
+     "audio/words/military.mp3",
+     "audio/2026-12-01/intermediate/words/word-19.mp3",
+     "audio/2026-12-01/advanced/words/word-01.mp3",
+     "audio/2026-12-23/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2026-12-23/intermediate/news-1-ar.mp3",
+     "audio/2026-12-23/intermediate/news-2-ar.mp3",
+     "audio/2026-12-23/intermediate/news-3-ar.mp3"
+    ]
    },
    "generated_by": "gemini-free"
   }
@@ -300,7 +329,6 @@
   "status": "done",
   "model": "gemini-3.5-flash"
  },
- "pending_audio": true,
  "stories": [
   {
    "topic": "احتجاجات لبنان",
@@ -573,8 +601,37 @@
   }
  ],
  "audio": {
-  "stories": null,
-  "words": null,
-  "stories_ar": null
+  "stories": [
+   "audio/2026-12-23/intermediate/news-1.mp3",
+   "audio/2026-12-23/intermediate/news-2.mp3",
+   "audio/2026-12-23/intermediate/news-3.mp3"
+  ],
+  "words": [
+   "audio/2026-12-23/intermediate/words/word-01.mp3",
+   "audio/2026-12-23/intermediate/words/word-02.mp3",
+   "audio/2026-12-23/intermediate/words/word-03.mp3",
+   "audio/2026-12-23/intermediate/words/word-04.mp3",
+   "audio/2026-12-23/intermediate/words/word-05.mp3",
+   "audio/2026-12-23/intermediate/words/word-06.mp3",
+   "audio/2026-12-23/intermediate/words/word-07.mp3",
+   "audio/2026-12-12/intermediate/words/word-10.mp3",
+   "audio/2026-12-23/intermediate/words/word-09.mp3",
+   "audio/2026-12-23/intermediate/words/word-10.mp3",
+   "audio/2026-12-23/intermediate/words/word-11.mp3",
+   "audio/2026-12-12/intermediate/words/word-04.mp3",
+   "audio/2026-12-23/intermediate/words/word-13.mp3",
+   "audio/2026-12-23/intermediate/words/word-14.mp3",
+   "audio/2026-12-23/intermediate/words/word-15.mp3",
+   "audio/2026-12-23/intermediate/words/word-16.mp3",
+   "audio/words/military.mp3",
+   "audio/2026-12-01/intermediate/words/word-19.mp3",
+   "audio/2026-12-01/advanced/words/word-01.mp3",
+   "audio/2026-12-23/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2026-12-23/intermediate/news-1-ar.mp3",
+   "audio/2026-12-23/intermediate/news-2-ar.mp3",
+   "audio/2026-12-23/intermediate/news-3-ar.mp3"
+  ]
  }
 }

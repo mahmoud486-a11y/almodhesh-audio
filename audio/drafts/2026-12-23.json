@@ -1,0 +1,441 @@
+{
+ "day": "2026-12-23",
+ "version": 1,
+ "cands": [
+  {
+   "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+   "desc": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests",
+   "pub": "Wed, 23 Dec 2026 19:10:14 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 1
+  },
+  {
+   "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+   "desc": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026",
+   "pub": "Wed, 23 Dec 2026 18:55:34 +0000",
+   "category": "News",
+   "video": false,
+   "id": 2
+  },
+  {
+   "title": "US new home sales hit four-year low amid mortgage rate spike",
+   "desc": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike",
+   "pub": "Wed, 23 Dec 2026 18:53:07 +0000",
+   "category": "News",
+   "video": false,
+   "id": 3
+  },
+  {
+   "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+   "desc": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill",
+   "pub": "Wed, 23 Dec 2026 18:27:32 +0000",
+   "category": "News",
+   "video": false,
+   "id": 4
+  },
+  {
+   "title": "Argentina approves tax breaks to attract AI data centre investment",
+   "desc": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment",
+   "pub": "Wed, 23 Dec 2026 17:36:55 +0000",
+   "category": "News",
+   "video": false,
+   "id": 5
+  },
+  {
+   "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+   "desc": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat",
+   "pub": "Wed, 23 Dec 2026 17:00:00 +0000",
+   "category": "TV Shows",
+   "video": true,
+   "id": 6
+  },
+  {
+   "title": "People in Lebanon adapt to protests and road closures",
+   "desc": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures",
+   "pub": "Wed, 23 Dec 2026 16:38:11 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 7
+  },
+  {
+   "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+   "desc": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem",
+   "pub": "Wed, 23 Dec 2026 16:34:23 +0000",
+   "category": "News Analysis",
+   "video": false,
+   "id": 8
+  },
+  {
+   "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+   "desc": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year",
+   "pub": "Wed, 23 Dec 2026 16:12:58 +0000",
+   "category": "News",
+   "video": false,
+   "id": 9
+  },
+  {
+   "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+   "desc": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+   "pub": "Wed, 23 Dec 2026 15:52:23 +0000",
+   "category": "News",
+   "video": false,
+   "id": 10
+  },
+  {
+   "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+   "desc": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire",
+   "pub": "Wed, 23 Dec 2026 15:03:08 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 11
+  },
+  {
+   "title": "Argentine president mocks opposition members of parliament",
+   "desc": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament",
+   "pub": "Wed, 23 Dec 2026 14:39:57 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 12
+  },
+  {
+   "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+   "desc": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza",
+   "pub": "Wed, 23 Dec 2026 14:16:50 +0000",
+   "category": "News",
+   "video": true,
+   "id": 13
+  },
+  {
+   "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+   "desc": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas",
+   "pub": "Wed, 23 Dec 2026 13:53:39 +0000",
+   "category": "News",
+   "video": false,
+   "id": 14
+  },
+  {
+   "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+   "desc": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases",
+   "pub": "Wed, 23 Dec 2026 13:47:47 +0000",
+   "category": "News",
+   "video": false,
+   "id": 15
+  },
+  {
+   "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+   "desc": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests",
+   "pub": "Wed, 23 Dec 2026 13:27:48 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 16
+  },
+  {
+   "title": "Kenya’s all-female biker group raise road safety awareness",
+   "desc": "An all-female biker group in Kenya is challenging stereotypes that only men enjoy motorcycles.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness",
+   "pub": "Wed, 23 Dec 2026 13:21:50 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 17
+  }
+ ],
+ "selection": [
+  [
+   16,
+   7
+  ],
+  [
+   11
+  ],
+  [
+   6
+  ]
+ ],
+ "stories": {
+  "1": {
+   "headline": "Roadblock protests cause traffic disruptions in Lebanon",
+   "headline_ar": "احتجاجات قطع الطرق تتسبب في اضطراب حركة المرور في لبنان",
+   "summary": "Pro-Hezbollah protests in Lebanon have entered their fourth week, affecting people through road closures. In Beirut, Hezbollah supporters are crippling traffic with roadblocks and burning tires amid escalating political tensions.",
+   "summary_ar": "دخلت الاحتجاجات المؤيدة لحزب الله في لبنان أسبوعها الرابع، مما أثر على الناس جراء إغلاق الطرق. وفي بيروت، يشل أنصار حزب الله حركة المرور بحواجز الطرق وإحراق الإطارات وسط تصاعد التوترات السياسية.",
+   "topic_ar": "احتجاجات لبنان",
+   "news_ids": [
+    16,
+    7
+   ]
+  },
+  "2": {
+   "headline": "Ukrainians take shelter in a Kyiv metro station on Wednesday",
+   "headline_ar": "أوكرانيون يحتمون في محطة مترو بكييف يوم الأربعاء",
+   "summary": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday. This happened before a Christmas ceasefire.",
+   "summary_ar": "تُظهر لقطات مصورة أوكرانيين يحتمون في محطة مترو بكييف خلال إنذار بغارة جوية يوم الأربعاء. وقد حدث ذلك قبل هدنة عيد الميلاد.",
+   "topic_ar": "أوكرانيا",
+   "news_ids": [
+    11
+   ]
+  },
+  "3": {
+   "headline": "NATO invests in filling gaps as the US reduces commitments",
+   "headline_ar": "الناتو يستثمر في سد الثغرات مع تقليص الولايات المتحدة التزاماتها",
+   "summary": "NATO's military chief says the alliance is investing in filling gaps. This comes as the US scales down its commitments.",
+   "summary_ar": "قال القائد العسكري لحلف الناتو إن الحلف يستثمر في سد الثغرات. ويأتي ذلك مع تقليص الولايات المتحدة التزاماتها.",
+   "topic_ar": "شؤون عسكرية",
+   "news_ids": [
+    6
+   ]
+  }
+ },
+ "words": [
+  {
+   "en": "roadblock",
+   "ar": "حاجز طريق",
+   "example_en": "Police set up a roadblock to check drivers for missing licenses.",
+   "example_ar": "أقامت الشرطة حاجز طريق للتحقق من رخص السائقين المفقودة."
+  },
+  {
+   "en": "disruptions",
+   "ar": "اضطرابات / تعطيلات",
+   "example_en": "Heavy winter storms caused major disruptions to flight schedules nationwide.",
+   "example_ar": "تسببت العواصف الشتوية القوية في اضطرابات كبيرة في جدول الرحلات الجوية على مستوى البلاد."
+  },
+  {
+   "en": "affecting",
+   "ar": "يؤثر على",
+   "example_en": "The sudden change in weather is affecting daily train operations.",
+   "example_ar": "التغير المفاجئ في الطقس يؤثر على عمليات القطارات اليومية."
+  },
+  {
+   "en": "closures",
+   "ar": "إغلاقات",
+   "example_en": "Temporary road closures caused heavy traffic near the city center.",
+   "example_ar": "تسببت الإغلاقات المؤقتة للطرق في ازدحام مروري شديد بالقرب من وسط المدينة."
+  },
+  {
+   "en": "crippling",
+   "ar": "تعطيل شديد / شل الحركة",
+   "example_en": "High gas prices are crippling small transportation businesses this month.",
+   "example_ar": "أسعار الوقود المرتفعة تشل أعمال النقل الصغيرة هذا الشهر."
+  },
+  {
+   "en": "burning",
+   "ar": "إشعال / حرق",
+   "example_en": "Protesters were burning trash bags to block the main intersection.",
+   "example_ar": "كان المحتجون يحرقون أكياس القمامة لإغلاق التقاطع الرئيسي."
+  },
+  {
+   "en": "escalating",
+   "ar": "متصاعد",
+   "example_en": "Escalating regional tensions have raised concerns among international diplomats.",
+   "example_ar": "أثارت التوترات الإقليمية المتصاعدة القلق بين الدبلوماسيين الدوليين."
+  },
+  {
+   "en": "tensions",
+   "ar": "توترات",
+   "example_en": "Diplomatic tensions increased after negotiations between the two nations failed.",
+   "example_ar": "ازدادت التوترات الدبلوماسية بعد فشل المفاوضات بين البلدين."
+  },
+  {
+   "en": "shelter",
+   "ar": "مأوى / ملجأ",
+   "example_en": "Many local residents took shelter inside the subway during the storm.",
+   "example_ar": "احتمى العديد من السكان المحليين داخل محطة المترو أثناء العاصفة."
+  },
+  {
+   "en": "footage",
+   "ar": "لقطات مصورة / مقطع فيديو",
+   "example_en": "Security cameras captured clear footage of the incident last night.",
+   "example_ar": "التقطت كاميرات المراقبة لقطات مصورة واضحة للحادثة ليلة الأمس."
+  },
+  {
+   "en": "alert",
+   "ar": "إنذار / تنبيه",
+   "example_en": "The government issued a severe weather alert for coastal areas.",
+   "example_ar": "أصدرت الحكومة إنذاراً بحالة طقس قاسية للمناطق الساحلية."
+  },
+  {
+   "en": "ceasefire",
+   "ar": "وقف إطلاق النار",
+   "example_en": "Both sides agreed to a temporary ceasefire to allow humanitarian aid.",
+   "example_ar": "وافق كلا الطرفين على وقف إطلاق نار مؤقت للسماح بالمساعدات الإنسانية."
+  },
+  {
+   "en": "invests",
+   "ar": "يستثمر",
+   "example_en": "The tech company invests millions in developing renewable energy resources.",
+   "example_ar": "تستثمر شركة التكنولوجيا الملايين في تطوير مصادر الطاقة المتجددة."
+  },
+  {
+   "en": "gaps",
+   "ar": "فجوات / ثغرات",
+   "example_en": "The new policy aims to fill gaps in public healthcare coverage.",
+   "example_ar": "تهدف السياسة الجديدة إلى سد الفجوات في تغطية الرعاية الصحية العامة."
+  },
+  {
+   "en": "reduces",
+   "ar": "يقلل / يخفض",
+   "example_en": "Regular physical exercise significantly reduces the risk of heart disease.",
+   "example_ar": "التمرين البدني المنتظم يقلل بشكل كبير من خطر الإصابة بأمراض القلب."
+  },
+  {
+   "en": "commitments",
+   "ar": "التزامات",
+   "example_en": "The organization remains dedicated to fulfilling its financial commitments online.",
+   "example_ar": "تظل المنظمة ملتزمة بالوفاء بالتزاماتها المالية عبر الإنترنت."
+  },
+  {
+   "en": "military",
+   "ar": "عسكري",
+   "example_en": "The nation increased its military spending to improve border security.",
+   "example_ar": "زادت الدولة من إنفاقها العسكري لتحسين أمن الحدود."
+  },
+  {
+   "en": "chief",
+   "ar": "قائد / رئيس",
+   "example_en": "The police chief held a press conference regarding recent safety measures.",
+   "example_ar": "عقد قائد الشرطة مؤتمراً صحفياً بشأن تدابير السلامة الأخيرة."
+  },
+  {
+   "en": "alliance",
+   "ar": "تحالف",
+   "example_en": "The three countries formed a strategic alliance to boost trade.",
+   "example_ar": "شكلت الدول الثلاث تحالفاً استراتيجياً لتعزيز التجارة."
+  },
+  {
+   "en": "scales",
+   "ar": "يقلص / يدرّج",
+   "example_en": "The company scales down its international operations during economic downturns.",
+   "example_ar": "تقلص الشركة عملياتها الدولية خلال فترات الركود الاقتصادي."
+  }
+ ],
+ "glossary": {
+  "0": {
+   "a": "أداة نكرة",
+   "affecting": "تؤثر على",
+   "air": "جوي",
+   "alert": "إنذار",
+   "alliance": "حلف",
+   "amid": "وسط",
+   "an": "أداة نكرة",
+   "and": "و",
+   "are": "يكون",
+   "as": "بينما",
+   "before": "قبل",
+   "beirut": "بيروت",
+   "burning": "حرق",
+   "cause": "تسبب",
+   "ceasefire": "وقف إطلاق النار",
+   "chief": "قائد",
+   "christmas": "عيد الميلاد",
+   "closures": "إغلاقات",
+   "comes": "يأتي",
+   "commitments": "التزامات",
+   "crippling": "شلّ",
+   "disruptions": "اضطرابات",
+   "down": "تخفيض",
+   "during": "أثناء",
+   "entered": "دخلت",
+   "escalating": "متصاعد",
+   "filling": "سد",
+   "footage": "لقطات مصورة",
+   "fourth": "الرابع",
+   "gaps": "فجوات",
+   "happened": "حدث",
+   "have": "قد",
+   "hezbollah": "حزب الله",
+   "in": "في",
+   "investing": "تستثمر",
+   "invests": "يستثمر",
+   "is": "يكون",
+   "its": "خاصته",
+   "kyiv": "كييف",
+   "lebanon": "لبنان",
+   "metro": "مترو",
+   "military": "عسكري",
+   "nato": "الناتو",
+   "nato's": "خاص بالناتو",
+   "on": "في"
+  },
+  "1": {
+   "people": "الناس",
+   "political": "سياسي",
+   "pro-hezbollah": "مؤيد لحزب الله",
+   "protests": "احتجاجات",
+   "raid": "غارة",
+   "reduces": "يقلل",
+   "road": "طريق",
+   "roadblock": "حاجز طريق",
+   "roadblocks": "حواجز الطرق",
+   "says": "يقول",
+   "scales": "يقلص",
+   "shelter": "ملجأ",
+   "shows": "يظهر",
+   "station": "محطة",
+   "supporters": "مؤيدون",
+   "take": "يلجؤون",
+   "taking": "الاحتماء",
+   "tensions": "توترات",
+   "the": "ألـ",
+   "their": "خاصتهم",
+   "this": "هذا",
+   "through": "عبر",
+   "tires": "إطارات",
+   "traffic": "حركة المرور",
+   "ukrainians": "أوكرانيون",
+   "us": "الولايات المتحدة",
+   "wednesday": "الأربعاء",
+   "week": "أسبوع",
+   "with": "بواسطة"
+  }
+ },
+ "exercises": [
+  {
+   "question": "How long have the pro-Hezbollah protests in Lebanon been ongoing?",
+   "question_ar": "كم كانت مدة الاحتجاجات المؤيدة لحزب الله في لبنان؟",
+   "options": [
+    "Two weeks",
+    "Three weeks",
+    "Four weeks",
+    "Five weeks"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Where did Ukrainians take shelter during an air raid alert on Wednesday?",
+   "question_ar": "أين احتمى الأوكرانيون خلال إنذار بغارة جوية يوم الأربعاء؟",
+   "options": [
+    "In a metro station",
+    "In a train depot",
+    "In a school basement",
+    "In a shopping center"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Why is NATO investing in filling military gaps?",
+   "question_ar": "لماذا يستثمر حلف الناتو في سد الفجوات العسكرية؟",
+   "options": [
+    "Because of protests in Beirut",
+    "Because the US is reducing its commitments",
+    "Because of a Christmas ceasefire",
+    "Because of traffic disruptions in Europe"
+   ],
+   "answer": 1
+  }
+ ]
+}

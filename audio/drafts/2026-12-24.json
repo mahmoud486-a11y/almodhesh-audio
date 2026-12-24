@@ -1,0 +1,483 @@
+{
+ "day": "2026-12-24",
+ "version": 1,
+ "cands": [
+  {
+   "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+   "desc": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure",
+   "pub": "Thu, 24 Dec 2026 19:17:56 +0000",
+   "category": "News",
+   "video": false,
+   "id": 1
+  },
+  {
+   "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+   "desc": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+   "pub": "Thu, 24 Dec 2026 18:51:14 +0000",
+   "category": "News",
+   "video": false,
+   "id": 2
+  },
+  {
+   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "desc": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
+   "pub": "Thu, 24 Dec 2026 18:38:02 +0000",
+   "category": "News",
+   "video": false,
+   "id": 3
+  },
+  {
+   "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+   "desc": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+   "pub": "Thu, 24 Dec 2026 18:01:52 +0000",
+   "category": "News",
+   "video": false,
+   "id": 4
+  },
+  {
+   "title": "Yemen’s children take on the burden of feeding families as war rages",
+   "desc": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages",
+   "pub": "Thu, 24 Dec 2026 17:38:04 +0000",
+   "category": "News",
+   "video": false,
+   "id": 5
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+   "desc": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "pub": "Thu, 24 Dec 2026 17:00:29 +0000",
+   "category": "News",
+   "video": false,
+   "id": 6
+  },
+  {
+   "title": "Can India challenge China’s manufacturing dominance?",
+   "desc": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance",
+   "pub": "Thu, 24 Dec 2026 17:00:00 +0000",
+   "category": "TV Shows",
+   "video": true,
+   "id": 7
+  },
+  {
+   "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+   "desc": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
+   "pub": "Thu, 24 Dec 2026 16:57:21 +0000",
+   "category": "News",
+   "video": false,
+   "id": 8
+  },
+  {
+   "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+   "desc": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226",
+   "pub": "Thu, 24 Dec 2026 16:36:17 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 9
+  },
+  {
+   "title": "Two Indian crew missing after tankers struck off Oman coast",
+   "desc": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+   "pub": "Thu, 24 Dec 2026 16:04:11 +0000",
+   "category": "News",
+   "video": false,
+   "id": 10
+  },
+  {
+   "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+   "desc": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve",
+   "pub": "Thu, 24 Dec 2026 15:55:10 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 11
+  },
+  {
+   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+   "desc": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+   "pub": "Thu, 24 Dec 2026 15:00:34 +0000",
+   "category": "News",
+   "video": false,
+   "id": 12
+  },
+  {
+   "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+   "desc": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
+   "pub": "Thu, 24 Dec 2026 14:39:19 +0000",
+   "category": "News",
+   "video": false,
+   "id": 13
+  },
+  {
+   "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+   "desc": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract",
+   "pub": "Thu, 24 Dec 2026 14:36:36 +0000",
+   "category": "News",
+   "video": false,
+   "id": 14
+  },
+  {
+   "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+   "desc": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc",
+   "pub": "Thu, 24 Dec 2026 14:19:26 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 15
+  },
+  {
+   "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+   "desc": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who will lead Midnight Mass.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
+   "pub": "Thu, 24 Dec 2026 13:35:54 +0000",
+   "category": "News",
+   "video": false,
+   "id": 16
+  },
+  {
+   "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+   "desc": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore speak to Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon",
+   "pub": "Thu, 24 Dec 2026 13:24:29 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 17
+  },
+  {
+   "title": "Huge fire rips through hundreds of homes in Cape Town",
+   "desc": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town",
+   "pub": "Thu, 24 Dec 2026 13:18:14 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 18
+  },
+  {
+   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "desc": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know",
+   "pub": "Thu, 24 Dec 2026 13:00:19 +0000",
+   "category": "News",
+   "video": false,
+   "id": 19
+  },
+  {
+   "title": "How advertising and commerce shaped Christmas traditions",
+   "desc": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions",
+   "pub": "Thu, 24 Dec 2026 12:58:09 +0000",
+   "category": "News",
+   "video": false,
+   "id": 20
+  },
+  {
+   "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+   "desc": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance",
+   "pub": "Thu, 24 Dec 2026 12:00:14 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 21
+  }
+ ],
+ "selection": [
+  [
+   16,
+   11
+  ],
+  [
+   10
+  ],
+  [
+   13
+  ]
+ ],
+ "stories": {
+  "1": {
+   "headline": "Palestinians gather in Bethlehem for Christmas Eve celebrations",
+   "headline_ar": "فلسطينيون يتجمعون في بيت لحم للاحتفال بعشية عيد الميلاد",
+   "summary": "Hundreds of Palestinians gathered in Bethlehem for Christmas Eve celebrations, and scouts marched in the city centre. Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of leading Midnight Mass.",
+   "summary_ar": "تجمع مئات الفلسطينيين في بيت لحم للاحتفال بعشية عيد الميلاد، وسارت الكشافة في وسط المدينة. ودعا بطريرك القدس للاتين الكاردينال بييرباتيستا بيتزابالا إلى السلام قبل قيادته لقداس منتصف الليل.",
+   "topic_ar": "احتفالات عيد الميلاد",
+   "news_ids": [
+    16,
+    11
+   ]
+  },
+  "2": {
+   "headline": "Two crew members missing after tanker attacks off Oman",
+   "headline_ar": "فقدان اثنين من أفراد الطاقم بعد استهداف ناقلات قبالة عمان",
+   "summary": "Two Indian crew are missing after tankers were struck off the Oman coast. Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+   "summary_ar": "يُفقد اثنان من أفراد الطاقم الهندي بعد استهداف ناقلات قبالة ساحل عمان. وقال مسؤولون عسكريون في إيران إن ثلاث ناقلات على الأقل اصطدمت بألغام بحرية في مضيق هرمز يوم الخميس.",
+   "topic_ar": "حوادث بحرية",
+   "news_ids": [
+    10
+   ]
+  },
+  "3": {
+   "headline": "Turkiye may give up Russian defence systems for F-35s",
+   "headline_ar": "تركيا قد تتخلى عن أنظمة الدفاع الروسية مقابل طائرات إف-35",
+   "summary": "Ankara is edging closer to rejoining the F-35 programme. This is possible provided it relinquishes ownership of its Russian defence systems.",
+   "summary_ar": "تقترب أنقرة من العودة إلى برنامج إف-35. وتأتي هذه الخطوة بشرط أن تتخلى عن ملكية أنظمة الدفاع الروسية التي تمتلكها.",
+   "topic_ar": "دفاع",
+   "news_ids": [
+    13
+   ]
+  }
+ },
+ "words": [
+  {
+   "en": "gather",
+   "ar": "يجتمع",
+   "example_en": "Friends usually gather at the local cafe on Friday nights.",
+   "example_ar": "يجتمع الأصدقاء عادة في المقهى المحلي مساء كل جمعة."
+  },
+  {
+   "en": "celebrations",
+   "ar": "احتفالات",
+   "example_en": "The city organized large celebrations to mark the New Year.",
+   "example_ar": "نظمت المدينة احتفالات ضخمة بمناسبة العام الجديد."
+  },
+  {
+   "en": "scouts",
+   "ar": "كشافة",
+   "example_en": "The local scouts helped clear the trash after the event.",
+   "example_ar": "ساعد الكشافة المحليون في تنظيف القمامة بعد الفعالية."
+  },
+  {
+   "en": "marched",
+   "ar": "سار في مسيرة",
+   "example_en": "Hundreds of protesters marched through the streets to demand change.",
+   "example_ar": "سار مئات المحتجين في شوارع المدينة للمطالبة بالتغيير."
+  },
+  {
+   "en": "peace",
+   "ar": "سلام",
+   "example_en": "Both countries signed a historic agreement to bring lasting peace.",
+   "example_ar": "وقع كلا البلدين اتفاقاً تاريخياً لإحلال السلام الدائم."
+  },
+  {
+   "en": "leading",
+   "ar": "قيادة / رئاسة",
+   "example_en": "She spent the morning leading an important staff meeting at work.",
+   "example_ar": "أمضت الصباح في قيادة اجتماع مهم للموظفين في العمل."
+  },
+  {
+   "en": "missing",
+   "ar": "مفقود",
+   "example_en": "Police are currently looking for two missing hikers in the mountains.",
+   "example_ar": "تبحث الشرطة حالياً عن اثنين من هواة المشي المفقودين في الجبال."
+  },
+  {
+   "en": "tanker",
+   "ar": "ناقلة نفط",
+   "example_en": "An oil tanker arrived at the port early this morning.",
+   "example_ar": "وصلت ناقلة نفط إلى الميناء في وقت مبكر من صباح اليوم."
+  },
+  {
+   "en": "attacks",
+   "ar": "هجمات",
+   "example_en": "Security was increased following a series of sudden cyber attacks.",
+   "example_ar": "تم تشديد الإجراءات الأمنية في أعقاب سلسلة من الهجمات الإلكترونية المفاجئة."
+  },
+  {
+   "en": "struck",
+   "ar": "ضرب / أصاب",
+   "example_en": "A powerful earthquake struck the coastal region late last night.",
+   "example_ar": "ضرب زلزال قوي المنطقة الساحلية في وقت متأخر من الليلة الماضية."
+  },
+  {
+   "en": "military",
+   "ar": "عسكري",
+   "example_en": "The government announced a big increase in the military budget.",
+   "example_ar": "أعلنت الحكومة عن زيادة كبيرة في الميزانية العسكرية."
+  },
+  {
+   "en": "officials",
+   "ar": "مسؤولون",
+   "example_en": "Health officials advised people to stay home during the storm.",
+   "example_ar": "نصح المسؤولون الصحيون الناس بالبقاء في منازلهم أثناء العاصفة."
+  },
+  {
+   "en": "naval",
+   "ar": "بحري",
+   "example_en": "The fleet conducted routine naval exercises in international waters.",
+   "example_ar": "أجرى الأسطول تدريبات بحرية روتينية في المياه الدولية."
+  },
+  {
+   "en": "mines",
+   "ar": "ألغام",
+   "example_en": "Engineers worked carefully to clear underwater mines from the harbor.",
+   "example_ar": "عمل المهندسون بحذر لإزالة الألغام البحرية من المرفأ."
+  },
+  {
+   "en": "defence",
+   "ar": "دفاع",
+   "example_en": "The nation upgraded its air defence network to protect key infrastructure.",
+   "example_ar": "قامت الدولة بتحديث شبكة دفاعها الجوي لحماية البنية التحتية الرئيسية."
+  },
+  {
+   "en": "systems",
+   "ar": "أنظمة",
+   "example_en": "The company installed new computer security systems this week.",
+   "example_ar": "قامت الشركة بتثبيت أنظمة أمان حاسوبية جديدة هذا الأسبوع."
+  },
+  {
+   "en": "edging",
+   "ar": "يقترب ببطء",
+   "example_en": "The company is edging closer to finalizing the major trade deal.",
+   "example_ar": "تقترب الشركة ببطء من إتمام الصفقة التجارية الكبرى."
+  },
+  {
+   "en": "programme",
+   "ar": "برنامج",
+   "example_en": "The government launched a new training programme for job seekers.",
+   "example_ar": "أطلقت الحكومة برنامج تدريب جديد للباحثين عن عمل."
+  },
+  {
+   "en": "relinquishes",
+   "ar": "يتخلى عن",
+   "example_en": "The founder relinquishes control of the company to the board today.",
+   "example_ar": "يتخلى المؤسس عن السيطرة على الشركة لمجلس الإدارة اليوم."
+  },
+  {
+   "en": "ownership",
+   "ar": "ملكية",
+   "example_en": "Buying a house gives you full ownership of the property.",
+   "example_ar": "منحك شراء المنزل ملكية كاملة للعقار."
+  }
+ ],
+ "glossary": {
+  "0": {
+   "after": "بعد",
+   "ahead": "قبل",
+   "and": "و",
+   "ankara": "أنقرة",
+   "are": "يكونون",
+   "at": "في",
+   "attacks": "هجمات",
+   "bethlehem": "بيت لحم",
+   "called": "دعا",
+   "cardinal": "كاردينال",
+   "celebrations": "احتفالات",
+   "centre": "مركز",
+   "christmas": "عيد الميلاد",
+   "city": "مدينة",
+   "closer": "أقرب",
+   "coast": "ساحل",
+   "crew": "طاقم",
+   "defence": "دفاع",
+   "edging": "تقترب",
+   "eve": "عشية",
+   "f-": "إف-",
+   "f-35s": "طائرات إف-35",
+   "for": "لـ",
+   "gather": "يتجمعون",
+   "gathered": "تجمعوا",
+   "give": "يتخلى",
+   "hormuz": "هرمز",
+   "hundreds": "مئات",
+   "in": "في",
+   "indian": "هندي",
+   "iran's": "إيران",
+   "is": "يكون",
+   "it": "هي",
+   "its": "الخاص بها",
+   "jerusalem's": "القدس",
+   "latin": "لاتيني",
+   "leading": "ترؤس",
+   "least": "الأقل",
+   "marched": "ساروا",
+   "mass": "قداس",
+   "may": "قد",
+   "members": "أفراد",
+   "midnight": "منتصف الليل",
+   "military": "عسكري",
+   "mines": "ألغام"
+  },
+  "1": {
+   "missing": "مفقود",
+   "naval": "بحري",
+   "of": "من",
+   "off": "قبالة",
+   "officials": "مسؤولون",
+   "oman": "عُمان",
+   "on": "في",
+   "ownership": "ملكية",
+   "palestinians": "الفلسطينيون",
+   "patriarch": "بطريرك",
+   "peace": "السلام",
+   "pierbattista": "بييرباتيستا",
+   "pizzaballa": "بيتزابالا",
+   "possible": "ممكن",
+   "programme": "برنامج",
+   "provided": "بشرط",
+   "rejoining": "إعادة الانضمام",
+   "relinquishes": "يتخلى عن",
+   "russian": "رُوسي",
+   "say": "يقولون",
+   "scouts": "الكشافة",
+   "strait": "مضيق",
+   "struck": "أُصيبت",
+   "systems": "أنظمة",
+   "tanker": "ناقلة",
+   "tankers": "ناقلات",
+   "the": "ألـ (أداة تعريف)",
+   "this": "هذا",
+   "three": "ثلاثة",
+   "thursday": "الخميس",
+   "to": "إلى",
+   "turkiye": "تركيا",
+   "two": "اثنان",
+   "up": "عن (ضمن التخلي عن)",
+   "were": "كانت / تَمَّت"
+  }
+ },
+ "exercises": [
+  {
+   "question": "Who called for peace before leading Midnight Mass in Bethlehem?",
+   "question_ar": "من الذي دعا إلى السلام قبل ترؤس قداس منتصف الليل في بيت لحم؟",
+   "options": [
+    "Cardinal Pierbattista Pizzaballa",
+    "An Iranian military official",
+    "A Turkish defense minister",
+    "An Indian crew member"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "How many Indian crew members went missing after the tanker attacks off Oman?",
+   "question_ar": "كم عدد أفراد الطاقم الهنود الذين فُقدوا بعد الهجمات على الناقلات قبالة عمان؟",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What must Turkiye do to potentially rejoin the F-35 programme?",
+   "question_ar": "ما الذي يجب على تركيا فعله للانضمام محتملاً إلى برنامج F-35؟",
+   "options": [
+    "Purchase new naval mines",
+    "Relinquish its Russian defence systems",
+    "Host Christmas Eve celebrations",
+    "Deploy troops to the Strait of Hormuz"
+   ],
+   "answer": 1
+  }
+ ]
+}

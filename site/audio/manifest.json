@@ -7731,5 +7731,11 @@
   "chars": 228,
   "voice_id": "fkqevZRU7Xj52dY1CTkq",
   "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-24/intermediate/news-3-ar.mp3": {
+  "sha256": "c664c379eb895e1614788148773fc017b45a8640002279d9646a05020b0473ea",
+  "chars": 159,
+  "voice_id": "fkqevZRU7Xj52dY1CTkq",
+  "model_id": "eleven_multilingual_v2"
  }
 }

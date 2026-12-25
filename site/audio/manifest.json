@@ -7737,5 +7737,53 @@
   "chars": 159,
   "voice_id": "fkqevZRU7Xj52dY1CTkq",
   "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-25/intermediate/news-1.mp3": {
+  "sha256": "4c01d81548dd25857e953b70cbda7a4b2e6aa7ef47fc86935b44bec1990ecf75",
+  "chars": 262,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-25/intermediate/news-2.mp3": {
+  "sha256": "4d827b2f7d5b030f7707bedbaf0ed7debbdec14f3cfe76e1f6d822b460998755",
+  "chars": 253,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-25/intermediate/news-3.mp3": {
+  "sha256": "c6b422760e51692bfd2a95b5c894d9f611e1c72be57a4dd7b7d05607bd6a9908",
+  "chars": 233,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-25/intermediate/words/word-01.mp3": {
+  "sha256": "54ea61ae707116e6559e5f3a7e4790912a35e1af34a9e4279316a5ecf4f7f359",
+  "chars": 4,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-25/intermediate/words/word-02.mp3": {
+  "sha256": "bcdef276c017f3c771fb3323342ad2917cfa14dafc686359c670be74b1cd015b",
+  "chars": 3,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-25/intermediate/words/word-03.mp3": {
+  "sha256": "f76dde01fa2ce5dc0ba6f206e0144b8f714fea5958f417589d9a39fcd9452ca2",
+  "chars": 8,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-25/intermediate/words/word-05.mp3": {
+  "sha256": "e4bdeda2f32f323c21dff92e56c60bb976a3dd0f22904df0eef470c015ebe38c",
+  "chars": 9,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2"
+ },
+ "audio/2026-12-25/intermediate/words/word-08.mp3": {
+  "sha256": "cc7bdcca879b074d8fb6253c692b2750508b1af36e8b07d39f66f673da8854ca",
+  "chars": 7,
+  "voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "model_id": "eleven_multilingual_v2"
  }
 }

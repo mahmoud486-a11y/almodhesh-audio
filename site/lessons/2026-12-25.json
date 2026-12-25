@@ -1,0 +1,574 @@
+{
+ "key": "2026-12-25",
+ "date": "الجمعة، 25 ديسمبر 2026",
+ "archive_date": "25 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "النزاع في السودان",
+     "en": "Sudan's army clashes with RSF fighters near Ethiopian border. Sudan's army stated that RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif. The army reported that it thwarted the cross-border attack, which escalated tensions in the region.",
+     "ar": "الجيش السوداني يشتبك مع مقاتلي قوات الدعم السريع قرب الحدود الإثيوبية. صرح الجيش السوداني بأن مقاتلي قوات الدعم السريع عبروا من الأراضي الإثيوبية لشن هجمات في القضارف. وذكر الجيش أنه أحبط الهجوم عبر الحدود، مما أدى إلى تصاعد التوترات في المنطقة.",
+     "headline": "Sudan's army clashes with RSF fighters near Ethiopian border",
+     "headline_ar": "الجيش السوداني يشتبك مع مقاتلي قوات الدعم السريع قرب الحدود الإثيوبية",
+     "summary": "Sudan's army stated that RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif. The army reported that it thwarted the cross-border attack, which escalated tensions in the region.",
+     "summary_ar": "صرح الجيش السوداني بأن مقاتلي قوات الدعم السريع عبروا من الأراضي الإثيوبية لشن هجمات في القضارف. وذكر الجيش أنه أحبط الهجوم عبر الحدود، مما أدى إلى تصاعد التوترات في المنطقة.",
+     "source": "الجزيرة الإنجليزية · 25 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia"
+    },
+    {
+     "topic": "أخبار دولية",
+     "en": "Finland likely shot down an armed Russian cruise missile. Finland stated that it likely shot down an armed Russian cruise missile. Finland summoned Russia’s ambassador, while its president said there is no evidence the country was deliberately targeted.",
+     "ar": "فنلندا تعلن احتمال إسقاطها صاروخ كروز روسياً مسلحاً. صرحت فنلندا أنه من المرجح أنها أسقطت صاروخ كروز روسياً مسلحاً. واستدعت فنلندا سفير روسيا، بينما قال رئيسها إنه لا يوجد دليل على أن البلاد استُهدفت بشكل متعمد.",
+     "headline": "Finland likely shot down an armed Russian cruise missile",
+     "headline_ar": "فنلندا تعلن احتمال إسقاطها صاروخ كروز روسياً مسلحاً",
+     "summary": "Finland stated that it likely shot down an armed Russian cruise missile. Finland summoned Russia’s ambassador, while its president said there is no evidence the country was deliberately targeted.",
+     "summary_ar": "صرحت فنلندا أنه من المرجح أنها أسقطت صاروخ كروز روسياً مسلحاً. واستدعت فنلندا سفير روسيا، بينما قال رئيسها إنه لا يوجد دليل على أن البلاد استُهدفت بشكل متعمد.",
+     "source": "الجزيرة الإنجليزية · 25 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+     "topic": "التجارة الدولية",
+     "en": "China cautions the US against signing an export control bill. China has warned the US against signing an export control bill. Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+     "ar": "الصين تحذر الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير. حذرت الصين الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير. وقالت بكين إن مشروع قانون ضوابط التصدير في الولايات المتحدة يخاطر بإحداث فوضى في سلاسل الصناعة والإمداد الدولية.",
+     "headline": "China cautions the US against signing an export control bill",
+     "headline_ar": "الصين تحذر الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير",
+     "summary": "China has warned the US against signing an export control bill. Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+     "summary_ar": "حذرت الصين الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير. وقالت بكين إن مشروع قانون ضوابط التصدير في الولايات المتحدة يخاطر بإحداث فوضى في سلاسل الصناعة والإمداد الدولية.",
+     "source": "الجزيرة الإنجليزية · 25 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+    }
+   ],
+   "words": [
+    [
+     "army",
+     "الجيش",
+     "The army deployed troops to the border for security.",
+     "نشر الجيش قوات على الحدود لأجل الأمن."
+    ],
+    [
+     "rsf",
+     "قوات الدعم السريع",
+     "The rsf announced a new recruitment drive.",
+     "أعلنت قوة الدعم السريع عن حملة تجنيد جديدة."
+    ],
+    [
+     "fighters",
+     "مقاتلون",
+     "The fighters trained intensively before the operation.",
+     "تدرب المقاتلون بجدية قبل العملية."
+    ],
+    [
+     "border",
+     "الحدود",
+     "Heavy traffic slowed down near the border checkpoint.",
+     "أبطأ الازدحام المروري قرب نقطة تفتيش الحدود."
+    ],
+    [
+     "territory",
+     "الأراضي",
+     "The dispute over the territory has lasted for years.",
+     "استمر النزاع على الأراضي لسنوات."
+    ],
+    [
+     "attacks",
+     "هجمات",
+     "The city prepared for possible attacks during the unrest.",
+     "استعدت المدينة لهجمات محتملة خلال الاضطرابات."
+    ],
+    [
+     "tensions",
+     "توترات",
+     "Economic tensions rose after the new policy was announced.",
+     "ارتفعت التوترات الاقتصادية بعد الإعلان عن السياسة الجديدة."
+    ],
+    [
+     "finland",
+     "فنلندا",
+     "Finland hosted an international climate conference last month.",
+     "استضافت فنلندا مؤتمرًا دوليًا للمناخ الشهر الماضي."
+    ],
+    [
+     "missile",
+     "صاروخ",
+     "The missile was detected by radar early in the morning.",
+     "تم اكتشاف الصاروخ عبر الرادار في الصباح الباكر."
+    ],
+    [
+     "ambassador",
+     "سفير",
+     "The ambassador delivered a formal statement to the press.",
+     "قدم السفير بيانًا رسميًا للصحافة."
+    ],
+    [
+     "president",
+     "الرئيس",
+     "The president addressed the nation on television.",
+     "خاطب الرئيس الأمة عبر التلفاز."
+    ],
+    [
+     "evidence",
+     "دليل",
+     "No concrete evidence was found to support the claim.",
+     "لم يُعثر على دليل ملموس يدعم الادعاء."
+    ],
+    [
+     "china",
+     "الصين",
+     "China announced new trade regulations this week.",
+     "أعلنت الصين عن تنظيمات تجارية جديدة هذا الأسبوع."
+    ],
+    [
+     "us",
+     "الولايات المتحدة",
+     "The us plans to increase its renewable energy investments.",
+     "تخطط الولايات المتحدة لزيادة استثماراتها في الطاقة المتجددة."
+    ],
+    [
+     "export",
+     "تصدير",
+     "The export of agricultural products surged last quarter.",
+     "ازداد تصدير المنتجات الزراعية في الربع الأخير."
+    ],
+    [
+     "control",
+     "ضبط",
+     "The government introduced stricter control over data privacy.",
+     "أدخلت الحكومة ضبطًا أكثر صرامة على خصوصية البيانات."
+    ],
+    [
+     "bill",
+     "مشروع قانون",
+     "The bill passed the senate after intense debate.",
+     "تم إقرار مشروع القانون في مجلس الشيوخ بعد مناقشة حادة."
+    ],
+    [
+     "chaos",
+     "فوضى",
+     "The sudden strike caused chaos in the public transport system.",
+     "تسبب الإضراب المفاجئ في فوضى في نظام النقل العام."
+    ],
+    [
+     "industrial",
+     "صناعي",
+     "Industrial growth has slowed due to supply chain issues.",
+     "تباطأ النمو الصناعي بسبب مشاكل سلاسل الإمداد."
+    ],
+    [
+     "supply",
+     "إمداد",
+     "Ensuring a steady supply of water is crucial for the city.",
+     "ضمان إمداد مستمر بالمياه أمر حيوي للمدينة."
+    ]
+   ],
+   "translations": {
+    "against": "ضد",
+    "ambassador": "سفير",
+    "an": "أداة تنكير",
+    "and": "و",
+    "armed": "مسلح",
+    "army": "جيش",
+    "attack": "هجوم",
+    "attacks": "هجمات",
+    "beijing": "بكين",
+    "bill": "مشروع قانون",
+    "border": "حدود",
+    "cautions": "تحذر",
+    "chains": "سلاسل",
+    "chaos": "فوضى",
+    "china": "الصين",
+    "clashes": "يشتبك",
+    "control": "رقابة",
+    "country": "دولة",
+    "creating": "إحداث",
+    "cross-border": "عابر للحدود",
+    "crossed": "عبرت",
+    "cruise": "كروز",
+    "deliberately": "عمداً",
+    "down": "أسفل (في تركيب إسقاط)",
+    "escalated": "صعّد",
+    "ethiopian": "إثيوبي",
+    "evidence": "دليل",
+    "export": "تصدير",
+    "fighters": "مقاتلون",
+    "finland": "فنلندا",
+    "from": "من",
+    "gadarif": "القضارف",
+    "has": "قد (فعل مساعد)",
+    "in": "في",
+    "industrial": "صناعي",
+    "international": "دولي",
+    "is": "يكون",
+    "it": "هو / هي",
+    "its": "الخاص به / بها",
+    "launch": "شن / إطلاق",
+    "likely": "من المرجح",
+    "missile": "صاروخ",
+    "near": "بالقرب من",
+    "no": "لا / لا يوجد",
+    "president": "رئيس",
+    "region": "منطقة",
+    "reported": "أفاد",
+    "risks": "يهدد بـ",
+    "rsf": "قوات الدعم السريع",
+    "russian": "روسي",
+    "russia’s": "لروسيا",
+    "said": "قال",
+    "says": "تقول",
+    "shot": "أسقط",
+    "signing": "توقيع",
+    "stated": "صرّح",
+    "sudan's": "السوداني",
+    "summoned": "استدعى",
+    "supply": "التوريد",
+    "targeted": "مُستهدَف",
+    "tensions": "توترات",
+    "territory": "أراضٍ",
+    "that": "أن",
+    "the": "الـ",
+    "there": "هناك",
+    "thwarted": "أحبط",
+    "to": "إلى",
+    "us": "الولايات المتحدة",
+    "warned": "حذّرت",
+    "was": "كان",
+    "which": "الذي",
+    "while": "في حين",
+    "with": "مع"
+   },
+   "exercises": [
+    {
+     "question": "What did Sudan's army report about the attack near the Ethiopian border?",
+     "question_ar": "ماذا أعلن الجيش السوداني بشأن الهجوم بالقرب من الحدود الإثيوبية؟",
+     "options": [
+      "They successfully thwarted a cross-border attack from RSF fighters.",
+      "They launched an offensive deep into Ethiopian territory.",
+      "They signed a ceasefire agreement with the RSF.",
+      "They lost control of the Gadarif region."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What did Finland's president say regarding the Russian cruise missile incident?",
+     "question_ar": "ماذا قال رئيس فنلندا بشأن حادثة صاروخ كروز الروسي؟",
+     "options": [
+      "Finland was intentionally chosen as a primary target.",
+      "There is no evidence the country was deliberately targeted.",
+      "Russia has apologized for the accidental launch.",
+      "The missile caused severe damage to national infrastructure."
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Why has China cautioned the United States against signing the export control bill?",
+     "question_ar": "لماذا حذرت الصين الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير؟",
+     "options": [
+      "It would cause immediate inflation in US retail markets.",
+      "It risks creating chaos in international industrial and supply chains.",
+      "It forces Chinese companies to shut down operations in Europe.",
+      "It breaches a direct military non-aggression pact."
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-25T19:19:46Z"
+ },
+ "review": {
+  "corrections": 2,
+  "issues": [],
+  "status": "done",
+  "model": "gemini-3.5-flash"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "النزاع في السودان",
+   "en": "Sudan's army clashes with RSF fighters near Ethiopian border. Sudan's army stated that RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif. The army reported that it thwarted the cross-border attack, which escalated tensions in the region.",
+   "ar": "الجيش السوداني يشتبك مع مقاتلي قوات الدعم السريع قرب الحدود الإثيوبية. صرح الجيش السوداني بأن مقاتلي قوات الدعم السريع عبروا من الأراضي الإثيوبية لشن هجمات في القضارف. وذكر الجيش أنه أحبط الهجوم عبر الحدود، مما أدى إلى تصاعد التوترات في المنطقة.",
+   "headline": "Sudan's army clashes with RSF fighters near Ethiopian border",
+   "headline_ar": "الجيش السوداني يشتبك مع مقاتلي قوات الدعم السريع قرب الحدود الإثيوبية",
+   "summary": "Sudan's army stated that RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif. The army reported that it thwarted the cross-border attack, which escalated tensions in the region.",
+   "summary_ar": "صرح الجيش السوداني بأن مقاتلي قوات الدعم السريع عبروا من الأراضي الإثيوبية لشن هجمات في القضارف. وذكر الجيش أنه أحبط الهجوم عبر الحدود، مما أدى إلى تصاعد التوترات في المنطقة.",
+   "source": "الجزيرة الإنجليزية · 25 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia"
+  },
+  {
+   "topic": "أخبار دولية",
+   "en": "Finland likely shot down an armed Russian cruise missile. Finland stated that it likely shot down an armed Russian cruise missile. Finland summoned Russia’s ambassador, while its president said there is no evidence the country was deliberately targeted.",
+   "ar": "فنلندا تعلن احتمال إسقاطها صاروخ كروز روسياً مسلحاً. صرحت فنلندا أنه من المرجح أنها أسقطت صاروخ كروز روسياً مسلحاً. واستدعت فنلندا سفير روسيا، بينما قال رئيسها إنه لا يوجد دليل على أن البلاد استُهدفت بشكل متعمد.",
+   "headline": "Finland likely shot down an armed Russian cruise missile",
+   "headline_ar": "فنلندا تعلن احتمال إسقاطها صاروخ كروز روسياً مسلحاً",
+   "summary": "Finland stated that it likely shot down an armed Russian cruise missile. Finland summoned Russia’s ambassador, while its president said there is no evidence the country was deliberately targeted.",
+   "summary_ar": "صرحت فنلندا أنه من المرجح أنها أسقطت صاروخ كروز روسياً مسلحاً. واستدعت فنلندا سفير روسيا، بينما قال رئيسها إنه لا يوجد دليل على أن البلاد استُهدفت بشكل متعمد.",
+   "source": "الجزيرة الإنجليزية · 25 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+  },
+  {
+   "topic": "التجارة الدولية",
+   "en": "China cautions the US against signing an export control bill. China has warned the US against signing an export control bill. Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "ar": "الصين تحذر الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير. حذرت الصين الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير. وقالت بكين إن مشروع قانون ضوابط التصدير في الولايات المتحدة يخاطر بإحداث فوضى في سلاسل الصناعة والإمداد الدولية.",
+   "headline": "China cautions the US against signing an export control bill",
+   "headline_ar": "الصين تحذر الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير",
+   "summary": "China has warned the US against signing an export control bill. Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "summary_ar": "حذرت الصين الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير. وقالت بكين إن مشروع قانون ضوابط التصدير في الولايات المتحدة يخاطر بإحداث فوضى في سلاسل الصناعة والإمداد الدولية.",
+   "source": "الجزيرة الإنجليزية · 25 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+  }
+ ],
+ "words": [
+  [
+   "army",
+   "الجيش",
+   "The army deployed troops to the border for security.",
+   "نشر الجيش قوات على الحدود لأجل الأمن."
+  ],
+  [
+   "rsf",
+   "قوات الدعم السريع",
+   "The rsf announced a new recruitment drive.",
+   "أعلنت قوة الدعم السريع عن حملة تجنيد جديدة."
+  ],
+  [
+   "fighters",
+   "مقاتلون",
+   "The fighters trained intensively before the operation.",
+   "تدرب المقاتلون بجدية قبل العملية."
+  ],
+  [
+   "border",
+   "الحدود",
+   "Heavy traffic slowed down near the border checkpoint.",
+   "أبطأ الازدحام المروري قرب نقطة تفتيش الحدود."
+  ],
+  [
+   "territory",
+   "الأراضي",
+   "The dispute over the territory has lasted for years.",
+   "استمر النزاع على الأراضي لسنوات."
+  ],
+  [
+   "attacks",
+   "هجمات",
+   "The city prepared for possible attacks during the unrest.",
+   "استعدت المدينة لهجمات محتملة خلال الاضطرابات."
+  ],
+  [
+   "tensions",
+   "توترات",
+   "Economic tensions rose after the new policy was announced.",
+   "ارتفعت التوترات الاقتصادية بعد الإعلان عن السياسة الجديدة."
+  ],
+  [
+   "finland",
+   "فنلندا",
+   "Finland hosted an international climate conference last month.",
+   "استضافت فنلندا مؤتمرًا دوليًا للمناخ الشهر الماضي."
+  ],
+  [
+   "missile",
+   "صاروخ",
+   "The missile was detected by radar early in the morning.",
+   "تم اكتشاف الصاروخ عبر الرادار في الصباح الباكر."
+  ],
+  [
+   "ambassador",
+   "سفير",
+   "The ambassador delivered a formal statement to the press.",
+   "قدم السفير بيانًا رسميًا للصحافة."
+  ],
+  [
+   "president",
+   "الرئيس",
+   "The president addressed the nation on television.",
+   "خاطب الرئيس الأمة عبر التلفاز."
+  ],
+  [
+   "evidence",
+   "دليل",
+   "No concrete evidence was found to support the claim.",
+   "لم يُعثر على دليل ملموس يدعم الادعاء."
+  ],
+  [
+   "china",
+   "الصين",
+   "China announced new trade regulations this week.",
+   "أعلنت الصين عن تنظيمات تجارية جديدة هذا الأسبوع."
+  ],
+  [
+   "us",
+   "الولايات المتحدة",
+   "The us plans to increase its renewable energy investments.",
+   "تخطط الولايات المتحدة لزيادة استثماراتها في الطاقة المتجددة."
+  ],
+  [
+   "export",
+   "تصدير",
+   "The export of agricultural products surged last quarter.",
+   "ازداد تصدير المنتجات الزراعية في الربع الأخير."
+  ],
+  [
+   "control",
+   "ضبط",
+   "The government introduced stricter control over data privacy.",
+   "أدخلت الحكومة ضبطًا أكثر صرامة على خصوصية البيانات."
+  ],
+  [
+   "bill",
+   "مشروع قانون",
+   "The bill passed the senate after intense debate.",
+   "تم إقرار مشروع القانون في مجلس الشيوخ بعد مناقشة حادة."
+  ],
+  [
+   "chaos",
+   "فوضى",
+   "The sudden strike caused chaos in the public transport system.",
+   "تسبب الإضراب المفاجئ في فوضى في نظام النقل العام."
+  ],
+  [
+   "industrial",
+   "صناعي",
+   "Industrial growth has slowed due to supply chain issues.",
+   "تباطأ النمو الصناعي بسبب مشاكل سلاسل الإمداد."
+  ],
+  [
+   "supply",
+   "إمداد",
+   "Ensuring a steady supply of water is crucial for the city.",
+   "ضمان إمداد مستمر بالمياه أمر حيوي للمدينة."
+  ]
+ ],
+ "translations": {
+  "against": "ضد",
+  "ambassador": "سفير",
+  "an": "أداة تنكير",
+  "and": "و",
+  "armed": "مسلح",
+  "army": "جيش",
+  "attack": "هجوم",
+  "attacks": "هجمات",
+  "beijing": "بكين",
+  "bill": "مشروع قانون",
+  "border": "حدود",
+  "cautions": "تحذر",
+  "chains": "سلاسل",
+  "chaos": "فوضى",
+  "china": "الصين",
+  "clashes": "يشتبك",
+  "control": "رقابة",
+  "country": "دولة",
+  "creating": "إحداث",
+  "cross-border": "عابر للحدود",
+  "crossed": "عبرت",
+  "cruise": "كروز",
+  "deliberately": "عمداً",
+  "down": "أسفل (في تركيب إسقاط)",
+  "escalated": "صعّد",
+  "ethiopian": "إثيوبي",
+  "evidence": "دليل",
+  "export": "تصدير",
+  "fighters": "مقاتلون",
+  "finland": "فنلندا",
+  "from": "من",
+  "gadarif": "القضارف",
+  "has": "قد (فعل مساعد)",
+  "in": "في",
+  "industrial": "صناعي",
+  "international": "دولي",
+  "is": "يكون",
+  "it": "هو / هي",
+  "its": "الخاص به / بها",
+  "launch": "شن / إطلاق",
+  "likely": "من المرجح",
+  "missile": "صاروخ",
+  "near": "بالقرب من",
+  "no": "لا / لا يوجد",
+  "president": "رئيس",
+  "region": "منطقة",
+  "reported": "أفاد",
+  "risks": "يهدد بـ",
+  "rsf": "قوات الدعم السريع",
+  "russian": "روسي",
+  "russia’s": "لروسيا",
+  "said": "قال",
+  "says": "تقول",
+  "shot": "أسقط",
+  "signing": "توقيع",
+  "stated": "صرّح",
+  "sudan's": "السوداني",
+  "summoned": "استدعى",
+  "supply": "التوريد",
+  "targeted": "مُستهدَف",
+  "tensions": "توترات",
+  "territory": "أراضٍ",
+  "that": "أن",
+  "the": "الـ",
+  "there": "هناك",
+  "thwarted": "أحبط",
+  "to": "إلى",
+  "us": "الولايات المتحدة",
+  "warned": "حذّرت",
+  "was": "كان",
+  "which": "الذي",
+  "while": "في حين",
+  "with": "مع"
+ },
+ "exercises": [
+  {
+   "question": "What did Sudan's army report about the attack near the Ethiopian border?",
+   "question_ar": "ماذا أعلن الجيش السوداني بشأن الهجوم بالقرب من الحدود الإثيوبية؟",
+   "options": [
+    "They successfully thwarted a cross-border attack from RSF fighters.",
+    "They launched an offensive deep into Ethiopian territory.",
+    "They signed a ceasefire agreement with the RSF.",
+    "They lost control of the Gadarif region."
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What did Finland's president say regarding the Russian cruise missile incident?",
+   "question_ar": "ماذا قال رئيس فنلندا بشأن حادثة صاروخ كروز الروسي؟",
+   "options": [
+    "Finland was intentionally chosen as a primary target.",
+    "There is no evidence the country was deliberately targeted.",
+    "Russia has apologized for the accidental launch.",
+    "The missile caused severe damage to national infrastructure."
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Why has China cautioned the United States against signing the export control bill?",
+   "question_ar": "لماذا حذرت الصين الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير؟",
+   "options": [
+    "It would cause immediate inflation in US retail markets.",
+    "It risks creating chaos in international industrial and supply chains.",
+    "It forces Chinese companies to shut down operations in Europe.",
+    "It breaches a direct military non-aggression pact."
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

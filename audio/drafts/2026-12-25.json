@@ -1,0 +1,494 @@
+{
+ "day": "2026-12-25",
+ "version": 1,
+ "cands": [
+  {
+   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "desc": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base",
+   "pub": "Fri, 25 Dec 2026 18:45:31 +0000",
+   "category": "News",
+   "video": true,
+   "id": 1
+  },
+  {
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "desc": "Authorities had previously tightened controls for international media outlets",
+   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau",
+   "pub": "Fri, 25 Dec 2026 18:23:08 +0000",
+   "category": "TV News",
+   "video": false,
+   "id": 2
+  },
+  {
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "desc": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
+   "pub": "Fri, 25 Dec 2026 18:18:20 +0000",
+   "category": "News Analysis",
+   "video": false,
+   "id": 3
+  },
+  {
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "desc": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+   "pub": "Fri, 25 Dec 2026 17:57:12 +0000",
+   "category": "News",
+   "video": false,
+   "id": 4
+  },
+  {
+   "title": "Air attack kills two at Yemen fuel port",
+   "desc": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+   "pub": "Fri, 25 Dec 2026 17:51:58 +0000",
+   "category": "News",
+   "video": false,
+   "id": 5
+  },
+  {
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "desc": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+   "pub": "Fri, 25 Dec 2026 16:09:27 +0000",
+   "category": "News",
+   "video": false,
+   "id": 6
+  },
+  {
+   "title": "Europe’s far right says it is saving Christmas; but from whom?",
+   "desc": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom",
+   "pub": "Fri, 25 Dec 2026 15:11:51 +0000",
+   "category": "News Analysis",
+   "video": false,
+   "id": 7
+  },
+  {
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "desc": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "pub": "Fri, 25 Dec 2026 15:10:00 +0000",
+   "category": "News",
+   "video": false,
+   "id": 8
+  },
+  {
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "desc": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
+   "pub": "Fri, 25 Dec 2026 15:02:20 +0000",
+   "category": "News",
+   "video": false,
+   "id": 9
+  },
+  {
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "desc": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+   "pub": "Fri, 25 Dec 2026 14:29:32 +0000",
+   "category": "News",
+   "video": false,
+   "id": 10
+  },
+  {
+   "title": "China launches remote-sensing satellites",
+   "desc": "China launches remote-sensing satellites",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites",
+   "pub": "Fri, 25 Dec 2026 14:28:11 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 11
+  },
+  {
+   "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+   "desc": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition",
+   "pub": "Fri, 25 Dec 2026 14:15:09 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 12
+  },
+  {
+   "title": "Russia says ceasefire holding as both sides report thousands of violations",
+   "desc": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+   "pub": "Fri, 25 Dec 2026 13:23:27 +0000",
+   "category": "News",
+   "video": false,
+   "id": 13
+  },
+  {
+   "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+   "desc": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
+   "pub": "Fri, 25 Dec 2026 12:38:55 +0000",
+   "category": "News",
+   "video": false,
+   "id": 14
+  },
+  {
+   "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+   "desc": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u",
+   "pub": "Fri, 25 Dec 2026 12:20:19 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 15
+  },
+  {
+   "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "desc": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia",
+   "pub": "Fri, 25 Dec 2026 12:05:27 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 16
+  },
+  {
+   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "desc": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+   "pub": "Fri, 25 Dec 2026 11:32:57 +0000",
+   "category": "News",
+   "video": false,
+   "id": 17
+  },
+  {
+   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "desc": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant",
+   "pub": "Fri, 25 Dec 2026 11:17:31 +0000",
+   "category": "News",
+   "video": false,
+   "id": 18
+  },
+  {
+   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "desc": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+   "pub": "Fri, 25 Dec 2026 10:48:41 +0000",
+   "category": "News",
+   "video": false,
+   "id": 19
+  },
+  {
+   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+   "desc": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
+   "pub": "Fri, 25 Dec 2026 10:37:24 +0000",
+   "category": "News",
+   "video": false,
+   "id": 20
+  },
+  {
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "desc": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+   "pub": "Fri, 25 Dec 2026 10:04:12 +0000",
+   "category": "News",
+   "video": false,
+   "id": 21
+  },
+  {
+   "title": "Israel finds its military most likely killed captive soldier in Gaza",
+   "desc": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+   "pub": "Fri, 25 Dec 2026 09:54:06 +0000",
+   "category": "News",
+   "video": false,
+   "id": 22
+  },
+  {
+   "title": "Syrians celebrate Christmas amid instability",
+   "desc": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability",
+   "pub": "Fri, 25 Dec 2026 09:00:52 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 23
+  }
+ ],
+ "selection": [
+  [
+   16,
+   21
+  ],
+  [
+   8
+  ],
+  [
+   9
+  ]
+ ],
+ "stories": {
+  "1": {
+   "headline": "Sudan's army clashes with RSF fighters near Ethiopian border",
+   "headline_ar": "الجيش السوداني يشتبك مع مقاتلي قوات الدعم السريع قرب الحدود الإثيوبية",
+   "summary": "Sudan's army stated that RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif. The army reported that it thwarted the cross-border attack, which escalated tensions in the region.",
+   "summary_ar": "صرح الجيش السوداني بأن مقاتلي قوات الدعم السريع عبروا من الأراضي الإثيوبية لشن هجمات في القضارف. وذكر الجيش أنه أحبط الهجوم عبر الحدود، مما أدى إلى تصاعد التوترات في المنطقة.",
+   "topic_ar": "النزاع في السودان",
+   "news_ids": [
+    16,
+    21
+   ]
+  },
+  "2": {
+   "headline": "Finland likely shot down an armed Russian cruise missile",
+   "headline_ar": "فنلندا تعلن احتمال إسقاطها صاروخ كروز روسياً مسلحاً",
+   "summary": "Finland stated that it likely shot down an armed Russian cruise missile. Finland summoned Russia’s ambassador, while its president said there is no evidence the country was deliberately targeted.",
+   "summary_ar": "صرحت فنلندا أنه من المرجح أنها أسقطت صاروخ كروز روسياً مسلحاً. واستدعت فنلندا سفير روسيا، بينما قال رئيسها إنه لا يوجد دليل على أن البلاد استُهدفت بشكل متعمد.",
+   "topic_ar": "أخبار دولية",
+   "news_ids": [
+    8
+   ]
+  },
+  "3": {
+   "headline": "China cautions the US against signing an export control bill",
+   "headline_ar": "الصين تحذر الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير",
+   "summary": "China has warned the US against signing an export control bill. Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "summary_ar": "حذرت الصين الولايات المتحدة من توقيع مشروع قانون التصدير. وقالت بكين إن مشروع قانون ضوابط التصدير في الولايات المتحدة يخاطر بإحداث فوضى في سلاسل الصناعة والتوريد الدولية.",
+   "topic_ar": "التجارة الدولية",
+   "news_ids": [
+    9
+   ]
+  }
+ },
+ "words": [
+  {
+   "en": "army",
+   "ar": "الجيش",
+   "example_en": "The army deployed troops to the border for security.",
+   "example_ar": "نشر الجيش قوات على الحدود لأجل الأمن."
+  },
+  {
+   "en": "rsf",
+   "ar": "قوة الدعم السريع",
+   "example_en": "The rsf announced a new recruitment drive.",
+   "example_ar": "أعلنت قوة الدعم السريع عن حملة تجنيد جديدة."
+  },
+  {
+   "en": "fighters",
+   "ar": "مقاتلون",
+   "example_en": "The fighters trained intensively before the operation.",
+   "example_ar": "تدرب المقاتلون بجدية قبل العملية."
+  },
+  {
+   "en": "border",
+   "ar": "الحدود",
+   "example_en": "Heavy traffic slowed down near the border checkpoint.",
+   "example_ar": "أبطأ الازدحام المروري قرب نقطة تفتيش الحدود."
+  },
+  {
+   "en": "territory",
+   "ar": "الأراضي",
+   "example_en": "The dispute over the territory has lasted for years.",
+   "example_ar": "استمر النزاع على الأراضي لسنوات."
+  },
+  {
+   "en": "attacks",
+   "ar": "هجمات",
+   "example_en": "The city prepared for possible attacks during the unrest.",
+   "example_ar": "استعدت المدينة لهجمات محتملة خلال الاضطرابات."
+  },
+  {
+   "en": "tensions",
+   "ar": "توترات",
+   "example_en": "Economic tensions rose after the new policy was announced.",
+   "example_ar": "ارتفعت التوترات الاقتصادية بعد الإعلان عن السياسة الجديدة."
+  },
+  {
+   "en": "Finland",
+   "ar": "فنلندا",
+   "example_en": "Finland hosted an international climate conference last month.",
+   "example_ar": "استضافت فنلندا مؤتمرًا دوليًا للمناخ الشهر الماضي."
+  },
+  {
+   "en": "missile",
+   "ar": "صاروخ",
+   "example_en": "The missile was detected by radar early in the morning.",
+   "example_ar": "تم اكتشاف الصاروخ عبر الرادار في الصباح الباكر."
+  },
+  {
+   "en": "ambassador",
+   "ar": "سفير",
+   "example_en": "The ambassador delivered a formal statement to the press.",
+   "example_ar": "قدم السفير بيانًا رسميًا للصحافة."
+  },
+  {
+   "en": "president",
+   "ar": "الرئيس",
+   "example_en": "The president addressed the nation on television.",
+   "example_ar": "خاطب الرئيس الأمة عبر التلفاز."
+  },
+  {
+   "en": "evidence",
+   "ar": "دليل",
+   "example_en": "No concrete evidence was found to support the claim.",
+   "example_ar": "لم يُعثر على دليل ملموس يدعم الادعاء."
+  },
+  {
+   "en": "China",
+   "ar": "الصين",
+   "example_en": "China announced new trade regulations this week.",
+   "example_ar": "أعلنت الصين عن تنظيمات تجارية جديدة هذا الأسبوع."
+  },
+  {
+   "en": "us",
+   "ar": "الولايات المتحدة",
+   "example_en": "The us plans to increase its renewable energy investments.",
+   "example_ar": "تخطط الولايات المتحدة لزيادة استثماراتها في الطاقة المتجددة."
+  },
+  {
+   "en": "export",
+   "ar": "تصدير",
+   "example_en": "The export of agricultural products surged last quarter.",
+   "example_ar": "ازداد تصدير المنتجات الزراعية في الربع الأخير."
+  },
+  {
+   "en": "control",
+   "ar": "ضبط",
+   "example_en": "The government introduced stricter control over data privacy.",
+   "example_ar": "أدخلت الحكومة ضبطًا أكثر صرامة على خصوصية البيانات."
+  },
+  {
+   "en": "bill",
+   "ar": "مشروع قانون",
+   "example_en": "The bill passed the senate after intense debate.",
+   "example_ar": "تم إقرار مشروع القانون في مجلس الشيوخ بعد مناقشة حادة."
+  },
+  {
+   "en": "chaos",
+   "ar": "فوضى",
+   "example_en": "The sudden strike caused chaos in the public transport system.",
+   "example_ar": "تسبب الإضراب المفاجئ في فوضى في نظام النقل العام."
+  },
+  {
+   "en": "industrial",
+   "ar": "صناعي",
+   "example_en": "Industrial growth has slowed due to supply chain issues.",
+   "example_ar": "تباطأ النمو الصناعي بسبب مشاكل سلاسل الإمداد."
+  },
+  {
+   "en": "supply",
+   "ar": "إمداد",
+   "example_en": "Ensuring a steady supply of water is crucial for the city.",
+   "example_ar": "ضمان إمداد مستمر بالمياه أمر حيوي للمدينة."
+  }
+ ],
+ "glossary": {
+  "0": {
+   "against": "ضد",
+   "ambassador": "سفير",
+   "an": "أداة تنكير",
+   "and": "و",
+   "armed": "مسلح",
+   "army": "جيش",
+   "attack": "هجوم",
+   "attacks": "هجمات",
+   "beijing": "بكين",
+   "bill": "مشروع قانون",
+   "border": "حدود",
+   "cautions": "تحذر",
+   "chains": "سلاسل",
+   "chaos": "فوضى",
+   "china": "الصين",
+   "clashes": "يشتبك",
+   "control": "رقابة",
+   "country": "دولة",
+   "creating": "إحداث",
+   "cross-border": "عابر للحدود",
+   "crossed": "عبرت",
+   "cruise": "كروز",
+   "deliberately": "عمداً",
+   "down": "أسفل (في تركيب إسقاط)",
+   "escalated": "صعّد",
+   "ethiopian": "إثيوبي",
+   "evidence": "دليل",
+   "export": "تصدير",
+   "fighters": "مقاتلون",
+   "finland": "فنلندا",
+   "from": "من",
+   "gadarif": "القضارف",
+   "has": "قد (فعل مساعد)",
+   "in": "في",
+   "industrial": "صناعي",
+   "international": "دولي",
+   "is": "يكون",
+   "it": "هو / هي",
+   "its": "الخاص به / بها",
+   "launch": "شن / إطلاق",
+   "likely": "من المرجح",
+   "missile": "صاروخ",
+   "near": "بالقرب من",
+   "no": "لا / لا يوجد",
+   "president": "رئيس"
+  },
+  "1": {
+   "region": "منطقة",
+   "reported": "أفاد",
+   "risks": "يهدد بـ",
+   "rsf": "قوات الدعم السريع",
+   "russian": "روسي",
+   "russia’s": "لروسيا",
+   "said": "قال",
+   "says": "تقول",
+   "shot": "أسقط",
+   "signing": "توقيع",
+   "stated": "صرّح",
+   "sudan's": "السوداني",
+   "summoned": "استدعى",
+   "supply": "التوريد",
+   "targeted": "مُستهدَف",
+   "tensions": "توترات",
+   "territory": "أراضٍ",
+   "that": "أن",
+   "the": "الـ",
+   "there": "هناك",
+   "thwarted": "أحبط",
+   "to": "إلى",
+   "us": "الولايات المتحدة",
+   "warned": "حذّرت",
+   "was": "كان",
+   "which": "الذي",
+   "while": "في حين",
+   "with": "مع"
+  }
+ },
+ "exercises": [
+  {
+   "question": "What did Sudan's army report about the attack near the Ethiopian border?",
+   "question_ar": "ماذا أعلن الجيش السوداني بشأن الهجوم بالقرب من الحدود الإثيوبية؟",
+   "options": [
+    "They successfully thwarted a cross-border attack from RSF fighters.",
+    "They launched an offensive deep into Ethiopian territory.",
+    "They signed a ceasefire agreement with the RSF.",
+    "They lost control of the Gadarif region."
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What did Finland's president say regarding the Russian cruise missile incident?",
+   "question_ar": "ماذا قال رئيس فنلندا بشأن حادثة صاروخ كروز الروسي؟",
+   "options": [
+    "Finland was intentionally chosen as a primary target.",
+    "There is no evidence the country was deliberately targeted.",
+    "Russia has apologized for the accidental launch.",
+    "The missile caused severe damage to national infrastructure."
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Why has China cautioned the United States against signing the export control bill?",
+   "question_ar": "لماذا حذرت الصين الولايات المتحدة من توقيع مشروع قانون ضوابط التصدير؟",
+   "options": [
+    "It would cause immediate inflation in US retail markets.",
+    "It risks creating chaos in international industrial and supply chains.",
+    "It forces Chinese companies to shut down operations in Europe.",
+    "It breaches a direct military non-aggression pact."
+   ],
+   "answer": 1
+  }
+ ]
+}

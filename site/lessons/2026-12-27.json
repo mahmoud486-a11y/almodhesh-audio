@@ -1,0 +1,623 @@
+{
+ "key": "2026-12-27",
+ "date": "الأحد، 27 ديسمبر 2026",
+ "archive_date": "27 ديسمبر 2026",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "أوكرانيا وروسيا",
+     "en": "Russian attacks hit Ukraine as Estonian official urges support. Russian drone and aerial bomb attacks killed at least 12 people across Ukraine, while Ukraine says it struck a Russian missile components factory. Estonian Foreign Minister Margus Tsahkna said Europe cannot crack on full support for Ukraine against Russia.",
+     "ar": "هجمات روسية تستهدف أوكرانيا ومسؤول إستوني يحث على الدعم. قتلت الهجمات الروسية بالطائرات المسيرة والقنابل الجوية 12 شخصًا على الأقل في جميع أنحاء أوكرانيا، بينما قالت أوكرانيا إنها ضربت مصنعًا لمكونات الصواريخ الروسية. وقال وزير الخارجية الإستوني مارغوس تساكنا إن أوروبا لا يمكنها التراجع عن تقديم الدعم الكامل لأوكرانيا ضد روسيا.",
+     "headline": "Russian attacks hit Ukraine as Estonian official urges support",
+     "headline_ar": "هجمات روسية تستهدف أوكرانيا ومسؤول إستوني يحث على الدعم",
+     "summary": "Russian drone and aerial bomb attacks killed at least 12 people across Ukraine, while Ukraine says it struck a Russian missile components factory. Estonian Foreign Minister Margus Tsahkna said Europe cannot crack on full support for Ukraine against Russia.",
+     "summary_ar": "قتلت الهجمات الروسية بالطائرات المسيرة والقنابل الجوية 12 شخصًا على الأقل في جميع أنحاء أوكرانيا، بينما قالت أوكرانيا إنها ضربت مصنعًا لمكونات الصواريخ الروسية. وقال وزير الخارجية الإستوني مارغوس تساكنا إن أوروبا لا يمكنها التراجع عن تقديم الدعم الكامل لأوكرانيا ضد روسيا.",
+     "source": "الجزيرة الإنجليزية · 27 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+     "video_url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a"
+    },
+    {
+     "topic": "العلاقات الأمريكية الكوبية",
+     "en": "US lawmakers warn Trump over potential action against Cuba. US lawmakers warned Trump that taking action against Cuba without Congress approval could be unconstitutional. On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+     "ar": "مشرعون أمريكيون يحذرون ترامب من عمل محتمل ضد كوبا. حذر مشرعون أمريكيون ترامب من أن اتخاذ إجراء ضد كوبا دون موافقة الكونغرس قد يكون غير دستوري. وفي يومي 24 و25 ديسمبر، تتبعت قناة الجزيرة السفينة يو إس إس هيرشل 'وودي' ويليامز أثناء اقترابها من الساحل الكوبي.",
+     "headline": "US lawmakers warn Trump over potential action against Cuba",
+     "headline_ar": "مشرعون أمريكيون يحذرون ترامب من عمل محتمل ضد كوبا",
+     "summary": "US lawmakers warned Trump that taking action against Cuba without Congress approval could be unconstitutional. On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+     "summary_ar": "حذر مشرعون أمريكيون ترامب من أن اتخاذ إجراء ضد كوبا دون موافقة الكونغرس قد يكون غير دستوري. وفي يومي 24 و25 ديسمبر، تتبعت قناة الجزيرة السفينة يو إس إس هيرشل 'وودي' ويليامز أثناء اقترابها من الساحل الكوبي.",
+     "source": "الجزيرة الإنجليزية · 27 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health"
+    },
+    {
+     "topic": "أزمة مضيق هرمز",
+     "en": "Vessels come under attack in the Strait of Hormuz. Vessels in the Strait of Hormuz are coming under attack, leaving sailors killed and oil spills mounting. At the same time, a wartime budget leaves Iranian workers facing runaway inflation despite big salary increases.",
+     "ar": "تعرض سفن لهجمات في مضيق هرمز. تتعرض السفن في مضيق هرمز للهجوم، مما أسفر عن مقتل بحارة وتزايد التسربات النفطية. وفي الوقت نفسه، تترك ميزانية الحرب العمال الإيرانيين يواجهون تضخماً متسارعاً رغم الزيادات الكبيرة في الأجور.",
+     "headline": "Vessels come under attack in the Strait of Hormuz",
+     "headline_ar": "تعرض سفن لهجمات في مضيق هرمز",
+     "summary": "Vessels in the Strait of Hormuz are coming under attack, leaving sailors killed and oil spills mounting. At the same time, a wartime budget leaves Iranian workers facing runaway inflation despite big salary increases.",
+     "summary_ar": "تتعرض السفن في مضيق هرمز للهجوم، مما أسفر عن مقتل بحارة وتزايد التسربات النفطية. وفي الوقت نفسه، تترك ميزانية الحرب العمال الإيرانيين يواجهون تضخماً متسارعاً رغم الزيادات الكبيرة في الأجور.",
+     "source": "الجزيرة الإنجليزية · 27 ديسمبر 2026",
+     "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz"
+    }
+   ],
+   "words": [
+    [
+     "official",
+     "مسؤول",
+     "A government official announced the new public transportation plan today.",
+     "أعلن مسؤول حكومي عن خطة النقل العام الجديدة اليوم."
+    ],
+    [
+     "urges",
+     "يحث / يطالب",
+     "The doctor urges everyone to get enough sleep every night.",
+     "يحث الطبيب الجميع على الحصول على قسط كافٍ من النوم كل ليلة."
+    ],
+    [
+     "support",
+     "دعم / مساندة",
+     "Our team needs full financial support to finish this project on time.",
+     "يحتاج فريقنا إلى دعم مالي كامل لإكمال هذا المشروع في الوقت المحدد."
+    ],
+    [
+     "aerial",
+     "جوي",
+     "The news broadcast shared aerial photos of the flood damage.",
+     "شارك البث الإخباري صوراً جوية للأضرار الناجمة عن الفيضان."
+    ],
+    [
+     "components",
+     "مكونات / أجزاء",
+     "They import electronic components to assemble computer servers locally.",
+     "يستوردون المكونات الإلكترونية لتجميع خوادم الكمبيوتر محلياً."
+    ],
+    [
+     "factory",
+     "مصنع",
+     "The local factory hired dozens of new employees last month.",
+     "وظف المصنع المحلي العشرات من الموظفين الجدد الشهر الماضي."
+    ],
+    [
+     "lawmakers",
+     "مشرعون / نواب",
+     "Lawmakers are debating a new law regarding environmental protection.",
+     "يناقش المشرعون قانوناً جديداً يتعلق بحماية البيئة."
+    ],
+    [
+     "potential",
+     "محتمل",
+     "We need to discuss potential risks before making a final decision.",
+     "نحتاج إلى مناقشة المخاطر المحتملة قبل اتخاذ القرار النهائي."
+    ],
+    [
+     "approval",
+     "موافقة / إقرار",
+     "You must get written approval from your manager before traveling.",
+     "يجب عليك الحصول على موافقة خطية من مديرك قبل السفر."
+    ],
+    [
+     "unconstitutional",
+     "غير دستوري",
+     "The supreme court declared the controversial law to be unconstitutional.",
+     "أعلنت المحكمة العليا أن القانون المثير للجدل غير دستوري."
+    ],
+    [
+     "tracked",
+     "تتبع / تعقب",
+     "I tracked my package online until it arrived at my door.",
+     "تتبعت طردي عبر الإنترنت حتى وصل إلى باب بيتي."
+    ],
+    [
+     "approached",
+     "اقترب من",
+     "The storm approached the city faster than meteorologists expected.",
+     "اقتربت العاصفة من المدينة بشكل أسرع مما توقعه خبراء الأرصاد الجوية."
+    ],
+    [
+     "coast",
+     "ساحل",
+     "We spent our summer vacation in a small town along the coast.",
+     "قضينا إجازتنا الصيفية في بلدة صغيرة على طول الساحل."
+    ],
+    [
+     "vessels",
+     "سفن / مراكب",
+     "Several commercial vessels anchored near the port to unload cargo.",
+     "رست عدة سفن تجارية بالقرب من الميناء لتفريغ البضائع."
+    ],
+    [
+     "sailors",
+     "بحارة",
+     "The experienced sailors navigated safely through the heavy ocean storm.",
+     "أبحر البحارة ذوو الخبرة بسلام عبر عاصفة المحيط القوية."
+    ],
+    [
+     "spills",
+     "تسربات / انسكابات",
+     "Emergency teams quickly contained chemical spills near the highway.",
+     "احتوت فرق الطوارئ التسربات الكيميائية بالقرب من الطريق السريع بسرعة."
+    ],
+    [
+     "mounting",
+     "متزايد / متراكم",
+     "The company faces mounting pressure to improve its working conditions.",
+     "تواجه الشركة ضغوطاً متزايدة لتحسين ظروف عملها."
+    ],
+    [
+     "budget",
+     "ميزانية",
+     "Our department must create a flexible budget for the next year.",
+     "يجب على قسمنا إنشاء ميزانية مرنة للسنة القادمة."
+    ],
+    [
+     "inflation",
+     "تضخم مالي",
+     "High inflation has increased the daily cost of groceries for families.",
+     "أدى التضخم العالي إلى زيادة التكلفة اليومية للمواد الغذائية للعائلات."
+    ],
+    [
+     "salary",
+     "راتب",
+     "She accepted the job offer because it came with a higher salary.",
+     "قبلت عرض العمل لأنه جاء براتب أعلى."
+    ]
+   ],
+   "translations": {
+    "a": "أداة نكرة",
+    "across": "عبر",
+    "action": "إجراء",
+    "aerial": "جوي",
+    "against": "ضد",
+    "al": "أل (جزء من اسم علم)",
+    "and": "و",
+    "approached": "اقترب من",
+    "approval": "موافقة",
+    "are": "يكونون",
+    "as": "كما",
+    "at": "في",
+    "attack": "هجوم",
+    "attacks": "هجمات",
+    "be": "يكون",
+    "big": "كبير",
+    "bomb": "قنبلة",
+    "budget": "ميزانية",
+    "cannot": "لا يمكن",
+    "coast": "ساحل",
+    "come": "يأتي",
+    "coming": "قادم",
+    "components": "مكونات",
+    "congress": "الكونغرس",
+    "could": "يمكن أن",
+    "crack": "يواصل",
+    "cuba": "كوبا",
+    "cuban": "كوباني",
+    "december": "ديسمبر",
+    "despite": "على الرغم من",
+    "drone": "طائرة بدون طيار",
+    "estonian": "إستوني",
+    "europe": "أوروبا",
+    "facing": "يواجه",
+    "factory": "مصنع",
+    "for": "لـ",
+    "foreign": "أجنبي",
+    "full": "كامل",
+    "hershel": "هيرشل",
+    "hit": "ضرب",
+    "hormuz": "هرموز",
+    "in": "في",
+    "increases": "زيادات",
+    "inflation": "تضخم",
+    "iranian": "إيراني",
+    "it": "هو / هي",
+    "jazeera": "الجزيرة",
+    "killed": "أودى بحياة / قَتل",
+    "lawmakers": "مشرّعون",
+    "least": "الأقل",
+    "leaves": "يترك / يجعل",
+    "leaving": "تاركاً / مخلّفاً",
+    "margus": "مارغوس",
+    "minister": "وزير",
+    "missile": "صاروخ / صاروخي",
+    "mounting": "متزايد",
+    "of": "من / في",
+    "official": "مسؤول",
+    "oil": "نفط / نفطي",
+    "on": "في / على",
+    "over": "بشأن / حول",
+    "people": "أشخاص",
+    "potential": "محتمل",
+    "runaway": "جامح / متسارع",
+    "russia": "روسيا",
+    "russian": "روسي",
+    "said": "قال",
+    "sailors": "بحّارة",
+    "salary": "رواتب / أجور",
+    "same": "نفس",
+    "says": "تقول / يقول",
+    "spills": "تسربات",
+    "strait": "مضيق",
+    "struck": "ضربت / قصفت",
+    "support": "دعم",
+    "taking": "اتخاذ",
+    "that": "أن / بأن",
+    "the": "الـ (أداة تعريف)",
+    "time": "وقت",
+    "tracked": "تتبعت / رصدت",
+    "trump": "ترامب",
+    "tsahkna": "تساكنا",
+    "ukraine": "أوكرانيا",
+    "unconstitutional": "غير دستوري",
+    "under": "تحت",
+    "urges": "يحث",
+    "us": "أمريكي / الولايات المتحدة",
+    "uss": "سفينة أمريكية",
+    "vessels": "سفن",
+    "warn": "يحذرون",
+    "warned": "حذّروا",
+    "wartime": "زمن الحرب",
+    "while": "بينما",
+    "williams": "ويليامز",
+    "without": "بدون",
+    "woody'": "وودي",
+    "workers": "العمال"
+   },
+   "exercises": [
+    {
+     "question": "What did Estonian Foreign Minister Margus Tsahkna urge Europe to do regarding Ukraine?",
+     "question_ar": "ماذا حث وزير الخارجية الإستوني مارغوس تساخنا أوروبا على فعله بشأن أوكرانيا؟",
+     "options": [
+      "Reduce military aid to Ukraine",
+      "Maintain full support for Ukraine against Russia",
+      "Negotiate a peace treaty with Russia immediately",
+      "Deploy European troops directly into battle"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Why did US lawmakers warn Donald Trump about potential action against Cuba?",
+     "question_ar": "لماذا حذر المشرعون الأمريكيون دونالد ترامب بشأن إمكانية اتخاذ إجراء ضد كوبا؟",
+     "options": [
+      "Taking action without Congress approval could be unconstitutional",
+      "It would lead to an oil spill near the US coast",
+      "Cuba has already surrendered to US forces",
+      "It violates a foreign policy agreement with Estonia"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What economic challenge are Iranian workers facing despite receiving big salary increases?",
+     "question_ar": "ما التحدي الاقتصادي الذي يواجهه العمال الإيرانيون رغم حصولهم على زيادات كبيرة في الرواتب؟",
+     "options": [
+      "Runaway inflation",
+      "High unemployment rates",
+      "Loss of international trade partners",
+      "A sudden drop in fuel prices"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2026-12-27T18:33:57Z"
+ },
+ "review": {
+  "status": "skipped"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "أوكرانيا وروسيا",
+   "en": "Russian attacks hit Ukraine as Estonian official urges support. Russian drone and aerial bomb attacks killed at least 12 people across Ukraine, while Ukraine says it struck a Russian missile components factory. Estonian Foreign Minister Margus Tsahkna said Europe cannot crack on full support for Ukraine against Russia.",
+   "ar": "هجمات روسية تستهدف أوكرانيا ومسؤول إستوني يحث على الدعم. قتلت الهجمات الروسية بالطائرات المسيرة والقنابل الجوية 12 شخصًا على الأقل في جميع أنحاء أوكرانيا، بينما قالت أوكرانيا إنها ضربت مصنعًا لمكونات الصواريخ الروسية. وقال وزير الخارجية الإستوني مارغوس تساكنا إن أوروبا لا يمكنها التراجع عن تقديم الدعم الكامل لأوكرانيا ضد روسيا.",
+   "headline": "Russian attacks hit Ukraine as Estonian official urges support",
+   "headline_ar": "هجمات روسية تستهدف أوكرانيا ومسؤول إستوني يحث على الدعم",
+   "summary": "Russian drone and aerial bomb attacks killed at least 12 people across Ukraine, while Ukraine says it struck a Russian missile components factory. Estonian Foreign Minister Margus Tsahkna said Europe cannot crack on full support for Ukraine against Russia.",
+   "summary_ar": "قتلت الهجمات الروسية بالطائرات المسيرة والقنابل الجوية 12 شخصًا على الأقل في جميع أنحاء أوكرانيا، بينما قالت أوكرانيا إنها ضربت مصنعًا لمكونات الصواريخ الروسية. وقال وزير الخارجية الإستوني مارغوس تساكنا إن أوروبا لا يمكنها التراجع عن تقديم الدعم الكامل لأوكرانيا ضد روسيا.",
+   "source": "الجزيرة الإنجليزية · 27 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+   "video_url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a"
+  },
+  {
+   "topic": "العلاقات الأمريكية الكوبية",
+   "en": "US lawmakers warn Trump over potential action against Cuba. US lawmakers warned Trump that taking action against Cuba without Congress approval could be unconstitutional. On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+   "ar": "مشرعون أمريكيون يحذرون ترامب من عمل محتمل ضد كوبا. حذر مشرعون أمريكيون ترامب من أن اتخاذ إجراء ضد كوبا دون موافقة الكونغرس قد يكون غير دستوري. وفي يومي 24 و25 ديسمبر، تتبعت قناة الجزيرة السفينة يو إس إس هيرشل 'وودي' ويليامز أثناء اقترابها من الساحل الكوبي.",
+   "headline": "US lawmakers warn Trump over potential action against Cuba",
+   "headline_ar": "مشرعون أمريكيون يحذرون ترامب من عمل محتمل ضد كوبا",
+   "summary": "US lawmakers warned Trump that taking action against Cuba without Congress approval could be unconstitutional. On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+   "summary_ar": "حذر مشرعون أمريكيون ترامب من أن اتخاذ إجراء ضد كوبا دون موافقة الكونغرس قد يكون غير دستوري. وفي يومي 24 و25 ديسمبر، تتبعت قناة الجزيرة السفينة يو إس إس هيرشل 'وودي' ويليامز أثناء اقترابها من الساحل الكوبي.",
+   "source": "الجزيرة الإنجليزية · 27 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health"
+  },
+  {
+   "topic": "أزمة مضيق هرمز",
+   "en": "Vessels come under attack in the Strait of Hormuz. Vessels in the Strait of Hormuz are coming under attack, leaving sailors killed and oil spills mounting. At the same time, a wartime budget leaves Iranian workers facing runaway inflation despite big salary increases.",
+   "ar": "تعرض سفن لهجمات في مضيق هرمز. تتعرض السفن في مضيق هرمز للهجوم، مما أسفر عن مقتل بحارة وتزايد التسربات النفطية. وفي الوقت نفسه، تترك ميزانية الحرب العمال الإيرانيين يواجهون تضخماً متسارعاً رغم الزيادات الكبيرة في الأجور.",
+   "headline": "Vessels come under attack in the Strait of Hormuz",
+   "headline_ar": "تعرض سفن لهجمات في مضيق هرمز",
+   "summary": "Vessels in the Strait of Hormuz are coming under attack, leaving sailors killed and oil spills mounting. At the same time, a wartime budget leaves Iranian workers facing runaway inflation despite big salary increases.",
+   "summary_ar": "تتعرض السفن في مضيق هرمز للهجوم، مما أسفر عن مقتل بحارة وتزايد التسربات النفطية. وفي الوقت نفسه، تترك ميزانية الحرب العمال الإيرانيين يواجهون تضخماً متسارعاً رغم الزيادات الكبيرة في الأجور.",
+   "source": "الجزيرة الإنجليزية · 27 ديسمبر 2026",
+   "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz"
+  }
+ ],
+ "words": [
+  [
+   "official",
+   "مسؤول",
+   "A government official announced the new public transportation plan today.",
+   "أعلن مسؤول حكومي عن خطة النقل العام الجديدة اليوم."
+  ],
+  [
+   "urges",
+   "يحث / يطالب",
+   "The doctor urges everyone to get enough sleep every night.",
+   "يحث الطبيب الجميع على الحصول على قسط كافٍ من النوم كل ليلة."
+  ],
+  [
+   "support",
+   "دعم / مساندة",
+   "Our team needs full financial support to finish this project on time.",
+   "يحتاج فريقنا إلى دعم مالي كامل لإكمال هذا المشروع في الوقت المحدد."
+  ],
+  [
+   "aerial",
+   "جوي",
+   "The news broadcast shared aerial photos of the flood damage.",
+   "شارك البث الإخباري صوراً جوية للأضرار الناجمة عن الفيضان."
+  ],
+  [
+   "components",
+   "مكونات / أجزاء",
+   "They import electronic components to assemble computer servers locally.",
+   "يستوردون المكونات الإلكترونية لتجميع خوادم الكمبيوتر محلياً."
+  ],
+  [
+   "factory",
+   "مصنع",
+   "The local factory hired dozens of new employees last month.",
+   "وظف المصنع المحلي العشرات من الموظفين الجدد الشهر الماضي."
+  ],
+  [
+   "lawmakers",
+   "مشرعون / نواب",
+   "Lawmakers are debating a new law regarding environmental protection.",
+   "يناقش المشرعون قانوناً جديداً يتعلق بحماية البيئة."
+  ],
+  [
+   "potential",
+   "محتمل",
+   "We need to discuss potential risks before making a final decision.",
+   "نحتاج إلى مناقشة المخاطر المحتملة قبل اتخاذ القرار النهائي."
+  ],
+  [
+   "approval",
+   "موافقة / إقرار",
+   "You must get written approval from your manager before traveling.",
+   "يجب عليك الحصول على موافقة خطية من مديرك قبل السفر."
+  ],
+  [
+   "unconstitutional",
+   "غير دستوري",
+   "The supreme court declared the controversial law to be unconstitutional.",
+   "أعلنت المحكمة العليا أن القانون المثير للجدل غير دستوري."
+  ],
+  [
+   "tracked",
+   "تتبع / تعقب",
+   "I tracked my package online until it arrived at my door.",
+   "تتبعت طردي عبر الإنترنت حتى وصل إلى باب بيتي."
+  ],
+  [
+   "approached",
+   "اقترب من",
+   "The storm approached the city faster than meteorologists expected.",
+   "اقتربت العاصفة من المدينة بشكل أسرع مما توقعه خبراء الأرصاد الجوية."
+  ],
+  [
+   "coast",
+   "ساحل",
+   "We spent our summer vacation in a small town along the coast.",
+   "قضينا إجازتنا الصيفية في بلدة صغيرة على طول الساحل."
+  ],
+  [
+   "vessels",
+   "سفن / مراكب",
+   "Several commercial vessels anchored near the port to unload cargo.",
+   "رست عدة سفن تجارية بالقرب من الميناء لتفريغ البضائع."
+  ],
+  [
+   "sailors",
+   "بحارة",
+   "The experienced sailors navigated safely through the heavy ocean storm.",
+   "أبحر البحارة ذوو الخبرة بسلام عبر عاصفة المحيط القوية."
+  ],
+  [
+   "spills",
+   "تسربات / انسكابات",
+   "Emergency teams quickly contained chemical spills near the highway.",
+   "احتوت فرق الطوارئ التسربات الكيميائية بالقرب من الطريق السريع بسرعة."
+  ],
+  [
+   "mounting",
+   "متزايد / متراكم",
+   "The company faces mounting pressure to improve its working conditions.",
+   "تواجه الشركة ضغوطاً متزايدة لتحسين ظروف عملها."
+  ],
+  [
+   "budget",
+   "ميزانية",
+   "Our department must create a flexible budget for the next year.",
+   "يجب على قسمنا إنشاء ميزانية مرنة للسنة القادمة."
+  ],
+  [
+   "inflation",
+   "تضخم مالي",
+   "High inflation has increased the daily cost of groceries for families.",
+   "أدى التضخم العالي إلى زيادة التكلفة اليومية للمواد الغذائية للعائلات."
+  ],
+  [
+   "salary",
+   "راتب",
+   "She accepted the job offer because it came with a higher salary.",
+   "قبلت عرض العمل لأنه جاء براتب أعلى."
+  ]
+ ],
+ "translations": {
+  "a": "أداة نكرة",
+  "across": "عبر",
+  "action": "إجراء",
+  "aerial": "جوي",
+  "against": "ضد",
+  "al": "أل (جزء من اسم علم)",
+  "and": "و",
+  "approached": "اقترب من",
+  "approval": "موافقة",
+  "are": "يكونون",
+  "as": "كما",
+  "at": "في",
+  "attack": "هجوم",
+  "attacks": "هجمات",
+  "be": "يكون",
+  "big": "كبير",
+  "bomb": "قنبلة",
+  "budget": "ميزانية",
+  "cannot": "لا يمكن",
+  "coast": "ساحل",
+  "come": "يأتي",
+  "coming": "قادم",
+  "components": "مكونات",
+  "congress": "الكونغرس",
+  "could": "يمكن أن",
+  "crack": "يواصل",
+  "cuba": "كوبا",
+  "cuban": "كوباني",
+  "december": "ديسمبر",
+  "despite": "على الرغم من",
+  "drone": "طائرة بدون طيار",
+  "estonian": "إستوني",
+  "europe": "أوروبا",
+  "facing": "يواجه",
+  "factory": "مصنع",
+  "for": "لـ",
+  "foreign": "أجنبي",
+  "full": "كامل",
+  "hershel": "هيرشل",
+  "hit": "ضرب",
+  "hormuz": "هرموز",
+  "in": "في",
+  "increases": "زيادات",
+  "inflation": "تضخم",
+  "iranian": "إيراني",
+  "it": "هو / هي",
+  "jazeera": "الجزيرة",
+  "killed": "أودى بحياة / قَتل",
+  "lawmakers": "مشرّعون",
+  "least": "الأقل",
+  "leaves": "يترك / يجعل",
+  "leaving": "تاركاً / مخلّفاً",
+  "margus": "مارغوس",
+  "minister": "وزير",
+  "missile": "صاروخ / صاروخي",
+  "mounting": "متزايد",
+  "of": "من / في",
+  "official": "مسؤول",
+  "oil": "نفط / نفطي",
+  "on": "في / على",
+  "over": "بشأن / حول",
+  "people": "أشخاص",
+  "potential": "محتمل",
+  "runaway": "جامح / متسارع",
+  "russia": "روسيا",
+  "russian": "روسي",
+  "said": "قال",
+  "sailors": "بحّارة",
+  "salary": "رواتب / أجور",
+  "same": "نفس",
+  "says": "تقول / يقول",
+  "spills": "تسربات",
+  "strait": "مضيق",
+  "struck": "ضربت / قصفت",
+  "support": "دعم",
+  "taking": "اتخاذ",
+  "that": "أن / بأن",
+  "the": "الـ (أداة تعريف)",
+  "time": "وقت",
+  "tracked": "تتبعت / رصدت",
+  "trump": "ترامب",
+  "tsahkna": "تساكنا",
+  "ukraine": "أوكرانيا",
+  "unconstitutional": "غير دستوري",
+  "under": "تحت",
+  "urges": "يحث",
+  "us": "أمريكي / الولايات المتحدة",
+  "uss": "سفينة أمريكية",
+  "vessels": "سفن",
+  "warn": "يحذرون",
+  "warned": "حذّروا",
+  "wartime": "زمن الحرب",
+  "while": "بينما",
+  "williams": "ويليامز",
+  "without": "بدون",
+  "woody'": "وودي",
+  "workers": "العمال"
+ },
+ "exercises": [
+  {
+   "question": "What did Estonian Foreign Minister Margus Tsahkna urge Europe to do regarding Ukraine?",
+   "question_ar": "ماذا حث وزير الخارجية الإستوني مارغوس تساخنا أوروبا على فعله بشأن أوكرانيا؟",
+   "options": [
+    "Reduce military aid to Ukraine",
+    "Maintain full support for Ukraine against Russia",
+    "Negotiate a peace treaty with Russia immediately",
+    "Deploy European troops directly into battle"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Why did US lawmakers warn Donald Trump about potential action against Cuba?",
+   "question_ar": "لماذا حذر المشرعون الأمريكيون دونالد ترامب بشأن إمكانية اتخاذ إجراء ضد كوبا؟",
+   "options": [
+    "Taking action without Congress approval could be unconstitutional",
+    "It would lead to an oil spill near the US coast",
+    "Cuba has already surrendered to US forces",
+    "It violates a foreign policy agreement with Estonia"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What economic challenge are Iranian workers facing despite receiving big salary increases?",
+   "question_ar": "ما التحدي الاقتصادي الذي يواجهه العمال الإيرانيون رغم حصولهم على زيادات كبيرة في الرواتب؟",
+   "options": [
+    "Runaway inflation",
+    "High unemployment rates",
+    "Loss of international trade partners",
+    "A sudden drop in fuel prices"
+   ],
+   "answer": 0
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

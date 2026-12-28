@@ -1,0 +1,517 @@
+{
+ "day": "2026-12-28",
+ "version": 1,
+ "cands": [
+  {
+   "title": "Why did Trump strike Cuba now?",
+   "desc": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now",
+   "pub": "Mon, 28 Dec 2026 22:34:25 +0000",
+   "category": "News",
+   "video": false,
+   "id": 1
+  },
+  {
+   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+   "desc": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza",
+   "pub": "Mon, 28 Dec 2026 21:59:32 +0000",
+   "category": "News",
+   "video": true,
+   "id": 2
+  },
+  {
+   "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+   "desc": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba",
+   "pub": "Mon, 28 Dec 2026 21:57:04 +0000",
+   "category": "News",
+   "video": false,
+   "id": 3
+  },
+  {
+   "title": "World reacts to US strikes on Cuba",
+   "desc": "Protests have erupted around the world following US strikes on Cuba.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba",
+   "pub": "Mon, 28 Dec 2026 21:54:37 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 4
+  },
+  {
+   "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+   "desc": "Ousted prime minister seeks to return despite facing death sentence at home.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india",
+   "pub": "Mon, 28 Dec 2026 20:28:14 +0000",
+   "category": "TV Shows",
+   "video": true,
+   "id": 5
+  },
+  {
+   "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+   "desc": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california",
+   "pub": "Mon, 28 Dec 2026 20:28:00 +0000",
+   "category": "News",
+   "video": false,
+   "id": 6
+  },
+  {
+   "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+   "desc": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+   "pub": "Mon, 28 Dec 2026 20:23:58 +0000",
+   "category": "News",
+   "video": false,
+   "id": 7
+  },
+  {
+   "title": "Experts say US strike on Cuba violates domestic and international law",
+   "desc": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+   "pub": "Mon, 28 Dec 2026 20:02:11 +0000",
+   "category": "News",
+   "video": false,
+   "id": 8
+  },
+  {
+   "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+   "desc": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf",
+   "pub": "Mon, 28 Dec 2026 19:57:42 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 9
+  },
+  {
+   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+   "desc": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
+   "pub": "Mon, 28 Dec 2026 18:41:07 +0000",
+   "category": "News",
+   "video": false,
+   "id": 10
+  },
+  {
+   "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+   "desc": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us",
+   "pub": "Mon, 28 Dec 2026 18:40:56 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 11
+  },
+  {
+   "title": "Damage and destruction at Cuban site after US strikes",
+   "desc": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes",
+   "pub": "Mon, 28 Dec 2026 18:20:01 +0000",
+   "category": "News",
+   "video": true,
+   "id": 12
+  },
+  {
+   "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+   "desc": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+   "pub": "Mon, 28 Dec 2026 18:15:48 +0000",
+   "category": "News",
+   "video": false,
+   "id": 13
+  },
+  {
+   "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+   "desc": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our",
+   "pub": "Mon, 28 Dec 2026 17:52:55 +0000",
+   "category": "News",
+   "video": true,
+   "id": 14
+  },
+  {
+   "title": "Building in Istanbul collapses onto highway during demolition",
+   "desc": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition",
+   "pub": "Mon, 28 Dec 2026 17:37:18 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 15
+  },
+  {
+   "title": "Major airlines halt flights to Cuba after US air strikes",
+   "desc": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
+   "pub": "Mon, 28 Dec 2026 17:12:17 +0000",
+   "category": "News",
+   "video": false,
+   "id": 16
+  },
+  {
+   "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+   "desc": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its",
+   "pub": "Mon, 28 Dec 2026 17:00:00 +0000",
+   "category": "TV Shows",
+   "video": true,
+   "id": 17
+  },
+  {
+   "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+   "desc": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza",
+   "pub": "Mon, 28 Dec 2026 16:53:12 +0000",
+   "category": "News",
+   "video": false,
+   "id": 18
+  },
+  {
+   "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+   "desc": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz",
+   "pub": "Mon, 28 Dec 2026 16:45:53 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 19
+  },
+  {
+   "title": "US Congress reacts to Trump’s military attack on Cuba",
+   "desc": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
+   "pub": "Mon, 28 Dec 2026 16:39:37 +0000",
+   "category": "News",
+   "video": false,
+   "id": 20
+  },
+  {
+   "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+   "desc": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike",
+   "pub": "Mon, 28 Dec 2026 16:35:06 +0000",
+   "category": "News",
+   "video": false,
+   "id": 21
+  },
+  {
+   "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+   "desc": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+   "pub": "Mon, 28 Dec 2026 16:06:56 +0000",
+   "category": "News",
+   "video": false,
+   "id": 22
+  }
+ ],
+ "selection": [
+  [
+   11,
+   14,
+   4
+  ],
+  [
+   2,
+   18
+  ],
+  [
+   13
+  ]
+ ],
+ "stories": {
+  "1": {
+   "headline": "Cuba cuts diplomatic ties with US after air strike",
+   "headline_ar": "كوبا تقطع العلاقات الدبلوماسية مع الولايات المتحدة بعد الضربة الجوية",
+   "summary": "Cuba’s foreign minister Bruno Rodriguez said the country will not leave the island after a US air strike and announced that Cuba has severed diplomatic ties with the US. Protests have erupted worldwide following the strikes, and US President Donald Trump claimed Cuba’s weapons programme was a direct threat to the homeland, which Cuba rejects.",
+   "summary_ar": "صرح وزير الخارجية البرتغالي برونو رودريغيز أن البلاد لن تغادر الجزيرة بعد الضربة الجوية الأمريكية وأعلن أن كوبا قطعت العلاقات الدبلوماسية مع الولايات المتحدة. اندلعت احتجاجات حول العالم عقب الضربات، وادعى الرئيس الأمريكي دونالد ترامب أن برنامج أسلحة كوبا يشكل تهديدًا مباشرًا للوطن، وهو ما تنفيه كوبا.",
+   "topic_ar": "العلاقات الدولية",
+   "news_ids": [
+    11,
+    14,
+    4
+   ]
+  },
+  "2": {
+   "headline": "Death toll in Gaza reaches 75,000 Palestinians",
+   "headline_ar": "حصيلة القتلى في غزة تصل إلى 75 ألف فلسطيني",
+   "summary": "The killing of Anwar Abu Rayala brought the death toll in Israel's war on Gaza to 75,000 Palestinians since October 2023. Meanwhile, a Gaza photographer captured wedding joy, but some of her photographs later became tributes to husbands killed during war.",
+   "summary_ar": "أدى مقتل أنور أبو ريالة إلى رفع عدد القتلى في حرب إسرائيل على غزة إلى 75,000 فلسطيني منذ أكتوبر 2023. في الوقت نفسه، وثقت مصورة في غزة فرحة الزفاف، لكن بعض صورها تحولت لاحقًا إلى تكريم للأزواج الذين قُتلوا خلال الحرب.",
+   "topic_ar": "حرب غزة",
+   "news_ids": [
+    2,
+    18
+   ]
+  },
+  "3": {
+   "headline": "Russian strike kills eight in Ukraine, missile crosses into Finland",
+   "headline_ar": "قصف روسي يقتل ثمانية في أوكرانيا وصاروخ يعبر إلى فنلندا",
+   "summary": "Russian strikes killed eight people in Ukraine. President Putin told his Finnish counterpart that a cruise missile had unintentionally entered Finnish airspace last week.",
+   "summary_ar": "قُتل ثمانية أشخاص في أوكرانيا نتيجة الضربات الروسية. أخبر الرئيس بوتين نظيره الفنلندي أن صاروخًا بحرًا دخل المجال الجوي الفنلندي عن غير قصد الأسبوع الماضي.",
+   "topic_ar": "حرب",
+   "news_ids": [
+    13
+   ]
+  }
+ },
+ "words": [
+  {
+   "en": "diplomatic",
+   "ar": "دبلوماسي",
+   "example_en": "The diplomatic talks were postponed due to security concerns.",
+   "example_ar": "تم تأجيل المحادثات الدبلوماسية بسبب مخاوف أمنية."
+  },
+  {
+   "en": "strike",
+   "ar": "ضربة",
+   "example_en": "The strike on the bridge caused major traffic delays.",
+   "example_ar": "تسببت الضربة على الجسر في تأخيرات كبيرة في حركة المرور."
+  },
+  {
+   "en": "severed",
+   "ar": "مقطوع",
+   "example_en": "The company severed ties with its overseas partner last month.",
+   "example_ar": "قطعت الشركة علاقاتها مع شريكها في الخارج الشهر الماضي."
+  },
+  {
+   "en": "protests",
+   "ar": "احتجاجات",
+   "example_en": "Protests erupted across the city after the new law was announced.",
+   "example_ar": "اندلعت احتجاجات في جميع أنحاء المدينة بعد الإعلان عن القانون الجديد."
+  },
+  {
+   "en": "erupted",
+   "ar": "انفجرت",
+   "example_en": "Violent clashes erupted during the demonstration.",
+   "example_ar": "اندلعت اشتباكات عنيفة خلال التظاهر."
+  },
+  {
+   "en": "weapons",
+   "ar": "أسلحة",
+   "example_en": "The shipment contained illegal weapons bound for the conflict zone.",
+   "example_ar": "كان الشحنة تحتوي على أسلحة غير قانونية موجهة إلى منطقة الصراع."
+  },
+  {
+   "en": "programme",
+   "ar": "برنامج",
+   "example_en": "The government launched a new education programme this year.",
+   "example_ar": "أطلقت الحكومة برنامجًا تعليميًا جديدًا هذا العام."
+  },
+  {
+   "en": "threat",
+   "ar": "تهديد",
+   "example_en": "Cyber attacks pose a serious threat to national security.",
+   "example_ar": "تشكل الهجمات الإلكترونية تهديدًا جديًا للأمن القومي."
+  },
+  {
+   "en": "rejects",
+   "ar": "يرفض",
+   "example_en": "The committee rejects any proposal that lacks clear evidence.",
+   "example_ar": "يرفض اللجنة أي اقتراح يفتقر إلى دليل واضح."
+  },
+  {
+   "en": "death",
+   "ar": "وفاة",
+   "example_en": "The death of the activist sparked worldwide outrage.",
+   "example_ar": "أثارت وفاة الناشط غضبًا عالميًا."
+  },
+  {
+   "en": "toll",
+   "ar": "عدد الضحايا",
+   "example_en": "The flood's toll reached over a hundred people.",
+   "example_ar": "وصل عدد الضحايا جراء الفيضانات إلى أكثر من مئة شخص."
+  },
+  {
+   "en": "killing",
+   "ar": "قتل",
+   "example_en": "The killing of the journalist was condemned by international groups.",
+   "example_ar": "تم إدانة قتل الصحفي من قبل المنظمات الدولية."
+  },
+  {
+   "en": "war",
+   "ar": "حرب",
+   "example_en": "The war has displaced thousands of families from their homes.",
+   "example_ar": "أدت الحرب إلى تشريد آلاف العائلات من منازلهم."
+  },
+  {
+   "en": "photographer",
+   "ar": "مصوّر",
+   "example_en": "The photographer captured the sunrise over the mountains.",
+   "example_ar": "التقط المصوّر شروق الشمس فوق الجبال."
+  },
+  {
+   "en": "captured",
+   "ar": "التقط",
+   "example_en": "She captured the moment when the crowd cheered loudly.",
+   "example_ar": "التقطت اللحظة التي هتف فيها الجمهور بصوت عالٍ."
+  },
+  {
+   "en": "wedding",
+   "ar": "زفاف",
+   "example_en": "The wedding ceremony was held in a historic cathedral.",
+   "example_ar": "أقيم حفل الزفاف في كاتدرائية تاريخية."
+  },
+  {
+   "en": "photographs",
+   "ar": "صور",
+   "example_en": "His photographs of the city were displayed in a gallery.",
+   "example_ar": "عُرضت صوره للمدينة في معرض فني."
+  },
+  {
+   "en": "tributes",
+   "ar": "تحيات",
+   "example_en": "Many tributes poured in after the athlete retired.",
+   "example_ar": "تدفقت العديد من التحيات بعد تقاعد الرياضي."
+  },
+  {
+   "en": "killed",
+   "ar": "قُتل",
+   "example_en": "Several civilians were killed in the sudden explosion.",
+   "example_ar": "قُتل عدة مدنيين في الانفجار المفاجئ."
+  },
+  {
+   "en": "missile",
+   "ar": "صاروخ",
+   "example_en": "A missile was launched from the coast toward the target area.",
+   "example_ar": "أُطلق صاروخ من الساحل باتجاه المنطقة المستهدفة."
+  }
+ ],
+ "glossary": {
+  "0": {
+   "a": "أداة نكرة",
+   "abu": "أبو (اسم أب)",
+   "after": "بعد",
+   "air": "جو",
+   "airspace": "مجال جوي",
+   "and": "و",
+   "announced": "أعلن",
+   "anwar": "أنور (اسم شخص)",
+   "became": "أصبح",
+   "brought": "جلب",
+   "bruno": "برونو (اسم شخص)",
+   "but": "لكن",
+   "captured": "التقط (صورة)",
+   "claimed": "ادعى",
+   "counterpart": "نظير",
+   "country": "دولة",
+   "crosses": "يعبر",
+   "cruise": "صاروخ كروز",
+   "cuba": "كوبا",
+   "cuba’s": "كوبا (ملكية)",
+   "cuts": "يقطع",
+   "death": "موت",
+   "diplomatic": "دبلوماسي",
+   "direct": "مباشر",
+   "donald": "دونالد (اسم شخص)",
+   "during": "خلال",
+   "eight": "ثمانية",
+   "entered": "دخل",
+   "erupted": "اندلع",
+   "finland": "فنلندا",
+   "finnish": "فنلندي",
+   "following": "بعد ذلك",
+   "foreign": "أجنبي",
+   "gaza": "غزة",
+   "had": "كان لديه",
+   "has": "يملك",
+   "have": "يمتلكون",
+   "her": "لها",
+   "his": "له",
+   "homeland": "الوطن",
+   "husbands": "أزواج",
+   "in": "في",
+   "into": "إلى",
+   "island": "جزيرة",
+   "israel's": "إسرائيل (ملكية)"
+  },
+  "1": {
+   "joy": "فرح",
+   "killed": "قُتل",
+   "killing": "قتل",
+   "kills": "يقتل",
+   "last": "الأخير",
+   "later": "لاحقًا",
+   "leave": "يغادر",
+   "meanwhile": "في الوقت نفسه",
+   "minister": "وزير",
+   "missile": "صاروخ",
+   "not": "ليس",
+   "october": "أكتوبر",
+   "of": "من",
+   "on": "على",
+   "palestinians": "فلسطينيون",
+   "people": "أشخاص",
+   "photographer": "مصوّر",
+   "photographs": "صور",
+   "president": "رئيس",
+   "programme": "برنامج",
+   "protests": "احتجاجات",
+   "putin": "بوتين",
+   "rayala": "ريالا",
+   "reaches": "يصل إلى",
+   "rejects": "يرفض",
+   "rodriguez": "رودريغيز",
+   "russian": "روسي",
+   "said": "قال",
+   "severed": "قطع",
+   "since": "منذ",
+   "some": "بعض",
+   "strike": "ضربة",
+   "strikes": "ضربات",
+   "that": "أن",
+   "the": "الـ",
+   "threat": "تهديد",
+   "ties": "علاقات",
+   "to": "إلى",
+   "told": "أخبر",
+   "toll": "عدد القتلى",
+   "tributes": "تكريمات",
+   "trump": "ترامب",
+   "ukraine": "أوكرانيا",
+   "unintentionally": "عن غير قصد",
+   "us": "الولايات المتحدة"
+  },
+  "2": {
+   "war": "حرب",
+   "was": "كان",
+   "weapons": "أسلحة",
+   "wedding": "زفاف",
+   "week": "أسبوع",
+   "which": "الذي",
+   "will": "سوف",
+   "with": "مع",
+   "worldwide": "عالمياً"
+  }
+ },
+ "exercises": [
+  {
+   "question": "What action did Cuba take after the US air strike?",
+   "question_ar": "ما الإجراء الذي اتخذته كوبا بعد الضربة الجوية الأمريكية؟",
+   "options": [
+    "Issued a warning to the US",
+    "Severed diplomatic ties with the US",
+    "Declared war on the US",
+    "Requested UN intervention"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "According to the text, what event caused the death toll in Gaza to reach 75,000?",
+   "question_ar": "وفقًا للنص، ما الحدث الذي أدى إلى وصول عدد القتلى في غزة إلى 75,000؟",
+   "options": [
+    "A missile strike on a hospital",
+    "The killing of Anwar Abu Rayala",
+    "A massive earthquake",
+    "A chemical attack"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What unintended incident did President Putin discuss with his Finnish counterpart?",
+   "question_ar": "ما الحادث غير المقصود الذي ناقشه الرئيس بوتين مع نظيره الفنلندي؟",
+   "options": [
+    "A Russian submarine surfacing in Finnish waters",
+    "A cruise missile entering Finnish airspace",
+    "A Finnish fighter jet crossing into Russian airspace",
+    "A joint military exercise cancellation"
+   ],
+   "answer": 1
+  }
+ ]
+}

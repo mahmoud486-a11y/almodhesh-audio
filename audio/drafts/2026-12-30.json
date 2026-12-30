@@ -1,0 +1,519 @@
+{
+ "day": "2026-12-30",
+ "version": 1,
+ "cands": [
+  {
+   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "desc": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens",
+   "pub": "Wed, 30 Dec 2026 23:29:19 +0000",
+   "category": "News",
+   "video": false,
+   "id": 1
+  },
+  {
+   "title": "How are Cubans reacting to the US attack on Havana?",
+   "desc": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana",
+   "pub": "Wed, 30 Dec 2026 22:42:02 +0000",
+   "category": "News Analysis",
+   "video": false,
+   "id": 2
+  },
+  {
+   "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+   "desc": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks",
+   "pub": "Wed, 30 Dec 2026 21:48:32 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 3
+  },
+  {
+   "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+   "desc": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel",
+   "pub": "Wed, 30 Dec 2026 21:02:50 +0000",
+   "category": "News",
+   "video": false,
+   "id": 4
+  },
+  {
+   "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+   "desc": "Trump seems to have thrown his weight behind Beijing on the issue.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan",
+   "pub": "Wed, 30 Dec 2026 21:00:10 +0000",
+   "category": "TV Shows",
+   "video": true,
+   "id": 5
+  },
+  {
+   "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+   "desc": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb",
+   "pub": "Wed, 30 Dec 2026 20:55:39 +0000",
+   "category": "News",
+   "video": false,
+   "id": 6
+  },
+  {
+   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "desc": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group",
+   "pub": "Wed, 30 Dec 2026 20:41:40 +0000",
+   "category": "News",
+   "video": false,
+   "id": 7
+  },
+  {
+   "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+   "desc": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june",
+   "pub": "Wed, 30 Dec 2026 20:40:36 +0000",
+   "category": "News",
+   "video": false,
+   "id": 8
+  },
+  {
+   "title": "Greece to enforce social media ban for under-15s from January 1",
+   "desc": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
+   "pub": "Wed, 30 Dec 2026 20:35:04 +0000",
+   "category": "News",
+   "video": false,
+   "id": 9
+  },
+  {
+   "title": "New Ukraine peace talks possible in January, Kremlin says",
+   "desc": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+   "pub": "Wed, 30 Dec 2026 20:26:15 +0000",
+   "category": "News",
+   "video": false,
+   "id": 10
+  },
+  {
+   "title": "In Lebanon’s capital, one crisis bleeds into the next",
+   "desc": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next",
+   "pub": "Wed, 30 Dec 2026 19:59:29 +0000",
+   "category": "News",
+   "video": false,
+   "id": 11
+  },
+  {
+   "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+   "desc": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226",
+   "pub": "Wed, 30 Dec 2026 19:32:35 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 12
+  },
+  {
+   "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+   "desc": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia",
+   "pub": "Wed, 30 Dec 2026 19:21:54 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 13
+  },
+  {
+   "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+   "desc": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits",
+   "pub": "Wed, 30 Dec 2026 19:21:53 +0000",
+   "category": "News",
+   "video": false,
+   "id": 14
+  },
+  {
+   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+   "desc": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+   "pub": "Wed, 30 Dec 2026 19:08:05 +0000",
+   "category": "News",
+   "video": false,
+   "id": 15
+  },
+  {
+   "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+   "desc": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next",
+   "pub": "Wed, 30 Dec 2026 18:56:01 +0000",
+   "category": "News",
+   "video": false,
+   "id": 16
+  },
+  {
+   "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+   "desc": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote",
+   "pub": "Wed, 30 Dec 2026 17:42:11 +0000",
+   "category": "News",
+   "video": false,
+   "id": 17
+  },
+  {
+   "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+   "desc": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable",
+   "pub": "Wed, 30 Dec 2026 17:00:00 +0000",
+   "category": "TV Shows",
+   "video": true,
+   "id": 18
+  },
+  {
+   "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+   "desc": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous",
+   "pub": "Wed, 30 Dec 2026 16:57:55 +0000",
+   "category": "News",
+   "video": false,
+   "id": 19
+  },
+  {
+   "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+   "desc": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows",
+   "pub": "Wed, 30 Dec 2026 16:51:37 +0000",
+   "category": "News",
+   "video": false,
+   "id": 20
+  },
+  {
+   "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+   "desc": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange",
+   "pub": "Wed, 30 Dec 2026 16:23:27 +0000",
+   "category": "News",
+   "video": false,
+   "id": 21
+  },
+  {
+   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "desc": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah",
+   "pub": "Wed, 30 Dec 2026 15:56:32 +0000",
+   "category": "News Analysis",
+   "video": false,
+   "id": 22
+  },
+  {
+   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+   "desc": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire",
+   "pub": "Wed, 30 Dec 2026 15:31:35 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 23
+  }
+ ],
+ "selection": [
+  [
+   2,
+   5,
+   20
+  ],
+  [
+   10,
+   23
+  ],
+  [
+   3
+  ]
+ ],
+ "stories": {
+  "1": {
+   "headline": "Switzerland offers to mediate the crisis between Washington and Havana",
+   "headline_ar": "سويسرا تعرض الوساطة في الأزمة بين واشنطن وهافانا",
+   "summary": "Cuban leaders have called for unity as Switzerland offered to negotiate the US-Cuba crisis amid growing European criticism. Meanwhile, Trump seems to have thrown his weight behind Beijing concerning China’s claim on Taiwan following the US strike on Cuba.",
+   "summary_ar": "دعا القادة الكوبيون إلى الوحدة في حين عرضت سويسرا التفاوض بشأن الأزمة الأمريكية الكوبية وسط انتقادات أوروبية متزايدة. في غضون ذلك، يبدو أن ترامب قد ألقى بثقله وراء بكين فيما يتعلق بمطالبة الصين بتايوان عقب الضربة الأمريكية على كوبا.",
+   "topic_ar": "الأزمة الأمريكية الكوبية",
+   "news_ids": [
+    2,
+    5,
+    20
+   ]
+  },
+  "2": {
+   "headline": "Putin seeks comprehensive Ukraine settlement as Kyiv kindergarten damaged",
+   "headline_ar": "بوتين يسعى لتسوية شاملة لأوكرانيا بينما تضررت روضة في كييف",
+   "summary": "President Vladimir Putin called President Trump to say he wants a comprehensive settlement, not just a pause. Russian strikes damaged at least three high‑rise buildings and a kindergarten in Kyiv ahead of a New Year ceasefire.",
+   "summary_ar": "اتصل الرئيس فلاديمير بوتين بالرئيس ترامب ليخبره أنه يريد تسوية شاملة، لا مجرد وقف. ضربت الضربات الروسية ما لا يقل عن ثلاثة مبانٍ عالية الارتفاع وروضة في كييف قبل وقف إطلاق النار في رأس السنة.",
+   "topic_ar": "سياسة",
+   "news_ids": [
+    10,
+    23
+   ]
+  },
+  "3": {
+   "headline": "Sudan provides the UN with evidence of drone attacks from Ethiopia",
+   "headline_ar": "السودان يقدم للأمم المتحدة أدلة على هجمات بطائرات مسيرة من إثيوبيا",
+   "summary": "Sudan has provided the UN with evidence of drone attacks coming from Ethiopia. Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+   "summary_ar": "قدم السودان للأمم المتحدة أدلة على هجمات بطائرات مسيرة من إثيوبيا. واتهم وزير خارجية السودان إثيوبيا بالسماح باستخدام أراضيها لشن هجمات.",
+   "topic_ar": "شؤون دولية",
+   "news_ids": [
+    3
+   ]
+  }
+ },
+ "words": [
+  {
+   "en": "mediate",
+   "ar": "يتوسط / يحل بالوساطة",
+   "example_en": "A neutral diplomat was asked to mediate the conflict between the two countries.",
+   "example_ar": "طُلِبَ مِنْ دِبْلُومَاسِيٍّ مُحَايِدٍ التَّوَسُّطُ فِي النِّزَاعِ بَيْنَ الْبَلَدَيْنِ."
+  },
+  {
+   "en": "crisis",
+   "ar": "أزمة",
+   "example_en": "The government is taking urgent action to handle the economic crisis.",
+   "example_ar": "تَتَّخِذُ الْحُكُومَةُ إِجْرَاءَاتٍ عَاجِلَةً لِلتَّعَامُلِ مَعَ الأَزْمَةِ الإِقْتِصَادِيَّةِ."
+  },
+  {
+   "en": "leaders",
+   "ar": "قادة / زعماء",
+   "example_en": "World leaders gathered at the summit to discuss global security issues.",
+   "example_ar": "اِجْتَمَعَ قَادَةُ الْعَالَمِ فِي الْقِمَّةِ لِمُنَاقَشَةِ قَضَايَا الأَمْنِ العَالَمِيِّ."
+  },
+  {
+   "en": "unity",
+   "ar": "وحدة",
+   "example_en": "The president called for national unity during these challenging times.",
+   "example_ar": "دَعَا الرَّئِيسُ إِلَى الْوَحْدَةِ الْوَطَنِيَّةِ خِلَالَ هَذِهِ الأَوْقَاتِ الصَّعْبَةِ."
+  },
+  {
+   "en": "negotiate",
+   "ar": "يتفاوض",
+   "example_en": "Both sides agreed to negotiate a new peace treaty next week.",
+   "example_ar": "وَافَقَ كِلَا الطَّرَفَيْنِ عَلَى التَّفَاوُضِ بِشَأْنِ مُعَاهَدَةِ سَلَامٍ جَدِيدَةٍ الأُسْبُوعَ الْمُقْبِلَ."
+  },
+  {
+   "en": "criticism",
+   "ar": "انتقاد",
+   "example_en": "The new policy faced heavy criticism from local business owners.",
+   "example_ar": "وَاجَهَتِ السِّيَاسَةُ الْجَدِيدَةُ انْتِقَادَاتٍ شَدِيدَةً مِنْ أَصْحَابِ الأَعْمَالِ المَحَلِّيِّينَ."
+  },
+  {
+   "en": "claim",
+   "ar": "ادعاء / مطالبة",
+   "example_en": "Officials rejected the country's territorial claim over the small island.",
+   "example_ar": "رَفَضَ المَسْؤُولُونَ مُطَالَبَةَ البَلَدِ بِالسَّيَادَةِ الإِقْلِيمِيَّةِ عَلَى الجَزِيرَةِ الصَّغِيرَةِ."
+  },
+  {
+   "en": "strike",
+   "ar": "ضربة / هجوم",
+   "example_en": "The military launched an air strike against enemy targets last night.",
+   "example_ar": "شَنَّ العَسْكَرِيُّونَ ضَرْبَةً جَوِّيَّةً ضِدَّ أَهْدَافِ العَدُوِّ لَيْلَةَ أَمْسِ."
+  },
+  {
+   "en": "seeks",
+   "ar": "يسعى / يطلب",
+   "example_en": "The company seeks experienced software developers for its new project.",
+   "example_ar": "تَسْعَى الشَّرِكَةُ إِلَى تَوْظِيفِ مُطَوِّرِي بَرْمَجِيَّاتٍ ذَوِي خِبْرَةٍ لِمَشْرُوعِهَا الجَدِيدِ."
+  },
+  {
+   "en": "comprehensive",
+   "ar": "شامل",
+   "example_en": "The police published a comprehensive report after finishing the long investigation.",
+   "example_ar": "نَشَرَتِ الشُّرْطَةُ تَقْرِيرًا شَامِلًا بَعْدَ الإِنْتِهَاءِ مِنَ التَّحْقِيقِ الطَّوِيلِ."
+  },
+  {
+   "en": "settlement",
+   "ar": "تسوية / حل",
+   "example_en": "Both countries are working toward a peaceful settlement of the dispute.",
+   "example_ar": "يَعْمَلُ كِلَا البَلَدَيْنِ مِنْ أَجْلِ التَّوَصُّلِ إِلَى تَسْوِيَةٍ سِلْمِيَّةٍ لِلنِّزَاعِ."
+  },
+  {
+   "en": "damaged",
+   "ar": "ألحق أضراراً بـ / متضرر",
+   "example_en": "The strong storm severely damaged several houses in our neighborhood.",
+   "example_ar": "أَلْحَقَتِ العَاصِفَةُ القَوِيَّةُ أَضْرَارًا جَسِيمَةً بِعِدَّةِ مَنَازِلَ فِي حَيِّنَا."
+  },
+  {
+   "en": "pause",
+   "ar": "وقف مؤقت / استراحة",
+   "example_en": "The army called for a brief pause in fighting to help civilians.",
+   "example_ar": "دَعَا الجَيْشُ إِلَى وَقْفٍ مُؤَقَّتٍ لِلْقِتَالِ لِمُسَاعَدَةِ المَدَنِيِّينَ."
+  },
+  {
+   "en": "ceasefire",
+   "ar": "وقف إطلاق النار",
+   "example_en": "Both armies agreed to maintain a ceasefire until negotiations end.",
+   "example_ar": "وَافَقَ الجَيْشَانِ عَلَى الِالْتِزَامِ بِوَقْفِ إِطْلَاقِ النَّارِ حَتَّى تَنْتَهِيَ المَفَاوَضَاتُ."
+  },
+  {
+   "en": "provides",
+   "ar": "يقدم / يوفر",
+   "example_en": "This organization provides free legal support to people in need.",
+   "example_ar": "تُقَدِّمُ هَذِهِ المُنَظَّمَةُ دَعْمًا قَانُونِيًّا مَجَّانِيًّا لِلأَشْخَاصِ المُحْتَاجِينَ."
+  },
+  {
+   "en": "evidence",
+   "ar": "دليل / أدلة",
+   "example_en": "The lawyer presented strong evidence to prove his client was innocent.",
+   "example_ar": "قَدَّمَ المُحَامِي أَدِلَّةً قَوِيَّةً لِلإِثْبَاتِ أَنَّ مُوَكِّلَهُ كَانَ بَرِيئًا."
+  },
+  {
+   "en": "attacks",
+   "ar": "هجمات",
+   "example_en": "Security forces increased patrols following a series of sudden attacks.",
+   "example_ar": "زَادَتْ قُوَّاتُ الأَمْنِ مِنَ الدَّوْرِيَّاتِ بَعْدَ سِلْسِلَةٍ مِنَ الهَجَمَاتِ المُفَاجِئَةِ."
+  },
+  {
+   "en": "accused",
+   "ar": "اتهم",
+   "example_en": "The public prosecutor accused the suspect of stealing money from the bank.",
+   "example_ar": "اتَّهَمَ المُدَّعِي العَامُّ المُشْتَبَهَ بِهِ بِسَرِقَةِ الأَمْوَالِ مِنَ البَنْكِ."
+  },
+  {
+   "en": "territory",
+   "ar": "أراضٍ / إقليم",
+   "example_en": "Foreign troops were ordered to leave the disputed territory immediately.",
+   "example_ar": "أُِمِرَتِ القُوَّاتُ الأَجْنَبِيَّةُ بِمُغَادَرَةِ الأَرَاضِي المَتَنَازَعِ عَلَيْهَا فَوْرًا."
+  },
+  {
+   "en": "growing",
+   "ar": "متزايد",
+   "example_en": "There is growing concern about the rising cost of living lately.",
+   "example_ar": "هُنَاكَ قَلَقٌ مُتَزَايِدٌ بِشَأْنِ ارْتِفَاعِ تَكَالِيفِ المَعِيشَةِ مُؤَخَّرًا."
+  }
+ ],
+ "glossary": {
+  "0": {
+   "a": "أداة تنكير",
+   "accused": "اتهم",
+   "ahead": "قبل",
+   "allowing": "السماح",
+   "amid": "وسط",
+   "and": "و",
+   "as": "بينما",
+   "at": "في",
+   "attacks": "هجمات",
+   "be": "أن تكون",
+   "behind": "خلف",
+   "beijing": "بكين",
+   "between": "بين",
+   "buildings": "مبانٍ",
+   "called": "دعا",
+   "ceasefire": "وقف إطلاق النار",
+   "china’s": "الصين",
+   "claim": "مطالبة",
+   "coming": "قادمة",
+   "comprehensive": "شامل",
+   "concerning": "بشأن",
+   "crisis": "أزمة",
+   "criticism": "انتقادات",
+   "cuba": "كوبا",
+   "cuban": "كوبي",
+   "damaged": "تضررت",
+   "drone": "طائرة مسيرة",
+   "ethiopia": "إثيوبيا",
+   "european": "أوروبي",
+   "evidence": "أدلة",
+   "following": "عقب",
+   "for": "لـ",
+   "foreign": "خارجية",
+   "from": "من",
+   "growing": "متزايد",
+   "has": "قد",
+   "havana": "هافانا",
+   "have": "قد",
+   "he": "هو",
+   "high‑rise": "شاهقة",
+   "his": "ـه",
+   "in": "في",
+   "its": "ـها",
+   "just": "مجرد",
+   "kindergarten": "روضة أطفال"
+  },
+  "1": {
+   "kyiv": "كييف",
+   "leaders": "قادة",
+   "least": "الأقل",
+   "meanwhile": "في هذه الأثناء",
+   "mediate": "التوسط",
+   "minister": "وزير",
+   "negotiate": "التفاوض",
+   "new": "جديد",
+   "not": "ليس",
+   "of": "من",
+   "offered": "عرضت",
+   "offers": "تعرض",
+   "on": "على",
+   "pause": "هدنة مؤقتة",
+   "president": "رئيس",
+   "provided": "قدمت",
+   "provides": "تقدم",
+   "putin": "بوتين",
+   "russian": "روسي",
+   "say": "يقول",
+   "seeks": "يسعى",
+   "seems": "يبدو",
+   "settlement": "تسوية",
+   "strike": "ضربة",
+   "strikes": "ضربات",
+   "sudan": "السودان",
+   "sudan's": "السودان (الخاص بـ)",
+   "switzerland": "سويسرا",
+   "taiwan": "تايوان",
+   "territory": "أراضٍ",
+   "the": "الـ",
+   "three": "ثلاثة",
+   "thrown": "ألقى",
+   "to": "إلى",
+   "trump": "ترامب",
+   "ukraine": "أوكرانيا",
+   "un": "الأمم المتحدة",
+   "unity": "وحدة",
+   "us": "الولايات المتحدة",
+   "us-cuba": "الأمريكي الكوبي",
+   "used": "تُستخدم",
+   "vladimir": "فلاديمير",
+   "wants": "يريد",
+   "washington": "واشنطن",
+   "weight": "ثقل"
+  },
+  "2": {
+   "with": "مع / بـ",
+   "year": "عام / سنة"
+  }
+ },
+ "exercises": [
+  {
+   "question": "Which country offered to mediate the crisis between Washington and Havana?",
+   "question_ar": "ما هي الدولة التي عرضت الوساطة في الأزمة بين واشنطن وهافانا؟",
+   "options": [
+    "Switzerland",
+    "China",
+    "Ethiopia",
+    "Russia"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What type of settlement did President Vladimir Putin state he wants regarding Ukraine?",
+   "question_ar": "ما نوع التسوية التي صرح الرئيس فلاديمير بوتين بأنه يريدها بشأن أوكرانيا؟",
+   "options": [
+    "A temporary ceasefire only",
+    "A comprehensive settlement, not just a pause",
+    "An immediate unilateral surrender",
+    "No settlement at all"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What did Sudan provide to the UN regarding Ethiopia?",
+   "question_ar": "ما الذي قدمته السودان للأمم المتحدة بشأن إثيوبيا؟",
+   "options": [
+    "Evidence of economic sanctions",
+    "Evidence of naval blockades",
+    "Evidence of drone attacks coming from Ethiopia",
+    "A proposal for a joint military exercise"
+   ],
+   "answer": 2
+  }
+ ]
+}

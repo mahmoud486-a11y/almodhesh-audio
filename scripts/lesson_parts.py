@@ -220,14 +220,18 @@ SOURCES (this is ALL the information you have):
 
 {headline_rule}
 "summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the sources. Write every name EXACTLY in the form it appears in the sources: do NOT expand abbreviations (e.g. Fed, EU, UN, US), do NOT turn a country into a demonym or the reverse, and do NOT shorten or lengthen a name. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases.
-Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the English: "headline_ar" and "summary_ar", and "topic_ar" (very short Arabic label).
+{nd.ARABIC_STYLE}
+Give "headline_ar" and "summary_ar", and "topic_ar" (very short Arabic label).
 LENGTH: English headline+summary plus Arabic headline+summary together must be at most {cap} characters. Shorter is fine.
 Return JSON only: {{"headline":"...","headline_ar":"...","summary":"...","summary_ar":"...","topic_ar":"..."}}"""
 
 
 def words_prompt(texts: list[str]) -> str:
     body = "\n".join(f"{i}. {t}" for i, t in enumerate(texts, 1))
-    return f"""[[PART:words]] From these English news texts (the lesson), choose exactly 20 distinct useful nouns/verbs/adjectives (no function words).
+    need = nd.min_words_per_story(len(texts))
+    spread = (f" Take about {20 // len(texts)} words from EACH numbered text and at least {need} from every one." if need else "")
+    return f"""[[PART:words]] From these English news texts (the lesson), choose exactly 20 distinct useful nouns/verbs/adjectives (no function words, no possessive forms like "minister's", no proper names).{spread}
+{nd.ARABIC_STYLE} For each word give its Arabic meaning AS USED in the text (contextual, not the first dictionary sense), and a natural Arabic translation of the example.
 TEXTS:
 {body}
 Each "en" must be a word exactly as it appears in the texts, lowercase. EXAMPLES rule — {nd.EXAMPLE_STYLE}
@@ -285,7 +289,7 @@ def check_words(data: dict, texts: list[str]) -> list[str]:
     if not isinstance(words, list):
         return ["words missing"]
     toks = {t for en in texts for t in dl.tokens(en)}
-    errs = []
+    errs = nd.distribution_errors(words, texts)
     lowered = [str(w.get("en", "")).strip().lower() for w in words if isinstance(w, dict)]
     if len(words) != 20 or len(set(lowered)) != 20:
         errs.append("need exactly 20 distinct words")
@@ -295,8 +299,13 @@ def check_words(data: dict, texts: list[str]) -> list[str]:
             continue
         if str(w.get("en", "")).strip().lower() not in toks:
             errs.append(f"word '{w.get('en')}' not in the texts")
+        elif not any(nd.occurs(str(w.get("en", "")), t) for t in texts):
+            errs.append(f"word '{w.get('en')}' would not appear on any story's flashcards (use the plain form that occurs in the text)")
         if not dl.ARABIC.search(str(w.get("ar", ""))):
             errs.append(f"word '{w.get('en')}' has no Arabic")
+        for field in ("ar", "example_ar"):
+            if nd.FOREIGN_SCRIPT.search(str(w.get(field, ""))):
+                errs.append(f"word '{w.get('en')}': {field} contains non-Arabic script")
         errs += nd.example_errors(w)
     return errs
 

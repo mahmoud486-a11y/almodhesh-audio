@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 import subprocess
 import sys
 import urllib.request
@@ -24,6 +25,7 @@ MAX_ATTEMPTS = 8          # محاولات توليد الدرس في اليوم
 COOLDOWN_MIN = 20         # أقل فاصل بين نهاية محاولة وبداية التي تليها
 START_HOUR = 9            # لا محاولة مجدولة قبل 9:00 بتوقيت أوتاوا
 LAST_HOUR = 23            # آخر وقت للمحاولات المجدولة (ينتهي اليوم عند منتصف الليل)
+EARLY_WAIT_FROM = 5       # تشغيلة مجدولة بين 5:00 و9:00 أوتاوا تنتظر حتى 9:00 (جدولة GitHub تتأخر وتُسقط مواعيد؛ التشغيلات المبكرة ثابتة)
 ALERT_HOUR = 23           # سياسة الهدوء: بلاغ واحد فقط في اليوم، عند الساعة 11:00 مساءً بتوقيت أوتاوا، إن بقي درس اليوم غير منشور
 STATE_REL = "audio/daily-state.json"
 PAGES_LATEST = "https://mahmoud486-a11y.github.io/almodhesh-audio/latest.json"
@@ -77,13 +79,24 @@ def _parse(ts: str) -> datetime | None:
         return None
 
 
+def seconds_until_start(now_local: datetime) -> int:
+    """ثواني الانتظار حتى 9:00 بتوقيت أوتاوا اليوم (0 إن فات الموعد أو كانت الساعة قبل 5:00: لا انتظار)."""
+    if not (EARLY_WAIT_FROM <= now_local.hour < START_HOUR):
+        return 0
+    start = now_local.replace(hour=START_HOUR, minute=0, second=0, microsecond=0)
+    return max(0, int((start - now_local).total_seconds()))
+
+
 def decide(event: str, now_local: datetime, state: dict, published: bool, deployed_date: str | None,
-           now_utc: datetime | None = None) -> dict:
+           now_utc: datetime | None = None, archive_start: str = "") -> dict:
     """يقرّر: توليد (run) أو إعادة نشر فقط (redeploy) أو تخطٍّ صامت. يعتمد على ساعة أوتاوا الفعلية لا على موعد الـcron
     (جدولة GitHub قد تتأخر ساعات؛ وتشغيل متأخر بعد 9:00 ما زال مفيدًا)."""
     day = now_local.strftime("%Y-%m-%d")
     now_utc = now_utc or datetime.now(timezone.utc)
-    out = {"run": False, "redeploy": False, "reason": ""}
+    out = {"run": False, "redeploy": False, "reason": "", "wait": 0}
+    if archive_start and day < archive_start:
+        out["reason"] = f"{day} قبل بداية الأرشيف {archive_start}: لا توليد ولا استهلاك رصيد (الموقع يعرض رسالة الانتظار الهادئة)."
+        return out
     if published:
         if deployed_date is not None and deployed_date != day:
             out.update(redeploy=True, reason=f"درس {day} مكتمل لكن الموقع المنشور على {deployed_date}: إعادة نشر فقط، بلا توليد.")
@@ -94,6 +107,7 @@ def decide(event: str, now_local: datetime, state: dict, published: bool, deploy
         out.update(run=True, reason="تشغيل يدوي.")
         return out
     if now_local.hour < START_HOUR:
+        out["wait"] = seconds_until_start(now_local)
         out["reason"] = f"قبل 9:00 بتوقيت أوتاوا ({now_local.strftime('%H:%M')}): تخطٍّ."
         return out
     if now_local.hour > LAST_HOUR:
@@ -173,6 +187,15 @@ def checkpoint(message: str, paths: list[str] | None = None, run=subprocess.run)
     return commit_push(message, paths or ["site", "audio"], run=run)
 
 
+def _sleep_until_start(seconds: int, sleeper=time.sleep) -> None:
+    """ينام على دفعات (حدّ أقصى 4 ساعات وربع)؛ الدفعات تسمح بالإلغاء النظيف."""
+    left = min(int(seconds), 4 * 3600 + 900) + 30
+    while left > 0:
+        step = min(left, 300)
+        sleeper(step)
+        left -= step
+
+
 def main(argv: list[str]) -> int:
     """بوابة workflow: تكتب run/redeploy في GITHUB_OUTPUT وتطبع السبب."""
     event = os.environ.get("EVENT", "workflow_dispatch")
@@ -180,7 +203,20 @@ def main(argv: list[str]) -> int:
     day = now_local.strftime("%Y-%m-%d")
     published = lesson_published(day)
     deployed = deployed_latest() if published else None
-    res = decide(event, now_local, load_state(), published, deployed)
+    try:
+        astart = str(json.loads((Path(__file__).resolve().parent.parent / "config" / "archive.json").read_text(encoding="utf-8")).get("start", ""))
+    except (OSError, ValueError):
+        astart = ""
+    res = decide(event, now_local, load_state(), published, deployed, archive_start=astart)
+    if event == "schedule" and res.get("wait") and not res["run"]:
+        # وصلت التشغيلة مبكرًا (قبل 9:00): ننتظر 9:00 أوتاوا ثم نقرّر من جديد بدل الخروج وفقدان اليوم إن أُسقطت مواعيد ما بعد 9:00.
+        print(f"وصلت مبكرًا ({now_local.strftime('%H:%M')} أوتاوا): انتظار {res['wait'] // 60} دقيقة حتى 9:00 ثم إعادة القرار.", flush=True)
+        _sleep_until_start(res["wait"])
+        now_local = dl.now_local()
+        day = now_local.strftime("%Y-%m-%d")
+        published = lesson_published(day)
+        deployed = deployed_latest() if published else None
+        res = decide(event, now_local, load_state(), published, deployed, archive_start=astart)
     print(res["reason"])
     out = os.environ.get("GITHUB_OUTPUT")
     if out:

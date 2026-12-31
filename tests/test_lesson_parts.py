@@ -76,17 +76,23 @@ class PartsTests(unittest.TestCase):
         self.assertIn("[[PART:exercises]]", asked)
         self.assertEqual(len(list((self.tmp / "lessons").glob("*.json"))), 1)
 
-    def test_three_story_lesson_end_to_end_with_real_config(self):
-        self.assertEqual(nlz.settings()["stories"], 3)
+    def test_two_story_lesson_end_to_end_with_real_config(self):
+        self.assertEqual(nlz.settings()["stories"], 2)
         with mock.patch.object(nd, "story_count", nd.story_count.__wrapped__ if hasattr(nd.story_count, "__wrapped__") else (lambda: int(nlz.settings()["stories"]))):
             full = copy.deepcopy(self.full)
-            full["stories"] = full["stories"][:3]
-            toks = []
+            full["stories"] = full["stories"][:2]
+            seeded = tnd.good_answer(self.cands[:0] or self.cands)
+            per = []
             for st in full["stories"]:
-                for t in nd.dl.tokens(nd.spoken(st["headline"], st["summary"])):
-                    if t not in toks:
-                        toks.append(t)
-            full["words"] = [{"en": t, "ar": "معنى", "example_en": f"I like {t} every day.", "example_ar": "أحب ذلك كل يوم."} for t in toks[:20]]
+                text = nd.spoken(st["headline"], st["summary"])
+                per.append([t for t in dict.fromkeys(nd.dl.tokens(text)) if nd.occurs(t, text)])
+            words, seen = [], set()
+            for k in range(30):
+                for own in per:
+                    if k < len(own) and own[k] not in seen and len(words) < 20:
+                        seen.add(own[k])
+                        words.append({"en": own[k], "ar": "معنى", "example_en": f"I like {own[k]} every day.", "example_ar": "أحب ذلك كل يوم."})
+            full["words"] = words
             asked = []
             def gem(t, k, **kw):
                 m = tnd.PART.search(t)
@@ -94,12 +100,12 @@ class PartsTests(unittest.TestCase):
                 return full
             path = self.run_daily(gem)
             lesson = json.loads(path.read_text(encoding="utf-8"))
-            self.assertEqual(len(lesson["levels"]["intermediate"]["stories"]), 3)
+            self.assertEqual(len(lesson["levels"]["intermediate"]["stories"]), 2)
             self.assertEqual(len(lesson["levels"]["intermediate"]["words"]), 20)
-            self.assertNotIn("[[PART:story:4]]", asked)
-            self.assertIn("[[PART:story:3]]", asked)
-            sel = lp.select_prompt(self.cands, "x", 3)
-            self.assertIn("three most significant global news events", sel)
+            self.assertNotIn("[[PART:story:3]]", asked)
+            self.assertIn("[[PART:story:2]]", asked)
+            sel = lp.select_prompt(self.cands, "x", 2)
+            self.assertIn("two most significant global news events", sel)
             self.assertIn("never claim a story was shown on any TV programme", sel)
             self.assertIn("no category or region quotas", sel)
 
@@ -107,12 +113,15 @@ class PartsTests(unittest.TestCase):
         seen = []
         def groq(text, key, **kw):
             seen.append(key)
+            if not tnd.PART.search(text):          # مراجعة الجودة: لا تصحيحات
+                return {"stories": [], "words_ar": {}}
             return tnd.component(self.full, text)
         def dead(t, k, **kw):
             raise nlz.Stop("503")
         path = self.run_daily(dead, groq=groq, key=SECRET)
         self.assertTrue(path.exists())
         self.assertTrue(seen)
+        self.assertEqual(json.loads(path.read_text(encoding="utf-8"))["review"]["model"], "groq:" + lp.GROQ_MODELS[0])  # المراجعة أيضًا تنجو من تعطل Gemini
 
     def test_groq_never_called_without_key(self):
         def groq(*a, **k):

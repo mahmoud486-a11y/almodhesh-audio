@@ -87,6 +87,8 @@ def render(lessons: list[dict], translations: dict, level: str = DEFAULT_LEVEL, 
         lessons_obj[l["key"]] = {"date": l["date"], "stories": v["stories"], "words": v["words"]}
         if v.get("exercises"):
             lessons_obj[l["key"]]["exercises"] = v["exercises"]
+        if v.get("translations"):      # قاموس الدرس السياقي (معنى الكلمة كما وردت في أخبار هذا اليوم) يسبق القاموس العام
+            lessons_obj[l["key"]]["translations"] = {k.lower(): a for k, a in v["translations"].items()}
     lesson_audio, word_audio, arabic_audio = {}, {}, {}
     for l in lessons:
         audio = view(l, level).get("audio") or {}

@@ -10,10 +10,12 @@
 
   // هل ترد الكلمة في نص الخبر؟ مطابقة كلمة كاملة (مع تصريفات بسيطة)، أو عبارة كاملة للكلمات المركّبة
   function occurs(word, text) {
-    const w = String(word || "").toLowerCase().replace(/[’‘]/g, "'").trim();
+    const w = String(word || "").toLowerCase().replace(/[’‘]/g, "'").replace(/'s$/, "").trim();   // «minister’s» = «minister»
     if (!w) return false;
-    const toks = tokens(text);
-    if (/\s/.test(w)) return ` ${toks.join(" ")} `.includes(` ${tokens(w).join(" ")} `);
+    const base = tokens(text);
+    if (/\s/.test(w)) return ` ${base.join(" ")} `.includes(` ${tokens(w).join(" ")} `);
+    // «nuclear-armed» تحتوي «nuclear» و«armed»: أجزاء الكلمة المركّبة تُعدّ كلمات أيضًا (كما يفعل فحص التوليد)
+    const toks = base.flatMap(t => (t.includes("-") ? [t, ...t.split("-").filter(Boolean)] : [t]));
     const forms = new Set(SUFFIXES.map(x => w + x));
     if (w.endsWith("s") && w.length > 3) forms.add(w.slice(0, -1));
     if (w.endsWith("y") && w.length > 3) { forms.add(w.slice(0, -1) + "ies"); forms.add(w.slice(0, -1) + "ied"); }

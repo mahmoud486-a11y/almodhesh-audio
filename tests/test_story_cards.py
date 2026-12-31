@@ -137,6 +137,19 @@ class StoryCardsTests(unittest.TestCase):
             self.assertEqual(covered, set(range(20)), name)
             self.assertTrue(all(lst for lst in stories), f"{name}: story without words")
 
+    def test_card_rule_matches_hyphen_compounds_and_possessives_and_python_validator_agrees(self):
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import news_daily as nd
+        cases = [("nuclear", "Iran’s nuclear-armed rival"), ("armed", "a nuclear-armed rival"), ("minister’s", "The minister said"),
+                 ("minister's", "the minister’s office"), ("rate", "a celebrate day"), ("far-right", "A far-right party"),
+                 ("prime minister", "The prime minister said"), ("vote", "The votes were counted"), ("war", "Warning signs")]
+        js = "const {occurs}=require(process.argv[1]);console.log(JSON.stringify(JSON.parse(process.argv[2]).map(([w,t])=>occurs(w,t))))"
+        out = subprocess.run(["node", "-e", js, str(SITE / "story-cards.js"), json.dumps(cases)], capture_output=True, text=True, check=True).stdout
+        got = json.loads(out)
+        self.assertEqual(got, [nd.occurs(w, t) for w, t in cases])        # المنطق نفسه في الواجهة وفي التحقق قبل النشر
+        self.assertEqual(got[:5], [True, True, True, True, False])
+
     def test_ui_flip_navigation_counter_and_audio(self):
         u = self.ui
         self.assertEqual(u["initial"], ["🃏 Flashcards – بطاقات الكلمات (2)", False, 1])

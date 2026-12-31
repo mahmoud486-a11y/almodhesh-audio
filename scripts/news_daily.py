@@ -52,9 +52,89 @@ def fetch_rss(opener=urllib.request.urlopen) -> list[dict]:
     return items
 
 
+BREAKING_NOTE = "breaking news story"
+STOPWORDS = set("""that this with from have has had will would could should been were are was and for the but not you your they their there about after before over under into than then them these those what when where which while who whom whose also more most some such only just very said says say new its his her our out off all any can may might must per via amid against between during within without across toward towards still back""".split())
+# أسماء الدول والصفات الجنسية والألقاب العامة لا تكفي وحدها لاعتبار خبرين «الحدث نفسه» (تطوران منفصلان في البلد نفسه).
+GENERIC = set("""israel israeli israelis gaza palestinian palestinians palestine russia russian russians ukraine ukrainian ukrainians china chinese united states american americans iran iranian iranians syria syrian lebanon lebanese yemen yemeni sudan sudanese india indian pakistan pakistani turkey turkish europe european africa african asia asian britain british france french german germany japan japanese korea korean north south cuba cuban venezuela venezuelan taiwan taiwanese egypt egyptian saudi arabia arab arabs middle east west western president prime minister government leader leaders official officials military forces army troops people killed kills killing dead death deaths attack attacks strike strikes war talks says amid police court trump biden putin netanyahu""".split())
+
+
+def info_tokens(c: dict) -> set[str]:
+    words = re.findall(r"[A-Za-z][A-Za-z'’-]{3,}|\d[\d,.]{2,}", f'{c["title"]} {c["desc"]}'.lower())
+    return {w.strip("'’-,.") for w in words if w not in STOPWORDS and w not in GENERIC and len(w.strip("'’-,.")) >= 4}
+
+
+def same_event(a: dict, b: dict, strict: bool = False) -> bool:
+    """هل عنصرا RSS عن الحدث نفسه؟ تشابه الكلمات المميِّزة (بلا الدول والألقاب العامة): تطوران منفصلان في البلد نفسه لا يُدمجان.
+    strict=True للرفض (لا يُرفض اختيار إلا عند تطابق قوي)، وغير strict لتلميح «تقارير متعلقة» للنموذج."""
+    ta, tb = info_tokens(a), info_tokens(b)
+    shared = len(ta & tb)
+    if not ta or not tb:
+        return False
+    jac = shared / len(ta | tb)
+    return (shared >= 4 or (shared >= 3 and jac >= 0.4)) if strict else (shared >= 3 or (shared >= 2 and jac >= 0.3))
+
+
+def clusters(cands: list[dict], strict: bool = False) -> dict[int, int]:
+    """معرّف المرشح ← رقم مجموعة الحدث (اتحاد-بحث بسيط)."""
+    parent = {c["id"]: c["id"] for c in cands}
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    for i, a in enumerate(cands):
+        for b in cands[i + 1:]:
+            if same_event(a, b, strict):
+                parent[find(a["id"])] = find(b["id"])
+    return {c["id"]: find(c["id"]) for c in cands}
+
+
+def strip_breaking(desc: str) -> str:
+    return " ".join(x for x in re.split(r"(?<=[.!?])\s+", desc) if BREAKING_NOTE not in x.lower()).strip()
+
+
 def candidates(items: list[dict]) -> list[dict]:
-    out = [i for i in items if i["category"].lower() not in SKIP_CATEGORIES and "breaking news story" not in i["desc"].lower()]
-    return [{**i, "id": n} for n, i in enumerate(out, 1)]
+    """المرشحون: أخبار فقط (لا رأي/رياضة/تقارير خاصة). عناصر «breaking news story» تُبقى عند توفر حقائق كافية (وصف غير فارغ بعد حذف
+    الجملة الآلية، أو عنوان وافٍ) فلا يغيب حدث كبير لأنه بلا فيديو أو بعنصر واحد؛ وإلا تُحذف لأن لا حقائق للملخص."""
+    out = []
+    for i in items:
+        if i["category"].lower() in SKIP_CATEGORIES:
+            continue
+        if BREAKING_NOTE in i["desc"].lower():
+            desc = strip_breaking(i["desc"])
+            if len(desc) < 40 and len(i["title"].split()) < 9:
+                continue
+            i = {**i, "desc": desc, "breaking": True}
+        out.append(i)
+    out = [{**i, "id": n} for n, i in enumerate(out, 1)]
+    groups = clusters(out)
+    sizes: dict[int, int] = {}
+    for g in groups.values():
+        sizes[g] = sizes.get(g, 0) + 1
+    return [{**c, "related": sizes[groups[c["id"]]] - 1} for c in out]
+
+
+def candidate_rows(cands: list[dict]) -> str:
+    """سطر لكل مرشح: العلامات مؤشرات داعمة فقط (breaking / تقارير متعلقة / فيديو)، لا ترتّب الأهمية بنفسها."""
+    def tags(c):
+        t = ["video" if c.get("video") else "article"]
+        if c.get("breaking"):
+            t.append("breaking")
+        if c.get("related"):
+            t.append(f'{c["related"]} related report(s)')
+        return ", ".join(t)
+    return "\n".join(f'{c["id"]}. [{tags(c)}] {c["title"]} — {c["desc"]}' for c in cands)
+
+
+def selection_rules(count: int) -> str:
+    n = WORDS.get(count, str(count)).lower()
+    return f"""Choose the {n} most significant global news events of the day, from ALL the candidates below (do not favour the newest entries). Apply this hierarchy, in order:
+1. Global importance and international consequences: this is the absolute priority and outweighs everything below.
+2. Major breaking developments and ongoing international events (a [breaking] tag marks one).
+3. Editorial prominence and the likelihood of continued coverage through the day and evening.
+4. Repeated reporting about the same event ("N related reports"): a supporting indicator only.
+5. A [video] item: a secondary indicator only. A major event must NOT be skipped because it has no video or only one entry, and a video must never outweigh importance.
+The {n} stories must be {n} genuinely DIFFERENT events: never two reports or angles of the same event. Two separate developments in the same country are different events only if they are really different developments. Apply no category or region quotas and no preference for any topic beyond importance. You only see the RSS, so never claim a story was shown on any TV programme."""
 
 
 WORDS = {2: "TWO", 3: "THREE", 4: "FOUR", 5: "FIVE", 6: "SIX", 7: "SEVEN"}
@@ -79,15 +159,14 @@ ARABIC_STYLE = ("ARABIC TRANSLATION QUALITY (top priority): write professional, 
 def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool, count: int | None = None) -> str:
     count = count or story_count()
     n_words, n_stories = WORDS.get(count, str(count)), WORDS.get(count, str(count)).lower()
-    rows = "\n".join(f'{c["id"]}. [{"video" if c["video"] else "article"}] {c["title"]} — {c["desc"]}' for c in cands)
+    rows = candidate_rows(cands)
     headline_rule = ("\"headline\" must be the candidate title copied EXACTLY, character for character." if original_headlines else
                      "\"headline\": write your OWN short neutral English headline (4-12 words) in your own words, in sentence case (only the first word and proper names capitalized); do NOT copy the candidate title.")
     return f"""You prepare a private English-learning lesson (CEFR B1–B2) from Al Jazeera English headlines of {today}.
 CANDIDATES (title — one-sentence description; this is ALL the information you have):
 {rows}
 
-Choose the {n_words} most significant global news events of the day: major international developments with substantial global impact, most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
-Selection signals (you only see the RSS, so never claim a story was shown on any TV programme): prefer stories that have a [video] item, or several candidates about the same event, because those are the signs of major, continuing coverage; apply no category or region quotas.
+{selection_rules(count)}
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one).
 {headline_rule}
 EXAMPLES rule — {EXAMPLE_STYLE}

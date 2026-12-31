@@ -199,14 +199,13 @@ def sources_text(by_id: dict, ids: list[int]) -> str:
 
 
 def select_prompt(cands: list[dict], today: str, count: int) -> str:
-    rows = "\n".join(f'{c["id"]}. [{"video" if c["video"] else "article"}] {c["title"]} — {c["desc"]}' for c in cands)
+    rows = nd.candidate_rows(cands)
     n = nd.WORDS.get(count, str(count)).lower()
     return f"""[[PART:select]] You prepare a private English-learning lesson from Al Jazeera English headlines of {today}.
 CANDIDATES (title — one-sentence description; this is ALL the information you have):
 {rows}
 
-Choose the {n} most significant global news events of the day: major international developments with substantial global impact, most likely to stay in television coverage through the day and evening (prefer world politics, conflict, diplomacy, economy and major public-affairs stories; avoid minor events, duplicates, crime curiosities, science or sport features).
-Selection signals (you only see the RSS, so never claim a story was shown on any TV programme): prefer stories that have a [video] item, or several candidates about the same event; apply no category or region quotas.
+{nd.selection_rules(count)}
 For each story give "news_ids": 1-3 candidate ids about the SAME event (the first is the main one). No id may appear twice.
 Return JSON only: {{"stories":[{{"news_ids":[int]}}x{count}]}}"""
 
@@ -270,6 +269,12 @@ def check_select(data: dict, cands: list[dict], count: int) -> list[str]:
         errs.append("stories must come from different candidates (no id repeated)")
     elif not errs and len({s["news_ids"][0] for s in st}) != count:
         errs.append("stories must come from different candidates (no id repeated)")
+    if not errs:        # حدثان مختلفان فعلًا: نرفض عند تطابق قوي فقط (بلا دمج تطورين منفصلين لمجرد أن البلد واحد)
+        by_id = {c["id"]: c for c in cands}
+        for a in range(len(st)):
+            for b in range(a + 1, len(st)):
+                if any(nd.same_event(by_id[i], by_id[j], strict=True) for i in st[a]["news_ids"] for j in st[b]["news_ids"]):
+                    errs.append(f"stories {a + 1} and {b + 1} cover essentially the same event: choose a different second event")
     return errs
 
 

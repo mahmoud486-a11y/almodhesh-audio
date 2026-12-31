@@ -370,7 +370,7 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(nlz.DEFAULTS["stories"], 2)
         with mock.patch.object(nd, "story_count", lambda: 2):
             self.assertEqual(nd.story_count(), 2)
-            self.assertIn("TWO most significant global news events", nd.prompt(self.cands, "x", 4000, False))
+            self.assertIn("two most significant global news events", nd.prompt(self.cands, "x", 4000, False))
             ans = good_answer(self.cands)
             ans2 = {**ans, "stories": ans["stories"][:2]}
             ans2["words"] = two_story_words(ans2)

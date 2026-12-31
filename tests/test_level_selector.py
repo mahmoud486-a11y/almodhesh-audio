@@ -48,6 +48,24 @@ class LevelSelectorTests(unittest.TestCase):
         self.assertIn("C1–C2", res["old-advanced"]["label"])
         self.assertIn("B1–B2", res["old-intermediate"]["label"])
 
+    def test_intermediate_is_the_only_active_level_without_legacy_lessons_and_empty_page_is_clean(self):
+        src = (SITE / "level.js").read_text(encoding="utf-8")
+        self.assertIn('level = "intermediate"', src)
+        self.assertIn("if (!legacy && level !== \"intermediate\")", src)       # مستوى محفوظ قديم (مثل C1–C2) لا يبقى مميّزًا
+        self.assertIn("if (empty) { bar.style.display = \"none\"; return; }", src)   # لا مبدّل مستويات في صفحة الأرشيف الفارغ
+        self.assertIn('n === 2', src)                                             # نصوص «ستة أخبار» تصبح «خبران»
+        empty = (SITE / "empty.js").read_text(encoding="utf-8")
+        self.assertIn("بخبرين يوميًا", empty)
+        self.assertNotIn("ثلاثة", empty)
+
+    def test_daily_generation_uses_only_the_intermediate_level(self):
+        import sys
+        sys.path.insert(0, str(SITE.parent / "scripts"))
+        import news_lesson as nl
+        self.assertEqual(nl.LEVEL, "intermediate")
+        text = (SITE.parent / "scripts/news_daily.py").read_text(encoding="utf-8")
+        self.assertIn('"default_level": nl.LEVEL, "levels": {nl.LEVEL: view}', text)   # مستوى واحد في الملف المُولَّد
+
 
 if __name__ == "__main__":
     unittest.main()

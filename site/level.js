@@ -31,6 +31,11 @@
       stat.textContent = multiLevel ? statOriginal.replace(/[ABC][12]–[ABC][12]/, LEVELS[shown].cefr) : statOriginal;
     }
 
+    // المستوى الفعّال للدروس الشخصية (وكل الأرشيف الحالي) هو المتوسط B1–B2 وحده: لا مستوى محفوظًا آخر يبقى مفعّلًا ولا مميَّزًا.
+    const empty = typeof emptyArchive !== "undefined" && !!emptyArchive;
+    const legacy = !empty && typeof lessons !== "undefined" && Object.keys(lessons).some(k => !isPersonal(k));
+    if (!legacy && level !== "intermediate") { set(localStorage, "almodhesh-level", "intermediate"); level = "intermediate"; window.almodheshLevel = level; }
+
     const bar = document.createElement("div");
     bar.className = "level-switch";
     bar.setAttribute("role", "group");
@@ -39,6 +44,7 @@
       `<button type="button" class="level-btn" data-level="${k}" aria-pressed="${k === level}">${v.ar}<small>${v.en} · ${v.cefr}</small></button>`
     ).join("");
     document.querySelector("main").prepend(bar);
+    if (empty) { bar.style.display = "none"; return; }   // أرشيف بلا دروس: رسالة هادئة فقط، بلا مبدّل مستويات
     bar.querySelectorAll(".level-btn").forEach(b => b.onclick = () => {
       if (b.dataset.level === level) return;
       set(localStorage, "almodhesh-level", b.dataset.level);
@@ -60,6 +66,11 @@
       bar.style.display = isPersonal(activeKey) ? "none" : ""; // لا تبويبات مستويات للدروس الشخصية
       const n = activeStories.length;
       targets.forEach(t => {
+        if (n === 2) {   // خبران يوميًا (من 1 يناير 2027)
+          t.el.innerHTML = t.kind === "slash" ? t.html.replace("/6", "/2")
+            : t.kind === "count" ? t.html.replace("ستة أخبار مبسّطة", "خبران مبسّطان") : t.html.replace("الأخبار الستة", "الخبرين");
+          return;
+        }
         if (n === 6 || !NUM[n]) { t.el.innerHTML = t.html; return; }
         t.el.innerHTML = t.kind === "slash" ? t.html.replace("/6", "/" + n)
           : t.kind === "count" ? t.html.replace("ستة أخبار", NUM[n][0] + " أخبار") : t.html.replace("الستة", NUM[n][1]);

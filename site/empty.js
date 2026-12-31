@@ -2,5 +2,5 @@
 (function () {
   if (typeof emptyArchive === "undefined" || !emptyArchive) return;
   document.body.innerHTML = '<main><section class="view active"><div class="hero"><p class="eyebrow">المدهش</p>' +
-    '<h1>أول درس جديد في الطريق</h1><p>بدأ أرشيف جديد بثلاثة أخبار يوميًا. سيظهر أول درس هنا تلقائيًا فور نشره، وتقدّمك وكلماتك المحفوظة باقية كما هي.</p></div></section></main>';
+    '<h1>أول درس جديد في الطريق</h1><p>بدأ أرشيف جديد بخبرين يوميًا. سيظهر أول درس هنا تلقائيًا فور نشره، وتقدّمك وكلماتك المحفوظة باقية كما هي.</p></div></section></main>';
 })();

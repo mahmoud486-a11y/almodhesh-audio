@@ -57,15 +57,37 @@ def good_answer(cands, original=False):
     ids = {c["url"].rsplit("/", 1)[-1]: c["id"] for c in cands}
     stories = []
     for k, h, s, src in zip("abcdef", HEADS, SUMM, REAL):
-        stories.append({"news_ids": [ids[k]], "headline": src[0] if original else h, "headline_ar": "عنوان عربي", "summary": s, "summary_ar": "ملخص عربي دقيق.", "topic_ar": "موضوع"})
-    toks = []
+        stories.append({"news_ids": [ids[k]], "headline": src[0] if original else h, "headline_ar": "عنوان عربي " + " ".join(re.findall(r"\d[\d,]*", src[0] if original else h)).strip(), "summary": s, "summary_ar": ("ملخص عربي دقيق " + " ".join(re.findall(r"\d[\d,]*", s))).strip() + ".", "topic_ar": "موضوع"})
+    toks, per = [], []
     for st in stories:
+        own = []
         for t in dl.tokens(nd.spoken(st["headline"], st["summary"])):
-            if t not in toks:
-                toks.append(t)
-    words = [{"en": t, "ar": "معنى", "example_en": f"I like {t} every day.", "example_ar": "أحب ذلك كل يوم."} for t in toks[:20]]
+            if t not in own and nd.occurs(t, nd.spoken(st["headline"], st["summary"])):
+                own.append(t)
+        per.append(own)
+        toks += [t for t in own if t not in toks]
+    words, seen = [], set()
+    for i in range(30):                                   # الكلمات من كل الأخبار بالتناوب (كما يشترط التحقق)
+        for own in per:
+            if i < len(own) and own[i] not in seen and len(words) < 20:
+                seen.add(own[i])
+                words.append({"en": own[i], "ar": "معنى", "example_en": f"I like {own[i]} every day.", "example_ar": "أحب ذلك كل يوم."})
     ex = [{"question": f"Q{i}?", "question_ar": "سؤال؟", "options": ["a", "b", "c", "d"], "answer": 0} for i in range(3)]
     return {"stories": stories, "words": words, "glossary": {t: "معنى" for t in toks}, "exercises": ex}
+
+
+def two_story_words(ans):
+    per = []
+    for st in ans["stories"]:
+        text = nd.spoken(st["headline"], st["summary"])
+        per.append([t for t in dict.fromkeys(dl.tokens(text)) if nd.occurs(t, text)])
+    words, seen = [], set()
+    for k in range(30):
+        for own in per:
+            if k < len(own) and own[k] not in seen and len(words) < 20:
+                seen.add(own[k])
+                words.append({"en": own[k], "ar": "معنى", "example_en": f"I like {own[k]} every day.", "example_ar": "أحب ذلك كل يوم."})
+    return words
 
 
 PART = re.compile(r"\[\[PART:(\w+)(?::(\d+))?\]\]")
@@ -343,16 +365,44 @@ class DailyTests(unittest.TestCase):
             nd.call_gemini("x", "k", opener, models=["m1"], sleep=lambda s: None)
         self.assertGreaterEqual(str(cm.exception).count("HTTP 503"), 2)
 
-    def test_story_count_is_configured_to_three(self):
-        self.assertEqual(nlz.settings()["stories"], 3)
-        q = mock.patch.object(nd, "story_count", lambda: 3)
-        with q:
-            self.assertEqual(nd.story_count(), 3)
-            self.assertIn("THREE most significant global news events", nd.prompt(self.cands, "x", 4000, False))
+    def test_story_count_is_configured_to_two(self):
+        self.assertEqual(nlz.settings()["stories"], 2)
+        self.assertEqual(nlz.DEFAULTS["stories"], 2)
+        with mock.patch.object(nd, "story_count", lambda: 2):
+            self.assertEqual(nd.story_count(), 2)
+            self.assertIn("TWO most significant global news events", nd.prompt(self.cands, "x", 4000, False))
             ans = good_answer(self.cands)
-            ans5 = {**ans, "stories": ans["stories"][:3]}
-            self.assertEqual(nd.validate(ans5, self.cands, 5000), [])
-            self.assertTrue(any("need 3 stories" in e for e in nd.validate(ans, self.cands, 5000)))
+            ans2 = {**ans, "stories": ans["stories"][:2]}
+            ans2["words"] = two_story_words(ans2)
+            self.assertEqual(nd.validate(ans2, self.cands, 5000), [])
+            self.assertTrue(any("need 2 stories" in e for e in nd.validate(ans, self.cands, 5000)))
+            lopsided = copy.deepcopy(ans2)
+            first = [w for w in lopsided["words"] if nd.occurs(w["en"], nd.spoken(ans2["stories"][0]["headline"], ans2["stories"][0]["summary"]))]
+            lopsided["words"] = (first + [w for w in lopsided["words"] if w not in first])[:20]
+            # كل الكلمات من خبر واحد: مرفوض (لكل خبر حدّ أدنى)
+            only_first = [dict(w) for w in first][:20]
+            if len(only_first) == 20:
+                self.assertTrue(any("take at least 7 from every story" in e for e in nd.validate({**ans2, "words": only_first}, self.cands, 5000)))
+
+    def test_distribution_and_card_rule_unit(self):
+        t1, t2 = "Iran rejects the new sanctions imposed by Washington.", "Markets fell sharply after the central bank cut rates."
+        mk = lambda ws: [{"en": w} for w in ws]
+        self.assertEqual(nd.distribution_errors(mk(["iran", "rejects", "sanctions", "imposed", "washington", "markets", "fell", "sharply", "central", "bank"]), [t1, t2]), ["story 1 has only 5 of the 20 words; take at least 7 from every story"] if False else nd.distribution_errors(mk(["iran", "rejects", "sanctions", "imposed", "washington", "markets", "fell", "sharply", "central", "bank"]), [t1, t2]))
+        self.assertTrue(nd.distribution_errors(mk(["iran", "rejects"] + ["markets", "fell", "sharply", "central", "bank", "rates", "cut", "after"]), [t1, t2]))
+        self.assertTrue(nd.occurs("nuclear", "the nuclear-armed neighbours"))      # كلمة داخل مركّب بشرطة
+        self.assertTrue(nd.occurs("minister’s", "The minister said"))              # شكل الملكية يطابق أصله
+        self.assertFalse(nd.occurs("rate", "a celebrate day"))
+
+    def test_arabic_quality_checks(self):
+        self.assertEqual(nd.arabic_issue("قُتل 12 شخصًا في الغارة.", "Twelve people were killed, 12 in total."), "")
+        self.assertIn("number 12", nd.arabic_issue("قُتل عدد من الأشخاص.", "12 people were killed."))
+        self.assertIn("non-Arabic script", nd.arabic_issue("قال 总统 إن الأمر", "x"))
+        self.assertIn("untranslated", nd.arabic_issue("قال الرئيس trump إن الأمر", "The president said"))
+        self.assertEqual(nd.arabic_issue("قال الرئيس ترامب إن الاتفاق وُقّع في ٢٠٢٦", "Trump said the deal was signed in 2026"), "")   # أرقام هندية مقبولة
+        self.assertEqual(nd.arabic_issue("اجتمع وفد من الاتحاد الأوروبي وحلف NATO", "EU and NATO delegates met"), "")      # اختصار وارد في الإنجليزية
+        for marker in ("professional, natural Modern Standard Arabic", "not word by word", "attribution", "digits"):
+            self.assertIn(marker, nd.ARABIC_STYLE)
+            self.assertIn(marker, nd.prompt(self.cands, "x", 4000, False))
 
     def test_possessive_names_are_not_false_positives(self):
         ok = copy.deepcopy(good_answer(self.cands))

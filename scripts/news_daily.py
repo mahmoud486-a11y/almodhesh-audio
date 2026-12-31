@@ -32,7 +32,7 @@ SKIP_CATEGORIES = {"opinions", "sport", "features"}  # أخبار فقط (لا �
 CAPITALS = re.compile(r"\b[A-Z][A-Za-z'’-]{2,}\b")
 NUMBERS = re.compile(r"\d[\d,.]*")
 def story_count() -> int:
-    return int(nl.settings().get("stories", 3))
+    return int(nl.settings().get("stories", 2))
 
 
 MIN_EN, MAX_EN = 60, 520
@@ -57,7 +57,7 @@ def candidates(items: list[dict]) -> list[dict]:
     return [{**i, "id": n} for n, i in enumerate(out, 1)]
 
 
-WORDS = {3: "THREE", 4: "FOUR", 5: "FIVE", 6: "SIX", 7: "SEVEN"}
+WORDS = {2: "TWO", 3: "THREE", 4: "FOUR", 5: "FIVE", 6: "SIX", 7: "SEVEN"}
 
 
 EXAMPLE_STYLE = ("Example sentences: natural, idiomatic AMERICAN English that a native speaker would really say, 6-14 words, B1-B2 level, "
@@ -66,6 +66,14 @@ EXAMPLE_STYLE = ("Example sentences: natural, idiomatic AMERICAN English that a 
                  "specialized words use a natural generic news-style sentence WITHOUT real names, dates or real current events. "
                  "NEVER childish, artificial, forced or odd (no 'in their game', no animals fighting, no sentences about toys or kids' play). "
                  "The Arabic translation must be accurate, natural Modern Standard Arabic of that exact sentence.")
+
+
+ARABIC_STYLE = ("ARABIC TRANSLATION QUALITY (top priority): write professional, natural Modern Standard Arabic in the style of a good Arabic news desk "
+                "(الفصحى الإخبارية). Translate the MEANING in context, not word by word, and avoid calques and awkward literal phrasing. Keep every fact, "
+                "name, number and political nuance exactly: keep attribution and hedging (said/claimed/alleged/accused/reportedly → قال/زعم/ادّعى/اتهم/بحسب), "
+                "never soften or sharpen a claim, never add or drop information. Write numerals as digits exactly as in the English. Use the established "
+                "Arabic spelling of well-known names and places (e.g. نتنياهو، غزة، الأمم المتحدة، الولايات المتحدة), and standard Arabic news terms for titles and "
+                "institutions. Use only Arabic script (no English, Chinese or other-script words) except well-known acronyms that appear in the English text.")
 
 
 def prompt(cands: list[dict], today: str, budget: int, original_headlines: bool, count: int | None = None) -> str:
@@ -84,7 +92,7 @@ For each story give "news_ids": 1-3 candidate ids about the SAME event (the firs
 {headline_rule}
 EXAMPLES rule — {EXAMPLE_STYLE}
 "summary": write TWO clear B1–B2 sentences (one only if the sources hold too little) using ONLY facts stated in the chosen candidates' titles/descriptions. Write every name EXACTLY in the form it appears in the candidates: do NOT expand abbreviations (e.g. Fed, EU, UN, US), do NOT turn a country into a demonym or the reverse (Korea/Korean), and do NOT shorten or lengthen a name. NEVER add any name (not even a first name or a title), number, place, date or claim not in them. No filler, no vague phrases like 'experts suggest'.
-Arabic: accurate, grammatical Modern Standard Arabic news style, faithful to the English.
+{ARABIC_STYLE}
 BUDGET: the total characters of (headline + summary) in English plus (headline_ar + summary_ar) in Arabic, summed over the {n_stories} stories, plus the 20 words, must be at most {budget}. Shorter is fine.
 Return JSON only:
 {{"stories":[{{"news_ids":[int],"headline":"...","headline_ar":"Arabic translation of the headline","summary":"...","summary_ar":"Arabic translation of the summary","topic_ar":"very short Arabic label"}}x{count}],
@@ -111,7 +119,7 @@ def review_prompt(data: dict, cands: list[dict]) -> str:
         rows.append(f'{n}. SOURCE: {src}\n   EN headline: {st["headline"]}\n   EN summary: {st["summary"]}\n'
                     f'   AR headline: {st["headline_ar"]}\n   AR summary: {st["summary_ar"]}')
     words = "; ".join(f'{w["en"]}={w["ar"]} | "{w["example_en"]}" = "{w["example_ar"]}"' for w in data["words"])
-    return f"""REVIEW TASK. You are a strict bilingual (English/Arabic) news editor. For each numbered story check:
+    return f"""REVIEW TASK. You are a strict bilingual (English/Arabic) news editor and a professional Arabic copy editor. {ARABIC_STYLE} For each numbered story check:
 (a) every claim in the English headline and summary is supported by the SOURCE text (nothing invented, no wrong meaning);
 (b) the Arabic is faithful to the English (no omission, addition or distortion) and is natural, grammatical Modern Standard Arabic news style.
 Also check the Arabic meaning of each vocabulary word and the faithful, natural Arabic of its example sentence: {words}
@@ -194,6 +202,73 @@ def sentences(text: str) -> int:
     return len([x for x in re.split(r"(?<=[.!?])\s+", text.strip()) if x])
 
 
+FOREIGN_SCRIPT = re.compile(r"[぀-ヿ㐀-鿿Ѐ-ӿ가-힯]")   # كتابة صينية/يابانية/روسية/كورية تتسرّب أحيانًا من النماذج
+
+
+def arabic_issue(ar: str, en: str = "") -> str:
+    """فحص آلي للترجمة العربية (لا يحكم على الأسلوب): حروف غريبة، إنجليزية متروكة، أرقام ناقصة. يعيد وصف المشكلة أو ''."""
+    if FOREIGN_SCRIPT.search(ar):
+        return "Arabic text contains non-Arabic script"
+    letters = re.findall(r"[A-Za-z؀-ۿ]", ar)
+    if letters and sum(c.isascii() for c in letters) / len(letters) > 0.25:
+        return "Arabic text mostly Latin letters"
+    allowed = {t.lower() for t in re.findall(r"[A-Za-z]+", en)}
+    stray = [w for w in re.findall(r"[A-Za-z]{3,}", ar) if w.lower() not in allowed and not w.isupper()]
+    if stray:
+        return "English words left untranslated in Arabic: " + ", ".join(stray[:4])
+    if en:
+        dig = str.maketrans("٠١٢٣٤٥٦٧٨٩٫", "0123456789.")
+        have = ar.translate(dig).replace(",", "").replace("٬", "")
+        for num in re.findall(r"\d[\d,]*(?:\.\d+)?", en):
+            k = num.rstrip(",").replace(",", "")
+            if k and k not in have:
+                return f"number {k} from the English is missing in the Arabic"
+    return ""
+
+
+WORD_TOKEN = re.compile(r"[a-zà-ÿ]+(?:[-'][a-zà-ÿ]+)*")
+
+
+def occurs(word: str, text: str) -> bool:
+    """مطابقة الكلمة لنص الخبر بالقاعدة نفسها التي تعرض بها الواجهة بطاقات الخبر (site/story-cards.js occurs)."""
+    w = re.sub(r"['’]s$", "", word.lower().replace("’", "'").replace("‘", "'")).strip()
+    if not w:
+        return False
+    norm = text.lower().replace("’", "'").replace("‘", "'")
+    norm = re.sub(r"'s\b", "", norm)
+    base = WORD_TOKEN.findall(norm)
+    if " " in w:
+        return f" {' '.join(WORD_TOKEN.findall(w))} " in f" {' '.join(base)} "
+    toks = set()
+    for t in base:
+        toks.add(t)
+        if "-" in t:
+            toks.update(x for x in t.split("-") if x)
+    forms = {w + x for x in ("", "s", "es", "d", "ed", "ing", "ly", "er", "ers")}
+    if w.endswith("s") and len(w) > 3:
+        forms.add(w[:-1])
+    if w.endswith("y") and len(w) > 3:
+        forms |= {w[:-1] + "ies", w[:-1] + "ied"}
+    if w.endswith("e"):
+        forms |= {w[:-1] + "ing", w + "d"}
+    return bool(toks & forms)
+
+
+def min_words_per_story(count: int) -> int:
+    return {1: 10, 2: 7, 3: 4}.get(count, 0)
+
+
+def distribution_errors(words: list, story_texts: list[str]) -> list[str]:
+    """كلمات الدرس مأخوذة من الأخبار كلها: لكل خبر حدٌّ أدنى (7 من كل خبر عند خبرين) حتى تكون بطاقات كل خبر مفيدة."""
+    need = min_words_per_story(len(story_texts))
+    errs = []
+    for n, text in enumerate(story_texts, 1):
+        have = sum(1 for w in words if isinstance(w, dict) and occurs(str(w.get("en", "")), text))
+        if have < need:
+            errs.append(f"story {n} has only {have} of the 20 words; take at least {need} from every story")
+    return errs
+
+
 def example_errors(w: dict) -> list[str]:
     """جملة المثال: بسيطة، تحتوي الكلمة نفسها، إنجليزية، ولها ترجمة عربية."""
     en, ex, ar = w.get("en", "").strip().lower(), w.get("example_en", "").strip(), w.get("example_ar", "")
@@ -227,6 +302,10 @@ def story_errors(n: int, s: dict, by_id: dict, feed_text: str, original_headline
         errs.append(f"story {n}: English length/script invalid")
     if not dl.ARABIC.search(s.get("headline_ar", "")) or not dl.ARABIC.search(s.get("summary_ar", "")) or not s.get("topic_ar", "").strip():
         errs.append(f"story {n}: Arabic missing")
+    for field, en_field in (("headline_ar", "headline"), ("summary_ar", "summary")):
+        issue = arabic_issue(s.get(field, ""), s.get(en_field, ""))
+        if issue:
+            errs.append(f"story {n}: {field}: {issue}")
     source = " ".join(f'{c["title"]} {c["desc"]}' for c in srcs)
     low, flat = source.lower(), source.replace(",", "")
     body = summ if original_headlines else f"{head}. {summ}"  # العنوان الأصلي مصدر بنفسه
@@ -267,12 +346,19 @@ def validate(data: dict, cands: list[dict], budget: int | None = None, original_
     lowered = [w.get("en", "").strip().lower() for w in words]
     if len(words) != 20 or len(set(lowered)) != 20:
         errs.append("need exactly 20 distinct words")
+    story_texts = [en for en, _ in texts]
     for w in words:
         if w.get("en", "").strip().lower() not in toks:
             errs.append(f"word '{w.get('en')}' not in the texts")
+        elif not any(occurs(w["en"], t) for t in story_texts):
+            errs.append(f"word '{w.get('en')}' would not appear on any story's flashcards (use the plain form that occurs in the text)")
         if not dl.ARABIC.search(w.get("ar", "")):
             errs.append(f"word '{w.get('en')}' has no Arabic")
+        for field in ("ar", "example_ar"):
+            if FOREIGN_SCRIPT.search(str(w.get(field, ""))):
+                errs.append(f"word '{w.get('en')}': {field} contains non-Arabic script")
         errs += example_errors(w)
+    errs += distribution_errors(words, story_texts)
     gl = {k.lower() for k, v in (data.get("glossary") or {}).items() if dl.ARABIC.search(str(v))}
     missing = [t for t in toks if t not in gl]
     if len(missing) > max(2, len(toks) // 20):
@@ -398,6 +484,23 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
             if validate(data, cands, budget, original):  # التصحيح كسر قيدًا (مثل الميزانية): نتجاهله
                 data, review = snapshot, {"status": "done", "model": rmodel, "corrections": 0, "issues": ["corrections discarded"]}
             break
+        if review.get("status") == "skipped" and chain.groq and chain.groq_key and clock() < deadline:
+            # كل نماذج Gemini للمراجعة تعذّرت: نجرّب Groq المجاني (ضمن سقفه اليومي) حتى لا تُنشر الترجمة بلا مراجعة بلا داعٍ
+            try:
+                rev = chain.groq(review_prompt(data, cands), chain.groq_key, models=[lp.GROQ_MODELS[0]], day=day_s)
+                sem, review = apply_review(data, rev)
+                review.update({"status": "done", "model": "groq:" + lp.GROQ_MODELS[0]})
+                if sem:
+                    lp.invalidate(draft, sem)
+                    raise nl.Stop("المراجعة وجدت ادعاءً غير مسنود: " + "; ".join(sem)[:300] + " (يُعاد الخبر المتهم فقط)")
+                if validate(data, cands, budget, original):
+                    data, review = snapshot, {"status": "done", "model": "groq", "corrections": 0, "issues": ["corrections discarded"]}
+            except nl.Stop as e:
+                if "غير مسنود" in str(e):
+                    raise
+                history.append(f"review groq: {e}"[:160])
+        fails = [h[:140] for h in history if not h.endswith(": ok")]
+        print("سجل المزوّدين (الإخفاقات فقط):", " | ".join(fails[-10:]) or "كل الطلبات نجحت من أول مزوّد", flush=True)
         data["_review"] = review
         dl.write_json(path, to_lesson(data, cands, day))   # نقطة حفظ 1: نص الدرس المُتحقَّق منه
     return path

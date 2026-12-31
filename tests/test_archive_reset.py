@@ -1,4 +1,4 @@
-"""إعادة ضبط الأرشيف (20 ديسمبر 2026): الأرشيف يبدأ من 20 ديسمبر ولا يعود ما قبله، والقاموس والصوت وتقدّم المتعلم باقية، والنسخ الاحتياطية سليمة."""
+"""بداية جديدة (1 يناير 2027): الأرشيف يبدأ من 1 يناير ولا يعود ما قبله، والقاموس والصوت وتقدّم المتعلم باقية، والنسخ الاحتياطية سليمة."""
 import json
 import shutil
 import subprocess
@@ -11,23 +11,23 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_site_data as bsd  # noqa: E402
 
-START = "2026-12-20"
+START = "2027-01-01"
 
 
 class ArchiveResetTests(unittest.TestCase):
     def test_no_lesson_before_start_is_in_site(self):
         keys = sorted(p.stem for p in (ROOT / "site/lessons").glob("20*.json"))
-        self.assertTrue(all(k >= START for k in keys))        # لا شيء قبل 20 ديسمبر (ويُضاف الجديد فقط)
+        self.assertTrue(all(k >= START for k in keys))        # لا شيء قبل 1 يناير (ويُضاف الجديد فقط)
         self.assertTrue(all(l["key"] >= START for l in bsd.load_lessons(allow_empty=True)))
         latest = json.loads((ROOT / "site/latest.json").read_text())["lesson"]
         self.assertEqual(latest, keys[-1] if keys else "")
         data = (ROOT / "site/lessons-data-intermediate.js").read_text(encoding="utf-8")
-        for old in ("2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-11-", "2026-12-1"):
+        for old in ("2026-12-16", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-30", "2026-11-", "2026-12-1"):
             self.assertNotIn(f'"{old}', data)                   # لا مفتاح درس قديم في بيانات الموقع المنشورة
 
-    def test_every_new_lesson_has_exactly_three_stories(self):
+    def test_every_new_lesson_has_exactly_two_stories(self):
         for l in bsd.load_lessons(allow_empty=True):
-            self.assertEqual(len(bsd.view(l, "intermediate")["stories"]), 3)
+            self.assertEqual(len(bsd.view(l, "intermediate")["stories"]), 2)
 
     def test_config_start(self):
         self.assertEqual(json.loads((ROOT / "config/archive.json").read_text())["start"], START)
@@ -53,6 +53,28 @@ class ArchiveResetTests(unittest.TestCase):
         self.assertEqual(names, {"2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"})
         self.assertEqual(json.loads((ROOT / "backups/pre-2026-12-20/latest.json").read_text())["lesson"], "2026-12-19")
         self.assertEqual(len(list((ROOT / "backups/pre-2026-12-16/lessons").glob("20*.json"))), 20)
+
+    def test_dec_2026_lessons_backed_up_and_cannot_reappear(self):
+        names = {p.stem for p in (ROOT / "backups/pre-2027-01-01/lessons").glob("20*.json")}
+        self.assertEqual(names, {f"2026-12-{d}" for d in range(20, 31)})
+        self.assertEqual(json.loads((ROOT / "backups/pre-2027-01-01/latest.json").read_text())["lesson"], "2026-12-30")
+        self.assertTrue((ROOT / "backups/pre-2027-01-01/README.md").exists())
+        self.assertEqual({p.stem for p in (ROOT / "backups/pre-2026-12-20/lessons").glob("20*.json")}, {"2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"})
+        ghost = bsd.LESSONS_DIR / "2026-12-30.json"
+        shutil.copy(ROOT / "backups/pre-2027-01-01/lessons/2026-12-30.json", ghost)
+        try:
+            self.assertFalse(bsd.is_live_key("2026-12-30", bsd.LESSONS_DIR))
+            self.assertNotIn("2026-12-30", [l["key"] for l in bsd.load_lessons(allow_empty=True)])
+            self.assertEqual(bsd.build(bsd.LESSONS_DIR, Path(tempfile.mkdtemp()) / "lessons-data.js"), "")
+        finally:
+            ghost.unlink()
+
+    def test_dictionary_keeps_every_word_meaning_of_the_removed_december_lessons(self):
+        base = json.loads((ROOT / "site/lessons/_base-translations.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(base), 1634)
+        for p in (ROOT / "backups/pre-2027-01-01/lessons").glob("20*.json"):
+            for w in json.loads(p.read_text(encoding="utf-8"))["levels"]["intermediate"].get("translations", {}):
+                self.assertIn(w.lower(), base)
 
     def test_removed_lessons_cannot_reappear_even_if_restored_by_mistake(self):
         ghost = bsd.LESSONS_DIR / "2026-12-19.json"
@@ -99,7 +121,7 @@ console.log(document.body.innerHTML.includes("أول درس جديد"));
     def test_vocabulary_dictionary_preserved(self):
         base_path = ROOT / "site/lessons/_base-translations.json"
         base = json.loads(base_path.read_text(encoding="utf-8"))
-        self.assertGreaterEqual(len(base), 1306)
+        self.assertGreaterEqual(len(base), 1634)
         for p in (ROOT / "backups/pre-2026-12-20/lessons").glob("20*.json"):   # ترجمات الدروس المُزالة محفوظة في القاموس
             d = json.loads(p.read_text(encoding="utf-8"))
             for w, ar in d["levels"]["intermediate"].get("translations", {}).items():

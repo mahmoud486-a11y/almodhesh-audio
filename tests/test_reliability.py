@@ -47,6 +47,26 @@ class GateTests(unittest.TestCase):
         self.assertFalse(self.d(now=local(8, 40))["run"])
         self.assertTrue(self.d(now=local(9, 0))["run"])
 
+    def test_early_run_waits_for_nine_and_far_early_does_not(self):
+        r = self.d(now=local(6, 30))
+        self.assertFalse(r["run"])
+        self.assertEqual(r["wait"], 150 * 60)
+        self.assertEqual(self.d(now=local(4, 59))["wait"], 0)      # قبل 5:00: تخطٍّ صامت بلا انتظار
+        self.assertEqual(self.d(now=local(9, 0))["wait"], 0)
+        slept = []
+        rel._sleep_until_start(1000, sleeper=slept.append)
+        self.assertEqual(sum(slept), 1030)
+        self.assertTrue(all(x <= 300 for x in slept))
+        slept.clear()
+        rel._sleep_until_start(10 * 3600, sleeper=slept.append)    # سقف الانتظار 4س15د
+        self.assertLessEqual(sum(slept), 4 * 3600 + 900 + 30)
+
+    def test_days_before_archive_start_never_generate(self):
+        r = rel.decide("schedule", local(10), {}, False, None, utc(15), archive_start="2026-12-16")
+        self.assertTrue(r["run"] is False and "بداية الأرشيف" in r["reason"])
+        self.assertTrue(rel.decide("schedule", local(10), {}, False, None, utc(15), archive_start="2026-12-15")["run"])
+        self.assertTrue(rel.decide("workflow_dispatch", local(10), {}, False, None, utc(15), archive_start="2027-01-01")["run"] is False)
+
     def test_delayed_runs_after_nine_are_still_useful(self):
         # جدولة GitHub تأخرت 1.5 ساعة (ما حدث فعلًا في 14–15 ديسمبر): ما زلنا نحاول
         self.assertTrue(self.d(now=local(10, 40))["run"])
@@ -366,7 +386,7 @@ class WorkflowArchitectureTests(unittest.TestCase):
         self.assertIn("scripts/reliability.py", self.daily)
         self.assertIn("continue-on-error: true", self.daily)
         self.assertNotIn("TZ=\"$TIMEZONE\" date +%z", self.daily)           # لا اعتماد على ساعة الـcron
-        self.assertLess(self.daily.index("timeout-minutes: 20"), self.daily.index("Generate lesson"))
+        self.assertLess(self.daily.index("timeout-minutes: 330"), self.daily.index("Generate lesson"))
 
     def test_checkpointing_and_redeploy_wired(self):
         self.assertIn('CHECKPOINT_COMMIT: "1"', self.daily)

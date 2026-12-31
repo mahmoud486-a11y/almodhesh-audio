@@ -35,6 +35,24 @@
     timer = setTimeout(() => { el.hidden = true; }, 2600);
   }
 
+  // نقرة واحدة على أي كلمة إنجليزية في العنوان أو الخبر: يُشغَّل تسجيل ElevenLabs الأمريكي فورًا (لا نقرة ثانية) ويظهر المعنى السياقي
+  // وخيار الإضافة للكروت. تسجيل الكلمة إن لم يوجد: رسالة قصيرة فقط، ولا صوت متصفح أبدًا.
+  if (typeof chooseWord === "function") {
+    const appChoose = chooseWord;
+    chooseWord = function (word) {
+      appChoose(word);
+      try { if (typeof stopPlayback === "function") stopPlayback(); } catch (e) {}
+      const url = lookup(word);
+      if (!url) { notice(); return; }
+      const audio = new Audio(url);
+      activeHumanAudio = audio;
+      if (typeof holdRate === "function") holdRate(audio, 1); else { audio.playbackRate = 1; audio.preservesPitch = true; }
+      audio.onended = () => { if (activeHumanAudio === audio) activeHumanAudio = null; };
+      audio.onerror = () => { if (activeHumanAudio === audio) activeHumanAudio = null; notice(); };
+      audio.play().catch(() => notice());
+    };
+  }
+
   speechSynthesis.speak = function (u) {
     const url = lookup(u && u.text);
     if (!url) { notice(); return; }

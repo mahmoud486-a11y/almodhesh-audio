@@ -1,16 +1,4 @@
 {
- "2026-12-16": {
-  "attempts": 1,
-  "last_start": "2026-12-16T14:13:13Z",
-  "last_end": "2026-12-16T14:16:56Z",
-  "outcome": "published"
- },
- "2026-12-17": {
-  "attempts": 5,
-  "last_start": "2026-12-17T16:21:48Z",
-  "last_end": "2026-12-17T16:25:19Z",
-  "outcome": "published"
- },
  "2026-12-18": {
   "attempts": 3,
   "last_start": "2026-12-18T15:02:13Z",
@@ -88,5 +76,11 @@
   "last_start": "2026-12-30T23:45:41Z",
   "last_end": "2026-12-30T23:51:43Z",
   "outcome": "published"
+ },
+ "2027-01-01": {
+  "attempts": 1,
+  "last_start": "2027-01-01T14:00:49Z",
+  "last_end": "",
+  "outcome": "running"
  }
 }

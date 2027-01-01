@@ -1,0 +1,514 @@
+{
+ "key": "2027-01-01",
+ "date": "الجمعة، 1 يناير 2027",
+ "archive_date": "1 يناير 2027",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "أوكرانيا",
+     "en": "Russia attacks before and after ceasefires, says Ukraine. Ukrainian authorities say Russia chooses its targets strategically to ensure that civilians and soldiers get no relief. The attacks are timed to bookend ceasefires, leaving Ukraine without respite.",
+     "ar": "روسيا تهاجم قبل وبعد فترات وقف إطلاق النار، بحسب أوكرانيا. تقول السلطات الأوكرانية إن روسيا تختار أهدافها استراتيجيًا لضمان عدم حصول المدنيين والجنود على أي راحة. وتُجدول الهجمات بحيث تسبق وتلي فترات وقف إطلاق النار، مما يحرم أوكرانيا من أي فترة راحة.",
+     "headline": "Russia attacks before and after ceasefires, says Ukraine",
+     "headline_ar": "روسيا تهاجم قبل وبعد فترات وقف إطلاق النار، بحسب أوكرانيا",
+     "summary": "Ukrainian authorities say Russia chooses its targets strategically to ensure that civilians and soldiers get no relief. The attacks are timed to bookend ceasefires, leaving Ukraine without respite.",
+     "summary_ar": "تقول السلطات الأوكرانية إن روسيا تختار أهدافها استراتيجيًا لضمان عدم حصول المدنيين والجنود على أي راحة. وتُجدول الهجمات بحيث تسبق وتلي فترات وقف إطلاق النار، مما يحرم أوكرانيا من أي فترة راحة.",
+     "source": "الجزيرة الإنجليزية · 1 يناير 2027",
+     "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite"
+    },
+    {
+     "topic": "دبلوماسية",
+     "en": "Iran to host foreign ministers for regional security talks. Iran will host foreign ministers of five nations for regional security talks. Tensions between Washington and Tehran are rising with fears of renewed US military action against Iran.",
+     "ar": "إيران تستضيف وزراء خارجية لبحث الأمن الإقليمي. ستستضيف إيران وزراء خارجية خمس دول لإجراء محادثات حول الأمن الإقليمي. وتتصاعد التوترات بين واشنطن وطهران وسط مخاوف من تجدد العمل العسكري الأمريكي ضد إيران.",
+     "headline": "Iran to host foreign ministers for regional security talks",
+     "headline_ar": "إيران تستضيف وزراء خارجية لبحث الأمن الإقليمي",
+     "summary": "Iran will host foreign ministers of five nations for regional security talks. Tensions between Washington and Tehran are rising with fears of renewed US military action against Iran.",
+     "summary_ar": "ستستضيف إيران وزراء خارجية خمس دول لإجراء محادثات حول الأمن الإقليمي. وتتصاعد التوترات بين واشنطن وطهران وسط مخاوف من تجدد العمل العسكري الأمريكي ضد إيران.",
+     "source": "الجزيرة الإنجليزية · 1 يناير 2027",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"
+    }
+   ],
+   "words": [
+    [
+     "attacks",
+     "هجمات",
+     "The attacks continued throughout the night despite the curfew.",
+     "استمرت الهجمات طوال الليل رغم حظر التجول."
+    ],
+    [
+     "ceasefires",
+     "فترات وقف إطلاق النار",
+     "Negotiators are trying to extend the ceasefires for another week.",
+     "يحاول المفاوضون تمديد وقف إطلاق النار لأسبوع آخر."
+    ],
+    [
+     "civilians",
+     "مدنيون (أشخاص غير مقاتلين)",
+     "Civilians were evacuated from the danger zone yesterday.",
+     "تم إجلاء المدنيين من المنطقة الخطرة أمس."
+    ],
+    [
+     "soldiers",
+     "جنود (أفراد عسكريون)",
+     "The soldiers patrolled the border early this morning.",
+     "دور الجنود على الحدود في الصباح الباكر."
+    ],
+    [
+     "relief",
+     "راحة",
+     "Humanitarian aid provided much‑needed relief to the refugees.",
+     "قدمت المساعدات الإنسانية ارتياحًا شديد الحاجة للاجئين."
+    ],
+    [
+     "timed",
+     "مُجدول (مُحدد زمنياً)",
+     "The announcement was timed to coincide with the summit.",
+     "تم جدولة الإعلان ليتزامن مع القمة."
+    ],
+    [
+     "bookend",
+     "تُحيط بـ (تسبق وتلي)",
+     "The two major speeches bookend the conference’s agenda.",
+     "تُحيط الكلمتان الرئيسيتان بجدول أعمال المؤتمر."
+    ],
+    [
+     "respite",
+     "فترة راحة",
+     "The cool breeze provided a brief respite from the summer heat.",
+     "وفرت النسمة الباردة فترة راحة قصيرة من حرارة الصيف."
+    ],
+    [
+     "strategically",
+     "استراتيجيًا",
+     "They placed the troops strategically near the river.",
+     "وضعوا القوات استراتيجيًا قرب النهر."
+    ],
+    [
+     "targets",
+     "أهداف",
+     "The missile missed its intended targets and hit a school.",
+     "فشل الصاروخ في ضرب أهدافه المقصودة وصدم مدرسة."
+    ],
+    [
+     "host",
+     "تستضيف",
+     "The city will host the international climate summit next month.",
+     "ستستضيف المدينة القمة الدولية للمناخ الشهر القادم."
+    ],
+    [
+     "ministers",
+     "وزراء",
+     "Foreign ministers met to discuss trade barriers.",
+     "التقى الوزراء الأجانب لمناقشة الحواجز التجارية."
+    ],
+    [
+     "security",
+     "الأمن",
+     "The new law aims to improve national security measures.",
+     "القانون الجديد يهدف إلى تحسين إجراءات الأمن الوطني."
+    ],
+    [
+     "talks",
+     "محادثات",
+     "Peace talks resumed after a month-long pause.",
+     "استُؤنفت محادثات السلام بعد توقف دام شهرًا."
+    ],
+    [
+     "tensions",
+     "توترات",
+     "Economic tensions have risen between the neighboring countries.",
+     "تصاعدت التوترات الاقتصادية بين الدول المجاورة."
+    ],
+    [
+     "rising",
+     "متصاعدة",
+     "Rising fuel prices are affecting daily commuters.",
+     "تؤثر أسعار الوقود المتصاعدة على المسافرين اليوميين."
+    ],
+    [
+     "fears",
+     "مخاوف",
+     "There are growing fears of a cyber‑attack on banks.",
+     "تزداد المخاوف من هجوم إلكتروني على البنوك."
+    ],
+    [
+     "renewed",
+     "متجدد",
+     "The government announced a renewed commitment to education reform.",
+     "أعلنت الحكومة عن تجدد الالتزام بإصلاح التعليم."
+    ],
+    [
+     "action",
+     "عمل",
+     "The UN warned of possible action if the ceasefire fails.",
+     "حذرت الأمم المتحدة من احتمال اتخاذ عمل إذا فشل وقف إطلاق النار."
+    ],
+    [
+     "military",
+     "عسكري",
+     "Military exercises were conducted along the coastal region.",
+     "أُجريت تمارين عسكرية على طول المنطقة الساحلية."
+    ]
+   ],
+   "translations": {
+    "action": "عمل",
+    "after": "بعد",
+    "against": "ضد",
+    "and": "و",
+    "are": "يكونون",
+    "attacks": "هجمات",
+    "authorities": "سلطات",
+    "before": "قبل",
+    "between": "بين",
+    "bookend": "يحدّ",
+    "ceasefires": "هدنات إطلاق النار",
+    "chooses": "يختار",
+    "civilians": "مدنيون",
+    "ensure": "يضمن",
+    "fears": "مخاوف",
+    "five": "خمسة",
+    "for": "لـ",
+    "foreign": "أجنبي",
+    "get": "يحصل",
+    "host": "يستضيف",
+    "iran": "إيران",
+    "its": "خاصته",
+    "leaving": "يترك",
+    "military": "عسكري",
+    "ministers": "وزراء",
+    "nations": "دول",
+    "no": "لا",
+    "of": "من",
+    "regional": "إقليمي",
+    "relief": "إغاثة",
+    "renewed": "متجدد",
+    "respite": "راحة",
+    "rising": "متصاعد",
+    "russia": "روسيا",
+    "say": "يقول",
+    "says": "يقول",
+    "security": "أمن",
+    "soldiers": "جنود",
+    "strategically": "استراتيجياً",
+    "talks": "محادثات",
+    "targets": "أهداف",
+    "tehran": "طهران",
+    "tensions": "توترات",
+    "that": "أن",
+    "the": "ال",
+    "timed": "مُحدَّد الوقت",
+    "to": "إلى",
+    "ukraine": "أوكرانيا",
+    "ukrainian": "أوكراني",
+    "us": "الولايات المتحدة",
+    "washington": "واشنطن",
+    "will": "سوف",
+    "with": "مع",
+    "without": "بدون"
+   },
+   "exercises": [
+    {
+     "question": "According to the Ukrainian authorities, why does Russia time its attacks around ceasefires?",
+     "question_ar": "وفقًا للسلطات الأوكرانية، لماذا يوقيت روسيا هجماتها حول وقف إطلاق النار؟",
+     "options": [
+      "To maximize territorial gains",
+      "To ensure civilians and soldiers receive no relief",
+      "To test new weapons systems",
+      "To comply with international law"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What is the main purpose of Iran hosting foreign ministers from five nations?",
+     "question_ar": "ما هو الهدف الرئيسي من استضافة إيران لوزراء خارجيات من خمس دول؟",
+     "options": [
+      "To negotiate trade agreements",
+      "To discuss regional security",
+      "To plan a joint space mission",
+      "To organize a cultural festival"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What tension is highlighted in the text regarding Iran and the United States?",
+     "question_ar": "ما هو التوتر الذي يبرز في النص بخصوص إيران والولايات المتحدة؟",
+     "options": [
+      "Disagreements over climate policy",
+      "Fears of renewed US military action against Iran",
+      "Competition in renewable energy development",
+      "Disputes over internet censorship"
+     ],
+     "answer": 1
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2027-01-01T14:05:54Z"
+ },
+ "review": {
+  "corrections": 22,
+  "issues": [
+   "1: Improved flow and terminology for 'bookend' and 'respite'."
+  ],
+  "status": "done",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "أوكرانيا",
+   "en": "Russia attacks before and after ceasefires, says Ukraine. Ukrainian authorities say Russia chooses its targets strategically to ensure that civilians and soldiers get no relief. The attacks are timed to bookend ceasefires, leaving Ukraine without respite.",
+   "ar": "روسيا تهاجم قبل وبعد فترات وقف إطلاق النار، بحسب أوكرانيا. تقول السلطات الأوكرانية إن روسيا تختار أهدافها استراتيجيًا لضمان عدم حصول المدنيين والجنود على أي راحة. وتُجدول الهجمات بحيث تسبق وتلي فترات وقف إطلاق النار، مما يحرم أوكرانيا من أي فترة راحة.",
+   "headline": "Russia attacks before and after ceasefires, says Ukraine",
+   "headline_ar": "روسيا تهاجم قبل وبعد فترات وقف إطلاق النار، بحسب أوكرانيا",
+   "summary": "Ukrainian authorities say Russia chooses its targets strategically to ensure that civilians and soldiers get no relief. The attacks are timed to bookend ceasefires, leaving Ukraine without respite.",
+   "summary_ar": "تقول السلطات الأوكرانية إن روسيا تختار أهدافها استراتيجيًا لضمان عدم حصول المدنيين والجنود على أي راحة. وتُجدول الهجمات بحيث تسبق وتلي فترات وقف إطلاق النار، مما يحرم أوكرانيا من أي فترة راحة.",
+   "source": "الجزيرة الإنجليزية · 1 يناير 2027",
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite"
+  },
+  {
+   "topic": "دبلوماسية",
+   "en": "Iran to host foreign ministers for regional security talks. Iran will host foreign ministers of five nations for regional security talks. Tensions between Washington and Tehran are rising with fears of renewed US military action against Iran.",
+   "ar": "إيران تستضيف وزراء خارجية لبحث الأمن الإقليمي. ستستضيف إيران وزراء خارجية خمس دول لإجراء محادثات حول الأمن الإقليمي. وتتصاعد التوترات بين واشنطن وطهران وسط مخاوف من تجدد العمل العسكري الأمريكي ضد إيران.",
+   "headline": "Iran to host foreign ministers for regional security talks",
+   "headline_ar": "إيران تستضيف وزراء خارجية لبحث الأمن الإقليمي",
+   "summary": "Iran will host foreign ministers of five nations for regional security talks. Tensions between Washington and Tehran are rising with fears of renewed US military action against Iran.",
+   "summary_ar": "ستستضيف إيران وزراء خارجية خمس دول لإجراء محادثات حول الأمن الإقليمي. وتتصاعد التوترات بين واشنطن وطهران وسط مخاوف من تجدد العمل العسكري الأمريكي ضد إيران.",
+   "source": "الجزيرة الإنجليزية · 1 يناير 2027",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"
+  }
+ ],
+ "words": [
+  [
+   "attacks",
+   "هجمات",
+   "The attacks continued throughout the night despite the curfew.",
+   "استمرت الهجمات طوال الليل رغم حظر التجول."
+  ],
+  [
+   "ceasefires",
+   "فترات وقف إطلاق النار",
+   "Negotiators are trying to extend the ceasefires for another week.",
+   "يحاول المفاوضون تمديد وقف إطلاق النار لأسبوع آخر."
+  ],
+  [
+   "civilians",
+   "مدنيون (أشخاص غير مقاتلين)",
+   "Civilians were evacuated from the danger zone yesterday.",
+   "تم إجلاء المدنيين من المنطقة الخطرة أمس."
+  ],
+  [
+   "soldiers",
+   "جنود (أفراد عسكريون)",
+   "The soldiers patrolled the border early this morning.",
+   "دور الجنود على الحدود في الصباح الباكر."
+  ],
+  [
+   "relief",
+   "راحة",
+   "Humanitarian aid provided much‑needed relief to the refugees.",
+   "قدمت المساعدات الإنسانية ارتياحًا شديد الحاجة للاجئين."
+  ],
+  [
+   "timed",
+   "مُجدول (مُحدد زمنياً)",
+   "The announcement was timed to coincide with the summit.",
+   "تم جدولة الإعلان ليتزامن مع القمة."
+  ],
+  [
+   "bookend",
+   "تُحيط بـ (تسبق وتلي)",
+   "The two major speeches bookend the conference’s agenda.",
+   "تُحيط الكلمتان الرئيسيتان بجدول أعمال المؤتمر."
+  ],
+  [
+   "respite",
+   "فترة راحة",
+   "The cool breeze provided a brief respite from the summer heat.",
+   "وفرت النسمة الباردة فترة راحة قصيرة من حرارة الصيف."
+  ],
+  [
+   "strategically",
+   "استراتيجيًا",
+   "They placed the troops strategically near the river.",
+   "وضعوا القوات استراتيجيًا قرب النهر."
+  ],
+  [
+   "targets",
+   "أهداف",
+   "The missile missed its intended targets and hit a school.",
+   "فشل الصاروخ في ضرب أهدافه المقصودة وصدم مدرسة."
+  ],
+  [
+   "host",
+   "تستضيف",
+   "The city will host the international climate summit next month.",
+   "ستستضيف المدينة القمة الدولية للمناخ الشهر القادم."
+  ],
+  [
+   "ministers",
+   "وزراء",
+   "Foreign ministers met to discuss trade barriers.",
+   "التقى الوزراء الأجانب لمناقشة الحواجز التجارية."
+  ],
+  [
+   "security",
+   "الأمن",
+   "The new law aims to improve national security measures.",
+   "القانون الجديد يهدف إلى تحسين إجراءات الأمن الوطني."
+  ],
+  [
+   "talks",
+   "محادثات",
+   "Peace talks resumed after a month-long pause.",
+   "استُؤنفت محادثات السلام بعد توقف دام شهرًا."
+  ],
+  [
+   "tensions",
+   "توترات",
+   "Economic tensions have risen between the neighboring countries.",
+   "تصاعدت التوترات الاقتصادية بين الدول المجاورة."
+  ],
+  [
+   "rising",
+   "متصاعدة",
+   "Rising fuel prices are affecting daily commuters.",
+   "تؤثر أسعار الوقود المتصاعدة على المسافرين اليوميين."
+  ],
+  [
+   "fears",
+   "مخاوف",
+   "There are growing fears of a cyber‑attack on banks.",
+   "تزداد المخاوف من هجوم إلكتروني على البنوك."
+  ],
+  [
+   "renewed",
+   "متجدد",
+   "The government announced a renewed commitment to education reform.",
+   "أعلنت الحكومة عن تجدد الالتزام بإصلاح التعليم."
+  ],
+  [
+   "action",
+   "عمل",
+   "The UN warned of possible action if the ceasefire fails.",
+   "حذرت الأمم المتحدة من احتمال اتخاذ عمل إذا فشل وقف إطلاق النار."
+  ],
+  [
+   "military",
+   "عسكري",
+   "Military exercises were conducted along the coastal region.",
+   "أُجريت تمارين عسكرية على طول المنطقة الساحلية."
+  ]
+ ],
+ "translations": {
+  "action": "عمل",
+  "after": "بعد",
+  "against": "ضد",
+  "and": "و",
+  "are": "يكونون",
+  "attacks": "هجمات",
+  "authorities": "سلطات",
+  "before": "قبل",
+  "between": "بين",
+  "bookend": "يحدّ",
+  "ceasefires": "هدنات إطلاق النار",
+  "chooses": "يختار",
+  "civilians": "مدنيون",
+  "ensure": "يضمن",
+  "fears": "مخاوف",
+  "five": "خمسة",
+  "for": "لـ",
+  "foreign": "أجنبي",
+  "get": "يحصل",
+  "host": "يستضيف",
+  "iran": "إيران",
+  "its": "خاصته",
+  "leaving": "يترك",
+  "military": "عسكري",
+  "ministers": "وزراء",
+  "nations": "دول",
+  "no": "لا",
+  "of": "من",
+  "regional": "إقليمي",
+  "relief": "إغاثة",
+  "renewed": "متجدد",
+  "respite": "راحة",
+  "rising": "متصاعد",
+  "russia": "روسيا",
+  "say": "يقول",
+  "says": "يقول",
+  "security": "أمن",
+  "soldiers": "جنود",
+  "strategically": "استراتيجياً",
+  "talks": "محادثات",
+  "targets": "أهداف",
+  "tehran": "طهران",
+  "tensions": "توترات",
+  "that": "أن",
+  "the": "ال",
+  "timed": "مُحدَّد الوقت",
+  "to": "إلى",
+  "ukraine": "أوكرانيا",
+  "ukrainian": "أوكراني",
+  "us": "الولايات المتحدة",
+  "washington": "واشنطن",
+  "will": "سوف",
+  "with": "مع",
+  "without": "بدون"
+ },
+ "exercises": [
+  {
+   "question": "According to the Ukrainian authorities, why does Russia time its attacks around ceasefires?",
+   "question_ar": "وفقًا للسلطات الأوكرانية، لماذا يوقيت روسيا هجماتها حول وقف إطلاق النار؟",
+   "options": [
+    "To maximize territorial gains",
+    "To ensure civilians and soldiers receive no relief",
+    "To test new weapons systems",
+    "To comply with international law"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What is the main purpose of Iran hosting foreign ministers from five nations?",
+   "question_ar": "ما هو الهدف الرئيسي من استضافة إيران لوزراء خارجيات من خمس دول؟",
+   "options": [
+    "To negotiate trade agreements",
+    "To discuss regional security",
+    "To plan a joint space mission",
+    "To organize a cultural festival"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What tension is highlighted in the text regarding Iran and the United States?",
+   "question_ar": "ما هو التوتر الذي يبرز في النص بخصوص إيران والولايات المتحدة؟",
+   "options": [
+    "Disagreements over climate policy",
+    "Fears of renewed US military action against Iran",
+    "Competition in renewable energy development",
+    "Disputes over internet censorship"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

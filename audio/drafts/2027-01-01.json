@@ -1,0 +1,453 @@
+{
+ "day": "2027-01-01",
+ "version": 1,
+ "cands": [
+  {
+   "title": "Pope Leo warns against ‘worship of power’ in New Year address",
+   "desc": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address",
+   "pub": "Fri, 01 Jan 2027 13:25:57 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 1,
+   "related": 0
+  },
+  {
+   "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
+   "desc": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us",
+   "pub": "Fri, 01 Jan 2027 13:22:14 +0000",
+   "category": "News",
+   "video": false,
+   "id": 2,
+   "related": 0
+  },
+  {
+   "title": "2026: Al Jazeera’s year in numbers",
+   "desc": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers",
+   "pub": "Fri, 01 Jan 2027 13:20:49 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 3,
+   "related": 0
+  },
+  {
+   "title": "Iran to host meeting with five regional countries: Why it matters",
+   "desc": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+   "pub": "Fri, 01 Jan 2027 13:20:02 +0000",
+   "category": "News",
+   "video": false,
+   "id": 4,
+   "related": 1
+  },
+  {
+   "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+   "desc": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza",
+   "pub": "Fri, 01 Jan 2027 12:54:02 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 5,
+   "related": 1
+  },
+  {
+   "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+   "desc": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite",
+   "pub": "Fri, 01 Jan 2027 12:52:59 +0000",
+   "category": "News",
+   "video": false,
+   "id": 6,
+   "related": 0
+  },
+  {
+   "title": "Indian-administered Kashmir mourns avalanche victims",
+   "desc": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue",
+   "pub": "Fri, 01 Jan 2027 12:01:22 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 7,
+   "related": 0
+  },
+  {
+   "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+   "desc": "Search and rescue teams continue looking for 13 missing residents, official says.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi",
+   "pub": "Fri, 01 Jan 2027 11:50:58 +0000",
+   "category": "News",
+   "video": false,
+   "id": 8,
+   "related": 0
+  },
+  {
+   "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+   "desc": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language",
+   "pub": "Fri, 01 Jan 2027 11:49:00 +0000",
+   "category": "News",
+   "video": false,
+   "id": 9,
+   "related": 0
+  },
+  {
+   "title": "Who did New Year best? The world welcomes 2027",
+   "desc": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027",
+   "pub": "Fri, 01 Jan 2027 11:37:19 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 10,
+   "related": 1
+  },
+  {
+   "title": "Ukraine reports six civilians killed during new year truce with Russia",
+   "desc": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+   "pub": "Fri, 01 Jan 2027 10:43:59 +0000",
+   "category": "News",
+   "video": false,
+   "id": 11,
+   "related": 0
+  },
+  {
+   "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+   "desc": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+   "pub": "Fri, 01 Jan 2027 10:37:01 +0000",
+   "category": "News",
+   "video": false,
+   "id": 12,
+   "related": 0
+  },
+  {
+   "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+   "desc": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack",
+   "pub": "Fri, 01 Jan 2027 10:31:00 +0000",
+   "category": "News",
+   "video": false,
+   "id": 13,
+   "related": 0
+  },
+  {
+   "title": "New Year protests erupt in Berlin over house evictions",
+   "desc": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions",
+   "pub": "Fri, 01 Jan 2027 09:57:56 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 14,
+   "related": 0
+  },
+  {
+   "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+   "desc": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force",
+   "pub": "Fri, 01 Jan 2027 09:41:06 +0000",
+   "category": "News",
+   "video": false,
+   "id": 15,
+   "related": 0
+  },
+  {
+   "title": "Israeli attacks kill 16 Palestinians in deadly start to new year in Gaza",
+   "desc": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+   "pub": "Fri, 01 Jan 2027 08:36:29 +0000",
+   "category": "News",
+   "video": false,
+   "id": 16,
+   "related": 1
+  },
+  {
+   "title": "From Havana: Cuba on edge amid fears of another US attack",
+   "desc": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana",
+   "pub": "Fri, 01 Jan 2027 08:12:45 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 17,
+   "related": 0
+  },
+  {
+   "title": "Iran to host foreign ministers of five nations for regional security talks",
+   "desc": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+   "pub": "Fri, 01 Jan 2027 08:07:19 +0000",
+   "category": "News",
+   "video": false,
+   "id": 18,
+   "related": 1
+  },
+  {
+   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "desc": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
+   "pub": "Fri, 01 Jan 2027 07:10:27 +0000",
+   "category": "News Analysis",
+   "video": false,
+   "id": 19,
+   "related": 0
+  },
+  {
+   "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+   "desc": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks",
+   "pub": "Fri, 01 Jan 2027 07:08:24 +0000",
+   "category": "Show Types",
+   "video": true,
+   "id": 20,
+   "related": 1
+  }
+ ],
+ "selection": [
+  [
+   6
+  ],
+  [
+   18
+  ]
+ ],
+ "stories": {
+  "1": {
+   "headline": "Russia attacks before and after ceasefires, says Ukraine",
+   "headline_ar": "روسيا تهاجم قبل وبعد وقف إطلاق النار، بحسب أوكرانيا",
+   "summary": "Ukrainian authorities say Russia chooses its targets strategically to ensure that civilians and soldiers get no relief. The attacks are timed to bookend ceasefires, leaving Ukraine without respite.",
+   "summary_ar": "تقول السلطات الأوكرانية إن روسيا تختار أهدافها بشكل استراتيجي لضمان عدم حصول المدنيين والجنود على أي ارتياح. تُجرى الهجمات لتُحيط بوقفات إطلاق النار، مما يحرم أوكرانيا من أي فترة راحة.",
+   "topic_ar": "أوكرانيا",
+   "news_ids": [
+    6
+   ]
+  },
+  "2": {
+   "headline": "Iran to host foreign ministers for regional security talks",
+   "headline_ar": "إيران تستضيف وزراء خارجية لبحث الأمن الإقليمي",
+   "summary": "Iran will host foreign ministers of five nations for regional security talks. Tensions between Washington and Tehran are rising with fears of renewed US military action against Iran.",
+   "summary_ar": "ستستضيف إيران وزراء خارجية من خمس دول لبحث الأمن الإقليمي. تتصاعد التوترات بين واشنطن وطهران مع تزايد المخاوف من عودة العمل العسكري الأمريكي ضد إيران.",
+   "topic_ar": "دبلوماسية",
+   "news_ids": [
+    18
+   ]
+  }
+ },
+ "words": [
+  {
+   "en": "attacks",
+   "ar": "هجمات (عمليات عسكرية)",
+   "example_en": "The attacks continued throughout the night despite the curfew.",
+   "example_ar": "استمرت الهجمات طوال الليل رغم حظر التجول."
+  },
+  {
+   "en": "ceasefires",
+   "ar": "وقفات إطلاق النار (اتفاقيات مؤقتة)",
+   "example_en": "Negotiators are trying to extend the ceasefires for another week.",
+   "example_ar": "يحاول المفاوضون تمديد وقف إطلاق النار لأسبوع آخر."
+  },
+  {
+   "en": "civilians",
+   "ar": "مدنيون (أشخاص غير مقاتلين)",
+   "example_en": "Civilians were evacuated from the danger zone yesterday.",
+   "example_ar": "تم إجلاء المدنيين من المنطقة الخطرة أمس."
+  },
+  {
+   "en": "soldiers",
+   "ar": "جنود (أفراد عسكريون)",
+   "example_en": "The soldiers patrolled the border early this morning.",
+   "example_ar": "دور الجنود على الحدود في الصباح الباكر."
+  },
+  {
+   "en": "relief",
+   "ar": "راحة (انقطاع العنف)",
+   "example_en": "Humanitarian aid provided much‑needed relief to the refugees.",
+   "example_ar": "قدمت المساعدات الإنسانية ارتياحًا شديد الحاجة للاجئين."
+  },
+  {
+   "en": "timed",
+   "ar": "مُجدول (مُحدد زمنياً)",
+   "example_en": "The announcement was timed to coincide with the summit.",
+   "example_ar": "تم جدولة الإعلان ليتزامن مع القمة."
+  },
+  {
+   "en": "bookend",
+   "ar": "يُقَلّب (يُحيط) (مفهوم إغلاق)",
+   "example_en": "The two speeches bookend the conference’s main themes.",
+   "example_ar": "تُقَلّب الكلمتان الرئيسيتان موضوعات المؤتمر."
+  },
+  {
+   "en": "respite",
+   "ar": "فترة راحة (انقطاع مؤقت)",
+   "example_en": "The rain finally gave the city a brief respite.",
+   "example_ar": "أخيرًا منحت الأمطار المدينة فترة راحة قصيرة."
+  },
+  {
+   "en": "strategically",
+   "ar": "استراتيجيةً (بشكل مخطط)",
+   "example_en": "They placed the troops strategically near the river.",
+   "example_ar": "وضعوا القوات استراتيجيًا قرب النهر."
+  },
+  {
+   "en": "targets",
+   "ar": "أهداف (مقاصد عسكرية)",
+   "example_en": "The missile missed its intended targets and hit a school.",
+   "example_ar": "فشل الصاروخ في ضرب أهدافه المقصودة وصدم مدرسة."
+  },
+  {
+   "en": "host",
+   "ar": "يستضيف (يُقِيم)",
+   "example_en": "The city will host the international climate summit next month.",
+   "example_ar": "ستستضيف المدينة القمة الدولية للمناخ الشهر القادم."
+  },
+  {
+   "en": "ministers",
+   "ar": "وزراء (مسؤولون حكوميون)",
+   "example_en": "Foreign ministers met to discuss trade barriers.",
+   "example_ar": "التقى الوزراء الأجانب لمناقشة الحواجز التجارية."
+  },
+  {
+   "en": "security",
+   "ar": "الأمن (حماية)",
+   "example_en": "The new law aims to improve national security measures.",
+   "example_ar": "القانون الجديد يهدف إلى تحسين إجراءات الأمن الوطني."
+  },
+  {
+   "en": "talks",
+   "ar": "محادثات (نقاشات رسمية)",
+   "example_en": "Peace talks resumed after a month-long pause.",
+   "example_ar": "استُؤنفت محادثات السلام بعد توقف دام شهرًا."
+  },
+  {
+   "en": "tensions",
+   "ar": "توترات (صراعات)",
+   "example_en": "Economic tensions have risen between the neighboring countries.",
+   "example_ar": "تصاعدت التوترات الاقتصادية بين الدول المجاورة."
+  },
+  {
+   "en": "rising",
+   "ar": "متصاعدة (في تزايد)",
+   "example_en": "Rising fuel prices are affecting daily commuters.",
+   "example_ar": "تؤثر أسعار الوقود المتصاعدة على المسافرين اليوميين."
+  },
+  {
+   "en": "fears",
+   "ar": "مخاوف (قلق)",
+   "example_en": "There are growing fears of a cyber‑attack on banks.",
+   "example_ar": "تزداد المخاوف من هجوم إلكتروني على البنوك."
+  },
+  {
+   "en": "renewed",
+   "ar": "متجدد (مستجد)",
+   "example_en": "The government announced a renewed commitment to education reform.",
+   "example_ar": "أعلنت الحكومة عن تجدد الالتزام بإصلاح التعليم."
+  },
+  {
+   "en": "action",
+   "ar": "عمل (إجراء عسكري)",
+   "example_en": "The UN warned of possible action if the ceasefire fails.",
+   "example_ar": "حذرت الأمم المتحدة من احتمال اتخاذ عمل إذا فشل وقف إطلاق النار."
+  },
+  {
+   "en": "military",
+   "ar": "عسكري (متعلق بالجيش)",
+   "example_en": "Military exercises were conducted along the coastal region.",
+   "example_ar": "أُجريت تمارين عسكرية على طول المنطقة الساحلية."
+  }
+ ],
+ "glossary": {
+  "0": {
+   "action": "عمل",
+   "after": "بعد",
+   "against": "ضد",
+   "and": "و",
+   "are": "يكونون",
+   "attacks": "هجمات",
+   "authorities": "سلطات",
+   "before": "قبل",
+   "between": "بين",
+   "bookend": "يحدّ",
+   "ceasefires": "هدنات إطلاق النار",
+   "chooses": "يختار",
+   "civilians": "مدنيون",
+   "ensure": "يضمن",
+   "fears": "مخاوف",
+   "five": "خمسة",
+   "for": "لـ",
+   "foreign": "أجنبي",
+   "get": "يحصل",
+   "host": "يستضيف",
+   "iran": "إيران",
+   "its": "خاصته",
+   "leaving": "يترك",
+   "military": "عسكري",
+   "ministers": "وزراء",
+   "nations": "دول",
+   "no": "لا",
+   "of": "من",
+   "regional": "إقليمي",
+   "relief": "إغاثة",
+   "renewed": "متجدد",
+   "respite": "راحة",
+   "rising": "متصاعد",
+   "russia": "روسيا",
+   "say": "يقول",
+   "says": "يقول",
+   "security": "أمن",
+   "soldiers": "جنود",
+   "strategically": "استراتيجياً",
+   "talks": "محادثات",
+   "targets": "أهداف",
+   "tehran": "طهران",
+   "tensions": "توترات",
+   "that": "أن",
+   "the": "ال"
+  },
+  "1": {
+   "timed": "مُحدَّد الوقت",
+   "to": "إلى",
+   "ukraine": "أوكرانيا",
+   "ukrainian": "أوكراني",
+   "us": "الولايات المتحدة",
+   "washington": "واشنطن",
+   "will": "سوف",
+   "with": "مع",
+   "without": "بدون"
+  }
+ },
+ "exercises": [
+  {
+   "question": "According to the Ukrainian authorities, why does Russia time its attacks around ceasefires?",
+   "question_ar": "وفقًا للسلطات الأوكرانية، لماذا يوقيت روسيا هجماتها حول وقف إطلاق النار؟",
+   "options": [
+    "To maximize territorial gains",
+    "To ensure civilians and soldiers receive no relief",
+    "To test new weapons systems",
+    "To comply with international law"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What is the main purpose of Iran hosting foreign ministers from five nations?",
+   "question_ar": "ما هو الهدف الرئيسي من استضافة إيران لوزراء خارجيات من خمس دول؟",
+   "options": [
+    "To negotiate trade agreements",
+    "To discuss regional security",
+    "To plan a joint space mission",
+    "To organize a cultural festival"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "What tension is highlighted in the text regarding Iran and the United States?",
+   "question_ar": "ما هو التوتر الذي يبرز في النص بخصوص إيران والولايات المتحدة؟",
+   "options": [
+    "Disagreements over climate policy",
+    "Fears of renewed US military action against Iran",
+    "Competition in renewable energy development",
+    "Disputes over internet censorship"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -578,6 +578,13 @@ def run(api_key: str, rss=fetch_rss, gemini=call_gemini, now: datetime | None = 
                 if "غير مسنود" in str(e):
                     raise
                 history.append(f"review groq: {e}"[:160])
+        # المراجع النهائي (OpenAI) للدرس كاملًا قبل الصوت والنشر؛ أي فشل/سقف ⇒ يبقى الدرس كما راجعه Gemini/Groq بلا انقطاع
+        import openai_review as orv
+        import reliability as rel
+        data, orep = orv.review(data, cands, day_s, lambda d: validate(d, cands, budget, original), draft, lp.save_draft,
+                                lambda msg: rel.checkpoint(msg, ["audio"]))
+        review["openai"] = orv.public_summary(orep)
+        print("مراجعة OpenAI:", json.dumps(review["openai"], ensure_ascii=False), flush=True)
         fails = [h[:140] for h in history if not h.endswith(": ok")]
         print("سجل المزوّدين (الإخفاقات فقط):", " | ".join(fails[-10:]) or "كل الطلبات نجحت من أول مزوّد", flush=True)
         data["_review"] = review

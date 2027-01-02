@@ -80,7 +80,7 @@
  "2027-01-02": {
   "attempts": 1,
   "last_start": "2027-01-02T14:00:49Z",
-  "last_end": "",
-  "outcome": "running"
+  "last_end": "2027-01-02T14:06:52Z",
+  "outcome": "published"
  }
 }

@@ -249,9 +249,36 @@
     }
    ],
    "audio": {
-    "stories": null,
-    "words": null,
-    "stories_ar": null
+    "stories": [
+     "audio/2027-01-02/intermediate/news-1.mp3",
+     "audio/2027-01-02/intermediate/news-2.mp3"
+    ],
+    "words": [
+     "audio/words/strikes.mp3",
+     "audio/words/forces.mp3",
+     "audio/2027-01-02/intermediate/words/word-03.mp3",
+     "audio/2026-12-13/intermediate/words/word-02.mp3",
+     "audio/words/air.mp3",
+     "audio/2026-11-23/words/word-16.mp3",
+     "audio/2027-01-02/intermediate/words/word-07.mp3",
+     "audio/2027-01-02/intermediate/words/word-08.mp3",
+     "audio/2027-01-02/intermediate/words/word-09.mp3",
+     "audio/2027-01-02/intermediate/words/word-10.mp3",
+     "audio/2027-01-02/intermediate/words/word-11.mp3",
+     "audio/2026-12-17/intermediate/words/word-13.mp3",
+     "audio/2027-01-02/intermediate/words/word-13.mp3",
+     "audio/words/site.mp3",
+     "audio/2026-11-29/intermediate/words/word-03.mp3",
+     "audio/words/response.mp3",
+     "audio/2027-01-02/intermediate/words/word-17.mp3",
+     "audio/2026-12-29/intermediate/words/word-12.mp3",
+     "audio/2026-12-01/beginner/words/word-08.mp3",
+     "audio/2027-01-02/intermediate/words/word-20.mp3"
+    ],
+    "stories_ar": [
+     "audio/2027-01-02/intermediate/news-1-ar.mp3",
+     "audio/2027-01-02/intermediate/news-2-ar.mp3"
+    ]
    },
    "generated_by": "gemini-free"
   }
@@ -279,7 +306,6 @@
    "usd": 0.026772
   }
  },
- "pending_audio": true,
  "stories": [
   {
    "topic": "الصراع العسكري",
@@ -523,8 +549,35 @@
   }
  ],
  "audio": {
-  "stories": null,
-  "words": null,
-  "stories_ar": null
+  "stories": [
+   "audio/2027-01-02/intermediate/news-1.mp3",
+   "audio/2027-01-02/intermediate/news-2.mp3"
+  ],
+  "words": [
+   "audio/words/strikes.mp3",
+   "audio/words/forces.mp3",
+   "audio/2027-01-02/intermediate/words/word-03.mp3",
+   "audio/2026-12-13/intermediate/words/word-02.mp3",
+   "audio/words/air.mp3",
+   "audio/2026-11-23/words/word-16.mp3",
+   "audio/2027-01-02/intermediate/words/word-07.mp3",
+   "audio/2027-01-02/intermediate/words/word-08.mp3",
+   "audio/2027-01-02/intermediate/words/word-09.mp3",
+   "audio/2027-01-02/intermediate/words/word-10.mp3",
+   "audio/2027-01-02/intermediate/words/word-11.mp3",
+   "audio/2026-12-17/intermediate/words/word-13.mp3",
+   "audio/2027-01-02/intermediate/words/word-13.mp3",
+   "audio/words/site.mp3",
+   "audio/2026-11-29/intermediate/words/word-03.mp3",
+   "audio/words/response.mp3",
+   "audio/2027-01-02/intermediate/words/word-17.mp3",
+   "audio/2026-12-29/intermediate/words/word-12.mp3",
+   "audio/2026-12-01/beginner/words/word-08.mp3",
+   "audio/2027-01-02/intermediate/words/word-20.mp3"
+  ],
+  "stories_ar": [
+   "audio/2027-01-02/intermediate/news-1-ar.mp3",
+   "audio/2027-01-02/intermediate/news-2-ar.mp3"
+  ]
  }
 }

@@ -1,7 +1,9 @@
 {
  "version": 1,
- "total_spent_usd": 0.0,
- "months": {},
+ "total_spent_usd": 0.003854,
+ "months": {
+  "2027-01": 0.003854
+ },
  "days": {
   "2027-01-01": {
    "requests": 1,
@@ -10,15 +12,20 @@
    ]
   }
  },
- "reservations": {
-  "2027-01-01#1": {
-   "usd": 0.043146,
-   "month": "2027-01",
-   "digest": "check-0ad9d201e38001fb9ccd-2027-01-01",
-   "at": "2027-01-01T22:04:34-05:00"
+ "reservations": {},
+ "calls": [
+  {
+   "status": "check",
+   "input_tokens": 647,
+   "cached_tokens": 0,
+   "output_tokens": 256,
+   "reasoning_tokens": 0,
+   "tier": "default",
+   "day": "2027-01-01",
+   "id": "2027-01-01#1",
+   "usd": 0.003854
   }
- },
- "calls": [],
+ ],
  "locked": "",
  "last_error": ""
 }

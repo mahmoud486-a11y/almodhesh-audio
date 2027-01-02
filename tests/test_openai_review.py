@@ -292,11 +292,21 @@ class PipelineIntegrationTests(unittest.TestCase):
         self.assertIn(lesson["review"]["model"], ("groq:openai/gpt-oss-120b", "groq"))    # المراجعة المجانية بقيت
         self.assertEqual(len(lesson["levels"]["intermediate"]["stories"]), 6)
 
-    def test_disabled_feature_makes_no_request_and_default_config_is_disabled_until_live_test(self):
+    def test_disabled_feature_makes_no_request(self):
         def http(*a, **k):
             raise AssertionError("no request allowed")
         path = self.run_day(http, enabled=False)
         self.assertEqual(json.loads(path.read_text(encoding="utf-8"))["review"]["openai"]["status"], "skipped")
+
+
+class ProductionConfigTests(unittest.TestCase):
+    def test_enabled_after_live_check_with_standard_tier_only(self):
+        cfg = orv.config()
+        self.assertTrue(cfg["enabled"])
+        self.assertNotIn("service_tier", json.dumps(orv.build_request(cfg, {"stories": []})[0]))
+        led = json.loads((ROOT / "audio/openai-ledger.json").read_text(encoding="utf-8"))
+        self.assertLessEqual(led["total_spent_usd"], 4.50)
+        self.assertEqual(led["reservations"], {})
 
 
 class SecurityTests(unittest.TestCase):

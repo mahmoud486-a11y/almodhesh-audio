@@ -3772,6 +3772,603 @@
      "a": "أود طلب كوب من الشاي، من فضلك."
     }
    }
+  },
+  "2027-01-02": {
+   "0": {
+    "strikes": {
+     "m": "ضربات جوية",
+     "e": "Air strikes damaged several military targets during the overnight conflict.",
+     "a": "ألحقت الضربات الجوية أضراراً بعدة أهداف عسكرية خلال النزاع الذي حدث الليلة الماضية."
+    },
+    "hit": {
+     "m": "أصابت / ضربت",
+     "e": "A strong storm hit the coastal area early this morning.",
+     "a": "ضربت عاصفة قوية المنطقة الساحلية في وقت مبكر من صباح اليوم."
+    },
+    "cities": {
+     "m": "مدن",
+     "e": "Many large cities offer great public transportation systems for residents.",
+     "a": "تقدم العديد من المدن الكبيرة أنظمة نقل عام رائعة للسكان."
+    },
+    "forces": {
+     "m": "قوات",
+     "e": "Security forces guarded the main entrance of the government building.",
+     "a": "حرست القوات الأمنية المدخل الرئيسي لمبنى الحكومة."
+    },
+    "carried": {
+     "m": "نفذت",
+     "e": "The team carried out the new project ahead of schedule.",
+     "a": "نفذ الفريق المشروع الجديد قبل الموعد المحدد."
+    },
+    "causing": {
+     "m": "متسببة في",
+     "e": "Heavy rain fell for hours, causing severe flooding in streets.",
+     "a": "هطلت أمطار غزيرة لساعات، مسببة فيضانات شديدة في شوارع المدينة."
+    },
+    "explosions": {
+     "m": "انفجارات",
+     "e": "Witnesses reported hearing two loud explosions near the industrial zone.",
+     "a": "أفاد شهود عيان بسماع انفجارين مدويين بالقرب من المنطقة الصناعية."
+    },
+    "activating": {
+     "m": "تفعيل",
+     "e": "Pressing this button starts activating the home security alarm system.",
+     "a": "الضغط على هذا الزر يبدأ تفعيل نظام إنذار الأمان المنزلي."
+    },
+    "air": {
+     "m": "جوي",
+     "e": "The country upgraded its air defense system to protect its airspace.",
+     "a": "طورت الدولة نظام الدفاع الجوي لديها لحماية مجالها الجوي."
+    },
+    "deployed": {
+     "m": "نشرت / وضعت",
+     "e": "The company deployed extra support staff to handle customer calls.",
+     "a": "نشرت الشركة موظفي دعم إضافيين للتعامل مع مكالمات العملاء."
+    },
+    "island": {
+     "m": "جزيرة",
+     "e": "They spent their summer vacation on a quiet tropical island.",
+     "a": "قضوا إجازتهم الصيفية في جزيرة استوائية هادئة."
+    },
+    "us": {
+     "m": "الولايات المتحدة",
+     "e": "The US economy added thousands of new jobs last quarter.",
+     "a": "أضاف اقتصاد الولايات المتحدة آلاف الوظائف الجديدة في الربع الماضي."
+    },
+    "israeli": {
+     "m": "إسرائيلي",
+     "e": "The company established a new partnership with an Israeli technology firm.",
+     "a": "أنشأت الشركة شراكة جديدة مع شركة تكنولوجيا إسرائيلية."
+    },
+    "iranian": {
+     "m": "إيراني",
+     "e": "The museum features an impressive collection of traditional Iranian carpets.",
+     "a": "يضم الفندق مجموعة رائعة من السجاد الإيراني التقليدي."
+    },
+    "tehran": {
+     "m": "طهران",
+     "e": "Tehran is the crowded capital city of Iran.",
+     "a": "طهران هي العاصمة المزدحمة لإيران."
+    },
+    "mashhad": {
+     "m": "مشهد",
+     "e": "Mashhad is a major religious and historic city in Iran.",
+     "a": "مشهد هي مدينة دينية وتاريخية رئيسية في إيران."
+    },
+    "isfahan": {
+     "m": "أصفهان",
+     "e": "Isfahan is known for its beautiful historic architecture and squares.",
+     "a": "تشتهر أصفهان بفتونها المعمارية التاريخية الجميلة وميادينها."
+    },
+    "bomb": {
+     "m": "قنبلة",
+     "e": "Police safely disarmed the unexploded bomb found near the road.",
+     "a": "أبطلت الشرطة بسلام مفعول القنبلة غير المنفجرة التي وُجدت بالقرب من الطريق."
+    },
+    "strait": {
+     "m": "مضيق",
+     "e": "The narrow strait links two large bodies of open sea water.",
+     "a": "يربط المضيق الضيق بين مساحتين كبيرتين من مياه البحر المفتوحة."
+    },
+    "hormuz": {
+     "m": "هرمز",
+     "e": "Hormuz is a vital maritime route for international oil transport.",
+     "a": "هرمز مسار بحري حيوي لنقل النفط الدولي."
+    },
+    "and": {
+     "m": "و",
+     "e": "She bought coffee and a fresh sandwich for lunch today.",
+     "a": "اشترت قهوة وشطيرة طازجة للغداء اليوم."
+    },
+    "out": {
+     "m": "خارجاً (جزء من carried out)",
+     "e": "The research team carried out several experiments to test the idea.",
+     "a": "نفّذ فريق البحث عدة تجارب لاختبار الفكرة."
+    },
+    "that": {
+     "m": "التي / الذي",
+     "e": "The car that he bought last week runs very smoothly.",
+     "a": "السيارة التي اشتراها الأسبوع الماضي تعمل بسلاسة شديدة."
+    },
+    "the": {
+     "m": "الـ (أداة تعريف)",
+     "e": "The museum closes early on Sundays during the winter season.",
+     "a": "يغلق المفهوم أبوابه مبكراً يوم الأحد خلال فصل الشتاء."
+    },
+    "also": {
+     "m": "أيضاً",
+     "e": "He likes tennis and he also plays basketball on weekends.",
+     "a": "هو يحب التنس ويلعب أيضاً كرة السلة في عطلات نهاية الأسبوع."
+    },
+    "of": {
+     "m": "من / الخاص بـ",
+     "e": "She drank a cup of hot tea before going out.",
+     "a": "شربت كوباً من الشاي الساخن قبل الخروج."
+    },
+    "all": {
+     "m": "كل / جميع",
+     "e": "All students must complete their registration before next Monday.",
+     "a": "يجب على جميع الطلاب إكمال تسجيلهم قبل يوم الاثنين القادم."
+    },
+    "on": {
+     "m": "على / في",
+     "e": "He placed the keys on the kitchen table yesterday evening.",
+     "a": "وضع المفاتيح على طاولة المطبخ مساء أمس."
+    },
+    "an": {
+     "m": "أداة تنكير",
+     "e": "She spent an hour reading her favorite book this afternoon.",
+     "a": "قضت ساعة في قراءة كتابها المفضل بعد ظهر اليوم."
+    },
+    "in": {
+     "m": "في",
+     "e": "They live in a quiet neighborhood near the city center.",
+     "a": "يعيشون في حي هادئ بالقرب من وسط المدينة."
+    },
+    "mother": {
+     "m": "أم (الأكبر من نوعها)",
+     "e": "We got stuck in the mother of all traffic jams yesterday.",
+     "a": "علقنا في أكبر ازدحام مروري على الإطلاق يوم أمس."
+    }
+   },
+   "1": {
+    "says": {
+     "m": "تقول / تصرح",
+     "e": "The news report says that local weather will improve tomorrow.",
+     "a": "يقول التقرير الإخباري إن الطقس المحلي سيتحسن غداً."
+    },
+    "targeted": {
+     "m": "استهدفت",
+     "e": "The advertising campaign targeted young professionals looking for affordable housing.",
+     "a": "استهدفت الحملة الإعلانية المهنيين الشباب الذين يبحثون عن سكن بأسعار معقولة."
+    },
+    "bases": {
+     "m": "قواعد",
+     "e": "The army maintains military bases across several strategic global regions.",
+     "a": "يحتفظ الجيش بقواعد عسكرية عبر عدة مناطق استراتيجية عالمية."
+    },
+    "said": {
+     "m": "قال",
+     "e": "The manager said we can start the meeting right now.",
+     "a": "قال المدير إن بإمكاننا بدء الاجتماع الآن."
+    },
+    "radar": {
+     "m": "رادار",
+     "e": "The airport installed a new radar to track arriving flights.",
+     "a": "ثبّت المطار رادارًا جديدًا لتتبع الرحلات الجوية القادمة."
+    },
+    "site": {
+     "m": "موقع",
+     "e": "Engineers visited the construction site to inspect the building foundations.",
+     "a": "زار المهندسون موقع البناء لفحص أساسات المبنى."
+    },
+    "four": {
+     "m": "أربعة",
+     "e": "She bought four fresh apples from the local farmers market.",
+     "a": "اشترت أربع تفاحات طازجة من سوق المزارعين المحلي."
+    },
+    "countries": {
+     "m": "دول / بلدان",
+     "e": "Representatives from several European countries attended the regional trade summit.",
+     "a": "حضر ممثلون من عدة دول أوروبية القمة التجارية الإقليمية."
+    },
+    "response": {
+     "m": "ردًا على / استجابة",
+     "e": "The company raised wages in response to growing employee demands.",
+     "a": "رفعت الشركة الأجور استجابة لمطالب الموظفين المتزايدة."
+    },
+    "strikes": {
+     "m": "ضربات / هجمات",
+     "e": "Military strikes were launched against strategic positions across the border.",
+     "a": "شُنّت ضربات عسكرية ضد مواقع استراتيجية عبر الحدود."
+    },
+    "top": {
+     "m": "رفيع المستوى / كبير",
+     "e": "A top company executive addressed the employees during the annual meeting.",
+     "a": "ألقى مسؤول رفيع في الشركة كلمة أمام الموظفين خلال الاجتماع السنوي."
+    },
+    "security": {
+     "m": "أمني",
+     "e": "Airport security checked all passenger bags carefully before boarding.",
+     "a": "فحص أمن المطار جميع حقائب الركاب بعناية قبل الصعود إلى الطائرة."
+    },
+    "official": {
+     "m": "مسؤول",
+     "e": "A government official confirmed that the new policy takes effect tomorrow.",
+     "a": "أكد مسؤول حكومي أن السياسة الجديدة ستدخل حيز التنفيذ غداً."
+    },
+    "vowed": {
+     "m": "تعهد / توعد",
+     "e": "The mayor vowed to improve public safety throughout the city.",
+     "a": "تعهد العمدة بتحسين السلامة العامة في جميع أنحاء المدينة."
+    },
+    "unprecedented": {
+     "m": "غير مسبوق",
+     "e": "The city experienced an unprecedented growth in international tourism this year.",
+     "a": "شهدت المدينة نموًا غير مسبوق في السياحة الدولية هذا العام."
+    },
+    "retaliation": {
+     "m": "انتقام / رد انتقامي",
+     "e": "The nation threatened economic retaliation after new trade tariffs were imposed.",
+     "a": "هددت الدولة برد انتقامي اقتصادي بعد فرض رسوم جمركية جديدة."
+    },
+    "against": {
+     "m": "ضد",
+     "e": "The team played well in their championship game against rivals.",
+     "a": "لعب الفريق جيداً في مباراة البطولة ضد منافسيه."
+    },
+    "iran's": {
+     "m": "الخاص بـ إيران",
+     "e": "Iran's oil export revenue increased significantly over the past year.",
+     "a": "ارتفعت عائدات تصدير النفط في إيران بشكل كبير خلال العام الماضي."
+    },
+    "irgc": {
+     "m": "الحرس الثوري الإيراني",
+     "e": "The IRGC plays a key role in Iran's military strategy.",
+     "a": "يلعب الحرس الثوري الإيراني دورًا رئيسيًا في الاستراتيجية العسكرية لإيران."
+    },
+    "us": {
+     "m": "الولايات المتحدة",
+     "e": "Many international students choose to study in the US every year.",
+     "a": "يختار العديد من الطلاب الدوليين الدراسة في الولايات المتحدة كل عام."
+    },
+    "gulf": {
+     "m": "الخليج",
+     "e": "Several commercial vessels navigate through the Gulf trade routes daily.",
+     "a": "تبحر عدة سفن تجارية عبر ممرات الخليج التجارية يومياً."
+    },
+    "israel": {
+     "m": "إسرائيل",
+     "e": "The conference brought together diplomats from Israel and neighboring countries.",
+     "a": "جمعت المؤتمر دبلوماسيين من إسرائيل والدول المجاورة."
+    },
+    "it": {
+     "m": "هو / هي (غير العاقل)",
+     "e": "The computer stopped working because it needs a battery update.",
+     "a": "توقف الكمبيوتر عن العمل لأنه يحتاج إلى تحديث البطارية."
+    },
+    "in": {
+     "m": "في",
+     "e": "We spent three days relaxing in a beautiful seaside resort.",
+     "a": "قضينا ثلاثة أيام في الاسترخاء في منتجع ساحلي جميل."
+    },
+    "the": {
+     "m": "الـ (أداة تعريف)",
+     "e": "The company announced a new chief manager this morning.",
+     "a": "أعلنت الشركة عن مدير رئيسي جديد هذا الصباح."
+    },
+    "and": {
+     "m": "و",
+     "e": "He likes playing soccer and swimming during summer breaks.",
+     "a": "يحب لعب كرة القدم والسباحة خلال عطلات الصيف."
+    },
+    "a": {
+     "m": "أداة تنكير",
+     "e": "She ordered a cold drink while waiting for the train.",
+     "a": "طلبت مشروباً بارداً أثناء انتظار القطار."
+    },
+    "to": {
+     "m": "لـ / إلى",
+     "e": "They drove to the shopping mall to buy groceries.",
+     "a": "قادوا السيارة إلى مركز التسوق لشراء المستلزمات الغذائية."
+    },
+    "an": {
+     "m": "أداة تنكير",
+     "e": "He applied for an open position at the accounting firm.",
+     "a": "تقدم بطلب للحصول على وظيفة شاغرة في شركة المحاسبة."
+    }
+   }
+  },
+  "2027-01-01": {
+   "0": {
+    "attacks": {
+     "m": "هجمات",
+     "e": "Cyber attacks on corporate servers have increased dramatically this month.",
+     "a": "زادت الهجمات الإلكترونية على خوادم الشركات بشكل كبير هذا الشهر."
+    },
+    "ceasefires": {
+     "m": "وقف إطلاق النار",
+     "e": "International diplomats worked hard to negotiate stable ceasefires between forces.",
+     "a": "عمل الدبلوماسيون الدوليون بجد للتفاوض على اتفاقيات وقف إطلاق نار مستقرة."
+    },
+    "says": {
+     "m": "تقول",
+     "e": "She says that learning English opens up new job opportunities.",
+     "a": "هي تقول إن تعلم اللغة الإنجليزية يفتح فرص عمل جديدة."
+    },
+    "authorities": {
+     "m": "السلطات",
+     "e": "Local authorities closed the park for scheduled maintenance work today.",
+     "a": "أغلقت السلطات المحلية الحديقة لإجراء أعمال الصيانة المجدولة اليوم."
+    },
+    "say": {
+     "m": "يقولون / تؤكد",
+     "e": "Experts say that regular exercise helps reduce daily mental stress.",
+     "a": "يقول الخبراء إن التمرين المنتظم يساعد على تقليل التوتر النفسي اليومي."
+    },
+    "chooses": {
+     "m": "تختار",
+     "e": "She always chooses healthy options when ordering food at restaurants.",
+     "a": "هي تختار دائماً خيارات صحية عند طلب الطعام في المطاعم."
+    },
+    "targets": {
+     "m": "أهداف",
+     "e": "The army identified several high-value military targets in enemy territory.",
+     "a": "حدد الجيش عدة أهداف عسكرية عالية القيمة في أراضي العدو."
+    },
+    "strategically": {
+     "m": "بشكل استراتيجي",
+     "e": "The stores were placed strategically near busy public transportation hubs.",
+     "a": "وُضِعت المتاجر بشكل استراتيجي بالقرب من مراكز النقل العام المزدحمة."
+    },
+    "ensure": {
+     "m": "ضمان / يضمن",
+     "e": "Please check the document to ensure all details are correct.",
+     "a": "يرجى مراجعة الوثيقة لضمان أن جميع التفاصيل صحيحة."
+    },
+    "civilians": {
+     "m": "المدنيون",
+     "e": "Aid organizations provided food and medical supplies to helpless civilians.",
+     "a": "قدمت منظّمات الإغاثة الغذاء والمستلزمات الطبية للمدنيين العزل."
+    },
+    "soldiers": {
+     "m": "الجنود",
+     "e": "The brave soldiers defended their position despite facing difficult conditions.",
+     "a": "دافع الجنود الشجعان عن موقعهم على الرغم من مواجهة ظروف صعبة."
+    },
+    "get": {
+     "m": "يحصلون على / يتلقون",
+     "e": "Patients hope to get fast relief after taking the medication.",
+     "a": "يأمل المرضى في الحصول على راحة سريعة بعد تناول الدواء."
+    },
+    "relief": {
+     "m": "راحة / تخفيف",
+     "e": "The warm soup offered instant relief from his sore throat.",
+     "a": "قُدّم الحساء الساخن راحة فورية لآلام حلقه."
+    },
+    "timed": {
+     "m": "موقوتة / محددة بوقت",
+     "e": "The product release was timed perfectly to match peak demand.",
+     "a": "تم توقيت إطلاق المنتج بشكل مثالي ليتناسب مع ذروة الطلب."
+    },
+    "bookend": {
+     "m": "تأطير / الإحاطة بـ",
+     "e": "Two huge trees bookend the long driveway leading home.",
+     "a": "تحيط شجرتان ضخمتان بمدخل السيارة الطويل المؤدي إلى المنزل."
+    },
+    "leaving": {
+     "m": "تاركةً / مما يترك",
+     "e": "The storm damaged power lines, leaving thousands without electricity.",
+     "a": "ألحقت العاصفة أضراراً بخطوط الطاقة، مما ترك الآلاف دون كهرباء."
+    },
+    "without": {
+     "m": "بدون / دون",
+     "e": "He completed the assignment successfully without any assistance from others.",
+     "a": "أكمل المهمة بنجاح دون أي مساعدة من الآخرين."
+    },
+    "respite": {
+     "m": "راحة / مهلة",
+     "e": "Working long shifts without any respite causes extreme physical exhaustion.",
+     "a": "العمل لنوبات طويلة دون أي راحة يسبب إرهاقاً بدنياً شديداً."
+    },
+    "russia": {
+     "m": "روسيا",
+     "e": "Russia stretches across vast territories in Europe and Asia.",
+     "a": "تمتد روسيا عبر أراضٍ شاسعة في أوروبا وآسيا."
+    },
+    "ukraine": {
+     "m": "أوكرانيا",
+     "e": "Ukraine exports large quantities of grain to international markets.",
+     "a": "تصدر أوكرانيا كميات كبيرة من حبوب القمح إلى الأسواق الدولية."
+    },
+    "ukrainian": {
+     "m": "أوكراني",
+     "e": "The restaurant serves traditional Ukrainian food like hot beet soup.",
+     "a": "يقدم المطعم أطعمة أوكرانية تقليدية مثل حساء الشمندر الساخن."
+    },
+    "before": {
+     "m": "قبل",
+     "e": "Finish your main homework before you go out to play.",
+     "a": "أنهِ واجبك المنزلي الرئيسي قبل أن تخرج للعب."
+    },
+    "and": {
+     "m": "و",
+     "e": "The store sells fresh fruits and vegetables every single morning.",
+     "a": "يبيع المتجر الفواكه والخضروات الطازجة كل صباح."
+    },
+    "after": {
+     "m": "بعد",
+     "e": "We went for a short walk after dinner last night.",
+     "a": "ذهبنا للمشي لفترة قصيرة بعد العشاء ليلة أمس."
+    },
+    "its": {
+     "m": "خاصته / خاصتها",
+     "e": "The cat cleaned its fur while sitting by the window.",
+     "a": "نظفت القطة فارها أثناء جلوسها بجانب النافذة."
+    },
+    "to": {
+     "m": "أن / لـ",
+     "e": "He wants to learn how to drive a car soon.",
+     "a": "هو يريد أن يتعلم كيفية قيادة السيارة قريباً."
+    },
+    "that": {
+     "m": "أنّ",
+     "e": "She believes that practice makes perfect in learning new skills.",
+     "a": "هي تعتقد أن الممارسة تؤدي إلى الإتقان في تعلم مهارات جديدة."
+    },
+    "no": {
+     "m": "لا / أي",
+     "e": "There is no excuse for missing important deadlines at work.",
+     "a": "لا يوجد أي عذر لتفويت المواعيد النهائية المهمة في العمل."
+    },
+    "the": {
+     "m": "الـ (أداة تعريف)",
+     "e": "The report outlines the financial goals for the upcoming year.",
+     "a": "يحدد التقرير الأهداف المالية للسنة القادمة."
+    },
+    "are": {
+     "m": "تكون / يُعَدّ",
+     "e": "These products are tested carefully for quality assurance before shipping.",
+     "a": "تُختبَر هذه المنتجات بعناية لضمان الجودة قبل الشحن."
+    }
+   },
+   "1": {
+    "host": {
+     "m": "تستضيف / يستضيف",
+     "e": "The city will host an international film festival next spring.",
+     "a": "ستستضيف المدينة مهرجاناً سينمائياً دولياً في الربيع القادم."
+    },
+    "foreign": {
+     "m": "خارجية / أجنبي",
+     "e": "Learning a foreign language improves memory and cognitive abilities.",
+     "a": "تعلم لغة أجنبية يحسن الذاكرة والقدرات الإدراكية."
+    },
+    "ministers": {
+     "m": "وزراء",
+     "e": "Foreign ministers gathered at the capital to discuss new trade policies.",
+     "a": "اجتمع وزراء الخارجية في العاصمة لمناقشة سياسات تجارية جديدة."
+    },
+    "regional": {
+     "m": "إقليمي",
+     "e": "The countries signed a regional agreement to boost economic trade.",
+     "a": "وقعت الدول اتفاقية إقليمية لتعزيز التجارة الاقتصادية."
+    },
+    "security": {
+     "m": "أمني",
+     "e": "National security remains a top priority for government officials everywhere.",
+     "a": "يظل الأمن القومي أولوية قصوى للمسؤولين الحكوميين في كل مكان."
+    },
+    "talks": {
+     "m": "محادثات / مفاوضات",
+     "e": "Peace talks resumed this week after months of delay.",
+     "a": "استُؤنفت محادثات السلام هذا الأسبوع بعد أشهر من التأخير."
+    },
+    "five": {
+     "m": "خمس",
+     "e": "He bought five different books to read during vacation.",
+     "a": "اشترى خمسة كتب مختلفة لقراءتها خلال العطلة."
+    },
+    "nations": {
+     "m": "دول / أمم",
+     "e": "Leaders of many nations gathered to discuss pressing global issues.",
+     "a": "اجتمع قادة العديد من الأمم لمناقشة القضايا العالمية الملحة."
+    },
+    "between": {
+     "m": "بين",
+     "e": "The partnership between the two companies created many new jobs.",
+     "a": "أنشأت الشراكة بين الشركتين العديد من الوظائف الجديدة."
+    },
+    "rising": {
+     "m": "متزايد / ارتفع",
+     "e": "Gas prices have been rising steadily over the past month.",
+     "a": "كانت أسعار البنزين ترتفع بثبات خلال الشهر الماضي."
+    },
+    "fears": {
+     "m": "مخاوف",
+     "e": "Rising oil prices created widespread economic fears among investors.",
+     "a": "أحدثت أسعار النفط المرتفعة مخاوف اقتصادية واسعة النطاق بين المستثمرين."
+    },
+    "renewed": {
+     "m": "متجدد / جديد",
+     "e": "The contract showed renewed interest in long-term business partnerships.",
+     "a": "أظهر العقد اهتماماً متجدداً بالشراكات التجارية طويلة الأجل."
+    },
+    "military": {
+     "m": "عسكري",
+     "e": "The government increased its annual military spending to modernize equipment.",
+     "a": "رفعت الحكومة إنفاقها العسكري السنوي لتحديث المعدات."
+    },
+    "action": {
+     "m": "عمل / إجراء",
+     "e": "Quick diplomatic action prevented the conflict from escalating further.",
+     "a": "منع الإجراء الدبلوماسي السريع النزاع من التصاعد أكثر."
+    },
+    "against": {
+     "m": "ضد",
+     "e": "Protesters spoke out against the proposed budget cuts yesterday.",
+     "a": "تحدث المحتجون ضد تخفيضات الميزانية المقترحة أمس."
+    },
+    "iran": {
+     "m": "إيران",
+     "e": "Iran has a rich history dating back thousands of years.",
+     "a": "تتمتع إيران بتاريخ غني يعود إلى آلاف السنين."
+    },
+    "tensions": {
+     "m": "توترات",
+     "e": "Political tensions cooled down after successful peace negotiations.",
+     "a": "هدأت التوترات السياسية بعد مفاوضات سلام ناجحة."
+    },
+    "washington": {
+     "m": "واشنطن",
+     "e": "Washington hosted the annual summit on international climate policy.",
+     "a": "استضافت واشنطن القمة السنوية حول سياسة المناخ الدولية."
+    },
+    "tehran": {
+     "m": "طهران",
+     "e": "Delegates traveled to Tehran to participate in regional discussions.",
+     "a": "سافر المندوبون إلى طهران للمشاركة في المناقشات الإقليمية."
+    },
+    "us": {
+     "m": "الولايات المتحدة",
+     "e": "The US government announced a new initiative to support renewable energy.",
+     "a": "أعلنت حكومة الولايات المتحدة عن مبادرة جديدة لدعم الطاقة المتجددة."
+    },
+    "to": {
+     "m": "أن / لـ",
+     "e": "They decided to travel overseas for their vacation this year.",
+     "a": "قرروا السفر إلى الخارج لقضاء إجازتهم هذا العام."
+    },
+    "for": {
+     "m": "لـ / لأجل",
+     "e": "This new tool is useful for fixing common household repairs.",
+     "a": "هذه الأداة الجديدة مفيدة لإصلاح الأعطال المنزلية الشائعة."
+    },
+    "will": {
+     "m": "سوف / سـ",
+     "e": "The team will start the project as soon as possible.",
+     "a": "يبدأ الفريق المشروع في أقرب وقت ممكن."
+    },
+    "of": {
+     "m": "من / لـ",
+     "e": "The end of the story surprised everyone in the classroom.",
+     "a": "نهاية القصة فاجأت الجميع في الفصل الدراسي."
+    },
+    "and": {
+     "m": "و",
+     "e": "He loves coffee and fresh pastries in the morning.",
+     "a": "يحب القهوة والمعجنات الطازجة في الصباح."
+    },
+    "are": {
+     "m": "تكون / آخذة في",
+     "e": "Interest rates are rising rapidly across the country this quarter.",
+     "a": "أسعار الفائدة ترتفع بسرعة في جميع أنحاء البلاد هذا الربع."
+    },
+    "with": {
+     "m": "مع / وسط",
+     "e": "He walked home with his friend after the class ended.",
+     "a": "مشى إلى المنزل مع صديقه بعد انتهاء الدرس."
+    }
+   }
   }
  }
 }

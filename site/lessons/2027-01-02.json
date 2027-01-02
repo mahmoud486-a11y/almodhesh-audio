@@ -1,0 +1,530 @@
+{
+ "key": "2027-01-02",
+ "date": "السبت، 2 يناير 2027",
+ "archive_date": "2 يناير 2027",
+ "archive_title": "أخبار الجزيرة الإنجليزية",
+ "default_level": "intermediate",
+ "levels": {
+  "intermediate": {
+   "stories": [
+    {
+     "topic": "الصراع العسكري",
+     "en": "US and Israeli strikes hit Iranian cities. US and Israeli forces carried out strikes that hit Tehran, Mashhad and Isfahan, causing explosions and activating air defence. The US also deployed the Mother of All Bomb on an Iranian island in the Strait of Hormuz.",
+     "ar": "ضربات أمريكية وإسرائيلية تستهدف مدناً إيرانية. شنّت القوات الأمريكية والإسرائيلية ضربات طالت طهران ومشهد وأصفهان، ما أدى إلى وقوع انفجارات واستنفار الدفاعات الجوية. كما استخدمت الولايات المتحدة قنبلة «أم القنابل» ضد جزيرة إيرانية في مضيق هرمز.",
+     "headline": "US and Israeli strikes hit Iranian cities",
+     "headline_ar": "ضربات أمريكية وإسرائيلية تستهدف مدناً إيرانية",
+     "summary": "US and Israeli forces carried out strikes that hit Tehran, Mashhad and Isfahan, causing explosions and activating air defence. The US also deployed the Mother of All Bomb on an Iranian island in the Strait of Hormuz.",
+     "summary_ar": "شنّت القوات الأمريكية والإسرائيلية ضربات طالت طهران ومشهد وأصفهان، ما أدى إلى وقوع انفجارات واستنفار الدفاعات الجوية. كما استخدمت الولايات المتحدة قنبلة «أم القنابل» ضد جزيرة إيرانية في مضيق هرمز.",
+     "source": "الجزيرة الإنجليزية · 2 يناير 2027",
+     "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount"
+    },
+    {
+     "topic": "العلاقات الدولية",
+     "en": "Iran’s IRGC says it targeted US bases in the Gulf. Iran's IRGC said it targeted US bases and a radar site in four Gulf countries in response to US‑Israel strikes. Iran’s top security official vowed an unprecedented retaliation against the US and Israel.",
+     "ar": "الحرس الثوري الإيراني يقول إنه استهدف قواعد أمريكية في الخليج. قال الحرس الثوري الإيراني إنه استهدف قواعد أمريكية وموقع رادار في 4 دول خليجية ردًا على الضربات الأمريكية والإسرائيلية. وتعهّد أعلى مسؤول أمني في إيران بردّ انتقامي غير مسبوق على الولايات المتحدة وإسرائيل.",
+     "headline": "Iran’s IRGC says it targeted US bases in the Gulf",
+     "headline_ar": "الحرس الثوري الإيراني يقول إنه استهدف قواعد أمريكية في الخليج",
+     "summary": "Iran's IRGC said it targeted US bases and a radar site in four Gulf countries in response to US‑Israel strikes. Iran’s top security official vowed an unprecedented retaliation against the US and Israel.",
+     "summary_ar": "قال الحرس الثوري الإيراني إنه استهدف قواعد أمريكية وموقع رادار في 4 دول خليجية ردًا على الضربات الأمريكية والإسرائيلية. وتعهّد أعلى مسؤول أمني في إيران بردّ انتقامي غير مسبوق على الولايات المتحدة وإسرائيل.",
+     "source": "الجزيرة الإنجليزية · 2 يناير 2027",
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+     "video_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation"
+    }
+   ],
+   "words": [
+    [
+     "strikes",
+     "ضربات (هجمات عسكرية)",
+     "The military carried out several strikes on the target yesterday.",
+     "نفّذت القوات عدة ضربات على الهدف أمس."
+    ],
+    [
+     "forces",
+     "قوات (جيش أو قوات مسلحة)",
+     "The peacekeeping forces arrived at the border early this morning.",
+     "وصلت قوات حفظ السلام إلى الحدود في الصباح الباكر."
+    ],
+    [
+     "carried",
+     "نفّذ (في تركيب «نفّذ ضربات»)",
+     "The team carried out the operation safely.",
+     "نفّذ الفريق العملية بأمان."
+    ],
+    [
+     "explosions",
+     "انفجارات",
+     "Witnesses reported loud explosions near the downtown area.",
+     "أفاد شهود بسماع دويّ انفجارات قرب وسط المدينة."
+    ],
+    [
+     "air",
+     "جوّي (في «الدفاع الجوي»)",
+     "The air defence system detected the incoming missile.",
+     "رصد نظام الدفاع الجوي الصاروخ القادم."
+    ],
+    [
+     "defence",
+     "دفاع (حماية)",
+     "The country's defence budget was increased this year.",
+     "زِيدَت ميزانية الدفاع في البلاد هذا العام."
+    ],
+    [
+     "bomb",
+     "قنبلة (سلاح)",
+     "A bomb was discovered and safely defused by the squad.",
+     "عثر الفريق المختص على قنبلة وأبطل مفعولها بأمان."
+    ],
+    [
+     "island",
+     "جزيرة (قطعة أرض محاطة بالماء)",
+     "The rescue team was sent to the remote island after the storm.",
+     "أُرسِل فريق الإنقاذ إلى الجزيرة النائية بعد العاصفة."
+    ],
+    [
+     "irgc",
+     "الحرس الثوري الإيراني (اختصار لاسمه بالإنجليزية)",
+     "The IRGC announced a new security protocol for the region.",
+     "أعلن الحرس الثوري الإيراني عن بروتوكول أمني جديد للمنطقة."
+    ],
+    [
+     "bases",
+     "قواعد (مواقع عسكرية)",
+     "Several bases were inspected for compliance with the treaty.",
+     "خضعت عدة قواعد للتفتيش للتحقق من الالتزام بالمعاهدة."
+    ],
+    [
+     "gulf",
+     "الخليج (المنطقة التي تقع فيها الدول الخليجية)",
+     "Tensions have risen in the Gulf after the recent incidents.",
+     "تصاعدت التوترات في الخليج بعد الحوادث الأخيرة."
+    ],
+    [
+     "targeted",
+     "استهدف (وجّه هجومًا إلى هدف محدد)",
+     "The rebels targeted the supply convoy during the night.",
+     "استهدف المتمردون قافلة الإمدادات خلال الليل."
+    ],
+    [
+     "radar",
+     "رادار (جهاز كشف)",
+     "The radar detected an unknown aircraft approaching the airspace.",
+     "كشف الرادار طائرة غير معروفة تقترب من المجال الجوي."
+    ],
+    [
+     "site",
+     "موقع (مكان)",
+     "Investigators secured the site where the explosion occurred.",
+     "أمّن المحققون الموقع الذي وقع فيه الانفجار."
+    ],
+    [
+     "countries",
+     "دول",
+     "Eight countries signed the environmental agreement last week.",
+     "وقّعت ثماني دول الاتفاقية البيئية الأسبوع الماضي."
+    ],
+    [
+     "response",
+     "ردّ (على هجوم سابق)",
+     "The government's response was swift and decisive.",
+     "كان رد الحكومة سريعًا وحاسمًا."
+    ],
+    [
+     "unprecedented",
+     "غير مسبوق (ليس له سابقة)",
+     "The flood caused unprecedented damage to the region.",
+     "تسبّب الفيضان في أضرار غير مسبوقة في المنطقة."
+    ],
+    [
+     "retaliation",
+     "ردّ انتقامي",
+     "The attack was seen as retaliation for the earlier raid.",
+     "عُدَّ الهجوم رداً انتقامياً على الغارة السابقة."
+    ],
+    [
+     "official",
+     "مسؤول (شخص يشغل منصبًا رسميًا)",
+     "The official confirmed the details of the new policy.",
+     "أكد المسؤول تفاصيل السياسة الجديدة."
+    ],
+    [
+     "vowed",
+     "تعهد (أعلن عزمًا)",
+     "The leader vowed to protect the nation's sovereignty.",
+     "تعهد الزعيم بحماية سيادة الأمة."
+    ]
+   ],
+   "translations": {
+    "a": "أداة نكرة",
+    "activating": "تفعيل",
+    "against": "ضد",
+    "air": "جوّي (في «الدفاع الجوي»)",
+    "all": "جميع (في لقب «أم القنابل»)",
+    "also": "أيضًا",
+    "an": "أداة نكرة",
+    "and": "و",
+    "bases": "قواعد",
+    "bomb": "قنبلة",
+    "carried": "نفّذ (مع الأداة المكمّلة في تركيب «نفّذ ضربات»)",
+    "causing": "مما أدى إلى",
+    "cities": "مدن",
+    "countries": "دول",
+    "defence": "دفاع",
+    "deployed": "استخدم (السلاح)",
+    "explosions": "انفجارات",
+    "forces": "قوات",
+    "four": "أربعة",
+    "gulf": "الخليج",
+    "hit": "ضرب",
+    "hormuz": "هرموز",
+    "in": "في",
+    "iran's": "إيران",
+    "iranian": "إيراني",
+    "iran’s": "إيران",
+    "irgc": "الحرس الثوري الإيراني",
+    "isfahan": "أصفهان",
+    "island": "جزيرة",
+    "israel": "إسرائيل",
+    "israeli": "إسرائيلي",
+    "it": "ضمير يعود على الحرس الثوري الإيراني",
+    "mashhad": "مشهد",
+    "mother": "أمّ (في لقب «أم القنابل»)",
+    "of": "تدلّ على الإضافة في «أم القنابل»",
+    "official": "مسؤول",
+    "on": "على",
+    "out": "جزء من تركيب بمعنى «نفّذ»، ولا تُترجم منفردة",
+    "radar": "رادار",
+    "response": "ردّ",
+    "retaliation": "ردّ انتقامي",
+    "said": "قال",
+    "says": "يقول",
+    "security": "أمن",
+    "site": "موقع",
+    "strait": "مضيق",
+    "strikes": "ضربات",
+    "targeted": "استهدف",
+    "tehran": "طهران",
+    "that": "التي (اسم موصول يعود على الضربات)",
+    "the": "الـ",
+    "to": "على (في سياق الردّ على الضربات)",
+    "top": "الأعلى رتبةً (في سياق المسؤول الأمني)",
+    "unprecedented": "غير مسبوق",
+    "us": "الولايات المتحدة",
+    "us‑israel": "الولايات المتحدة وإسرائيل",
+    "vowed": "تعهد"
+   },
+   "exercises": [
+    {
+     "question": "Which Iranian cities were reported to have been hit by US and Israeli strikes?",
+     "question_ar": "ما المدن الإيرانية التي أفادت التقارير بأنها تعرّضت لضربات أمريكية وإسرائيلية؟",
+     "options": [
+      "Tehran, Mashhad, Isfahan",
+      "Shiraz, Qom, Tabriz",
+      "Ahvaz, Kermanshah, Rasht",
+      "Bandar Abbas, Yazd, Ardabil"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What weapon did the US use against an Iranian island in the Strait of Hormuz?",
+     "question_ar": "ما السلاح الذي استخدمته الولايات المتحدة ضد جزيرة إيرانية في مضيق هرمز؟",
+     "options": [
+      "Mother of All Bombs",
+      "Tomahawk cruise missile",
+      "Patriot missile system",
+      "F-35 fighter jets"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What did Iran’s IRGC say it targeted in response to US and Israeli strikes?",
+     "question_ar": "ما الأهداف التي قال الحرس الثوري الإيراني إنه استهدفها ردًا على الضربات الأمريكية والإسرائيلية؟",
+     "options": [
+      "US bases and a radar site in four Gulf countries",
+      "Oil refineries in Saudi Arabia",
+      "Naval vessels in the Red Sea",
+      "Airfields in Turkey"
+     ],
+     "answer": 0
+    }
+   ],
+   "audio": {
+    "stories": null,
+    "words": null,
+    "stories_ar": null
+   },
+   "generated_by": "gemini-free"
+  }
+ },
+ "generated": {
+  "by": "gemini-free",
+  "source": "Al Jazeera English RSS titles and descriptions",
+  "selection": {
+   "basis": "official RSS + video indicators",
+   "programme_coverage": "unverified"
+  },
+  "at": "2027-01-02T14:06:35Z"
+ },
+ "review": {
+  "corrections": 7,
+  "issues": [],
+  "status": "done",
+  "model": "gemini-3.5-flash",
+  "openai": {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "status": "done",
+   "corrections": 39,
+   "rejected": 2,
+   "usd": 0.026772
+  }
+ },
+ "pending_audio": true,
+ "stories": [
+  {
+   "topic": "الصراع العسكري",
+   "en": "US and Israeli strikes hit Iranian cities. US and Israeli forces carried out strikes that hit Tehran, Mashhad and Isfahan, causing explosions and activating air defence. The US also deployed the Mother of All Bomb on an Iranian island in the Strait of Hormuz.",
+   "ar": "ضربات أمريكية وإسرائيلية تستهدف مدناً إيرانية. شنّت القوات الأمريكية والإسرائيلية ضربات طالت طهران ومشهد وأصفهان، ما أدى إلى وقوع انفجارات واستنفار الدفاعات الجوية. كما استخدمت الولايات المتحدة قنبلة «أم القنابل» ضد جزيرة إيرانية في مضيق هرمز.",
+   "headline": "US and Israeli strikes hit Iranian cities",
+   "headline_ar": "ضربات أمريكية وإسرائيلية تستهدف مدناً إيرانية",
+   "summary": "US and Israeli forces carried out strikes that hit Tehran, Mashhad and Isfahan, causing explosions and activating air defence. The US also deployed the Mother of All Bomb on an Iranian island in the Strait of Hormuz.",
+   "summary_ar": "شنّت القوات الأمريكية والإسرائيلية ضربات طالت طهران ومشهد وأصفهان، ما أدى إلى وقوع انفجارات واستنفار الدفاعات الجوية. كما استخدمت الولايات المتحدة قنبلة «أم القنابل» ضد جزيرة إيرانية في مضيق هرمز.",
+   "source": "الجزيرة الإنجليزية · 2 يناير 2027",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount"
+  },
+  {
+   "topic": "العلاقات الدولية",
+   "en": "Iran’s IRGC says it targeted US bases in the Gulf. Iran's IRGC said it targeted US bases and a radar site in four Gulf countries in response to US‑Israel strikes. Iran’s top security official vowed an unprecedented retaliation against the US and Israel.",
+   "ar": "الحرس الثوري الإيراني يقول إنه استهدف قواعد أمريكية في الخليج. قال الحرس الثوري الإيراني إنه استهدف قواعد أمريكية وموقع رادار في 4 دول خليجية ردًا على الضربات الأمريكية والإسرائيلية. وتعهّد أعلى مسؤول أمني في إيران بردّ انتقامي غير مسبوق على الولايات المتحدة وإسرائيل.",
+   "headline": "Iran’s IRGC says it targeted US bases in the Gulf",
+   "headline_ar": "الحرس الثوري الإيراني يقول إنه استهدف قواعد أمريكية في الخليج",
+   "summary": "Iran's IRGC said it targeted US bases and a radar site in four Gulf countries in response to US‑Israel strikes. Iran’s top security official vowed an unprecedented retaliation against the US and Israel.",
+   "summary_ar": "قال الحرس الثوري الإيراني إنه استهدف قواعد أمريكية وموقع رادار في 4 دول خليجية ردًا على الضربات الأمريكية والإسرائيلية. وتعهّد أعلى مسؤول أمني في إيران بردّ انتقامي غير مسبوق على الولايات المتحدة وإسرائيل.",
+   "source": "الجزيرة الإنجليزية · 2 يناير 2027",
+   "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+   "video_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation"
+  }
+ ],
+ "words": [
+  [
+   "strikes",
+   "ضربات (هجمات عسكرية)",
+   "The military carried out several strikes on the target yesterday.",
+   "نفّذت القوات عدة ضربات على الهدف أمس."
+  ],
+  [
+   "forces",
+   "قوات (جيش أو قوات مسلحة)",
+   "The peacekeeping forces arrived at the border early this morning.",
+   "وصلت قوات حفظ السلام إلى الحدود في الصباح الباكر."
+  ],
+  [
+   "carried",
+   "نفّذ (في تركيب «نفّذ ضربات»)",
+   "The team carried out the operation safely.",
+   "نفّذ الفريق العملية بأمان."
+  ],
+  [
+   "explosions",
+   "انفجارات",
+   "Witnesses reported loud explosions near the downtown area.",
+   "أفاد شهود بسماع دويّ انفجارات قرب وسط المدينة."
+  ],
+  [
+   "air",
+   "جوّي (في «الدفاع الجوي»)",
+   "The air defence system detected the incoming missile.",
+   "رصد نظام الدفاع الجوي الصاروخ القادم."
+  ],
+  [
+   "defence",
+   "دفاع (حماية)",
+   "The country's defence budget was increased this year.",
+   "زِيدَت ميزانية الدفاع في البلاد هذا العام."
+  ],
+  [
+   "bomb",
+   "قنبلة (سلاح)",
+   "A bomb was discovered and safely defused by the squad.",
+   "عثر الفريق المختص على قنبلة وأبطل مفعولها بأمان."
+  ],
+  [
+   "island",
+   "جزيرة (قطعة أرض محاطة بالماء)",
+   "The rescue team was sent to the remote island after the storm.",
+   "أُرسِل فريق الإنقاذ إلى الجزيرة النائية بعد العاصفة."
+  ],
+  [
+   "irgc",
+   "الحرس الثوري الإيراني (اختصار لاسمه بالإنجليزية)",
+   "The IRGC announced a new security protocol for the region.",
+   "أعلن الحرس الثوري الإيراني عن بروتوكول أمني جديد للمنطقة."
+  ],
+  [
+   "bases",
+   "قواعد (مواقع عسكرية)",
+   "Several bases were inspected for compliance with the treaty.",
+   "خضعت عدة قواعد للتفتيش للتحقق من الالتزام بالمعاهدة."
+  ],
+  [
+   "gulf",
+   "الخليج (المنطقة التي تقع فيها الدول الخليجية)",
+   "Tensions have risen in the Gulf after the recent incidents.",
+   "تصاعدت التوترات في الخليج بعد الحوادث الأخيرة."
+  ],
+  [
+   "targeted",
+   "استهدف (وجّه هجومًا إلى هدف محدد)",
+   "The rebels targeted the supply convoy during the night.",
+   "استهدف المتمردون قافلة الإمدادات خلال الليل."
+  ],
+  [
+   "radar",
+   "رادار (جهاز كشف)",
+   "The radar detected an unknown aircraft approaching the airspace.",
+   "كشف الرادار طائرة غير معروفة تقترب من المجال الجوي."
+  ],
+  [
+   "site",
+   "موقع (مكان)",
+   "Investigators secured the site where the explosion occurred.",
+   "أمّن المحققون الموقع الذي وقع فيه الانفجار."
+  ],
+  [
+   "countries",
+   "دول",
+   "Eight countries signed the environmental agreement last week.",
+   "وقّعت ثماني دول الاتفاقية البيئية الأسبوع الماضي."
+  ],
+  [
+   "response",
+   "ردّ (على هجوم سابق)",
+   "The government's response was swift and decisive.",
+   "كان رد الحكومة سريعًا وحاسمًا."
+  ],
+  [
+   "unprecedented",
+   "غير مسبوق (ليس له سابقة)",
+   "The flood caused unprecedented damage to the region.",
+   "تسبّب الفيضان في أضرار غير مسبوقة في المنطقة."
+  ],
+  [
+   "retaliation",
+   "ردّ انتقامي",
+   "The attack was seen as retaliation for the earlier raid.",
+   "عُدَّ الهجوم رداً انتقامياً على الغارة السابقة."
+  ],
+  [
+   "official",
+   "مسؤول (شخص يشغل منصبًا رسميًا)",
+   "The official confirmed the details of the new policy.",
+   "أكد المسؤول تفاصيل السياسة الجديدة."
+  ],
+  [
+   "vowed",
+   "تعهد (أعلن عزمًا)",
+   "The leader vowed to protect the nation's sovereignty.",
+   "تعهد الزعيم بحماية سيادة الأمة."
+  ]
+ ],
+ "translations": {
+  "a": "أداة نكرة",
+  "activating": "تفعيل",
+  "against": "ضد",
+  "air": "جوّي (في «الدفاع الجوي»)",
+  "all": "جميع (في لقب «أم القنابل»)",
+  "also": "أيضًا",
+  "an": "أداة نكرة",
+  "and": "و",
+  "bases": "قواعد",
+  "bomb": "قنبلة",
+  "carried": "نفّذ (مع الأداة المكمّلة في تركيب «نفّذ ضربات»)",
+  "causing": "مما أدى إلى",
+  "cities": "مدن",
+  "countries": "دول",
+  "defence": "دفاع",
+  "deployed": "استخدم (السلاح)",
+  "explosions": "انفجارات",
+  "forces": "قوات",
+  "four": "أربعة",
+  "gulf": "الخليج",
+  "hit": "ضرب",
+  "hormuz": "هرموز",
+  "in": "في",
+  "iran's": "إيران",
+  "iranian": "إيراني",
+  "iran’s": "إيران",
+  "irgc": "الحرس الثوري الإيراني",
+  "isfahan": "أصفهان",
+  "island": "جزيرة",
+  "israel": "إسرائيل",
+  "israeli": "إسرائيلي",
+  "it": "ضمير يعود على الحرس الثوري الإيراني",
+  "mashhad": "مشهد",
+  "mother": "أمّ (في لقب «أم القنابل»)",
+  "of": "تدلّ على الإضافة في «أم القنابل»",
+  "official": "مسؤول",
+  "on": "على",
+  "out": "جزء من تركيب بمعنى «نفّذ»، ولا تُترجم منفردة",
+  "radar": "رادار",
+  "response": "ردّ",
+  "retaliation": "ردّ انتقامي",
+  "said": "قال",
+  "says": "يقول",
+  "security": "أمن",
+  "site": "موقع",
+  "strait": "مضيق",
+  "strikes": "ضربات",
+  "targeted": "استهدف",
+  "tehran": "طهران",
+  "that": "التي (اسم موصول يعود على الضربات)",
+  "the": "الـ",
+  "to": "على (في سياق الردّ على الضربات)",
+  "top": "الأعلى رتبةً (في سياق المسؤول الأمني)",
+  "unprecedented": "غير مسبوق",
+  "us": "الولايات المتحدة",
+  "us‑israel": "الولايات المتحدة وإسرائيل",
+  "vowed": "تعهد"
+ },
+ "exercises": [
+  {
+   "question": "Which Iranian cities were reported to have been hit by US and Israeli strikes?",
+   "question_ar": "ما المدن الإيرانية التي أفادت التقارير بأنها تعرّضت لضربات أمريكية وإسرائيلية؟",
+   "options": [
+    "Tehran, Mashhad, Isfahan",
+    "Shiraz, Qom, Tabriz",
+    "Ahvaz, Kermanshah, Rasht",
+    "Bandar Abbas, Yazd, Ardabil"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What weapon did the US use against an Iranian island in the Strait of Hormuz?",
+   "question_ar": "ما السلاح الذي استخدمته الولايات المتحدة ضد جزيرة إيرانية في مضيق هرمز؟",
+   "options": [
+    "Mother of All Bombs",
+    "Tomahawk cruise missile",
+    "Patriot missile system",
+    "F-35 fighter jets"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "What did Iran’s IRGC say it targeted in response to US and Israeli strikes?",
+   "question_ar": "ما الأهداف التي قال الحرس الثوري الإيراني إنه استهدفها ردًا على الضربات الأمريكية والإسرائيلية؟",
+   "options": [
+    "US bases and a radar site in four Gulf countries",
+    "Oil refineries in Saudi Arabia",
+    "Naval vessels in the Red Sea",
+    "Airfields in Turkey"
+   ],
+   "answer": 0
+  }
+ ],
+ "audio": {
+  "stories": null,
+  "words": null,
+  "stories_ar": null
+ }
+}

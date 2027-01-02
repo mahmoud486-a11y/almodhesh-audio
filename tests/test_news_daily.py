@@ -295,7 +295,8 @@ class DailyTests(unittest.TestCase):
                 raise nlz.Stop("down")
             return good_answer(self.cands)
         d = json.loads(self.run_daily(gem).read_text(encoding="utf-8"))
-        self.assertEqual(d["review"], {"status": "skipped"})
+        self.assertEqual(d["review"]["status"], "skipped")
+        self.assertEqual(d["review"]["openai"]["status"], "skipped")        # OpenAI معطّل افتراضيًا: لا طلب
 
     def test_review_non_arabic_corrections_are_ignored(self):
         def gem(t, k, **kw):

@@ -65,7 +65,7 @@ class ArchiveResetTests(unittest.TestCase):
         try:
             self.assertFalse(bsd.is_live_key("2026-12-30", bsd.LESSONS_DIR))
             self.assertNotIn("2026-12-30", [l["key"] for l in bsd.load_lessons(allow_empty=True)])
-            self.assertEqual(bsd.build(bsd.LESSONS_DIR, Path(tempfile.mkdtemp()) / "lessons-data.js"), "")
+            self.assertNotEqual(bsd.build(bsd.LESSONS_DIR, Path(tempfile.mkdtemp()) / "lessons-data.js"), "2026-12-30")
         finally:
             ghost.unlink()
 

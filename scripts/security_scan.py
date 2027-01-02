@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PATTERNS = [re.compile(p) for p in (r"AIza[0-9A-Za-z_\-]{35}", r"\bsk_[0-9a-f]{40,}\b", r"sk-ant-[0-9A-Za-z_\-]{20,}", r"xi-api-key['\"]?\s*[:=]\s*['\"][0-9a-f]{32,}")]
+PATTERNS = [re.compile(p) for p in (r"AIza[0-9A-Za-z_\-]{35}", r"\bsk_[0-9a-f]{40,}\b", r"sk-ant-[0-9A-Za-z_\-]{20,}", r"\bsk-(?:proj-)?[0-9A-Za-z_\-]{32,}", r"\bgs" r"k_[0-9A-Za-z]{30,}", r"xi-api-key['\"]?\s*[:=]\s*['\"][0-9a-f]{32,}")]
 SKIP_PREFIX = ("tests/", "backups/")
 
 

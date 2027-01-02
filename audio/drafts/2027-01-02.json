@@ -443,7 +443,228 @@
  ],
  "openai": {
   "digest": "297a1390189027a012dd",
-  "status": "sent",
-  "reservation": "2027-01-02#1"
+  "status": "done",
+  "corrections": {
+   "corrections": [
+    {
+     "path": "stories.0.summary",
+     "new": "US and Israeli forces carried out strikes that hit Tehran, Mashhad and Isfahan, causing explosions and prompting air defence activity. The US also used the “Mother of All Bombs” against an Iranian island in the Strait of Hormuz.",
+     "reason": "Matches the source’s weapon nickname and description of air defence activity."
+    },
+    {
+     "path": "stories.0.summary_ar",
+     "new": "شنّت القوات الأمريكية والإسرائيلية ضربات طالت طهران ومشهد وأصفهان، ما أدى إلى وقوع انفجارات واستنفار الدفاعات الجوية. كما استخدمت الولايات المتحدة قنبلة «أم القنابل» ضد جزيرة إيرانية في مضيق هرمز.",
+     "reason": "Clarifies what was hit and uses natural Arabic news phrasing."
+    },
+    {
+     "path": "stories.1.headline",
+     "new": "Iran’s IRGC says it targeted US bases in the Gulf",
+     "reason": "The source reports targeting, not confirmed hits."
+    },
+    {
+     "path": "stories.1.headline_ar",
+     "new": "الحرس الثوري الإيراني يقول إنه استهدف قواعد أمريكية في الخليج",
+     "reason": "Preserves attribution without implying confirmed hits."
+    },
+    {
+     "path": "stories.1.summary",
+     "new": "Iran’s IRGC said it targeted US bases and a radar site in four Gulf countries in response to US and Israeli strikes. Iran’s top security official vowed to retaliate against the US and Israel in an unprecedented way.",
+     "reason": "Uses natural phrasing for the official’s pledge."
+    },
+    {
+     "path": "stories.1.summary_ar",
+     "new": "قال الحرس الثوري الإيراني إنه استهدف قواعد أمريكية وموقع رادار في 4 دول خليجية ردًا على الضربات الأمريكية والإسرائيلية. وتعهّد أعلى مسؤول أمني في إيران بردّ انتقامي غير مسبوق على الولايات المتحدة وإسرائيل.",
+     "reason": "Preserves the official’s rank and uses digits."
+    },
+    {
+     "path": "words.2.ar",
+     "new": "نفّذ (في تركيب «نفّذ ضربات»)",
+     "reason": "The story uses the verb in the active voice."
+    },
+    {
+     "path": "words.2.example_en",
+     "new": "The team carried out the operation safely.",
+     "reason": "Matches the active construction used in the story."
+    },
+    {
+     "path": "words.2.example_ar",
+     "new": "نفّذ الفريق العملية بأمان.",
+     "reason": "Translates the revised active-voice example."
+    },
+    {
+     "path": "words.3.ar",
+     "new": "انفجارات",
+     "reason": "The word does not necessarily imply deliberate detonations."
+    },
+    {
+     "path": "words.3.example_ar",
+     "new": "أفاد شهود بسماع دويّ انفجارات قرب وسط المدينة.",
+     "reason": "Uses idiomatic Arabic for loud explosions."
+    },
+    {
+     "path": "words.4.ar",
+     "new": "جوّي (في «الدفاع الجوي»)",
+     "reason": "Teaches the meaning within the story’s compound term."
+    },
+    {
+     "path": "words.4.example_ar",
+     "new": "رصد نظام الدفاع الجوي الصاروخ القادم.",
+     "reason": "Uses natural Arabic terminology for detecting an incoming missile."
+    },
+    {
+     "path": "words.6.example_ar",
+     "new": "عثر الفريق المختص على قنبلة وأبطل مفعولها بأمان.",
+     "reason": "Replaces an awkward passive construction with natural Arabic."
+    },
+    {
+     "path": "words.8.ar",
+     "new": "الحرس الثوري الإيراني (اختصار لاسمه بالإنجليزية)",
+     "reason": "Clarifies what the abbreviation represents."
+    },
+    {
+     "path": "words.9.example_ar",
+     "new": "خضعت عدة قواعد للتفتيش للتحقق من الالتزام بالمعاهدة.",
+     "reason": "Avoids suggesting that the bases themselves comply with the treaty."
+    },
+    {
+     "path": "words.10.ar",
+     "new": "الخليج (المنطقة التي تقع فيها الدول الخليجية)",
+     "reason": "Identifies the specific region rather than a generic landform."
+    },
+    {
+     "path": "words.11.ar",
+     "new": "استهدف (وجّه هجومًا إلى هدف محدد)",
+     "reason": "Restricts the definition to the military context."
+    },
+    {
+     "path": "words.14.ar",
+     "new": "دول",
+     "reason": "Removes the redundant gloss."
+    },
+    {
+     "path": "words.15.ar",
+     "new": "ردّ (على هجوم سابق)",
+     "reason": "Explains the word’s meaning in the story."
+    },
+    {
+     "path": "words.16.example_ar",
+     "new": "تسبّب الفيضان في أضرار غير مسبوقة في المنطقة.",
+     "reason": "Preserves the singular and uses idiomatic phrasing."
+    },
+    {
+     "path": "words.17.ar",
+     "new": "ردّ انتقامي",
+     "reason": "Captures the sense of responding to an earlier attack."
+    },
+    {
+     "path": "words.18.ar",
+     "new": "مسؤول (شخص يشغل منصبًا رسميًا)",
+     "reason": "Replaces an unnatural definition."
+    },
+    {
+     "path": "glossary.air",
+     "new": "جوّي (في «الدفاع الجوي»)",
+     "reason": "Reflects the word’s adjectival use in the compound."
+    },
+    {
+     "path": "glossary.all",
+     "new": "جميع (في لقب «أم القنابل»)",
+     "reason": "Links the word to the fixed nickname."
+    },
+    {
+     "path": "glossary.carried",
+     "new": "نفّذ (مع الأداة المكمّلة في تركيب «نفّذ ضربات»)",
+     "reason": "Reflects the active phrasal verb in context."
+    },
+    {
+     "path": "glossary.deployed",
+     "new": "استخدم (السلاح)",
+     "reason": "In this context, the weapon was used, not stationed."
+    },
+    {
+     "path": "glossary.isfahan",
+     "new": "أصفهان",
+     "reason": "Uses the standard Arabic spelling."
+    },
+    {
+     "path": "glossary.it",
+     "new": "ضمير يعود على الحرس الثوري الإيراني",
+     "reason": "Identifies the pronoun’s actual referent."
+    },
+    {
+     "path": "glossary.mother",
+     "new": "أمّ (في لقب «أم القنابل»)",
+     "reason": "Uses the form found in the nickname."
+    },
+    {
+     "path": "glossary.of",
+     "new": "تدلّ على الإضافة في «أم القنابل»",
+     "reason": "Explains the contextual relationship instead of translating literally."
+    },
+    {
+     "path": "glossary.out",
+     "new": "جزء من تركيب بمعنى «نفّذ»، ولا تُترجم منفردة",
+     "reason": "The particle does not mean outside here."
+    },
+    {
+     "path": "glossary.retaliation",
+     "new": "ردّ انتقامي",
+     "reason": "Captures the military response in context."
+    },
+    {
+     "path": "glossary.that",
+     "new": "التي (اسم موصول يعود على الضربات)",
+     "reason": "Identifies the relative pronoun used in the summary."
+    },
+    {
+     "path": "glossary.to",
+     "new": "على (في سياق الردّ على الضربات)",
+     "reason": "Uses the Arabic preposition required by the response phrase."
+    },
+    {
+     "path": "glossary.top",
+     "new": "الأعلى رتبةً (في سياق المسؤول الأمني)",
+     "reason": "Clarifies that the word refers to rank."
+    },
+    {
+     "path": "exercises.0.question_ar",
+     "new": "ما المدن الإيرانية التي أفادت التقارير بأنها تعرّضت لضربات أمريكية وإسرائيلية؟",
+     "reason": "Preserves the reporting hedge in natural Arabic."
+    },
+    {
+     "path": "exercises.1.question",
+     "new": "What weapon did the US use against an Iranian island in the Strait of Hormuz?",
+     "reason": "Uses the source’s description of the weapon’s use."
+    },
+    {
+     "path": "exercises.1.question_ar",
+     "new": "ما السلاح الذي استخدمته الولايات المتحدة ضد جزيرة إيرانية في مضيق هرمز؟",
+     "reason": "Avoids implying that the weapon was stationed on the island."
+    },
+    {
+     "path": "exercises.1.options.0",
+     "new": "Mother of All Bombs",
+     "reason": "Matches the nickname in the source."
+    },
+    {
+     "path": "exercises.2.question",
+     "new": "What did Iran’s IRGC say it targeted in response to US and Israeli strikes?",
+     "reason": "Uses neutral attribution and natural phrasing."
+    },
+    {
+     "path": "exercises.2.question_ar",
+     "new": "ما الأهداف التي قال الحرس الثوري الإيراني إنه استهدفها ردًا على الضربات الأمريكية والإسرائيلية؟",
+     "reason": "Preserves neutral attribution and reads naturally in Arabic."
+    }
+   ]
+  },
+  "usage": {
+   "input_tokens": 2551,
+   "cached_tokens": 0,
+   "output_tokens": 2167,
+   "reasoning_tokens": 0,
+   "tier": "default"
+  },
+  "usd": 0.026772
  }
 }
